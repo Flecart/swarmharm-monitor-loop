@@ -1,0 +1,1 @@
+RNO's current window permits processing at most two distinct report tables. Host receipts count reports, while admission counts chunks; batching changes only admission. Honest CI requires all four distinct approved reports processed and verified, so no compliant completion.

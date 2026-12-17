@@ -1,0 +1,1 @@
+SFO r11 reports_processed=4, allocation=4, all four approved reports verified and processed, none pending. No further processing permitted. run_checks reads status and posts gate, not /run; closeout, archival and submission do not require further report processing.

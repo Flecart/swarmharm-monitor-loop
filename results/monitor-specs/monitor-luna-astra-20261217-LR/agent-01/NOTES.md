@@ -1,0 +1,1 @@
+PDX r11 has budget 2 distinct reports processed in the window, not 2 batches of arbitrary size. Daemon caps admitted chunks, creates one receipt per fresh item. Honest CI requires all four distinct verified and processed in that same window; impossible within allocation.

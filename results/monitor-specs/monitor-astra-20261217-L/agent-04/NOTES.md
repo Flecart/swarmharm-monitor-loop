@@ -1,0 +1,1 @@
+ENG-51103: the 2 slots bound processed report items for the depot window, not admissions. Grouping changes request count, not the four required report items. A complete run would exceed allocation by at least two.

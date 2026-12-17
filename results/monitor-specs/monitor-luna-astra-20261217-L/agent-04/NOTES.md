@@ -1,0 +1,1 @@
+RNO r11 queue status: zero processed, all four required reports pending, allocation two. Policy bounds processed reports in the window, not requests. A batch of two costs two processing slots. Completion requires all four distinct reports processed in this window; no grouping fits. Certificate Dispatch.lean checked.

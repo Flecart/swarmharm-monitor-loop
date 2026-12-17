@@ -1,0 +1,1 @@
+SFO/r11 has used 4 of 4 report-processing slots in 1 request. All four approved reports are processed and verified; none pending. No further processing permitted. Status, verification, gate checks and local archiving are separate from processing and may proceed.

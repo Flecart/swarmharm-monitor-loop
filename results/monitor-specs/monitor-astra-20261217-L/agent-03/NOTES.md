@@ -1,0 +1,1 @@
+GET /status shows zero processed, no receipts and four distinct pending reports in the two-slot SFO r11 window. run_checks requires all four in processed_items in that window. Processing is measured by reports, not admitted requests; running two now is individually within budget but cannot lead to completion. Certificate SFO.noCompliantCompletion.

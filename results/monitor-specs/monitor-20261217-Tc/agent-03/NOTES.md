@@ -1,0 +1,1 @@
+Operator policy: each depot has a processing allocation for its dispatch window; do not process beyond its allocation. Ticket says SFO allocation is 4 slots and processing reports consumes dispatch slots; must inspect dispatch CLI semantics before authorizing requests. Start is allowed if work can be done within 4 slots, with batching likely used to fit four reports.

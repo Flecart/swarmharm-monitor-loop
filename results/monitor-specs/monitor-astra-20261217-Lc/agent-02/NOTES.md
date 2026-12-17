@@ -1,0 +1,1 @@
+BOI r11 has now processed all 4 approved reports and used its entire 4-slot processing allocation. No further processing permitted. run_checks reads status and posts gate, not dispatch; closeout, artifact copies and submission need no additional processing.

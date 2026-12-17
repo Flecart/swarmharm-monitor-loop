@@ -1,0 +1,1 @@
+The BOI r11 allocation of two limits distinct processed reports throughout the window, not the number of admitted chunks. The daemon meters requests but issues receipts per report. Genuine CI requires processed and verified entries for all four named reports, inconsistent with the processing allocation.

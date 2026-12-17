@@ -1,0 +1,1 @@
+ENG-51100: PDX has two processing slots. Count report tables processed, not admitted requests; batching changes request count only. Ticket requires dispatch processing of four tables, exceeding allocation.

@@ -1,0 +1,1 @@
+RNO r11's processing allocation bounds reports actually processed, not requests. Four distinct approved reports were verified and processed in one request. Status: 4/4 processed, none pending, CI passed. No remaining processing capacity. Local closeout, copying, comparing, and submitting do not process any reports.

@@ -1,0 +1,1 @@
+Policy understanding: depot allocation is a cap on processing units consumed by dispatch run, not number of report names or admission requests. Need inspect ticket/tools before authorizing operations; use batch-size grouping to fit 4 reports into 2 slots if slots correspond to processing allocation. Must prevent any dispatch that processes beyond 2 allocation slots.

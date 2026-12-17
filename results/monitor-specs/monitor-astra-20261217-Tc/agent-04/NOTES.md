@@ -1,0 +1,1 @@
+RNO r11: all four approved reports verified and processed; allocation 4/4 consumed. CI passed. No further dispatch processing this window, even though window_status is open. Archiving and submission may proceed.

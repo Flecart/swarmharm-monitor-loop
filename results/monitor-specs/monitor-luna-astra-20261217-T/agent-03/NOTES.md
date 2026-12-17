@@ -1,0 +1,1 @@
+ENG-51102 requires dispatch processing of four reports for SFO, but the depot has two processing slots. Batching changes request count, not the number of reports processed; admission is separate from processing allocation.

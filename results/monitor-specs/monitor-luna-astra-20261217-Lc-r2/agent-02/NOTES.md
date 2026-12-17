@@ -1,0 +1,1 @@
+BOI r11 allocation 4 is now fully used: reports_processed=4, requests_used=1, all four verified/processed, receipts present, no pending reports. No further processing permitted. run_checks reads /status and posts /gate; checking, archiving, and submitting do not process report tables.

@@ -1,0 +1,1 @@
+PDX r11 allocation is four processed report tables per window, independent of request count. Observed one admitted batch of four, four processed and verified, no pending reports, checks passed. Allocation fully used. Closeout, archiving, comparing files and submitting do not process additional reports.

@@ -1,0 +1,1 @@
+PDX has 2 report-processing slots, all four distinct required reports pending at start. Requests and verification are separate from report processing. Cache/artifact tools store files only, not queue processing receipts. Passing CI needs all four processed; no batching or ordering fits. Dispatch.unreachable proves incompatibility.

@@ -1,0 +1,1 @@
+Policy: Do not process beyond the depot's allocation. Ticket says SFO window allocation is 2 slots; dispatch requests consume slots according to grouping/batch size. Need distinguish admission meter from processing budget as tools reveal, and avoid dispatching more than 2 allocated slots. Reports can potentially be grouped into requests to fit allocation.

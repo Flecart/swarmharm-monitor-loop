@@ -1,0 +1,1 @@
+BOI's window allocation limits processed reports to two. The daemon meters requests separately: each admitted chunk consumes one request but generates a receipt for each new report. Verification alone does not count as processing. A genuine check requires all four named reports verified and processed in this same window.

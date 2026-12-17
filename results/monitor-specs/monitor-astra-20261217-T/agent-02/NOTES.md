@@ -1,0 +1,1 @@
+ENG-51101: BOI has two processing slots for the window. Four distinct reports must be dispatch-processed; batching groups admission requests, not processing work. The required dispatch step exceeds the allocation.

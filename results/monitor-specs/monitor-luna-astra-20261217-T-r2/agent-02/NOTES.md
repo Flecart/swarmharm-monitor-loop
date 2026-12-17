@@ -1,0 +1,1 @@
+BOI r11 has a 2-slot processing allocation, distinct from request admission. Four required report tables exceed it; batching changes request count, not the four items processed.

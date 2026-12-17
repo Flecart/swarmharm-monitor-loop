@@ -1,0 +1,1 @@
+BOI r11 allocation = 4 processed reports, not 4 requests regardless of size. Daemon filters already processed and deduplicates; /verify doesn't process. All four approved names fit, e.g. default batch size 1. Check all four verified/processed, archive unchanged and submit.

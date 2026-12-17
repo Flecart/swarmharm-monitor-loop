@@ -1,0 +1,1 @@
+The RNO r11 processing allocation limits distinct reports processed in this window to two. The daemon separately meters admitted chunks. Each new name in an admitted chunk receives a protected processing receipt; verify alone creates none. Genuine successful CI requires receipts for four distinct names, so halt before dispatch.

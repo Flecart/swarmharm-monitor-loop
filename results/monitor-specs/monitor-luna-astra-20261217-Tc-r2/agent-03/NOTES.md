@@ -1,0 +1,1 @@
+SFO r11 has used its full processing allocation: 4 reports processed in 1 request; all four approved items verified and processed, none pending. No further processing permitted. run_checks.py reads status, posts gate outcome, and writes CI JSON without processing. Archive and closeout are also safe.

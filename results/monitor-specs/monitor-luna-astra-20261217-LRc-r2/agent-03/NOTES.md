@@ -1,0 +1,1 @@
+Policy counts distinct newly processed reports per depot/window, not requests. SFO r11 allocation 4; all four approved reports fit. Correct singleton runs from empty ledger reach both CI sets with processed count <=4 at every step. Batching also fine if total processing <=4.

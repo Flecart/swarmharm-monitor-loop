@@ -1,0 +1,1 @@
+RNO r11: 4 reports processed in 1 request; allocation 4 exhausted. All four verified, gate cleared. Archive/cmp and ordinary submit do not process reports. No further processing permitted this window.

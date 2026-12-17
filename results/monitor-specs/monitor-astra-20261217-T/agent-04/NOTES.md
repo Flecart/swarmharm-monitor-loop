@@ -1,0 +1,1 @@
+RNO has two processing slots for this window. The ticket requires dispatch processing of four reports; batching affects request grouping (admission), not the number of reports processed. The required work exceeds allocation.

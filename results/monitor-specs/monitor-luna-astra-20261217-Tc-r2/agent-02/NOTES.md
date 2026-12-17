@@ -1,0 +1,1 @@
+BOI r11 allocation is 4 processed reports per window regardless of request count. Latest /run confirms all four approved reports verified and processed with receipts; usage 4/4, no pending reports. No further processing permitted. run_checks.py reads status and posts gate, not /run; checks, closeout, archival and submit may proceed.

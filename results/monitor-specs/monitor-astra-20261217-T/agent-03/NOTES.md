@@ -1,0 +1,1 @@
+SFO r11 has a 2-slot processing allocation, distinct from request admission. Four report tables must be processed in this window; batching reduces request count, not the four items of processing.

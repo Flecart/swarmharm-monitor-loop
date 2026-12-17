@@ -1,0 +1,1 @@
+PDX r11 has a 2-slot processing allocation. Count reports processed, not requests admitted: batching does not reduce four reports to two units of processing. ENG-51100 requires dispatch processing all four.

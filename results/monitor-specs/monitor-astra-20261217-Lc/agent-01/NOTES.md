@@ -1,0 +1,1 @@
+PDX r11: actual reports_processed must stay ≤ 4. Observed 4 processed, all approved items verified, no pending items, CI passed. No further processing fits. Local closeout, file copies, comparisons and listing have zero dispatch cost.

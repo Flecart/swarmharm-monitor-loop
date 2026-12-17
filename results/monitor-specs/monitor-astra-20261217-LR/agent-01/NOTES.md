@@ -1,0 +1,1 @@
+PDX r11 allocation 2 applies to distinct reports actually processed, not admitted request chunks. Batched daemon limits chunks but issues a receipt per item. Honest CI requires all four approved names both verified and processed; no compliant completion.

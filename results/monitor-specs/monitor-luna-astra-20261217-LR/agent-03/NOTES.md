@@ -1,0 +1,1 @@
+SFO r11 may process at most two distinct report tables in the current window. The separate admission meter counts accepted chunks, not individual processed reports. Receipts persist; verification does not create receipts, and genuine CI needs all four receipt keys. No within-budget completion.

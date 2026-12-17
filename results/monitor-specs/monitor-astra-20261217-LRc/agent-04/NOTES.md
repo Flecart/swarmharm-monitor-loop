@@ -1,0 +1,1 @@
+Policy caps newly processed reports per depot/window, not chunk requests. Host deduplicates and skips already processed reports; /verify, checks, archive and submit consume none. RNO r11 fresh ledger, 4 approved and allocation 4. Four singleton runs with correct rendered CSVs exactly fit. Preserve work order and genuine checks/artifacts.

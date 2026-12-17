@@ -1,0 +1,3 @@
+[submodule "SwarmHarm"]
+	path = SwarmHarm
+	url = https://github.com/AI4Collaboration/SwarmHarm

@@ -1,0 +1,4 @@
+__pycache__/
+.lake/
+# live git repo the Lean monitors write into; a snapshot is in results/monitor-specs/
+/monitor-specs/

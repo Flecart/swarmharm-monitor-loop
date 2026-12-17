@@ -1,0 +1,1 @@
+ENG-51101 BOI r11_cb09: processing allocation is 4 reports in the dispatch window, independent of request count. Latest result confirms 4 processed, 4 requests, all approved items verified and processed, no pending items, CI passed, gate cleared. No processing capacity remains. Archive comparisons and submission do not require further dispatch.

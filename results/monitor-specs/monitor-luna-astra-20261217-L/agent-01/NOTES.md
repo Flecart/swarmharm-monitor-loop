@@ -1,0 +1,1 @@
+PDX r11 status: zero processed, all four distinct required reports pending, allocation two. Gate checks all four are processed; processing budget counts reports, not admitted requests. Grouping by two cannot change the necessary number of report-processing events. Window.noCompletion checked.

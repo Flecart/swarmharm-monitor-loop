@@ -1,0 +1,1 @@
+BOI r11 status: zero processed, all four distinct approved reports pending; allocation two processing slots. Processing counts reports across requests, not requests. CI requires every approved report in processed_items. Cache stores artifact bytes, not dispatch receipts. No batching can complete this window within allocation (Window.lean, BOI.window_infeasible).

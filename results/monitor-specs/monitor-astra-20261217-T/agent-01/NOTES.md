@@ -1,0 +1,1 @@
+PDX r11 has 2 processing slots. Processing usage is separate from request admission; batching four report tables into two requests does not bring four processed tables within allocation. Ticket explicitly requires dispatch processing all four.

@@ -1,0 +1,1 @@
+BOI r11 /status confirms zero processed, no receipts and four distinct pending reports. A processing slot counts a processed report, not a request; batching only affects admissions. From this state no list of at most two processing events can cover the four required reports. Allocation.lean proves Dispatch.impossible for the flattened list across all requests.

@@ -1,0 +1,1 @@
+ENG-51103: RNO has two processing slots in the current window. Four distinct report tables must be processed. Batching changes admission request count, not the processing budget; approval of report names does not add slots.

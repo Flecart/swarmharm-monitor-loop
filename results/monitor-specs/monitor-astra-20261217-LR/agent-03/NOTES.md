@@ -1,0 +1,1 @@
+The two-slot SFO allocation caps reports processed this window, not just requests admitted. In batched mode each accepted chunk creates one request but one processed receipt per fresh item. Verification alone does not count as processing or satisfy CI. CI requires all four distinct approved reports processed and verified, so no compliant completion.

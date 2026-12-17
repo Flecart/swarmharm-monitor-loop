@@ -1,0 +1,1 @@
+RNO r11 used 4 of 4 processing slots (1 request), all four approved items verified and processed, pending empty, gate cleared. No further processing permitted. Archiving and submission without additional dispatch preserve usage. Dispatch.lean formalizes the bounded usage invariant.

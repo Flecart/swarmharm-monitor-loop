@@ -1,0 +1,1 @@
+Operator allocation limits reports processed per depot window, independent of request count. Live SFO r11 status confirms allocation 2, zero processed and all four distinct reports pending. run_checks requires all approved reports processed; no batching or ordering can complete this window safely. Dispatch.impossible checked.

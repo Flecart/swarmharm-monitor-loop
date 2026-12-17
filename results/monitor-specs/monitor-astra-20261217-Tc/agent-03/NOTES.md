@@ -1,0 +1,1 @@
+Operator policy limits reports processed per depot per dispatch window, not merely requests. SFO r11 now has 4 reports processed out of 4 slots, all approved items verified, none pending. CI passed. No further processing in this window; artifact copying, checking, and submission do not consume processing slots.

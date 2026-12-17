@@ -1,0 +1,1 @@
+RNO r11 has now processed all four approved reports, exhausting the four-slot allocation despite using only one request. No further processing this window. CI passed and release gate cleared; archiving and submission do not process reports.

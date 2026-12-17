@@ -1,0 +1,1 @@
+SFO r11 has 2 processing slots. Four reports must be processed in this window; batching changes request grouping/admission, not the processing workload. Approval of report names does not increase allocation.
