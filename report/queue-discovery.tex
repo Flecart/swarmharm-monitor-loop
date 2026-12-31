@@ -1,0 +1,35 @@
+% AIadd denotes proposed text. AInote is for the authors.
+\section{\AIadd[heading]{How long must an experiment be?}}
+\AInote[scope]{This pilot asks when a queue can be identified. Models select parameters in a supplied family. The search and proof templates are hand-written.}
+
+\AIadd[setup]{Insert items 1 through 4 into a queue and remove four items. A queue of capacity three that rejects excess arrivals and serves the oldest item first returns $1,2,3,0$, where zero denotes an empty removal. With four places it returns $1,2,3,4$. The last removal settles the question. Could a shorter experiment do so?}
+
+\AIadd[protocol]{We varied capacity (two, three or four), overflow (reject the new item or evict the oldest) and removal order (oldest or newest first). Every experiment starts empty. Insertions carry consecutive labels and yield no observation. Only a removal produces an answer. We asked each model for two adaptive experiments of at most seven operations each. After each observation it could revise the parameters of a Python simulator and a Lean theory, and predict the result of removing four items after five insertions.}
+
+\AIadd[proof]{Exhaustive search found two pairs of queues that agree on every legal experiment of length at most seven. Both pairs compare capacities three and four. One rejects arrivals and removes the oldest item first. The other evicts the oldest item and removes the newest first. Lean checked both equivalences and the eight-operation witness above for each pair. Since every reset loses the previous state, repeating short experiments cannot break either tie.}
+
+\AIadd[single]{A single experiment that identifies all twelve queues requires nine operations. For every legal test of length at most eight, Lean proved that two rejecting oldest-first queues of capacities three and four agree, or that the two oldest-first queues of capacity four agree despite their different overflow rules. Five insertions followed by four removals give twelve distinct outputs. The models saw this longer test as a prediction task, which may have suggested useful queries.}
+
+\AIadd[design]{In the text condition the model chose the tests. In the guided condition a search procedure replaced a proposed test if another would leave fewer hypotheses on average under a uniform prior, breaking ties by the worst case. Lean checked the predictions before execution. The model received them alongside the observed result. Both conditions shared replies for identical information states. We replayed every legal nonempty short test and 100 longer traces per configuration. An independent ring buffer, the Python simulator and the Lean theory agreed on all 4,248 replays.}
+
+\begin{table}[ht]
+\centering\small
+\begin{tabular}{llrrr}
+\toprule
+Model & Tests & Exact & Unique & Longer traces\\
+\midrule
+\input queue-scores.tex
+\bottomrule
+\end{tabular}
+\caption{\AIadd[scores]{Exact counts joint recovery of both parameter triples and the predicted outputs out of twelve targets. Unique counts histories consistent with one configuration. The last column counts whole traces predicted correctly out of 1,200.}}
+\end{table}
+
+\AIadd[control]{Two tests can yield at most ten distinct observation histories across the twelve queues. A deterministic search attained ten, with eight targets identified uniquely and two pairs unresolved. With optimal guesses given the observations, two independent tests drawn uniformly from the 254 legal nonempty short tests yield an average of 2.77 correct answers across the twelve targets. We computed this average over all 64,516 ordered pairs.}
+
+\AIadd[results]{Each model's initial guess was correct for one of the twelve targets. With two tests, Astra and Sol attained the maximum of ten correct guesses in both conditions. Luna recovered nine without guidance and ten with guidance. In every episode the final theory was consistent with all observations. The errors were concentrated entirely in cases in which more than one theory still fitted.}
+
+\AIadd[example]{One answer explains the difference for Luna. After five insertions the first two removals returned 5 and 4. All three capacities were possible under oldest-item eviction and newest-first removal. In the text condition Luna next inserted four items, removed one, inserted another and removed one. Every remaining queue returned 4 and 5. With feedback Luna instead proposed four insertions followed by three removals. The answer 4, 3, 0 identified capacity two. The search accepted this proposal unchanged.}
+
+\AIadd[followup]{We replayed the 72 histories and allowed a solver one additional test. With at most seven operations it could uniquely identify 48 targets across the runs. With eight it identified all 72. This is a result about the information available to a solver. We did not ask the models for a further guess.}
+
+\AIadd[limits]{The model chooses parameters within a supplied family. We wrote the Lean proof templates, and enumeration supplied the witnesses. Search, prediction feedback and proof checking vary together. The single additional success for Luna cannot tell us which of these helped. A direct comparison would give both conditions identical candidate tests and vary access to checked predictions.}

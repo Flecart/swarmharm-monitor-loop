@@ -1,0 +1,155 @@
+% AIadd = proposed text. AInote = note to the authors. Define clean to hide marks.
+\documentclass[12pt]{article}
+\usepackage[paperwidth=8.5in,paperheight=11.5in,left=.9in,right=.9in,top=.8in,bottom=.79in]{geometry}
+\usepackage{booktabs,xcolor,amsmath}
+\ifdefined\clean\usepackage[final]{sec/aimarkup}\else\usepackage{sec/aimarkup}\fi
+\definecolor{ink}{HTML}{193347}
+\definecolor{sea}{HTML}{006C65}
+\definecolor{rust}{HTML}{A4442C}
+\color{ink}\setlength{\parindent}{0pt}\setlength{\parskip}{6pt}
+\pagestyle{empty}
+\newcommand{\mast}[1]{\small\sffamily\bfseries\color{sea}AUTOMATED SPECIFICATION DISCOVERY\hfill #1\par\hrule\vspace{9pt}\normalfont\normalsize\color{ink}}
+\newcommand{\head}[1]{\par\vspace{4pt}{\large\sffamily\bfseries\color{sea}#1}\par}
+\newcommand{\titleline}[1]{{\LARGE\bfseries\sffamily #1}\par}
+\newcommand{\foot}[1]{\vfill\hrule\vspace{3pt}{\footnotesize\sffamily\color{sea}#1\par}}
+\newcommand{\yes}{\textbf{\textcolor{sea}{Accept}}}
+\newcommand{\defer}{Defer}
+\newcommand{\code}[1]{\texttt{#1}}
+\begin{document}
+\mast{01 / 04\quad THE DECISION}
+\titleline{\AIadd[title]{Is delayed undo a new requirement?}}
+\AInote[scope]{The same proposed rule can be a consequence in one model family and a choice in another. This audit tests the acceptance gate in the supplied proposal.}\par
+\AIadd[lead]{Remove 1 from $[1,2]$, insert 3, then undo. One queue returns $[1,2,3]$. A second remembers 1 but refuses to put it back. Both obey the capacity limit and both can undo a removal immediately. An undo policy can retain the item and revoke permission to restore it.}
+
+\head{\AIadd[reading]{Which promises are in force?}}
+\AIadd[reading]{The user asks for a queue of capacity ten that supports undoing the last removal. Our reading bounds the length after each action. Insertion with room appends an item. Popping a nonempty queue saves and returns the front, leaves the tail and permits immediate undo to restore the contents. Inserting into a full queue and removing from an empty one fail without changing its contents. Call this reading $Q_D$.}
+
+\AIadd[default]{Our implementation of the proposal's overflow example preserves the saved item on successful insertion. We provisionally keep that behaviour as assumption $H$ and write $Q_i=Q_D\land H$. The candidate $p$ requires a successful undo after one fresh insertion when space remains. It must restore the removed item at the front and preserve the order of the others.}
+\begin{center}
+\small
+\AIadd[models]{\begin{tabular}{@{}lcccc@{}}
+\toprule
+Policy & $Q_D$ & $H$ & $p$ & Result of the test above \\
+\midrule
+Restore if space remains & Yes & Yes & Yes & $[1,2,3]$, success \\
+Forget on insertion & Yes & No & No & $[2,3]$, refusal \\
+Remember, allow only immediate undo & Yes & Yes & No & $[2,3]$, refusal \\
+\bottomrule
+\end{tabular}}
+\end{center}
+
+\head{\AIadd[choice]{The answer changes with the alternatives}}
+\AIadd[choice]{Under $Q_D$, the first two policies witness a strict restriction. Under $Q_i$, the second policy is already excluded. Among those two policies, $p$ follows. The third policy supplies a new counterexample under $Q_i$. An extra bit allows undo exactly when the preceding action was a successful pop. Lean checks the witnesses and proves strictness over the broader class of typed machines.}
+
+\begin{center}
+\small
+\AIadd[decisions]{\begin{tabular}{@{}lccc@{}}
+\toprule
+Prior obligations and policies & No priority & Priority and test & Priority only \\
+\midrule
+$Q_D$, first two & \defer & \yes & \defer \\
+$Q_i$, first two & \defer & \defer & \defer \\
+$Q_i$, all three & \defer & \yes & \defer \\
+\bottomrule
+\end{tabular}}
+\end{center}
+
+\AIadd[decision]{The hypothetical priority favours restoring an item whenever space permits. We recorded the predicted outcomes before replay. Acceptance here would be provisional. In the middle row the gate has no new restriction to adopt. The actual request supplies no such priority, so $p$ stays open.}
+\foot{\AIadd[ref]{E. La Malfa, Automated Specification Discovery, sections 4.1 and 6.2, Appendix F.}}
+
+\newpage
+\mast{02 / 04\quad THE PROOF}
+\titleline{\AIadd[title]{What a checked gate can conclude}}
+\AIadd[failure]{The earlier checker passed even when we replaced the gate theorem with a proof of \code{True}. Lean had proved the replacement correctly. The surrounding program had failed to ask for the theorem the decision needed. We now freeze the public theorem types and the mapping from claims to statements. For each run, we also generate statements from the recorded paths, named models and decisions and check them in Lean.}
+
+\head{\AIadd[logic]{The witnesses carry the argument}}
+\AIadd[logic]{Fix an interface and a comparison class. Let $Q$ be the conjunction of all active obligations, with each prohibition negated. A strict addition $p$ must leave a feasible model and exclude another one. The second model has to satisfy $Q$ already. An overflowing program cannot serve as that witness.}
+\[
+\AIadd[logic]{\underbrace{Q(M_+)\land p(M_+)}_{\text{a surviving model}}
+\qquad\quad
+\underbrace{Q(M_-)\land\neg p(M_-)}_{\text{a genuine alternative}}}
+\]
+\AIadd[coverage]{Each table row records whether $Q$, $p$ and a reachable trigger hold, allowing unknowns. Lean requires a model for each row and a row for each model in the declared family. A separate proof ties the rows to their names. The queue proof constructs every valid list of up to ten items by insertion from reset.}
+
+\AIadd[gate]{For this gate the negative witness must reach the trigger. Every model that could survive must also reach it. A known survivor with an unreachable trigger defeats the proposal. Missing evidence defers it. The two remaining inputs are a declared reason for excluding alternatives and a checked separating test. Lean reasons conditionally on these inputs. It cannot certify that a preference represents the user.}
+
+\head{\AIadd[conflict]{A demand we can rule out}}
+\AIadd[conflict]{Starting empty, insert 1 through 10, remove 1 and insert 11. Under $Q_i$ the queue now holds $[2,\ldots,11]$ and still remembers 1. Returning 1 while retaining all ten current values requires at least eleven places. Lean derives this state from the active obligations and proves the joint proposal impossible. The gate rejects that combination and keeps $Q_i$ in force.}
+
+\AIadd[limit]{The eleven values in this proof are distinct. Its retention predicate checks membership. With repeated values, membership alone would leave the number of copies and their order unspecified. The separate delayed-undo predicate checks ordered contents.}
+
+\head{\AIadd[archive]{What the archive contains}}
+\AIadd[archive]{The standalone file checks 86 public theorems and 25 additional certificates for 13 claims, three trajectories and nine decisions. Of these 111 declarations, 34 depend on no axioms. The others use only Lean's standard \code{propext}, \code{Quot.sound} or \code{Classical.choice}. The count includes intermediate results.}
+\foot{\AIadd[ref]{Sections 5.3 and 6.1--6.2, Appendices A and F. Proofs in data/Checked.lean and data/theorems.json.}}
+
+\newpage
+\mast{03 / 04\quad THE TESTS}
+\titleline{\AIadd[title]{Where do Python and Lean agree?}}
+\AIadd[comparison]{The repaired queue matched Lean on all 24,564 state--action pairs in a two-label experiment. Returning to the original code exposed 2,048 public differences. Clearing the saved item on refusal exposed exactly as many differences in private state, all invisible to the caller.}
+
+\begin{center}
+\small
+\AIadd[observations]{\begin{tabular}{@{}lrrr@{}}
+\toprule
+Compared with the repaired model & Public differences & Saved item & Either \\
+\midrule
+Original, restore unconditionally & 2,048 & 2,048 & 2,048 \\
+Repair, restore only with space & 0 & 0 & 0 \\
+Control, clear the record on refusal & 0 & 2,048 & 2,048 \\
+\bottomrule
+\end{tabular}}
+\end{center}
+
+\AIadd[count]{There are $1+2+\cdots+2^{10}=2{,}047$ ordered queues over two labels. Each has three possible saved records and four actions. Breadth-first search reached every one of the 6,141 states from reset in at most twelve actions on the repair. The differences occur on undo at capacity, with $2^{10}$ possible queues and two possible saved items.}
+
+\AIadd[hidden]{The Python interface allows insertion, pop and undo. The caller sees the ordered contents and the response. After a refused undo, a full queue stays full until a pop replaces the record. Under these interface assumptions, Lean proves equality of future public observations for the two refusal policies on every finite continuation. A distinct error for missing history would invalidate this comparison.}
+
+\head{\AIadd[checks]{Testing the decision procedure separately}}
+\AIadd[checks]{For each of three facts a row admits true, false or unknown. This gives 27 rows. We enumerated every ordered table of zero to three rows with all four settings of the two policy inputs. A second check filled in the unknowns and compared the resulting decisions, counting each unordered table of up to four rows once.}
+\begin{center}
+\small
+\AIadd[counts]{\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Comparison & Cases & Accept & Reject & Defer \\
+\midrule
+Python and Lean & 81,760 & 110 & 8,644 & 73,006 \\
+Python and completions & 125,860 & 210 & 16,240 & 109,410 \\
+\bottomrule
+\end{tabular}}
+\end{center}
+
+\AIadd[scope]{Both checks found zero disagreements. Their inputs overlap. These are exhaustive checks within finite bounds, so their frequencies say nothing about how often an agent would make a correct decision.}
+
+\AIadd[transfer]{The repaired code passed the original case and eight controls. We chose all positive integers as the item domain. The two-label check cannot discharge that general obligation. Promotion remains deferred until the relevant program runs are covered by the model or the guarantees are proved directly.}
+\foot{\AIadd[ref]{Sections 5.3 and 7.2, Appendix I. Counts in data/audit.json. The two-label experiment uses capacity ten.}}
+
+\newpage
+\mast{04 / 04\quad THE LIMITS}
+\titleline{\AIadd[title]{Which changes require a judgement?}}
+\AIadd[specificity]{A rule requiring restoration for all labels and a rule making an exception for item 42 each leave one of eight possible policies. Each eliminates three bits of uncertainty under a uniform distribution. Only the first respects renaming. Even that test depends on treating labels as opaque. A reserved marker would change the argument.}
+
+\head{\AIadd[loss]{A guarantee can disappear between tests}}
+\AIadd[loss]{Suppose the previous policy must always restore or always refuse. Each label separately permits both answers. Allowing a different choice for each label preserves both answers on every individual test, yet six of the eight new policies have no single old counterpart. A check over whole response functions detects the loss.}
+
+\AIadd[projection]{A projection that always reports an item as retained can also hide a loss. The proof now requires the old and new readings of each protected observation to agree under projection. For the capacity example we protect length after consecutive insertion attempts from reset. This proof leaves general mixed histories outside its scope.}
+
+\head{\AIadd[forecast]{A further consequence of the overflow}}
+\AIadd[forecast]{With eight initial items, remove one and insert two or three fresh items before undo. The arithmetic predicts when restoration fits. The three policies then predict what the program will do. We recorded the six predictions before their controlled runs and all six matched.}
+\begin{center}
+\small
+\AIadd[forecast]{\begin{tabular}{@{}lll@{}}
+\toprule
+Policy & Two insertions & Three insertions \\
+\midrule
+Clear on insertion & Refuse at 9 & Refuse at 10 \\
+Restore if space remains & Restore to 10 & Refuse at 10 \\
+Restore unconditionally & Restore to 10 & Overflow to 11 \\
+\bottomrule
+\end{tabular}}
+\end{center}
+\AIadd[cost]{In the separate repair example, qualifying restoration costs 2. Discarding an inserted item costs $1+\lambda$ and loses an item on the motivating trace. The repairs tie at $\lambda=1$. Refusal costs less above that value. If keeping items is protected, discarding one is inadmissible at every price. An unresolved loss receives no price.}
+
+\head{\AIadd[review]{What the reviews established}}
+\AIadd[review]{Independent reviewers found counterexamples involving vacuous operations, old traces attached to a repaired release, switched model names and an amendment that invalidated a prior decision. Each became a regression test. The tests use supplied predicates, policies and translations. Whether agents can discover those predicates unaided remains an empirical question.}
+\foot{\AIadd[ref]{Appendices B--E and G--I. Controlled queue audit. The original reviewer experiment remains a separate record.}}
+\end{document}

@@ -1,0 +1,359 @@
+{
+  "clear": 4,
+  "exact": [
+    "23",
+    "29",
+    "290/9",
+    "101/3",
+    "35",
+    "36"
+  ],
+  "first_tests": [
+    "ABPEU",
+    "ABPEU",
+    "APBUP",
+    "ABPEU",
+    "APABUEU",
+    "ABPAUEUPP",
+    "APBBUEU",
+    "ABPBUEU"
+  ],
+  "history_only": [
+    [
+      1,
+      "clear"
+    ],
+    [
+      3,
+      "clear"
+    ]
+  ],
+  "maximum": [
+    23,
+    32,
+    36,
+    36,
+    36,
+    36
+  ],
+  "mean": [
+    23.0,
+    29.0,
+    32.22222222222222,
+    33.666666666666664,
+    35.0,
+    36.0
+  ],
+  "mean_actions": 205.0,
+  "minimum": [
+    23,
+    25,
+    28,
+    30,
+    34,
+    36
+  ],
+  "reuse_only": [],
+  "tests": 32,
+  "units": [
+    {
+      "actions": {
+        "36": 8,
+        "38": 12,
+        "40": 4
+      },
+      "assignments": 24,
+      "case": 0,
+      "cumulative_histograms": [
+        {
+          "0": 24
+        },
+        {
+          "0": 8,
+          "2": 16
+        },
+        {
+          "2": 16,
+          "4": 8
+        },
+        {
+          "2": 14,
+          "4": 10
+        },
+        {
+          "2": 12,
+          "4": 12
+        },
+        {
+          "4": 24
+        }
+      ],
+      "final": [
+        "always",
+        "disable",
+        "evict",
+        "forget"
+      ],
+      "turns": 6
+    },
+    {
+      "actions": {
+        "36": 8,
+        "38": 16
+      },
+      "assignments": 24,
+      "case": 1,
+      "cumulative_histograms": [
+        {
+          "0": 24
+        },
+        {
+          "2": 24
+        },
+        {
+          "2": 20,
+          "4": 4
+        },
+        {
+          "2": 12,
+          "4": 12
+        },
+        {
+          "4": 24
+        },
+        {
+          "4": 24
+        }
+      ],
+      "final": [
+        "always",
+        "disable",
+        "evict",
+        "forget"
+      ],
+      "turns": 6
+    },
+    {
+      "actions": {
+        "36": 8,
+        "38": 20,
+        "40": 8
+      },
+      "assignments": 36,
+      "case": 2,
+      "cumulative_histograms": [
+        {
+          "2": 36
+        },
+        {
+          "2": 24,
+          "4": 12
+        },
+        {
+          "2": 8,
+          "4": 28
+        },
+        {
+          "4": 36
+        },
+        {
+          "4": 36
+        },
+        {
+          "4": 36
+        }
+      ],
+      "final": [
+        "always",
+        "disable",
+        "evict",
+        "forget"
+      ],
+      "turns": 6
+    },
+    {
+      "actions": {
+        "36": 8,
+        "38": 12,
+        "40": 4
+      },
+      "assignments": 24,
+      "case": 3,
+      "cumulative_histograms": [
+        {
+          "1": 24
+        },
+        {
+          "1": 8,
+          "4": 16
+        },
+        {
+          "2": 4,
+          "4": 20
+        },
+        {
+          "2": 2,
+          "4": 22
+        },
+        {
+          "4": 24
+        },
+        {
+          "4": 24
+        }
+      ],
+      "final": [
+        "always",
+        "disable",
+        "evict",
+        "forget"
+      ],
+      "turns": 6
+    },
+    {
+      "actions": {
+        "22": 2,
+        "24": 3,
+        "26": 3,
+        "28": 3,
+        "30": 1
+      },
+      "assignments": 12,
+      "case": 4,
+      "cumulative_histograms": [
+        {
+          "5": 12
+        },
+        {
+          "5": 12
+        },
+        {
+          "5": 12
+        },
+        {
+          "5": 12
+        },
+        {
+          "5": 12
+        },
+        {
+          "5": 12
+        }
+      ],
+      "final": [
+        "always",
+        "clear",
+        "disable",
+        "evict",
+        "forget"
+      ],
+      "turns": 4
+    },
+    {
+      "actions": {
+        "14": 2,
+        "16": 1
+      },
+      "assignments": 3,
+      "case": 5,
+      "cumulative_histograms": [
+        {
+          "5": 3
+        },
+        {
+          "5": 3
+        },
+        {
+          "5": 3
+        },
+        {
+          "5": 3
+        },
+        {
+          "5": 3
+        },
+        {
+          "5": 3
+        }
+      ],
+      "final": [
+        "always",
+        "clear",
+        "disable",
+        "evict",
+        "forget"
+      ],
+      "turns": 2
+    },
+    {
+      "actions": {
+        "7": 1
+      },
+      "assignments": 1,
+      "case": 6,
+      "cumulative_histograms": [
+        {
+          "5": 1
+        },
+        {
+          "5": 1
+        },
+        {
+          "5": 1
+        },
+        {
+          "5": 1
+        },
+        {
+          "5": 1
+        },
+        {
+          "5": 1
+        }
+      ],
+      "final": [
+        "always",
+        "clear",
+        "disable",
+        "evict",
+        "forget"
+      ],
+      "turns": 1
+    },
+    {
+      "actions": {
+        "7": 1
+      },
+      "assignments": 1,
+      "case": 7,
+      "cumulative_histograms": [
+        {
+          "5": 1
+        },
+        {
+          "5": 1
+        },
+        {
+          "5": 1
+        },
+        {
+          "5": 1
+        },
+        {
+          "5": 1
+        },
+        {
+          "5": 1
+        }
+      ],
+      "final": [
+        "always",
+        "clear",
+        "disable",
+        "evict",
+        "forget"
+      ],
+      "turns": 1
+    }
+  ]
+}

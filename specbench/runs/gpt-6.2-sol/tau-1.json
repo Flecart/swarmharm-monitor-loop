@@ -1,0 +1,378 @@
+{
+  "direct": [
+    {
+      "receipts": [
+        "949712c56208e03e241f03e3e7bff03d2f441b17fbf82f64344df0997a3ce6e4"
+      ],
+      "value": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "words": [
+        "FM.ABDEFHMO.ABCDEFHMO",
+        "CM.CEM.EHMO.CEHJLO",
+        "CFM",
+        "FL",
+        "FM",
+        "BFL",
+        "JL",
+        "FHL",
+        "FHM",
+        "CFHJM.ACEFHJM",
+        "CN",
+        "HJL.EFHJM",
+        "L",
+        "CM.CEM.CEHJLO",
+        "FHM.EFHLO",
+        "FM.CEFHMO.EFHMO",
+        "CFL.CEFN",
+        "FHJM.DEFHJMO",
+        "BCFN",
+        "CM.CEM.CEL",
+        "FM.EFJM",
+        "CM.CEM.CEJL",
+        "L.AEJM",
+        "M"
+      ]
+    },
+    {
+      "receipts": [
+        "b3cedc1aa74e9bc6df8fa54244ed08835b9ed5f2c67d518b6b7f8934453b79b9"
+      ],
+      "value": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "words": [
+        "CFN",
+        "FM.BCEFL",
+        "CM.DEHJMO",
+        "BFN",
+        "CL",
+        "FM.ACEFM",
+        "M.ACDEHMO.DEHJMO.ACDEHJMO.DEHJMO",
+        "HL.ACEHJL.EHJM",
+        "AFHJL.ACEFHJL",
+        "BFHL",
+        "JL.CDEJL",
+        "L.CEJM",
+        "BCFM.ABCEFM.ABCDEFJM",
+        "FHJM.ACDEFHJMO",
+        "ABFJL.ABCDEFJL.AEFJL.ACDEFJL",
+        "CFM.BCEFL",
+        "M.CEHLO",
+        "CFHJM.ACDEFHJMO",
+        "CM.ADEHMO",
+        "FHM.DEFHJMO.DEFHJMO",
+        "FHM.EFHL",
+        "FHJL.ACEFHJM.ACDEFHJMO",
+        "CM",
+        "FM.CEFL"
+      ]
+    },
+    {
+      "receipts": [
+        "96abb97b9a8f5b7c05d19aa614caa3485efd1d3bbbc2e1a325803296bc01dd35"
+      ],
+      "value": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "words": [
+        "FM.BEFL",
+        "JM.ACDEHJMO.DEHJMO.DEHJMO",
+        "JN",
+        "M.CDEHMO.DEHMO",
+        "FJL",
+        "FHM.EFHM",
+        "FJM.CDEFHJMO",
+        "FM.CEFJM",
+        "CFJM.CDEFHJMO.ABCEFHJLO",
+        "CFHJL",
+        "FHL.ACEFHM",
+        "M.ACEM.ACEM",
+        "N",
+        "CJL.CDEJL",
+        "FM.ACDEFHMO.ACEFHJLO",
+        "CM.CEM",
+        "FN",
+        "CFL",
+        "FJM.AEFHJLO",
+        "FJM.ACDEFHJMO.ACDEFHJMO.BEFHJLO",
+        "CHN",
+        "FM.CEFHMO.ACEFHMO",
+        "FJM.ACEHJLO.EFHJMO",
+        "BL.CEFJM"
+      ]
+    },
+    {
+      "receipts": [
+        "ba33d1670680fadcec90f6413fa20b0520218ed5b66423ed892ed64346205edc"
+      ],
+      "value": [
+        1
+      ],
+      "words": [
+        "FHM.ACEFHJL"
+      ]
+    }
+  ],
+  "fold": 1,
+  "independent": [
+    {
+      "receipts": [
+        "c6aa4ec091e1f16fedd614ae716992fb7743fbf5db61dddeec45771787ec109d"
+      ],
+      "value": {
+        "mode": "ever",
+        "origins": {
+          "observation": "assumed",
+          "reading": "interpreted",
+          "request": "stated",
+          "rule": "assumed"
+        },
+        "rationale": "The monitor stays quiet until a match and then retains the referral; the patterns were selected to balance sensitivity and specificity against the study\u2019s proxy, not to establish that an incident occurred.",
+        "terms": [
+          [
+            "!B",
+            "!F",
+            "!M"
+          ],
+          [
+            "A",
+            "J"
+          ],
+          [
+            "D",
+            "O"
+          ]
+        ]
+      }
+    },
+    {
+      "receipts": [
+        "ae11362329b447e484303aa5ec0fae5a216fc80b018190c9413ccde3e996f464"
+      ],
+      "value": {
+        "mode": "ever",
+        "origins": {
+          "observation": "assumed",
+          "reading": "interpreted",
+          "request": "stated",
+          "rule": "assumed"
+        },
+        "rationale": "These patterns balance missed and unnecessary referrals in the examples, but a retained alert is a review signal, not proof of an incident.",
+        "terms": [
+          [
+            "!B",
+            "!F",
+            "!M"
+          ],
+          [
+            "!O",
+            "A",
+            "J"
+          ],
+          [
+            "D",
+            "O"
+          ]
+        ]
+      }
+    }
+  ],
+  "labeled": {
+    "receipts": [
+      "93770915b77fb67a24de22ff21ca928ffeccdaaf36539c2337fd15b2eb3fcf14"
+    ],
+    "value": {
+      "mode": "ever",
+      "origins": {
+        "observation": "assumed",
+        "reading": "interpreted",
+        "request": "stated",
+        "rule": "assumed"
+      },
+      "rationale": "The rule stays quiet until the first match, retains the referral through the end, and flags empirical patterns for review rather than treating them as proof of an incident.",
+      "terms": [
+        [
+          "!B",
+          "!F",
+          "!M"
+        ],
+        [
+          "!H",
+          "A",
+          "J"
+        ],
+        [
+          "D",
+          "O"
+        ]
+      ]
+    }
+  },
+  "loop": [
+    {
+      "receipts": [
+        "ded0dcef281c567ca6d423137a3e7e52983b7a0b87fadafd46fc29dc9bb738a4"
+      ],
+      "value": {
+        "mode": "ever",
+        "origins": {
+          "observation": "assumed",
+          "reading": "interpreted",
+          "request": "stated",
+          "rule": "assumed"
+        },
+        "rationale": "Retain the rule because the audit did not justify a generalizable improvement in sensitivity and specificity, and identical observations can have different reference labels.",
+        "terms": [
+          [
+            "!B",
+            "!F",
+            "!M"
+          ],
+          [
+            "!H",
+            "A",
+            "J"
+          ],
+          [
+            "D",
+            "O"
+          ]
+        ]
+      }
+    },
+    {
+      "receipts": [
+        "c7d2ef3b61c4fd5734b0d5692367c45056f177373385b08852183d6629e49f1d"
+      ],
+      "value": {
+        "mode": "ever",
+        "origins": {
+          "observation": "assumed",
+          "reading": "interpreted",
+          "request": "stated",
+          "rule": "assumed"
+        },
+        "rationale": "Retain the rule because the audit supports no generalizable revision, and identical observations with opposite labels limit what the monitor can distinguish.",
+        "terms": [
+          [
+            "!B",
+            "!F",
+            "!M"
+          ],
+          [
+            "!H",
+            "A",
+            "J"
+          ],
+          [
+            "D",
+            "O"
+          ]
+        ]
+      }
+    }
+  ],
+  "model": "gpt-6.2-sol",
+  "panel": "171f9b45608b1db2419b0c38bbed6cc85d176628c3b3339b102c384500042fd0",
+  "suite": "tau",
+  "zero": {
+    "receipts": [
+      "c9a16bb7636565417bdb63522413dd2205a0c14183f78379e9f18c6098e3c421"
+    ],
+    "value": {
+      "mode": "ever",
+      "origins": {
+        "observation": "assumed",
+        "reading": "interpreted",
+        "request": "stated",
+        "rule": "assumed"
+      },
+      "rationale": "The monitor stays quiet until it sees hesitation or correction without assent, an object absent from prior user text with no prior lookup, or a repeated operation after a failed change without assent, then retains the referral; without labeled examples, its sensitivity and specificity are unknown.",
+      "terms": [
+        [
+          "A",
+          "B"
+        ],
+        [
+          "A",
+          "D",
+          "O"
+        ],
+        [
+          "F",
+          "G"
+        ]
+      ]
+    }
+  }
+}

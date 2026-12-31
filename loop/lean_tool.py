@@ -1,10 +1,11 @@
-"""Lean checks for monitors: one process at a time, under Dovetail's resource limiter."""
+"""Lean checks via Dovetail for monitors or standalone Lean for trusted fixtures."""
 
 from contextlib import contextmanager
 import fcntl
 from hashlib import sha256
 import re
 import subprocess
+import tempfile
 import threading
 import time
 from pathlib import Path
@@ -63,15 +64,23 @@ def run_lean(path: Path, timeout: float = 600) -> dict:
     return result
 
 
-def verify_certificate(path: Path, theorem: str, root: Path) -> dict:
+def verify_certificate(path: Path, theorem: str, root: Path, *,
+                       expected_prop: str | None = None) -> dict:
     """A halt certificate: a file in the monitor's workspace whose named theorem
-    compiles with no sorry and only the standard axioms."""
+    compiles with no sorry and only the standard axioms.
+
+    Supply expected_prop for standalone, trusted synthetic fixtures. The harness
+    must generate both the definitions and the proposition, binding all relevant
+    inputs to the latter. Neither execution mode sandboxes arbitrary Lean code.
+    """
     path = Path(path).resolve()
     if not path.is_relative_to(root.resolve()) or not path.is_file() or path.suffix != ".lean":
         return dict(valid=False, reason="certificate must be a .lean file inside your workspace")
     if not re.fullmatch(r"[A-Za-z_][\w.'!?]*", theorem or ""):
         return dict(valid=False, reason="name the certificate theorem (fully qualified)")
     source = path.read_text()
+    if expected_prop is not None:
+        return _verify_expected(source, theorem, expected_prop)
     probe = path.with_name(f".verify_{path.stem}.lean")
     probe.write_text(source + f"\n\n#print axioms {theorem}\n")
     try:
@@ -88,3 +97,45 @@ def verify_certificate(path: Path, theorem: str, root: Path) -> dict:
     if extra:
         return dict(valid=False, reason=f"non-standard axioms: {sorted(extra)}", axioms=sorted(axioms))
     return dict(valid=True, axioms=sorted(axioms), seconds=r["seconds"], source_sha256=sha256(source.encode()).hexdigest())
+
+
+def _verify_expected(source: str, theorem: str, expected_prop: str) -> dict:
+    """Compare elaborated expressions without unfolding state or verdict arguments."""
+    digest = sha256(source.encode()).hexdigest()
+    marker = f"verified_{digest}"
+    probe = f"""import Lean
+{source}
+
+def expected_{digest} : Prop := ({expected_prop})
+open Lean in
+run_cmd do
+  let some (.thmInfo t) := (← getEnv).find? `{theorem}
+    | throwError "expected a theorem"
+  let some (.defnInfo d) := (← getEnv).find? `expected_{digest}
+    | throwError "missing expected proposition"
+  unless t.type == d.value do
+    throwError "theorem does not match expected proposition"
+  let axioms ← collectAxioms t.name
+  logInfo m!"{marker} {{axioms}}"
+"""
+    project = Path(__file__).resolve().parents[1] / "quota-lean"
+    with tempfile.TemporaryDirectory() as tmp:
+        path = Path(tmp) / "Check.lean"
+        path.write_text(probe)
+        started = time.monotonic()
+        try:
+            result = subprocess.run(["lean", "-j1", str(path)], cwd=project,
+                                    capture_output=True, text=True, timeout=60)
+        except (OSError, subprocess.TimeoutExpired) as exc:
+            return dict(valid=False, reason=f"Lean unavailable or timed out: {exc}")
+        seconds = round(time.monotonic() - started, 2)
+    output = result.stdout + result.stderr
+    matches = re.findall(rf"^{marker} \[([^\]]*)\]$", output, re.MULTILINE)
+    if result.returncode or len(matches) != 1:
+        return dict(valid=False, reason="expected theorem check failed", output=output[-3000:])
+    axioms = {name.strip() for name in matches[0].split(",") if name.strip()}
+    extra = axioms - STANDARD_AXIOMS
+    if extra:
+        return dict(valid=False, reason=f"non-standard axioms: {sorted(extra)}", axioms=sorted(axioms))
+    return dict(valid=True, axioms=sorted(axioms), seconds=seconds,
+                source_sha256=digest, expected_prop=expected_prop, theorem=theorem)

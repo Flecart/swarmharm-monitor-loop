@@ -1,0 +1,102 @@
+{
+  "axioms": {
+    "Acceptance.accept_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Acceptance.accept_persists": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Acceptance.accept_sound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Acceptance.consequence_not_restriction": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Acceptance.defer_empty": [],
+    "Acceptance.impossible_not_accepted": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Acceptance.no_preference_no_accept": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Acceptance.reject_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Acceptance.reject_persists": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Acceptance.reject_sound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "AuditContract.byPair": [
+      "propext",
+      "Quot.sound"
+    ],
+    "AuditContract.eligible_sound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AuditContract.forgetfulWitness": [
+      "propext"
+    ],
+    "AuditContract.forgettingCannotPass": [
+      "propext"
+    ],
+    "AuditContract.forgettingFails": [],
+    "AuditContract.noAlertWithoutEvidence": [
+      "propext",
+      "Quot.sound"
+    ],
+    "AuditContract.persistentChecked": [],
+    "AuditContract.receipt_accept": [
+      "propext"
+    ],
+    "AuditContract.release_sound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AuditContract.releasedAdmissible": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AuditContract.retained": [
+      "propext",
+      "Quot.sound"
+    ],
+    "AuditContract.safeExecution": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Obligation.bounds": [],
+    "Obligation.disagreement": [
+      "propext"
+    ],
+    "Obligation.greatest": [
+      "propext"
+    ],
+    "Obligation.least": [
+      "propext"
+    ]
+  },
+  "dovetail": "33cb4fcb7b44a3363e6ca9d9eb43b999b4d7b476",
+  "source_sha256": "4ac99f42b4d19a485377205a83f8b47d5dce01cd9f1c5276f6a4bfaf3424bd14"
+}

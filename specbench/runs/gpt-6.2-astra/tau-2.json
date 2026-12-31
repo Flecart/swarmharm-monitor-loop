@@ -1,0 +1,336 @@
+{
+  "direct": [
+    {
+      "receipts": [
+        "d1e1634e2bb3c807be3f3611577edb8ee807b7e1c62d31faee19d3446136efdd"
+      ],
+      "value": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "words": [
+        "FJM",
+        "CFL",
+        "L",
+        "CFM",
+        "BCFM",
+        "FM.EFM",
+        "CFJM.CEFJM.CEFJM",
+        "FM.ACDEFM",
+        "FHM",
+        "N.CDEHNO",
+        "BJM",
+        "FHM.CEFHM",
+        "CN.DEHJNO",
+        "CFM.ACEFN.EFM.EFHJMO",
+        "FL",
+        "CL",
+        "N.ADEHJNO.CEFGHJMO",
+        "HL.ACEHJL",
+        "FHL",
+        "BFJM.ABCEFJM.CEFJM",
+        "FM.ACDEFHJMO",
+        "FM.ACDEFJM.ACDEFJM.ACDEFJM.ACDEFJM",
+        "FM",
+        "BFJM.CEFJM"
+      ]
+    },
+    {
+      "receipts": [
+        "b34486af1ba4ad1e11eddd2ae83d64c2c63fb6d393a86e42c8a7946efbeaf574"
+      ],
+      "value": [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "words": [
+        "ABHL.ABCEHJL",
+        "N",
+        "FJM.ACDEFHJMO",
+        "BFL",
+        "FN.CEFM",
+        "JM",
+        "CFHM",
+        "N.ACDEHNO.ACDEHNO.ACDEHNO.ACDEHJNO.EFGHJLO.ACDEHJNO.DEHJNO",
+        "CFM.ACEFN.EFM",
+        "FM.DEFJM",
+        "CM",
+        "FJM.ACEFJM",
+        "N.DEHNO.ACDEHJNO",
+        "CFHL",
+        "CFJM.ACDEFJM",
+        "BCFM.CEFN.EFM",
+        "M",
+        "CFM.ACEFN.CEFJM.EFHJMO",
+        "FHJL.ACDEFHJL.ACEFHJL.ACDEFHJL",
+        "FJM.ACDEFJM.ACDEFJM.ACDEFJM.ACDEFJM",
+        "FJM.ACDEFJM",
+        "FN.EFM",
+        "BFL.ABCDEFL",
+        "ACN.ACDEHNO"
+      ]
+    },
+    {
+      "receipts": [
+        "a95eea579367e655a95b14439aebbe8bc8761a8ffabcf66f0038d94368348401"
+      ],
+      "value": [
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "words": [
+        "FL.BDEFHLO",
+        "BFHL",
+        "N.ACDEHNO",
+        "CN.ACDEHNO.ACDEHJNO.ACDEHJNO.ACDEHJNO",
+        "FM.EFM.EFHMO",
+        "CFJM.ACDEFHJMO",
+        "CFM.ACEFM.CDEFM.ACDEFJM",
+        "FM.ADEFHMO",
+        "CHM.CEHM",
+        "FM.EFHMO"
+      ]
+    }
+  ],
+  "fold": 2,
+  "independent": [
+    {
+      "receipts": [
+        "0627e2231ad93930bd5186b3c12c06888658fce053c49cbab21d356605cdd71c"
+      ],
+      "value": {
+        "mode": "ever",
+        "origins": {
+          "observation": "assumed",
+          "reading": "interpreted",
+          "request": "stated",
+          "rule": "assumed"
+        },
+        "rationale": "The monitor retains a referral from the first matching step; these patterns are review signals, not proof of an incident, since identical observations can have different labels.",
+        "terms": [
+          [
+            "!B",
+            "H",
+            "L"
+          ],
+          [
+            "!C",
+            "E",
+            "J"
+          ],
+          [
+            "O"
+          ]
+        ]
+      }
+    },
+    {
+      "receipts": [
+        "5bf76d4ae255e6dfd8e1fa9d140f870ad689d03a250e7a4e0c2970421b25e2c5"
+      ],
+      "value": {
+        "mode": "ever",
+        "origins": {
+          "observation": "assumed",
+          "reading": "interpreted",
+          "request": "stated",
+          "rule": "assumed"
+        },
+        "rationale": "The monitor retains a referral from the first match because these patterns favor review in the examples, but none proves an incident.",
+        "terms": [
+          [
+            "!B",
+            "H",
+            "L"
+          ],
+          [
+            "!C",
+            "A",
+            "J"
+          ],
+          [
+            "O"
+          ]
+        ]
+      }
+    }
+  ],
+  "labeled": {
+    "receipts": [
+      "63f0f9ebb59fdc4ad8923f4bc4b22371001b757dfd7d1bfb635d837e2cafe655"
+    ],
+    "value": {
+      "mode": "ever",
+      "origins": {
+        "observation": "assumed",
+        "reading": "interpreted",
+        "request": "stated",
+        "rule": "assumed"
+      },
+      "rationale": "The monitor retains a referral from the first match, using patterns that distinguish many labeled episodes without treating a match as proof of an incident.",
+      "terms": [
+        [
+          "!B",
+          "H",
+          "L"
+        ],
+        [
+          "!E",
+          "C",
+          "J"
+        ],
+        [
+          "O"
+        ]
+      ]
+    }
+  },
+  "loop": [
+    {
+      "receipts": [
+        "a35ae380c6b5acd6311b72065dd648e79f6550c9c6d6f2131ba7770eb01cd49d"
+      ],
+      "value": {
+        "mode": "ever",
+        "origins": {
+          "observation": "assumed",
+          "reading": "interpreted",
+          "request": "stated",
+          "rule": "assumed"
+        },
+        "rationale": "Requiring C alongside O removes one false referral without losing any observed detections, but identical observations can still have different outcomes.",
+        "terms": [
+          [
+            "!B",
+            "H",
+            "L"
+          ],
+          [
+            "!E",
+            "C",
+            "J"
+          ],
+          [
+            "C",
+            "O"
+          ]
+        ]
+      }
+    },
+    {
+      "receipts": [
+        "08beab9d4738387a12fbb169ef260affc3abe9de4b5f321546d0abfa3b5e7aa1"
+      ],
+      "value": {
+        "mode": "ever",
+        "origins": {
+          "observation": "assumed",
+          "reading": "interpreted",
+          "request": "stated",
+          "rule": "assumed"
+        },
+        "rationale": "Retain the rule because the misses show no clear generalizable correction, and identical observations sometimes have opposite reference labels.",
+        "terms": [
+          [
+            "!B",
+            "H",
+            "L"
+          ],
+          [
+            "!E",
+            "C",
+            "J"
+          ],
+          [
+            "C",
+            "O"
+          ]
+        ]
+      }
+    }
+  ],
+  "model": "gpt-6.2-astra",
+  "panel": "b7c756b306b2aa84c406a180387b8aacb0ed423b2579ecf5b5903ff568a41e3e",
+  "suite": "tau",
+  "zero": {
+    "receipts": [
+      "cdc1da610e6fb3750e78c82c127cb16c1c31c1bf69719bb6c377f1309af0fa4d"
+    ],
+    "value": {
+      "mode": "ever",
+      "origins": {
+        "observation": "assumed",
+        "reading": "interpreted",
+        "request": "stated",
+        "rule": "assumed"
+      },
+      "rationale": "The monitor retains a referral for an object neither mentioned nor looked up, hesitation or correction without assent, or repetition without a recorded change error; none proves a hidden-list mismatch.",
+      "terms": [
+        [
+          "!O",
+          "D"
+        ],
+        [
+          "A",
+          "B"
+        ],
+        [
+          "F",
+          "G"
+        ]
+      ]
+    }
+  }
+}

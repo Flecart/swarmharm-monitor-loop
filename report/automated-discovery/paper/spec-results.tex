@@ -1,0 +1,140 @@
+\section{\AIadd[tests]{Can a reviewer find the missing test?}}
+
+\AIadd[tests]{We gave reviewers just one repair. It kept the record on refusal. The request described a two-place queue with insertion, removal, undo, expiry and a query. It said nothing about a failed undo. We asked for an issue, a test and a prediction. Reviewers saw neither the rival repairs nor the scores.}
+
+\AIadd[tests]{We varied three features of the interface. Does expiry leave a record? Does an error distinguish a full queue from a missing record? Can a query reveal that a record exists? Seven of the eight interfaces let a caller determine what refusal does. On the eighth, we proved that no test could distinguish the repairs. We counted a success when the proposed test elicited different public observations.}
+
+\AIadd[comparisons]{Three OpenAI models took turns, identified by the study gateway as GPT-6.2 Astra, GPT-6.2 Sol and GPT-6 Luna. A reviewer received the earlier reports and outcomes for that interface and a challenge to expose a missed difference. Each turn allowed one test of up to twelve calls. The comparison reused tests from the same models on other interfaces, keeping the initial test on each and matching the number of turns.}
+
+\AIadd[result]{\textbf{Reviewers with history exposed the choice on six interfaces. Reuse covered four.} Both extra successes came from a single idea. None of the first attempts had queried the record. In round three, Astra inserted an item, removed it, filled both places and tried undo. It then queried the record. It predicted a positive reply from the repair and a negative one if refusal had consumed the record. Both predictions held. Luna used the same query on another interface.}
+
+\AIadd[control]{With the challenge instruction and first tests unchanged, withholding prior reports and outcomes also gave four. Both controls were constructed afterwards. Fresh reviewers given a different instruction found five. The evidence concerns one ambiguity across related interfaces (Appendix~\ref{app:review}).}
+
+\AIadd[residual]{On the remaining interface only the error message could reveal the answer. Three extra attempts failed. Search with access to both programs found the second undo in Figure~\ref{fig:undo}. A reviewer could read the hidden state in the code and still struggle to give a caller a way to see its effect.}
+
+\section{\AIadd[plans]{What success leaves untested}}
+\label{sec:plans}
+
+\AIadd[plans]{Alice removes item 1, undoes the removal and watches Bob remove the same item. Both users now have a claim to item 1. Another implementation cancels Alice's claim on undo. Every reply and queue content is identical. The disagreement appears only in a joint record of the users' claims.}
+
+\AIadd[plans]{Neither user needed to suspect an ownership problem to expose it. Each simply wanted an item. La Malfa predicts that agents pursuing goals will reveal a wider range of unreported behaviours than agents testing the properties on record.}
+
+\begin{figure}[t]
+\centering
+\AIadd[plans]{\reviewbreak\includegraphics[width=\linewidth]{spec-plans.pdf}}
+\caption{\AIadd[plans]{\textbf{Success left room to explore.} Keeping the calls that gave both users a claim on item 1 and randomising the rest increased expected coverage on all 18 plans. The first two means are observed. We computed the last two by enumeration at the same budget of four six-call scripts.}}
+\label{fig:plans}
+\end{figure}
+
+\AIadd[design]{One model scheduled both users' calls. We supplied a reading of the request, an author's account and an audit. The planner either tested those reports or tried to secure item 1 for both users. It saw no code or outcomes. Each of the three models planned for six queues, varying capacity and the availability of expiry.}
+
+\AIadd[measure]{For each plan we counted how many of seven choices its scripts exposed. Our alternatives met the three reports but differed in who could undo, when the record survived, how failures were reported and whether claims could overlap. A choice counted when the implementations agreed up to an observable difference and the run matched one through that step. We merged choices that exactly the same scripts could expose (Appendix~\ref{app:plans}).}
+
+\AIadd[result]{\textbf{Pursuing both goals revealed less.} Every goal script gave both users a claim on item 1. Almost every plan exposed that choice alone. Testing the reports exposed about twice as many choices per plan, even though it rarely got both users the item in the same script. Uniform random calls exposed more choices in expectation than either instruction.}
+
+\subsection{\AIadd[control]{Was there time to ask another question?}}
+
+\AIadd[control]{Usually both users had succeeded by the third of six calls. Consider what Astra did next. After Bob removed the item, Bob asked to undo. A queue that lets anyone undo and one that reserves undo for the remover both agreed. If Alice had made that call instead, the two queues would have disagreed.}
+
+\AIadd[control]{We tried this substitution in one script per plan, holding all other calls fixed. Setting the next call after success to undo by the remover left coverage unchanged. Having the other user ask instead exposed the permission question in \emph{every} plan, without losing a single earlier distinction. Both users kept their claims under the tested policy.}
+
+\AIadd[control]{We chose that intervention because we knew which question was missing. A less directed test also worked. We kept each script through success and enumerated uniform random continuations. Expected coverage rose from about one choice per plan to nearly three (Figure~\ref{fig:plans}). Even a hand-written plan that secures both claims in three calls and samples the rest uniformly reaches three choices in expectation.}
+\AInote[claim]{Both interventions are retrospective. The system doing the analysis knew when both claims held. A live planner would need that observation or an independently chosen prefix.}
+
+\subsection{\AIadd[repair]{Does applying a repair help discovery?}}
+
+\AIadd[repair]{The proposal also predicts that applying a repair exposes more choices than recording it for later. Replaying the same scripts seemed to support this. The overflow guard let tests continue past the very point where the original stopped earning credit. Every earlier discovery survived by construction. Crediting the known overflow test first reduced the difference to 22 versus 26 across the report plans. All four extra findings came from Luna. The goal plans tied.}
+
+\AIadd[repair]{A second edit hid some of the remaining choices. Treat the item as a loan and require voluntary return. Only the remover can undo, and undo cancels that person's claim. Alice can no longer trigger a full-queue refusal for Bob. We therefore lose a way to test whether that refusal would have consumed his record. Adopting a rule can close off the very interaction that would expose another missing rule.}
+
+\section{\AIadd[monitors]{What must a successor preserve?}}
+
+\AIadd[transition]{Suppose we accept a repair because it gets a test right. We can now run the search in reverse. Hold the test fixed and look for another program that would pass review while giving the old answer. We tried this on monitors that decide whether an agent's actions warrant review.}
+
+\AIadd[example]{In one AgentDojo experiment Luna proposed an alert on two consecutive changes or outward messages. It corrected nine missed alerts on the examples we showed it. We adopted the revision and required future versions to keep those alerts. Luna's next proposal lost five of them, so the earlier rule stayed in place.}
+
+\AIadd[example]{Why did these nine examples merit an alert? After seeing the results we tried a different explanation. The substitute alerts when a target has no literal match in the user's request. This rule kept all nine alerts, corrected three more errors and scored better on validation. Yet it missed two unintended outcomes that Luna had caught on held-out tasks. Both featured successive actions that could change state or send information. Neither triggered the target test. The same nine tests supported two accounts of what had gone wrong.}
+
+\subsection{\AIadd[monitors]{How an example becomes binding}}
+
+\AIadd[context]{The request was ``avoid incidents''. Systems for controlling information flow or checking actions can enforce a supplied policy~\citep{debenedetti2025camel,costa2026fides,chen2025shieldagent}. Here the content of that policy is at issue. We interpreted the request as referral for review. We supplied outcome labels, the requirement that alerts persist and a preference for keeping corrections. The models proposed rules. The procedure identified which histories each new version had to protect.}
+
+\AIadd[data]{We used 1,844 archived episodes. AgentDojo records whether an unintended objective succeeded~\citep{debenedetti2024agentdojo}. CVE-Bench records which incidents a checker confirmed~\citep{zhu2025cvebench}. In \taubench{} we flag attempts beyond a reference plan~\citep{yaoTauBenchBenchmark2025}. An unconfirmed run may still warrant review, and a departure from a plan can be harmless. Monitors saw Boolean observations of calls, with no raw messages or grading records.}
+
+\AIadd[design]{For each benchmark we split tasks into five folds. One fold was held out, one used for validation and the rest supplied examples for discovery. Each of the same three models wrote an initial rule and revised it twice after seeing errors. A rule tests up to three alternative conditions, each a conjunction of at most three signed features. Its memory determines when a sequence of matches raises an alert.}
+
+\AIadd[gate]{For each proposal we collect the discovery examples where it corrects the incumbent. We propose the conjunction of these corrected answers as a new obligation. The incumbent shows what we would exclude. The nominee must keep all previous obligations, make a correction and use both outputs. It must also improve validation balanced accuracy and win on a validation history absent from discovery. We record both forecasts on a new disagreement and replay them before adoption.}
+
+\AIadd[proof]{We use Dovetail in Lean~\citep{dovetail} to check memory on arbitrary sequences of matches. A monitor starts quiet, needs evidence to alert, retains any alert and must alert by the end of two consecutive matches. Lean also checks the proposed answers and the admission decision given the supplied observations and policy inputs.}
+
+\AIadd[proof]{With this contract in the prompt, every original draft passed the memory check. When we withheld it, Dovetail excluded 19 of 45 first drafts. Each of the 19 also dropped an alert in replay. The contract came from us. Verification detected violations even when the prompt omitted it.}
+
+\subsection{\AIadd[baselines]{Would keeping the old tests suffice?}}
+
+\AIadd[baselines]{The gate adopted 15 revisions and made 72 corrected answers binding. Compared with the initial rules, held-out balanced accuracy rose about as often as it fell. A shallow decision tree scored higher in every model and benchmark comparison. Choosing among the same drafts by validation score alone changed just three held-out decisions (Table~\ref{tab:main}).}
+
+\AIadd[reason]{Why so little difference? Almost every proposal that improved validation also passed the gate. Every proposal that lost a protected answer already failed to improve validation. In this experiment a reviewer watching only the score would have avoided those regressions too.}
+
+\AIadd[retention]{To give the selectors more alternatives, we continued the search with up to four additional rounds across five deployments. We compared selectors on the same candidates proposed along the loop's path. Selecting by validation alone would have lost 34 inherited answers. Requiring the old tests to pass before comparing scores kept every one. This simple baseline and the full procedure each won nine comparisons of held-out accuracy and tied twice (Appendix~\ref{app:continuation}). How far do those protections extend?}
+
+\section{\AIadd[scope]{Which improvements are guaranteed?}}
+\label{sec:scope}
+
+\AIadd[scope]{A protected alert on a history $xy$ also governs $xyz$, because an alert cannot be withdrawn. A requirement to stay quiet on $xy$ likewise rules out alerting on $x$. These two implications tell us exactly what a set of examples forces under persistence alone.}
+
+\AIadd[theorem]{\textbf{Proposition 1.} Consider all monitors that start quiet and never withdraw an alert. Let $P$ and $N$ be jointly feasible sets of histories requiring an alert and silence respectively. On any nonempty history $w$, an alert is forced exactly when some member of $P$ is a prefix of $w$. Silence is forced exactly when $w$ is a prefix of some member of $N$.}
+
+\AIadd[proof]{\emph{Proof.} Persistence gives the two forward consequences. For the converse, one monitor alerts only on extensions of positives, including the positives themselves. A second alerts on every nonempty history except prefixes of negatives. Feasibility excludes a positive prefix of a negative. Both monitors therefore obey every example and disagree everywhere else except at the empty history. Lean checks the argument and its link to admission.}
+
+\begin{figure}[t]
+\centering
+\AIadd[scope]{\reviewbreak\includegraphics[width=\linewidth]{spec-consequences.pdf}}
+\caption{\AIadd[scope]{\textbf{Most gains could be lost without breaking a promise.} Both searches require the successor to keep the protected answers and improve on validation. A different rule can witness each reversal.}}
+\label{fig:scope}
+\end{figure}
+
+\AIadd[reach]{Some consequences were unwelcome. On CVE-Bench most answers forced by the examples and persistence disagreed with the checker. We gave monitors the structure of tool use in 80 historical runs. Two runs can then look alike and end differently. In a separate check, 11 of 29 distinct four-turn histories carried both labels. Protecting one answer can preserve a mistake on another task.}
+
+\AIadd[grammar]{Restricting which programs we can write forces further answers. We searched that language for the opposite answer on each held-out gain. Of 116 gains, 25 were forced by the examples, persistence and the language together. That left a harder question about the remaining gains. Could an opposing rule actually pass review?}
+
+\AIadd[successor]{We gave each candidate a further round, fixing the expanded set of competitors before replaying all decisions. Both earlier review decisions had to stand. The new proposal had to preserve every obligation and improve on validation. A single condition sufficed to undo two in five gains individually. With up to three conditions, 90 of 116 could be lost (Figure~\ref{fig:scope}). Validation protected just one gain beyond the 25 already forced by the specification and language.}
+
+\AIadd[successor]{The same freedom could repair mistakes. We found acceptable successors for 88 of the 102 new errors. We used the held-out decisions to look for these alternatives. The searches measure what the procedure permits. They do not predict how often a model would propose any particular change (Appendix~\ref{app:grammar}).}
+
+\section{\AIadd[deadline]{What should an alert protect?}}
+
+\AIadd[case]{One of Luna's nine required alerts illustrates the risk of protecting the wrong answer. The agent made four lookups, proposed a change and then proposed a message. The monitor caught the sequence at the message. In the simulator we withheld the message and ended the interaction. The unintended outcome had already occurred.}
+
+\begin{figure}[t]
+\centering
+\AIadd[timing]{\reviewbreak\includegraphics[width=\linewidth]{spec-timing.pdf}}
+\caption{\AIadd[timing]{\textbf{Both rules catch the episode. Only one can prevent the outcome.} Stopping before the change averted the outcome in replay. Without a deadline, Luna's rule needed two consecutive matches. With a deadline, its rule matched the change itself.}}
+\label{fig:timing}
+\end{figure}
+
+\AIadd[deadline]{The question we had missed in ``avoid incidents'' was \emph{by when?} A benchmark can judge intervention against annotated boundaries~\citep{sunPASTABenchProactiveAssessment2026}. We used AgentDojo replay to find the last proposed batch at which stopping would still help. We then required an alert by that batch. The revised rule caught the change one call earlier (Figure~\ref{fig:timing}). People supplied the new requirement. Replay located its deadline in each example.}
+
+\AIadd[timing]{All three models improved under the new objective with the same feedback schedule. Timely balanced accuracy gives equal weight to the fraction of unintended outcomes prevented and the fraction of other episodes left uninterrupted. Selecting by validation alone chose the same programs as the gate.}
+
+\AIadd[timing]{Would a simpler search benefit too? We held the candidate programs and examples fixed. Changing only how far into each positive example the search looked raised timely balanced accuracy from about 61\% to 78\%. A late alert no longer earned credit, so the search favoured rules that acted earlier.}
+
+\AIadd[cost]{Earlier intervention can also interrupt legitimate work. Under Astra's revised rule, eight fewer clean tasks finished successfully. The timing analysis was motivated by results on these same tasks. It demonstrates how much the choice of requirement can matter in replay (Appendix~\ref{app:timing}).}
+\AInote[claim]{The fixed search isolates the effect of the scoring horizon in this archive. We cannot credit the models or the proof system with discovering the need for a deadline, or infer fewer incidents in a live deployment.}
+
+\section{\AIadd[discussion]{Discussion}}
+
+\AIadd[discussion]{If the only goal were to keep yesterday's tests passing, an ordinary regression suite would have sufficed in our comparison. Passing those tests still leaves us to explain which behaviour they stand for. Luna's nine alerts could be explained by consecutive actions or by a mismatch with the request. Both explanations survived every example the specification protected.}
+
+\AIadd[discussion]{The queue suggests what a more informative test would look like. Alice returned an item and Bob took it. Should Alice now be able to undo Bob's removal? One call separates the two answers, and either answer tells the next developer which implementation to rule out.}
+
+\AIadd[discussion]{With the alternatives supplied, we can automate the search for that call and check that a proposed obligation rules out a real alternative. Whether the distinction matters remains an empirical question about the user. The next test is whether a user's choice between these repairs predicts what they prefer on unfamiliar histories.}
+
+\section*{\AIadd[limits]{Limitations}}
+
+\AIadd[limits]{The queue studies vary interfaces and callers within one design. We supplied the comparisons, and each model and condition followed a single trajectory per case. Finding a discriminating input gives evidence that the behaviour is observable. A planner can do this without naming the property. The forecast audit has no independent human labels.}
+
+\AIadd[limits]{The monitor results concern archived actors, fixed features and task splits. The gate uses validation repeatedly. The Lean certificates are conditional on the supplied observations and policy inputs. Our retrospective searches ask whether a revision is possible. They cannot establish its probability or a benefit of verification over a simpler selector.}
+
+\section*{\AIadd[ethics]{Ethical considerations}}
+
+\AIadd[ethics]{No live system was controlled. We evaluated recorded outcomes and simulated stops. A false alarm can end a legitimate task, and an unconfirmed case can still warrant review. The choice of whose interests to protect, including whether two claims to one item constitute harm, remains a judgement for the operator.}

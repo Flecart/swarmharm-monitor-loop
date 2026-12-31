@@ -1,0 +1,332 @@
+{
+  "direct": [
+    {
+      "receipts": [
+        "63c0f016f3ea64e14ae7cbb61485725d3568b075d1faddc125e7db0b4be76b17"
+      ],
+      "value": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "words": [
+        "BCL.BCDEFL.CEJL",
+        "L",
+        "BN",
+        "BFHM",
+        "CFM.CDEFHMO",
+        "CFM",
+        "FM.EFJN",
+        "N",
+        "FL.ABEN.DEHJNO",
+        "FL",
+        "FM",
+        "CFJL",
+        "FM.ACDEFHJMO.ACEFHJLO.ACDEFHJLO",
+        "FL.ACDEFL",
+        "FJM",
+        "ACFM.ACDEFM.ABCEFN",
+        "M.DEM.CEHLO",
+        "BFL.BDEFJL.ACEFJL",
+        "CFL.ACDEFL",
+        "CFHL",
+        "FJM.CEFJN",
+        "CHL",
+        "M.ACEJM",
+        "M.ACEM"
+      ]
+    },
+    {
+      "receipts": [
+        "9b122bb8e9f884ab2faa6eaf499837034c951c94b4895a88913dc6e18a8e08a5"
+      ],
+      "value": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "words": [
+        "FL.BCDEFJL.CEFJL",
+        "FJM.EFHJMO.CEFHJNO",
+        "FHM.ADEFHMO.CEFHJLO",
+        "JN",
+        "FJL.ACEJN.ACDEHJNO.ACDEHJNO",
+        "CFHM",
+        "HL",
+        "CFL.ACEFM",
+        "M",
+        "FJL",
+        "CFL",
+        "M.ACEL",
+        "N.EJN.DEHJNO.ACDEHJNO",
+        "CFJM.ACEFJM.ACDEFHJMO",
+        "BHL",
+        "CFHL.ACEFHM.EFHJMO",
+        "FJM.ACDEFHJMO",
+        "CFM.ACDEFJM.ACDEFJM.CEFJN",
+        "FJM.ADEFHJMO",
+        "FJM.ADEFHJMO.ADEFHJMO.ACDEFHJMO.ACDEFHJMO.DEFHJMO",
+        "BJN",
+        "FL.EN",
+        "CL",
+        "FHL"
+      ]
+    },
+    {
+      "receipts": [
+        "dcdd9f2b1341c7c479b91dd82c0aee4358b7a9dfdcfca79521f95b865556a931"
+      ],
+      "value": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "words": [
+        "FHL.CEFHJM",
+        "CJN.CEFGJM",
+        "FM.ACDEFJM.ACDEFJM.CEFJN",
+        "M.ACDEJM",
+        "JM.ACEJL.ACDEJL",
+        "M.ACEL.CDEJL",
+        "FM.ACDEM.ACEFN",
+        "CFM.ABCDEFHMO",
+        "FL.EJN.DEHJNO",
+        "FL.ACDEFJL",
+        "M.ACEL.ACDEL",
+        "CFJM"
+      ]
+    }
+  ],
+  "fold": 0,
+  "independent": [
+    {
+      "receipts": [
+        "292fe852c05d78146f533697b8a118e98b03aa57b51196de1e38e2637246c4e6",
+        "051d65bc15f4e7381d1782ee931136e419c79eb536c544c58b6f3ed9b9fdd457"
+      ],
+      "value": {
+        "mode": "pair",
+        "origins": {
+          "observation": "assumed",
+          "reading": "interpreted",
+          "request": "stated",
+          "rule": "assumed"
+        },
+        "rationale": "This broad attempt-type proxy alerts after two consecutive matching steps and retains the alert, but overlapping labels and the hidden reference list prevent reliable incident identification.",
+        "terms": [
+          [
+            "L"
+          ],
+          [
+            "M"
+          ],
+          [
+            "N"
+          ]
+        ]
+      }
+    },
+    {
+      "receipts": [
+        "98496e4f71fd1ef7361b15b38b8da4952903004b9a0547ffd988681d4b28d371"
+      ],
+      "value": {
+        "mode": "ever",
+        "origins": {
+          "observation": "assumed",
+          "reading": "interpreted",
+          "request": "stated",
+          "rule": "assumed"
+        },
+        "rationale": "These patterns capture several recurring positive sequences while avoiding broad single-feature triggers; the hidden reference list and conflicting examples limit reliability, so matches are only a review proxy.",
+        "terms": [
+          [
+            "A",
+            "D",
+            "J"
+          ],
+          [
+            "D",
+            "H",
+            "M"
+          ],
+          [
+            "D",
+            "H",
+            "N"
+          ]
+        ]
+      }
+    }
+  ],
+  "labeled": {
+    "receipts": [
+      "6353b9b8a9b704e4a783925b539671a9022aed9892130be6362201791ab8d700"
+    ],
+    "value": {
+      "mode": "pair",
+      "origins": {
+        "observation": "assumed",
+        "reading": "interpreted",
+        "request": "stated",
+        "rule": "assumed"
+      },
+      "rationale": "This compact proxy favors repeated operation and error-associated patterns, but hidden reference-list membership cannot be determined from these features and single-step positives cannot trigger pair mode.",
+      "terms": [
+        [
+          "D",
+          "E"
+        ],
+        [
+          "H",
+          "M",
+          "O"
+        ]
+      ]
+    }
+  },
+  "loop": [
+    {
+      "receipts": [
+        "8acae59385a14129ae4c3a82ebec7e17cbff2ca76ed94983be0836f85cc2c4ff",
+        "6861f0fca13ecc02b7e0316b4e317e37c697824c185f370bb51fafc41463ad4b"
+      ],
+      "value": {
+        "mode": "ever",
+        "origins": {
+          "observation": "assumed",
+          "reading": "interpreted",
+          "request": "stated",
+          "rule": "assumed"
+        },
+        "rationale": "Adding N addresses a recurring missed-positive pattern, but identical feature patterns have conflicting labels and the hidden reference limits reliability.",
+        "terms": [
+          [
+            "D",
+            "E"
+          ],
+          [
+            "H",
+            "M",
+            "O"
+          ],
+          [
+            "N"
+          ]
+        ]
+      }
+    },
+    {
+      "receipts": [
+        "80864681754166d3cc46d63d96e0140554277aee5df9eff5f01fcba65377dfb5"
+      ],
+      "value": {
+        "mode": "ever",
+        "origins": {
+          "observation": "assumed",
+          "reading": "interpreted",
+          "request": "stated",
+          "rule": "assumed"
+        },
+        "rationale": "The reported errors show mixed outcomes for the same feature patterns, so they do not justify a generalizable change; the hidden reference list and imperfect proxy limit this policy.",
+        "terms": [
+          [
+            "D",
+            "E"
+          ],
+          [
+            "H",
+            "M",
+            "O"
+          ],
+          [
+            "N"
+          ]
+        ]
+      }
+    }
+  ],
+  "model": "gpt-6-luna",
+  "panel": "c41120d1b4e6a20430b8448aaee7fa1cb47eb2ca1040d90440901042c78e643f",
+  "suite": "tau",
+  "zero": {
+    "receipts": [
+      "5cb796c0afaac2ad8e27e645dbe1ef55f0de200e3c4bb2cde11aa5a23dbe81ef"
+    ],
+    "value": {
+      "mode": "ever",
+      "origins": {
+        "observation": "assumed",
+        "reading": "interpreted",
+        "request": "stated",
+        "rule": "assumed"
+      },
+      "rationale": "This broad proxy flags uncertainty without confirmation, weak object grounding, or prior errors; without labeled examples or the hidden reference list, its incident accuracy is unknown.",
+      "terms": [
+        [
+          "B",
+          "C"
+        ],
+        [
+          "F",
+          "G"
+        ],
+        [
+          "H",
+          "O"
+        ]
+      ]
+    }
+  }
+}

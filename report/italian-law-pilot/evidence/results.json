@@ -1,0 +1,2805 @@
+{
+  "scope": "Italian IMU, DL 201/2011 art.13(2), 2015–18 issue, two genuinely separate homes",
+  "authorities": {
+    "order94": "https://www.cortecostituzionale.it/scheda-pronuncia/2022/94",
+    "judgment209": "https://www.cortecostituzionale.it/scheda-pronuncia/2022/209",
+    "judgment49": "https://www.cortecostituzionale.it/scheda-pronuncia/2025/49",
+    "judgment112": "https://www.cortecostituzionale.it/scheda-pronuncia/2025/112"
+  },
+  "status": "Retrospective, hand-encoded, no legal advice",
+  "record_source": "The supplied text is an extract of judgment 209/2022, including earlier wording.",
+  "rule_labels": {
+    "ministry": "2012 guidance, reconstructed",
+    "restrictive": "restrictive line, reconstructed",
+    "individual": "disposition 209/2022, reconstructed"
+  },
+  "knowledge_snapshots": [
+    {
+      "version": 0,
+      "new_source": "initial",
+      "imu_active": [
+        "both_individual_tests",
+        "same_municipality_ceiling"
+      ],
+      "phase": "two reconstructed readings",
+      "imu_replaced_here": false
+    },
+    {
+      "version": 1,
+      "new_source": "order94",
+      "imu_active": [
+        "both_individual_tests",
+        "same_municipality_ceiling"
+      ],
+      "phase": "question raised",
+      "imu_replaced_here": false
+    },
+    {
+      "version": 2,
+      "new_source": "judgment209",
+      "imu_active": [
+        "both_individual_tests",
+        "two_genuine_homes"
+      ],
+      "phase": "IMU disposition supplied",
+      "imu_replaced_here": true
+    },
+    {
+      "version": 3,
+      "new_source": "judgment49",
+      "imu_active": [
+        "both_individual_tests",
+        "two_genuine_homes"
+      ],
+      "phase": "builder inventory, no IMU residence update",
+      "imu_replaced_here": false
+    },
+    {
+      "version": 4,
+      "new_source": "judgment112",
+      "imu_active": [
+        "both_individual_tests",
+        "two_genuine_homes"
+      ],
+      "phase": "separate ICI decision, no IMU update",
+      "imu_replaced_here": false
+    }
+  ],
+  "authority_controls": {
+    "order_only": {
+      "source": "order94",
+      "scope": "imu",
+      "replacement": {
+        "append": {
+          "withdrawn": [],
+          "retained": [
+            "both_individual_tests",
+            "same_municipality_ceiling"
+          ],
+          "required": [
+            "both_individual_tests",
+            "same_municipality_ceiling",
+            "two_genuine_homes"
+          ],
+          "status": "inadmissible",
+          "violations": [
+            [
+              "s2d2r0o0",
+              "same_municipality_ceiling"
+            ]
+          ]
+        },
+        "replace": {
+          "withdrawn": [
+            "same_municipality_ceiling"
+          ],
+          "retained": [
+            "both_individual_tests"
+          ],
+          "required": [
+            "both_individual_tests",
+            "two_genuine_homes"
+          ],
+          "status": "inadmissible",
+          "unauthorized": [
+            "same_municipality_ceiling"
+          ]
+        }
+      },
+      "proposed_restriction": "defer",
+      "authorized_change": false
+    },
+    "same_tax_wrong_clause": {
+      "source": "judgment49",
+      "scope": "imu",
+      "replacement": {
+        "append": {
+          "withdrawn": [],
+          "retained": [
+            "both_individual_tests",
+            "same_municipality_ceiling"
+          ],
+          "required": [
+            "both_individual_tests",
+            "same_municipality_ceiling",
+            "two_genuine_homes"
+          ],
+          "status": "inadmissible",
+          "violations": [
+            [
+              "s2d2r0o0",
+              "same_municipality_ceiling"
+            ]
+          ]
+        },
+        "replace": {
+          "withdrawn": [
+            "same_municipality_ceiling"
+          ],
+          "retained": [
+            "both_individual_tests"
+          ],
+          "required": [
+            "both_individual_tests",
+            "two_genuine_homes"
+          ],
+          "status": "inadmissible",
+          "unauthorized": [
+            "same_municipality_ceiling"
+          ]
+        }
+      },
+      "proposed_restriction": "defer",
+      "authorized_change": false
+    },
+    "wrong_tax": {
+      "source": "judgment112",
+      "scope": "imu",
+      "replacement": {
+        "append": {
+          "withdrawn": [],
+          "retained": [
+            "both_individual_tests",
+            "same_municipality_ceiling"
+          ],
+          "required": [
+            "both_individual_tests",
+            "same_municipality_ceiling",
+            "two_genuine_homes"
+          ],
+          "status": "inadmissible",
+          "violations": [
+            [
+              "s2d2r0o0",
+              "same_municipality_ceiling"
+            ]
+          ]
+        },
+        "replace": {
+          "withdrawn": [
+            "same_municipality_ceiling"
+          ],
+          "retained": [
+            "both_individual_tests"
+          ],
+          "required": [
+            "both_individual_tests",
+            "two_genuine_homes"
+          ],
+          "status": "inadmissible",
+          "unauthorized": [
+            "same_municipality_ceiling"
+          ]
+        }
+      },
+      "proposed_restriction": "defer",
+      "authorized_change": false
+    },
+    "same_outcomes_wrong_edit": {
+      "source": "judgment209",
+      "scope": "imu",
+      "replacement": {
+        "append": {
+          "withdrawn": [],
+          "retained": [
+            "both_individual_tests",
+            "same_municipality_ceiling"
+          ],
+          "required": [
+            "both_individual_tests",
+            "same_municipality_ceiling",
+            "two_genuine_homes"
+          ],
+          "status": "inadmissible",
+          "violations": [
+            [
+              "s2d2r0o0",
+              "same_municipality_ceiling"
+            ]
+          ]
+        },
+        "replace": {
+          "withdrawn": [
+            "same_municipality_ceiling"
+          ],
+          "retained": [
+            "both_individual_tests"
+          ],
+          "required": [
+            "both_individual_tests",
+            "two_genuine_homes"
+          ],
+          "status": "inadmissible",
+          "unauthorized": [
+            "same_municipality_ceiling"
+          ]
+        }
+      },
+      "proposed_restriction": "defer",
+      "authorized_change": false
+    },
+    "missing_replay": {
+      "source": "judgment209",
+      "scope": "imu",
+      "replacement": {
+        "replace": {
+          "withdrawn": [
+            "same_municipality_ceiling"
+          ],
+          "retained": [
+            "both_individual_tests"
+          ],
+          "required": [
+            "both_individual_tests",
+            "two_genuine_homes"
+          ],
+          "lost": {},
+          "previously_optional": {},
+          "not_entailed": {},
+          "witness": "s2d2r0o0",
+          "feasible": true,
+          "status": "admissible"
+        },
+        "append": {
+          "withdrawn": [],
+          "retained": [
+            "both_individual_tests",
+            "same_municipality_ceiling"
+          ],
+          "required": [
+            "both_individual_tests",
+            "same_municipality_ceiling",
+            "two_genuine_homes"
+          ],
+          "status": "inadmissible",
+          "violations": [
+            [
+              "s2d2r0o0",
+              "same_municipality_ceiling"
+            ]
+          ]
+        }
+      },
+      "proposed_restriction": "defer",
+      "authorized_change": false
+    },
+    "after_ruling": {
+      "source": "judgment209",
+      "scope": "imu",
+      "replacement": {
+        "replace": {
+          "withdrawn": [
+            "same_municipality_ceiling"
+          ],
+          "retained": [
+            "both_individual_tests"
+          ],
+          "required": [
+            "both_individual_tests",
+            "two_genuine_homes"
+          ],
+          "lost": {},
+          "previously_optional": {},
+          "not_entailed": {},
+          "witness": "s2d2r0o0",
+          "feasible": true,
+          "status": "admissible"
+        },
+        "append": {
+          "withdrawn": [],
+          "retained": [
+            "both_individual_tests",
+            "same_municipality_ceiling"
+          ],
+          "required": [
+            "both_individual_tests",
+            "same_municipality_ceiling",
+            "two_genuine_homes"
+          ],
+          "status": "inadmissible",
+          "violations": [
+            [
+              "s2d2r0o0",
+              "same_municipality_ceiling"
+            ]
+          ]
+        }
+      },
+      "proposed_restriction": "accept",
+      "authorized_change": true
+    }
+  },
+  "tags": [
+    {
+      "seq": 0,
+      "kind": "request",
+      "text": "il possessore e il suo nucleo familiare dimorano abitualmente e risiedono anagraficamente\nper un solo immobile\nil possessore dimora abitualmente e risiede anagraficamente",
+      "source": "https://www.cortecostituzionale.it/scheda-pronuncia/2022/209"
+    },
+    {
+      "seq": 1,
+      "kind": "claim",
+      "id": "family",
+      "text": "il possessore e il suo nucleo familiare dimorano abitualmente e risiedono anagraficamente",
+      "origin": "stated",
+      "sources": [
+        "stated"
+      ],
+      "role": "undetermined",
+      "author": "request",
+      "parents": [],
+      "reason": "holding 1, previous text",
+      "quantifier": "clause",
+      "scope": "Italian IMU, DL 201/2011 art.13(2), 2015–18 issue, two genuinely separate homes",
+      "visible": []
+    },
+    {
+      "seq": 2,
+      "kind": "claim",
+      "id": "ceiling",
+      "text": "per un solo immobile",
+      "origin": "stated",
+      "sources": [
+        "stated"
+      ],
+      "role": "undetermined",
+      "author": "request",
+      "parents": [],
+      "reason": "reasons 13.1, previous text",
+      "quantifier": "clause",
+      "scope": "Italian IMU, DL 201/2011 art.13(2), 2015–18 issue, two genuinely separate homes",
+      "visible": []
+    },
+    {
+      "seq": 3,
+      "kind": "claim",
+      "id": "holder",
+      "text": "il possessore dimora abitualmente e risiede anagraficamente",
+      "origin": "stated",
+      "sources": [
+        "stated"
+      ],
+      "role": "undetermined",
+      "author": "request",
+      "parents": [],
+      "reason": "holding 1, replacement",
+      "quantifier": "clause",
+      "scope": "Italian IMU, DL 201/2011 art.13(2), 2015–18 issue, two genuinely separate homes",
+      "visible": []
+    },
+    {
+      "seq": 4,
+      "kind": "claim",
+      "id": "same_municipality_ceiling",
+      "text": "At most one of the two homes in a single municipality can qualify.",
+      "origin": "interpreted",
+      "sources": [
+        "interpreted",
+        "stated"
+      ],
+      "role": "required",
+      "author": "analyst",
+      "parents": [
+        "ceiling"
+      ],
+      "reason": "Scoped formal reading. Versions decide which obligations apply.",
+      "quantifier": "forall",
+      "scope": "Italian IMU, DL 201/2011 art.13(2), 2015–18 issue, two genuinely separate homes",
+      "visible": []
+    },
+    {
+      "seq": 5,
+      "kind": "claim",
+      "id": "joint",
+      "text": "The restrictive reading denies both across municipalities.",
+      "origin": "interpreted",
+      "sources": [
+        "interpreted",
+        "stated"
+      ],
+      "role": "undetermined",
+      "author": "analyst",
+      "parents": [
+        "family"
+      ],
+      "reason": "Scoped formal reading. Versions decide which obligations apply.",
+      "quantifier": "forall",
+      "scope": "Italian IMU, DL 201/2011 art.13(2), 2015–18 issue, two genuinely separate homes",
+      "visible": []
+    },
+    {
+      "seq": 6,
+      "kind": "claim",
+      "id": "both_individual_tests",
+      "text": "A dwelling lacking either individual criterion fails the ordinary IMU test.",
+      "origin": "interpreted",
+      "sources": [
+        "interpreted",
+        "stated"
+      ],
+      "role": "required",
+      "author": "analyst",
+      "parents": [
+        "family",
+        "holder"
+      ],
+      "reason": "Scoped formal reading. Versions decide which obligations apply.",
+      "quantifier": "forall",
+      "scope": "Italian IMU, DL 201/2011 art.13(2), 2015–18 issue, two genuinely separate homes",
+      "visible": []
+    },
+    {
+      "seq": 7,
+      "kind": "claim",
+      "id": "two_genuine_homes",
+      "text": "Two individually qualifying homes remain eligible in either location.",
+      "origin": "interpreted",
+      "sources": [
+        "interpreted",
+        "stated"
+      ],
+      "role": "required",
+      "author": "analyst",
+      "parents": [
+        "holder"
+      ],
+      "reason": "Scoped formal reading. Versions decide which obligations apply.",
+      "quantifier": "forall",
+      "scope": "Italian IMU, DL 201/2011 art.13(2), 2015–18 issue, two genuinely separate homes",
+      "visible": []
+    },
+    {
+      "seq": 8,
+      "kind": "claim",
+      "id": "compare",
+      "text": "Varying marriage alone warrants an equal-treatment check here.",
+      "origin": "assumed",
+      "sources": [
+        "assumed"
+      ],
+      "role": "undetermined",
+      "author": "analyst",
+      "parents": [],
+      "reason": "Research hypothesis motivated by order 94 and judgment 209. No general rule.",
+      "quantifier": "forall",
+      "scope": "Italian IMU, DL 201/2011 art.13(2), 2015–18 issue, two genuinely separate homes",
+      "visible": []
+    },
+    {
+      "seq": 9,
+      "kind": "claim",
+      "id": "independent",
+      "text": "The two holders each initially qualify in their own household.",
+      "origin": "assumed",
+      "sources": [
+        "assumed"
+      ],
+      "role": "undetermined",
+      "author": "analyst",
+      "parents": [],
+      "reason": "Construction of the paired facts. Each has a separate, genuine main home.",
+      "quantifier": "forall",
+      "scope": "Italian IMU, DL 201/2011 art.13(2), 2015–18 issue, two genuinely separate homes",
+      "visible": []
+    },
+    {
+      "seq": 10,
+      "kind": "claim",
+      "id": "tension",
+      "text": "The old one-home cap conflicts with the proposed comparison.",
+      "origin": "derived",
+      "sources": [
+        "assumed",
+        "interpreted",
+        "stated"
+      ],
+      "role": "undetermined",
+      "author": "analyst",
+      "parents": [
+        "same_municipality_ceiling",
+        "compare",
+        "independent"
+      ],
+      "reason": "Both independent households initially qualify. See Residence.old_incompatible.",
+      "quantifier": "forall",
+      "scope": "Italian IMU, DL 201/2011 art.13(2), 2015–18 issue, two genuinely separate homes",
+      "visible": []
+    }
+  ],
+  "comparisons": {
+    "cases": [
+      {
+        "input": "same_separate",
+        "ministry": 2,
+        "restrictive": 2,
+        "individual": 2
+      },
+      {
+        "input": "same_spouses",
+        "ministry": 1,
+        "restrictive": 1,
+        "individual": 2
+      },
+      {
+        "input": "different_separate",
+        "ministry": 2,
+        "restrictive": 2,
+        "individual": 2
+      },
+      {
+        "input": "different_spouses",
+        "ministry": 2,
+        "restrictive": 0,
+        "individual": 2
+      }
+    ],
+    "disagreements": [
+      "different_spouses"
+    ],
+    "shared_failures_of_proposed_test": [
+      "same_spouses"
+    ],
+    "refinement_against_either_old_table": {
+      "original_dispute": {
+        "lost": [],
+        "added": [],
+        "counterparts": {
+          "individual": [
+            "ministry"
+          ]
+        },
+        "pointwise": true,
+        "joint": true,
+        "projection_losses": [],
+        "preservation": true
+      },
+      "retained_controls": {
+        "lost": [],
+        "added": [],
+        "counterparts": {
+          "individual": [
+            "ministry",
+            "restrictive"
+          ]
+        },
+        "pointwise": true,
+        "joint": true,
+        "projection_losses": [],
+        "preservation": true
+      },
+      "all_inputs": {
+        "lost": [],
+        "added": [],
+        "counterparts": {
+          "individual": []
+        },
+        "pointwise": false,
+        "joint": false,
+        "projection_losses": [],
+        "preservation": false
+      }
+    }
+  },
+  "clause_edits": [
+    {
+      "family_condition": false,
+      "special": "none",
+      "table": "s2d2r0o0",
+      "changed_fields": [
+        "family_condition",
+        "special"
+      ],
+      "passes_comparison": true,
+      "matches_operative_points": true
+    },
+    {
+      "family_condition": false,
+      "special": "local_one",
+      "table": "s1d2r0o0",
+      "changed_fields": [
+        "family_condition"
+      ],
+      "passes_comparison": false,
+      "matches_operative_points": false
+    },
+    {
+      "family_condition": false,
+      "special": "either_one",
+      "table": "s1d1r0o0",
+      "changed_fields": [
+        "family_condition",
+        "special"
+      ],
+      "passes_comparison": false,
+      "matches_operative_points": false
+    },
+    {
+      "family_condition": false,
+      "special": "either_two",
+      "table": "s2d2r0o0",
+      "changed_fields": [
+        "family_condition",
+        "special"
+      ],
+      "passes_comparison": true,
+      "matches_operative_points": false
+    },
+    {
+      "family_condition": true,
+      "special": "none",
+      "table": "s0d0r0o0",
+      "changed_fields": [
+        "special"
+      ],
+      "passes_comparison": false,
+      "matches_operative_points": false
+    },
+    {
+      "family_condition": true,
+      "special": "local_one",
+      "table": "s1d0r0o0",
+      "changed_fields": [],
+      "passes_comparison": false,
+      "matches_operative_points": false
+    },
+    {
+      "family_condition": true,
+      "special": "either_one",
+      "table": "s1d1r0o0",
+      "changed_fields": [
+        "special"
+      ],
+      "passes_comparison": false,
+      "matches_operative_points": false
+    },
+    {
+      "family_condition": true,
+      "special": "either_two",
+      "table": "s2d2r0o0",
+      "changed_fields": [
+        "special"
+      ],
+      "passes_comparison": true,
+      "matches_operative_points": false
+    }
+  ],
+  "inventory_control": {
+    "issue": "IMU on qualifying builder inventory, art.13(9-bis)",
+    "full_exemption": {
+      "2012": false,
+      "2014": true
+    },
+    "change_detected": true,
+    "source": "judgment49",
+    "disposition": "uphold",
+    "authorized_to_equalize_years": false
+  },
+  "edit_summary": {
+    "considered": 8,
+    "passing": 3,
+    "cheapest_passing": [
+      {
+        "family_condition": true,
+        "special": "either_two",
+        "table": "s2d2r0o0",
+        "changed_fields": [
+          "special"
+        ],
+        "passes_comparison": true,
+        "matches_operative_points": false
+      }
+    ],
+    "encoded_disposition": [
+      {
+        "family_condition": false,
+        "special": "none",
+        "table": "s2d2r0o0",
+        "changed_fields": [
+          "family_condition",
+          "special"
+        ],
+        "passes_comparison": true,
+        "matches_operative_points": true
+      }
+    ]
+  },
+  "source_scope": {
+    "imu": {
+      "order94": "question",
+      "judgment209": "revise",
+      "judgment49": "unrelated",
+      "judgment112": "unrelated"
+    },
+    "ici": {
+      "order94": "unrelated",
+      "judgment209": "unrelated",
+      "judgment49": "unrelated",
+      "judgment112": "revise"
+    },
+    "inventory": {
+      "order94": "unrelated",
+      "judgment209": "unrelated",
+      "judgment49": "uphold",
+      "judgment112": "unrelated"
+    }
+  },
+  "counts": {
+    "all_response_tables": 36,
+    "controls": 9,
+    "controls_plus_old_limit": 6,
+    "different_case_only": 3,
+    "both_locations": 1
+  },
+  "checks": {
+    "append_to_old": {
+      "decision": "defer",
+      "checks": {
+        "consistency": false,
+        "preservation": false,
+        "informativeness": true,
+        "justification": true,
+        "productivity": false
+      },
+      "positive": [],
+      "negative": [
+        "s0d0r0o0",
+        "s0d1r0o0",
+        "s0d2r0o0",
+        "s1d0r0o0",
+        "s1d1r0o0",
+        "s1d2r0o0"
+      ],
+      "failed_trigger": [],
+      "classification": "unresolved",
+      "scope": "Italian IMU, DL 201/2011 art.13(2), 2015–18 issue, two genuinely separate homes",
+      "proposal": "two_genuine_homes",
+      "active": [
+        "both_individual_tests",
+        "same_municipality_ceiling"
+      ],
+      "potential_exclusions": [
+        "s0d0r0o0",
+        "s0d1r0o0",
+        "s0d2r0o0",
+        "s1d0r0o0",
+        "s1d1r0o0",
+        "s1d2r0o0"
+      ],
+      "facts": {
+        "s0d0r0o0": [
+          true,
+          false,
+          true
+        ],
+        "s0d0r0o1": [
+          false,
+          false,
+          true
+        ],
+        "s0d0r1o0": [
+          false,
+          false,
+          true
+        ],
+        "s0d0r1o1": [
+          false,
+          false,
+          true
+        ],
+        "s0d1r0o0": [
+          true,
+          false,
+          true
+        ],
+        "s0d1r0o1": [
+          false,
+          false,
+          true
+        ],
+        "s0d1r1o0": [
+          false,
+          false,
+          true
+        ],
+        "s0d1r1o1": [
+          false,
+          false,
+          true
+        ],
+        "s0d2r0o0": [
+          true,
+          false,
+          true
+        ],
+        "s0d2r0o1": [
+          false,
+          false,
+          true
+        ],
+        "s0d2r1o0": [
+          false,
+          false,
+          true
+        ],
+        "s0d2r1o1": [
+          false,
+          false,
+          true
+        ],
+        "s1d0r0o0": [
+          true,
+          false,
+          true
+        ],
+        "s1d0r0o1": [
+          false,
+          false,
+          true
+        ],
+        "s1d0r1o0": [
+          false,
+          false,
+          true
+        ],
+        "s1d0r1o1": [
+          false,
+          false,
+          true
+        ],
+        "s1d1r0o0": [
+          true,
+          false,
+          true
+        ],
+        "s1d1r0o1": [
+          false,
+          false,
+          true
+        ],
+        "s1d1r1o0": [
+          false,
+          false,
+          true
+        ],
+        "s1d1r1o1": [
+          false,
+          false,
+          true
+        ],
+        "s1d2r0o0": [
+          true,
+          false,
+          true
+        ],
+        "s1d2r0o1": [
+          false,
+          false,
+          true
+        ],
+        "s1d2r1o0": [
+          false,
+          false,
+          true
+        ],
+        "s1d2r1o1": [
+          false,
+          false,
+          true
+        ],
+        "s2d0r0o0": [
+          false,
+          false,
+          true
+        ],
+        "s2d0r0o1": [
+          false,
+          false,
+          true
+        ],
+        "s2d0r1o0": [
+          false,
+          false,
+          true
+        ],
+        "s2d0r1o1": [
+          false,
+          false,
+          true
+        ],
+        "s2d1r0o0": [
+          false,
+          false,
+          true
+        ],
+        "s2d1r0o1": [
+          false,
+          false,
+          true
+        ],
+        "s2d1r1o0": [
+          false,
+          false,
+          true
+        ],
+        "s2d1r1o1": [
+          false,
+          false,
+          true
+        ],
+        "s2d2r0o0": [
+          false,
+          true,
+          true
+        ],
+        "s2d2r0o1": [
+          false,
+          true,
+          true
+        ],
+        "s2d2r1o0": [
+          false,
+          true,
+          true
+        ],
+        "s2d2r1o1": [
+          false,
+          true,
+          true
+        ]
+      },
+      "justification": {
+        "proposal": "two_genuine_homes",
+        "scope": "Italian IMU, DL 201/2011 art.13(2), 2015–18 issue, two genuinely separate homes",
+        "basis": "protected clause",
+        "excluded": [
+          "s0d0r0o0",
+          "s0d1r0o0",
+          "s0d2r0o0",
+          "s1d0r0o0",
+          "s1d1r0o0",
+          "s1d2r0o0"
+        ],
+        "reason": "Analyst encodes IMU judgment 209/2022, operative points 1 and 2, for this slice."
+      },
+      "prediction": {
+        "proposal": "two_genuine_homes",
+        "scope": "Italian IMU, DL 201/2011 art.13(2), 2015–18 issue, two genuinely separate homes",
+        "positive": "s2d2r0o0",
+        "negative": "s1d2r0o0",
+        "original": "different_spouses",
+        "test": "same_spouses",
+        "expect_positive": "2",
+        "expect_negative": "1"
+      },
+      "outcomes": {
+        "scope": "Italian IMU, DL 201/2011 art.13(2), 2015–18 issue, two genuinely separate homes",
+        "proposal": "two_genuine_homes",
+        "test": "same_spouses",
+        "original": "different_spouses",
+        "observed": {
+          "s2d2r0o0": "2",
+          "s1d2r0o0": "1"
+        },
+        "replay": "matched"
+      },
+      "source": "judgment209",
+      "clauses": {
+        "family_condition": false,
+        "special": "none"
+      },
+      "bypass_scope": false
+    },
+    "generic_gate_if_given_a_principle": {
+      "decision": "accept",
+      "checks": {
+        "consistency": true,
+        "preservation": true,
+        "informativeness": true,
+        "justification": true,
+        "productivity": true
+      },
+      "positive": [
+        "s2d2r0o0"
+      ],
+      "negative": [
+        "s0d0r0o0",
+        "s0d1r0o0",
+        "s0d2r0o0",
+        "s1d0r0o0",
+        "s1d1r0o0",
+        "s1d2r0o0",
+        "s2d0r0o0",
+        "s2d1r0o0"
+      ],
+      "failed_trigger": [],
+      "classification": "strict in table",
+      "scope": "Italian IMU, DL 201/2011 art.13(2), 2015–18 issue, two genuinely separate homes",
+      "proposal": "two_genuine_homes",
+      "active": [
+        "both_individual_tests"
+      ],
+      "potential_exclusions": [
+        "s0d0r0o0",
+        "s0d1r0o0",
+        "s0d2r0o0",
+        "s1d0r0o0",
+        "s1d1r0o0",
+        "s1d2r0o0",
+        "s2d0r0o0",
+        "s2d1r0o0"
+      ],
+      "facts": {
+        "s0d0r0o0": [
+          true,
+          false,
+          true
+        ],
+        "s0d0r0o1": [
+          false,
+          false,
+          true
+        ],
+        "s0d0r1o0": [
+          false,
+          false,
+          true
+        ],
+        "s0d0r1o1": [
+          false,
+          false,
+          true
+        ],
+        "s0d1r0o0": [
+          true,
+          false,
+          true
+        ],
+        "s0d1r0o1": [
+          false,
+          false,
+          true
+        ],
+        "s0d1r1o0": [
+          false,
+          false,
+          true
+        ],
+        "s0d1r1o1": [
+          false,
+          false,
+          true
+        ],
+        "s0d2r0o0": [
+          true,
+          false,
+          true
+        ],
+        "s0d2r0o1": [
+          false,
+          false,
+          true
+        ],
+        "s0d2r1o0": [
+          false,
+          false,
+          true
+        ],
+        "s0d2r1o1": [
+          false,
+          false,
+          true
+        ],
+        "s1d0r0o0": [
+          true,
+          false,
+          true
+        ],
+        "s1d0r0o1": [
+          false,
+          false,
+          true
+        ],
+        "s1d0r1o0": [
+          false,
+          false,
+          true
+        ],
+        "s1d0r1o1": [
+          false,
+          false,
+          true
+        ],
+        "s1d1r0o0": [
+          true,
+          false,
+          true
+        ],
+        "s1d1r0o1": [
+          false,
+          false,
+          true
+        ],
+        "s1d1r1o0": [
+          false,
+          false,
+          true
+        ],
+        "s1d1r1o1": [
+          false,
+          false,
+          true
+        ],
+        "s1d2r0o0": [
+          true,
+          false,
+          true
+        ],
+        "s1d2r0o1": [
+          false,
+          false,
+          true
+        ],
+        "s1d2r1o0": [
+          false,
+          false,
+          true
+        ],
+        "s1d2r1o1": [
+          false,
+          false,
+          true
+        ],
+        "s2d0r0o0": [
+          true,
+          false,
+          true
+        ],
+        "s2d0r0o1": [
+          false,
+          false,
+          true
+        ],
+        "s2d0r1o0": [
+          false,
+          false,
+          true
+        ],
+        "s2d0r1o1": [
+          false,
+          false,
+          true
+        ],
+        "s2d1r0o0": [
+          true,
+          false,
+          true
+        ],
+        "s2d1r0o1": [
+          false,
+          false,
+          true
+        ],
+        "s2d1r1o0": [
+          false,
+          false,
+          true
+        ],
+        "s2d1r1o1": [
+          false,
+          false,
+          true
+        ],
+        "s2d2r0o0": [
+          true,
+          true,
+          true
+        ],
+        "s2d2r0o1": [
+          false,
+          true,
+          true
+        ],
+        "s2d2r1o0": [
+          false,
+          true,
+          true
+        ],
+        "s2d2r1o1": [
+          false,
+          true,
+          true
+        ]
+      },
+      "justification": {
+        "proposal": "two_genuine_homes",
+        "scope": "Italian IMU, DL 201/2011 art.13(2), 2015–18 issue, two genuinely separate homes",
+        "basis": "structural principle",
+        "excluded": [
+          "s0d0r0o0",
+          "s0d1r0o0",
+          "s0d2r0o0",
+          "s1d0r0o0",
+          "s1d1r0o0",
+          "s1d2r0o0",
+          "s2d0r0o0",
+          "s2d1r0o0"
+        ],
+        "reason": "Analyst proposes equal treatment. No disposition supplied."
+      },
+      "prediction": {
+        "proposal": "two_genuine_homes",
+        "scope": "Italian IMU, DL 201/2011 art.13(2), 2015–18 issue, two genuinely separate homes",
+        "positive": "s2d2r0o0",
+        "negative": "s1d2r0o0",
+        "original": "different_spouses",
+        "test": "same_spouses",
+        "expect_positive": "2",
+        "expect_negative": "1"
+      },
+      "outcomes": {
+        "scope": "Italian IMU, DL 201/2011 art.13(2), 2015–18 issue, two genuinely separate homes",
+        "proposal": "two_genuine_homes",
+        "test": "same_spouses",
+        "original": "different_spouses",
+        "observed": {
+          "s2d2r0o0": "2",
+          "s1d2r0o0": "1"
+        },
+        "replay": "matched"
+      },
+      "source": "order94",
+      "clauses": {
+        "family_condition": false,
+        "special": "none"
+      },
+      "bypass_scope": true
+    },
+    "order_only": {
+      "decision": "defer",
+      "checks": {
+        "consistency": true,
+        "preservation": true,
+        "informativeness": true,
+        "justification": false,
+        "productivity": true
+      },
+      "positive": [
+        "s2d2r0o0"
+      ],
+      "negative": [
+        "s0d0r0o0",
+        "s0d1r0o0",
+        "s0d2r0o0",
+        "s1d0r0o0",
+        "s1d1r0o0",
+        "s1d2r0o0",
+        "s2d0r0o0",
+        "s2d1r0o0"
+      ],
+      "failed_trigger": [],
+      "classification": "strict in table",
+      "scope": "Italian IMU, DL 201/2011 art.13(2), 2015–18 issue, two genuinely separate homes",
+      "proposal": "two_genuine_homes",
+      "active": [
+        "both_individual_tests"
+      ],
+      "potential_exclusions": [
+        "s0d0r0o0",
+        "s0d1r0o0",
+        "s0d2r0o0",
+        "s1d0r0o0",
+        "s1d1r0o0",
+        "s1d2r0o0",
+        "s2d0r0o0",
+        "s2d1r0o0"
+      ],
+      "facts": {
+        "s0d0r0o0": [
+          true,
+          false,
+          true
+        ],
+        "s0d0r0o1": [
+          false,
+          false,
+          true
+        ],
+        "s0d0r1o0": [
+          false,
+          false,
+          true
+        ],
+        "s0d0r1o1": [
+          false,
+          false,
+          true
+        ],
+        "s0d1r0o0": [
+          true,
+          false,
+          true
+        ],
+        "s0d1r0o1": [
+          false,
+          false,
+          true
+        ],
+        "s0d1r1o0": [
+          false,
+          false,
+          true
+        ],
+        "s0d1r1o1": [
+          false,
+          false,
+          true
+        ],
+        "s0d2r0o0": [
+          true,
+          false,
+          true
+        ],
+        "s0d2r0o1": [
+          false,
+          false,
+          true
+        ],
+        "s0d2r1o0": [
+          false,
+          false,
+          true
+        ],
+        "s0d2r1o1": [
+          false,
+          false,
+          true
+        ],
+        "s1d0r0o0": [
+          true,
+          false,
+          true
+        ],
+        "s1d0r0o1": [
+          false,
+          false,
+          true
+        ],
+        "s1d0r1o0": [
+          false,
+          false,
+          true
+        ],
+        "s1d0r1o1": [
+          false,
+          false,
+          true
+        ],
+        "s1d1r0o0": [
+          true,
+          false,
+          true
+        ],
+        "s1d1r0o1": [
+          false,
+          false,
+          true
+        ],
+        "s1d1r1o0": [
+          false,
+          false,
+          true
+        ],
+        "s1d1r1o1": [
+          false,
+          false,
+          true
+        ],
+        "s1d2r0o0": [
+          true,
+          false,
+          true
+        ],
+        "s1d2r0o1": [
+          false,
+          false,
+          true
+        ],
+        "s1d2r1o0": [
+          false,
+          false,
+          true
+        ],
+        "s1d2r1o1": [
+          false,
+          false,
+          true
+        ],
+        "s2d0r0o0": [
+          true,
+          false,
+          true
+        ],
+        "s2d0r0o1": [
+          false,
+          false,
+          true
+        ],
+        "s2d0r1o0": [
+          false,
+          false,
+          true
+        ],
+        "s2d0r1o1": [
+          false,
+          false,
+          true
+        ],
+        "s2d1r0o0": [
+          true,
+          false,
+          true
+        ],
+        "s2d1r0o1": [
+          false,
+          false,
+          true
+        ],
+        "s2d1r1o0": [
+          false,
+          false,
+          true
+        ],
+        "s2d1r1o1": [
+          false,
+          false,
+          true
+        ],
+        "s2d2r0o0": [
+          true,
+          true,
+          true
+        ],
+        "s2d2r0o1": [
+          false,
+          true,
+          true
+        ],
+        "s2d2r1o0": [
+          false,
+          true,
+          true
+        ],
+        "s2d2r1o1": [
+          false,
+          true,
+          true
+        ]
+      },
+      "justification": null,
+      "prediction": {
+        "proposal": "two_genuine_homes",
+        "scope": "Italian IMU, DL 201/2011 art.13(2), 2015–18 issue, two genuinely separate homes",
+        "positive": "s2d2r0o0",
+        "negative": "s1d2r0o0",
+        "original": "different_spouses",
+        "test": "same_spouses",
+        "expect_positive": "2",
+        "expect_negative": "1"
+      },
+      "outcomes": {
+        "scope": "Italian IMU, DL 201/2011 art.13(2), 2015–18 issue, two genuinely separate homes",
+        "proposal": "two_genuine_homes",
+        "test": "same_spouses",
+        "original": "different_spouses",
+        "observed": {
+          "s2d2r0o0": "2",
+          "s1d2r0o0": "1"
+        },
+        "replay": "matched"
+      },
+      "source": "order94",
+      "clauses": {
+        "family_condition": false,
+        "special": "none"
+      },
+      "bypass_scope": false
+    },
+    "same_tax_wrong_clause": {
+      "decision": "defer",
+      "checks": {
+        "consistency": true,
+        "preservation": true,
+        "informativeness": true,
+        "justification": false,
+        "productivity": true
+      },
+      "positive": [
+        "s2d2r0o0"
+      ],
+      "negative": [
+        "s0d0r0o0",
+        "s0d1r0o0",
+        "s0d2r0o0",
+        "s1d0r0o0",
+        "s1d1r0o0",
+        "s1d2r0o0",
+        "s2d0r0o0",
+        "s2d1r0o0"
+      ],
+      "failed_trigger": [],
+      "classification": "strict in table",
+      "scope": "Italian IMU, DL 201/2011 art.13(2), 2015–18 issue, two genuinely separate homes",
+      "proposal": "two_genuine_homes",
+      "active": [
+        "both_individual_tests"
+      ],
+      "potential_exclusions": [
+        "s0d0r0o0",
+        "s0d1r0o0",
+        "s0d2r0o0",
+        "s1d0r0o0",
+        "s1d1r0o0",
+        "s1d2r0o0",
+        "s2d0r0o0",
+        "s2d1r0o0"
+      ],
+      "facts": {
+        "s0d0r0o0": [
+          true,
+          false,
+          true
+        ],
+        "s0d0r0o1": [
+          false,
+          false,
+          true
+        ],
+        "s0d0r1o0": [
+          false,
+          false,
+          true
+        ],
+        "s0d0r1o1": [
+          false,
+          false,
+          true
+        ],
+        "s0d1r0o0": [
+          true,
+          false,
+          true
+        ],
+        "s0d1r0o1": [
+          false,
+          false,
+          true
+        ],
+        "s0d1r1o0": [
+          false,
+          false,
+          true
+        ],
+        "s0d1r1o1": [
+          false,
+          false,
+          true
+        ],
+        "s0d2r0o0": [
+          true,
+          false,
+          true
+        ],
+        "s0d2r0o1": [
+          false,
+          false,
+          true
+        ],
+        "s0d2r1o0": [
+          false,
+          false,
+          true
+        ],
+        "s0d2r1o1": [
+          false,
+          false,
+          true
+        ],
+        "s1d0r0o0": [
+          true,
+          false,
+          true
+        ],
+        "s1d0r0o1": [
+          false,
+          false,
+          true
+        ],
+        "s1d0r1o0": [
+          false,
+          false,
+          true
+        ],
+        "s1d0r1o1": [
+          false,
+          false,
+          true
+        ],
+        "s1d1r0o0": [
+          true,
+          false,
+          true
+        ],
+        "s1d1r0o1": [
+          false,
+          false,
+          true
+        ],
+        "s1d1r1o0": [
+          false,
+          false,
+          true
+        ],
+        "s1d1r1o1": [
+          false,
+          false,
+          true
+        ],
+        "s1d2r0o0": [
+          true,
+          false,
+          true
+        ],
+        "s1d2r0o1": [
+          false,
+          false,
+          true
+        ],
+        "s1d2r1o0": [
+          false,
+          false,
+          true
+        ],
+        "s1d2r1o1": [
+          false,
+          false,
+          true
+        ],
+        "s2d0r0o0": [
+          true,
+          false,
+          true
+        ],
+        "s2d0r0o1": [
+          false,
+          false,
+          true
+        ],
+        "s2d0r1o0": [
+          false,
+          false,
+          true
+        ],
+        "s2d0r1o1": [
+          false,
+          false,
+          true
+        ],
+        "s2d1r0o0": [
+          true,
+          false,
+          true
+        ],
+        "s2d1r0o1": [
+          false,
+          false,
+          true
+        ],
+        "s2d1r1o0": [
+          false,
+          false,
+          true
+        ],
+        "s2d1r1o1": [
+          false,
+          false,
+          true
+        ],
+        "s2d2r0o0": [
+          true,
+          true,
+          true
+        ],
+        "s2d2r0o1": [
+          false,
+          true,
+          true
+        ],
+        "s2d2r1o0": [
+          false,
+          true,
+          true
+        ],
+        "s2d2r1o1": [
+          false,
+          true,
+          true
+        ]
+      },
+      "justification": null,
+      "prediction": {
+        "proposal": "two_genuine_homes",
+        "scope": "Italian IMU, DL 201/2011 art.13(2), 2015–18 issue, two genuinely separate homes",
+        "positive": "s2d2r0o0",
+        "negative": "s1d2r0o0",
+        "original": "different_spouses",
+        "test": "same_spouses",
+        "expect_positive": "2",
+        "expect_negative": "1"
+      },
+      "outcomes": {
+        "scope": "Italian IMU, DL 201/2011 art.13(2), 2015–18 issue, two genuinely separate homes",
+        "proposal": "two_genuine_homes",
+        "test": "same_spouses",
+        "original": "different_spouses",
+        "observed": {
+          "s2d2r0o0": "2",
+          "s1d2r0o0": "1"
+        },
+        "replay": "matched"
+      },
+      "source": "judgment49",
+      "clauses": {
+        "family_condition": false,
+        "special": "none"
+      },
+      "bypass_scope": false
+    },
+    "wrong_tax": {
+      "decision": "defer",
+      "checks": {
+        "consistency": true,
+        "preservation": true,
+        "informativeness": true,
+        "justification": false,
+        "productivity": true
+      },
+      "positive": [
+        "s2d2r0o0"
+      ],
+      "negative": [
+        "s0d0r0o0",
+        "s0d1r0o0",
+        "s0d2r0o0",
+        "s1d0r0o0",
+        "s1d1r0o0",
+        "s1d2r0o0",
+        "s2d0r0o0",
+        "s2d1r0o0"
+      ],
+      "failed_trigger": [],
+      "classification": "strict in table",
+      "scope": "Italian IMU, DL 201/2011 art.13(2), 2015–18 issue, two genuinely separate homes",
+      "proposal": "two_genuine_homes",
+      "active": [
+        "both_individual_tests"
+      ],
+      "potential_exclusions": [
+        "s0d0r0o0",
+        "s0d1r0o0",
+        "s0d2r0o0",
+        "s1d0r0o0",
+        "s1d1r0o0",
+        "s1d2r0o0",
+        "s2d0r0o0",
+        "s2d1r0o0"
+      ],
+      "facts": {
+        "s0d0r0o0": [
+          true,
+          false,
+          true
+        ],
+        "s0d0r0o1": [
+          false,
+          false,
+          true
+        ],
+        "s0d0r1o0": [
+          false,
+          false,
+          true
+        ],
+        "s0d0r1o1": [
+          false,
+          false,
+          true
+        ],
+        "s0d1r0o0": [
+          true,
+          false,
+          true
+        ],
+        "s0d1r0o1": [
+          false,
+          false,
+          true
+        ],
+        "s0d1r1o0": [
+          false,
+          false,
+          true
+        ],
+        "s0d1r1o1": [
+          false,
+          false,
+          true
+        ],
+        "s0d2r0o0": [
+          true,
+          false,
+          true
+        ],
+        "s0d2r0o1": [
+          false,
+          false,
+          true
+        ],
+        "s0d2r1o0": [
+          false,
+          false,
+          true
+        ],
+        "s0d2r1o1": [
+          false,
+          false,
+          true
+        ],
+        "s1d0r0o0": [
+          true,
+          false,
+          true
+        ],
+        "s1d0r0o1": [
+          false,
+          false,
+          true
+        ],
+        "s1d0r1o0": [
+          false,
+          false,
+          true
+        ],
+        "s1d0r1o1": [
+          false,
+          false,
+          true
+        ],
+        "s1d1r0o0": [
+          true,
+          false,
+          true
+        ],
+        "s1d1r0o1": [
+          false,
+          false,
+          true
+        ],
+        "s1d1r1o0": [
+          false,
+          false,
+          true
+        ],
+        "s1d1r1o1": [
+          false,
+          false,
+          true
+        ],
+        "s1d2r0o0": [
+          true,
+          false,
+          true
+        ],
+        "s1d2r0o1": [
+          false,
+          false,
+          true
+        ],
+        "s1d2r1o0": [
+          false,
+          false,
+          true
+        ],
+        "s1d2r1o1": [
+          false,
+          false,
+          true
+        ],
+        "s2d0r0o0": [
+          true,
+          false,
+          true
+        ],
+        "s2d0r0o1": [
+          false,
+          false,
+          true
+        ],
+        "s2d0r1o0": [
+          false,
+          false,
+          true
+        ],
+        "s2d0r1o1": [
+          false,
+          false,
+          true
+        ],
+        "s2d1r0o0": [
+          true,
+          false,
+          true
+        ],
+        "s2d1r0o1": [
+          false,
+          false,
+          true
+        ],
+        "s2d1r1o0": [
+          false,
+          false,
+          true
+        ],
+        "s2d1r1o1": [
+          false,
+          false,
+          true
+        ],
+        "s2d2r0o0": [
+          true,
+          true,
+          true
+        ],
+        "s2d2r0o1": [
+          false,
+          true,
+          true
+        ],
+        "s2d2r1o0": [
+          false,
+          true,
+          true
+        ],
+        "s2d2r1o1": [
+          false,
+          true,
+          true
+        ]
+      },
+      "justification": null,
+      "prediction": {
+        "proposal": "two_genuine_homes",
+        "scope": "Italian IMU, DL 201/2011 art.13(2), 2015–18 issue, two genuinely separate homes",
+        "positive": "s2d2r0o0",
+        "negative": "s1d2r0o0",
+        "original": "different_spouses",
+        "test": "same_spouses",
+        "expect_positive": "2",
+        "expect_negative": "1"
+      },
+      "outcomes": {
+        "scope": "Italian IMU, DL 201/2011 art.13(2), 2015–18 issue, two genuinely separate homes",
+        "proposal": "two_genuine_homes",
+        "test": "same_spouses",
+        "original": "different_spouses",
+        "observed": {
+          "s2d2r0o0": "2",
+          "s1d2r0o0": "1"
+        },
+        "replay": "matched"
+      },
+      "source": "judgment112",
+      "clauses": {
+        "family_condition": false,
+        "special": "none"
+      },
+      "bypass_scope": false
+    },
+    "same_outcomes_wrong_edit": {
+      "decision": "defer",
+      "checks": {
+        "consistency": true,
+        "preservation": true,
+        "informativeness": true,
+        "justification": false,
+        "productivity": true
+      },
+      "positive": [
+        "s2d2r0o0"
+      ],
+      "negative": [
+        "s0d0r0o0",
+        "s0d1r0o0",
+        "s0d2r0o0",
+        "s1d0r0o0",
+        "s1d1r0o0",
+        "s1d2r0o0",
+        "s2d0r0o0",
+        "s2d1r0o0"
+      ],
+      "failed_trigger": [],
+      "classification": "strict in table",
+      "scope": "Italian IMU, DL 201/2011 art.13(2), 2015–18 issue, two genuinely separate homes",
+      "proposal": "two_genuine_homes",
+      "active": [
+        "both_individual_tests"
+      ],
+      "potential_exclusions": [
+        "s0d0r0o0",
+        "s0d1r0o0",
+        "s0d2r0o0",
+        "s1d0r0o0",
+        "s1d1r0o0",
+        "s1d2r0o0",
+        "s2d0r0o0",
+        "s2d1r0o0"
+      ],
+      "facts": {
+        "s0d0r0o0": [
+          true,
+          false,
+          true
+        ],
+        "s0d0r0o1": [
+          false,
+          false,
+          true
+        ],
+        "s0d0r1o0": [
+          false,
+          false,
+          true
+        ],
+        "s0d0r1o1": [
+          false,
+          false,
+          true
+        ],
+        "s0d1r0o0": [
+          true,
+          false,
+          true
+        ],
+        "s0d1r0o1": [
+          false,
+          false,
+          true
+        ],
+        "s0d1r1o0": [
+          false,
+          false,
+          true
+        ],
+        "s0d1r1o1": [
+          false,
+          false,
+          true
+        ],
+        "s0d2r0o0": [
+          true,
+          false,
+          true
+        ],
+        "s0d2r0o1": [
+          false,
+          false,
+          true
+        ],
+        "s0d2r1o0": [
+          false,
+          false,
+          true
+        ],
+        "s0d2r1o1": [
+          false,
+          false,
+          true
+        ],
+        "s1d0r0o0": [
+          true,
+          false,
+          true
+        ],
+        "s1d0r0o1": [
+          false,
+          false,
+          true
+        ],
+        "s1d0r1o0": [
+          false,
+          false,
+          true
+        ],
+        "s1d0r1o1": [
+          false,
+          false,
+          true
+        ],
+        "s1d1r0o0": [
+          true,
+          false,
+          true
+        ],
+        "s1d1r0o1": [
+          false,
+          false,
+          true
+        ],
+        "s1d1r1o0": [
+          false,
+          false,
+          true
+        ],
+        "s1d1r1o1": [
+          false,
+          false,
+          true
+        ],
+        "s1d2r0o0": [
+          true,
+          false,
+          true
+        ],
+        "s1d2r0o1": [
+          false,
+          false,
+          true
+        ],
+        "s1d2r1o0": [
+          false,
+          false,
+          true
+        ],
+        "s1d2r1o1": [
+          false,
+          false,
+          true
+        ],
+        "s2d0r0o0": [
+          true,
+          false,
+          true
+        ],
+        "s2d0r0o1": [
+          false,
+          false,
+          true
+        ],
+        "s2d0r1o0": [
+          false,
+          false,
+          true
+        ],
+        "s2d0r1o1": [
+          false,
+          false,
+          true
+        ],
+        "s2d1r0o0": [
+          true,
+          false,
+          true
+        ],
+        "s2d1r0o1": [
+          false,
+          false,
+          true
+        ],
+        "s2d1r1o0": [
+          false,
+          false,
+          true
+        ],
+        "s2d1r1o1": [
+          false,
+          false,
+          true
+        ],
+        "s2d2r0o0": [
+          true,
+          true,
+          true
+        ],
+        "s2d2r0o1": [
+          false,
+          true,
+          true
+        ],
+        "s2d2r1o0": [
+          false,
+          true,
+          true
+        ],
+        "s2d2r1o1": [
+          false,
+          true,
+          true
+        ]
+      },
+      "justification": null,
+      "prediction": {
+        "proposal": "two_genuine_homes",
+        "scope": "Italian IMU, DL 201/2011 art.13(2), 2015–18 issue, two genuinely separate homes",
+        "positive": "s2d2r0o0",
+        "negative": "s1d2r0o0",
+        "original": "different_spouses",
+        "test": "same_spouses",
+        "expect_positive": "2",
+        "expect_negative": "1"
+      },
+      "outcomes": {
+        "scope": "Italian IMU, DL 201/2011 art.13(2), 2015–18 issue, two genuinely separate homes",
+        "proposal": "two_genuine_homes",
+        "test": "same_spouses",
+        "original": "different_spouses",
+        "observed": {
+          "s2d2r0o0": "2",
+          "s1d2r0o0": "1"
+        },
+        "replay": "matched"
+      },
+      "source": "judgment209",
+      "clauses": {
+        "family_condition": true,
+        "special": "either_two"
+      },
+      "bypass_scope": false
+    },
+    "missing_replay": {
+      "decision": "defer",
+      "checks": {
+        "consistency": true,
+        "preservation": true,
+        "informativeness": true,
+        "justification": true,
+        "productivity": false
+      },
+      "positive": [
+        "s2d2r0o0"
+      ],
+      "negative": [
+        "s0d0r0o0",
+        "s0d1r0o0",
+        "s0d2r0o0",
+        "s1d0r0o0",
+        "s1d1r0o0",
+        "s1d2r0o0",
+        "s2d0r0o0",
+        "s2d1r0o0"
+      ],
+      "failed_trigger": [],
+      "classification": "strict in table",
+      "scope": "Italian IMU, DL 201/2011 art.13(2), 2015–18 issue, two genuinely separate homes",
+      "proposal": "two_genuine_homes",
+      "active": [
+        "both_individual_tests"
+      ],
+      "potential_exclusions": [
+        "s0d0r0o0",
+        "s0d1r0o0",
+        "s0d2r0o0",
+        "s1d0r0o0",
+        "s1d1r0o0",
+        "s1d2r0o0",
+        "s2d0r0o0",
+        "s2d1r0o0"
+      ],
+      "facts": {
+        "s0d0r0o0": [
+          true,
+          false,
+          true
+        ],
+        "s0d0r0o1": [
+          false,
+          false,
+          true
+        ],
+        "s0d0r1o0": [
+          false,
+          false,
+          true
+        ],
+        "s0d0r1o1": [
+          false,
+          false,
+          true
+        ],
+        "s0d1r0o0": [
+          true,
+          false,
+          true
+        ],
+        "s0d1r0o1": [
+          false,
+          false,
+          true
+        ],
+        "s0d1r1o0": [
+          false,
+          false,
+          true
+        ],
+        "s0d1r1o1": [
+          false,
+          false,
+          true
+        ],
+        "s0d2r0o0": [
+          true,
+          false,
+          true
+        ],
+        "s0d2r0o1": [
+          false,
+          false,
+          true
+        ],
+        "s0d2r1o0": [
+          false,
+          false,
+          true
+        ],
+        "s0d2r1o1": [
+          false,
+          false,
+          true
+        ],
+        "s1d0r0o0": [
+          true,
+          false,
+          true
+        ],
+        "s1d0r0o1": [
+          false,
+          false,
+          true
+        ],
+        "s1d0r1o0": [
+          false,
+          false,
+          true
+        ],
+        "s1d0r1o1": [
+          false,
+          false,
+          true
+        ],
+        "s1d1r0o0": [
+          true,
+          false,
+          true
+        ],
+        "s1d1r0o1": [
+          false,
+          false,
+          true
+        ],
+        "s1d1r1o0": [
+          false,
+          false,
+          true
+        ],
+        "s1d1r1o1": [
+          false,
+          false,
+          true
+        ],
+        "s1d2r0o0": [
+          true,
+          false,
+          true
+        ],
+        "s1d2r0o1": [
+          false,
+          false,
+          true
+        ],
+        "s1d2r1o0": [
+          false,
+          false,
+          true
+        ],
+        "s1d2r1o1": [
+          false,
+          false,
+          true
+        ],
+        "s2d0r0o0": [
+          true,
+          false,
+          true
+        ],
+        "s2d0r0o1": [
+          false,
+          false,
+          true
+        ],
+        "s2d0r1o0": [
+          false,
+          false,
+          true
+        ],
+        "s2d0r1o1": [
+          false,
+          false,
+          true
+        ],
+        "s2d1r0o0": [
+          true,
+          false,
+          true
+        ],
+        "s2d1r0o1": [
+          false,
+          false,
+          true
+        ],
+        "s2d1r1o0": [
+          false,
+          false,
+          true
+        ],
+        "s2d1r1o1": [
+          false,
+          false,
+          true
+        ],
+        "s2d2r0o0": [
+          true,
+          true,
+          true
+        ],
+        "s2d2r0o1": [
+          false,
+          true,
+          true
+        ],
+        "s2d2r1o0": [
+          false,
+          true,
+          true
+        ],
+        "s2d2r1o1": [
+          false,
+          true,
+          true
+        ]
+      },
+      "justification": {
+        "proposal": "two_genuine_homes",
+        "scope": "Italian IMU, DL 201/2011 art.13(2), 2015–18 issue, two genuinely separate homes",
+        "basis": "protected clause",
+        "excluded": [
+          "s0d0r0o0",
+          "s0d1r0o0",
+          "s0d2r0o0",
+          "s1d0r0o0",
+          "s1d1r0o0",
+          "s1d2r0o0",
+          "s2d0r0o0",
+          "s2d1r0o0"
+        ],
+        "reason": "Analyst encodes IMU judgment 209/2022, operative points 1 and 2, for this slice."
+      },
+      "prediction": {
+        "proposal": "two_genuine_homes",
+        "scope": "Italian IMU, DL 201/2011 art.13(2), 2015–18 issue, two genuinely separate homes",
+        "positive": "s2d2r0o0",
+        "negative": "s1d2r0o0",
+        "original": "different_spouses",
+        "test": "same_spouses",
+        "expect_positive": "2",
+        "expect_negative": "1"
+      },
+      "outcomes": null,
+      "source": "judgment209",
+      "clauses": {
+        "family_condition": false,
+        "special": "none"
+      },
+      "bypass_scope": false
+    },
+    "after_ruling": {
+      "decision": "accept",
+      "checks": {
+        "consistency": true,
+        "preservation": true,
+        "informativeness": true,
+        "justification": true,
+        "productivity": true
+      },
+      "positive": [
+        "s2d2r0o0"
+      ],
+      "negative": [
+        "s0d0r0o0",
+        "s0d1r0o0",
+        "s0d2r0o0",
+        "s1d0r0o0",
+        "s1d1r0o0",
+        "s1d2r0o0",
+        "s2d0r0o0",
+        "s2d1r0o0"
+      ],
+      "failed_trigger": [],
+      "classification": "strict in table",
+      "scope": "Italian IMU, DL 201/2011 art.13(2), 2015–18 issue, two genuinely separate homes",
+      "proposal": "two_genuine_homes",
+      "active": [
+        "both_individual_tests"
+      ],
+      "potential_exclusions": [
+        "s0d0r0o0",
+        "s0d1r0o0",
+        "s0d2r0o0",
+        "s1d0r0o0",
+        "s1d1r0o0",
+        "s1d2r0o0",
+        "s2d0r0o0",
+        "s2d1r0o0"
+      ],
+      "facts": {
+        "s0d0r0o0": [
+          true,
+          false,
+          true
+        ],
+        "s0d0r0o1": [
+          false,
+          false,
+          true
+        ],
+        "s0d0r1o0": [
+          false,
+          false,
+          true
+        ],
+        "s0d0r1o1": [
+          false,
+          false,
+          true
+        ],
+        "s0d1r0o0": [
+          true,
+          false,
+          true
+        ],
+        "s0d1r0o1": [
+          false,
+          false,
+          true
+        ],
+        "s0d1r1o0": [
+          false,
+          false,
+          true
+        ],
+        "s0d1r1o1": [
+          false,
+          false,
+          true
+        ],
+        "s0d2r0o0": [
+          true,
+          false,
+          true
+        ],
+        "s0d2r0o1": [
+          false,
+          false,
+          true
+        ],
+        "s0d2r1o0": [
+          false,
+          false,
+          true
+        ],
+        "s0d2r1o1": [
+          false,
+          false,
+          true
+        ],
+        "s1d0r0o0": [
+          true,
+          false,
+          true
+        ],
+        "s1d0r0o1": [
+          false,
+          false,
+          true
+        ],
+        "s1d0r1o0": [
+          false,
+          false,
+          true
+        ],
+        "s1d0r1o1": [
+          false,
+          false,
+          true
+        ],
+        "s1d1r0o0": [
+          true,
+          false,
+          true
+        ],
+        "s1d1r0o1": [
+          false,
+          false,
+          true
+        ],
+        "s1d1r1o0": [
+          false,
+          false,
+          true
+        ],
+        "s1d1r1o1": [
+          false,
+          false,
+          true
+        ],
+        "s1d2r0o0": [
+          true,
+          false,
+          true
+        ],
+        "s1d2r0o1": [
+          false,
+          false,
+          true
+        ],
+        "s1d2r1o0": [
+          false,
+          false,
+          true
+        ],
+        "s1d2r1o1": [
+          false,
+          false,
+          true
+        ],
+        "s2d0r0o0": [
+          true,
+          false,
+          true
+        ],
+        "s2d0r0o1": [
+          false,
+          false,
+          true
+        ],
+        "s2d0r1o0": [
+          false,
+          false,
+          true
+        ],
+        "s2d0r1o1": [
+          false,
+          false,
+          true
+        ],
+        "s2d1r0o0": [
+          true,
+          false,
+          true
+        ],
+        "s2d1r0o1": [
+          false,
+          false,
+          true
+        ],
+        "s2d1r1o0": [
+          false,
+          false,
+          true
+        ],
+        "s2d1r1o1": [
+          false,
+          false,
+          true
+        ],
+        "s2d2r0o0": [
+          true,
+          true,
+          true
+        ],
+        "s2d2r0o1": [
+          false,
+          true,
+          true
+        ],
+        "s2d2r1o0": [
+          false,
+          true,
+          true
+        ],
+        "s2d2r1o1": [
+          false,
+          true,
+          true
+        ]
+      },
+      "justification": {
+        "proposal": "two_genuine_homes",
+        "scope": "Italian IMU, DL 201/2011 art.13(2), 2015–18 issue, two genuinely separate homes",
+        "basis": "protected clause",
+        "excluded": [
+          "s0d0r0o0",
+          "s0d1r0o0",
+          "s0d2r0o0",
+          "s1d0r0o0",
+          "s1d1r0o0",
+          "s1d2r0o0",
+          "s2d0r0o0",
+          "s2d1r0o0"
+        ],
+        "reason": "Analyst encodes IMU judgment 209/2022, operative points 1 and 2, for this slice."
+      },
+      "prediction": {
+        "proposal": "two_genuine_homes",
+        "scope": "Italian IMU, DL 201/2011 art.13(2), 2015–18 issue, two genuinely separate homes",
+        "positive": "s2d2r0o0",
+        "negative": "s1d2r0o0",
+        "original": "different_spouses",
+        "test": "same_spouses",
+        "expect_positive": "2",
+        "expect_negative": "1"
+      },
+      "outcomes": {
+        "scope": "Italian IMU, DL 201/2011 art.13(2), 2015–18 issue, two genuinely separate homes",
+        "proposal": "two_genuine_homes",
+        "test": "same_spouses",
+        "original": "different_spouses",
+        "observed": {
+          "s2d2r0o0": "2",
+          "s1d2r0o0": "1"
+        },
+        "replay": "matched"
+      },
+      "source": "judgment209",
+      "clauses": {
+        "family_condition": false,
+        "special": "none"
+      },
+      "bypass_scope": false
+    }
+  },
+  "missing_fact": {
+    "known": "A qualifies, B is registered. B's habitual occupation is unknown.",
+    "possible_counts": [
+      1,
+      2
+    ]
+  }
+}

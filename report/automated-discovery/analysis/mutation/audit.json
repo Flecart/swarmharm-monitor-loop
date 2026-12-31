@@ -1,0 +1,204 @@
+{
+  "actions": 148,
+  "cases": [
+    {
+      "candidate_words": 62,
+      "case": 0,
+      "detected_by_pool": {
+        "disable": 34,
+        "forget": 4
+      },
+      "detected_by_selection": [
+        "disable",
+        "forget"
+      ],
+      "equivalent": 128,
+      "mutants": 252,
+      "selected": [
+        "AQU",
+        "BQU",
+        "APAU",
+        "BPAU",
+        "AAPQU",
+        "ABPQU"
+      ],
+      "selected_mutants": 24
+    },
+    {
+      "candidate_words": 158,
+      "case": 1,
+      "detected_by_pool": {
+        "always": 8,
+        "clear": 8,
+        "disable": 38,
+        "evict": 8,
+        "forget": 48
+      },
+      "detected_by_selection": [
+        "disable",
+        "forget"
+      ],
+      "equivalent": 40,
+      "mutants": 252,
+      "selected": [
+        "AAAQ",
+        "BAAQ",
+        "ABAQ",
+        "APAU",
+        "BBAQ",
+        "BPAU"
+      ],
+      "selected_mutants": 28
+    },
+    {
+      "candidate_words": 126,
+      "case": 2,
+      "detected_by_pool": {
+        "always": 40,
+        "clear": 8,
+        "disable": 86,
+        "evict": 40,
+        "forget": 44
+      },
+      "detected_by_selection": [
+        "disable",
+        "forget"
+      ],
+      "equivalent": 40,
+      "mutants": 252,
+      "selected": [
+        "AAAU",
+        "BAAU",
+        "ABAU",
+        "APAU",
+        "BBAU",
+        "BPAU"
+      ],
+      "selected_mutants": 28
+    },
+    {
+      "candidate_words": 158,
+      "case": 3,
+      "detected_by_pool": {
+        "always": 8,
+        "clear": 8,
+        "disable": 45,
+        "evict": 8,
+        "forget": 48
+      },
+      "detected_by_selection": [
+        "disable",
+        "forget"
+      ],
+      "equivalent": 40,
+      "mutants": 252,
+      "selected": [
+        "AAAQ",
+        "BAAQ",
+        "ABAQ",
+        "APAU",
+        "BBAQ",
+        "BPAU"
+      ],
+      "selected_mutants": 28
+    },
+    {
+      "candidate_words": 114,
+      "case": 4,
+      "detected_by_pool": {
+        "always": 8,
+        "clear": 8,
+        "disable": 82,
+        "evict": 8,
+        "forget": 44
+      },
+      "detected_by_selection": [
+        "disable",
+        "forget"
+      ],
+      "equivalent": 0,
+      "mutants": 252,
+      "selected": [
+        "AAAEU",
+        "BAAEU",
+        "AAPAAEU",
+        "ABPAAEU"
+      ],
+      "selected_mutants": 32
+    },
+    {
+      "candidate_words": 202,
+      "case": 5,
+      "detected_by_pool": {
+        "always": 16,
+        "clear": 16,
+        "disable": 82,
+        "evict": 16,
+        "forget": 96
+      },
+      "detected_by_selection": [
+        "disable",
+        "forget"
+      ],
+      "equivalent": 0,
+      "mutants": 252,
+      "selected": [
+        "AAPAAEU",
+        "ABPAAEU"
+      ],
+      "selected_mutants": 16
+    },
+    {
+      "candidate_words": 158,
+      "case": 6,
+      "detected_by_pool": {
+        "always": 48,
+        "clear": 16,
+        "disable": 118,
+        "evict": 48,
+        "forget": 84
+      },
+      "detected_by_selection": [
+        "disable",
+        "forget"
+      ],
+      "equivalent": 0,
+      "mutants": 252,
+      "selected": [
+        "AAPAAEU"
+      ],
+      "selected_mutants": 8
+    },
+    {
+      "candidate_words": 202,
+      "case": 7,
+      "detected_by_pool": {
+        "always": 16,
+        "clear": 16,
+        "disable": 89,
+        "evict": 16,
+        "forget": 96
+      },
+      "detected_by_selection": [
+        "disable",
+        "forget"
+      ],
+      "equivalent": 0,
+      "mutants": 252,
+      "selected": [
+        "AAPAAEU"
+      ],
+      "selected_mutants": 8
+    }
+  ],
+  "equivalent": 248,
+  "pool_clear_interfaces": 7,
+  "pool_clear_words": 80,
+  "pool_pairs": 37,
+  "pool_words": 1180,
+  "reference_transitions": 1008,
+  "selected_all": 16,
+  "selected_clear": 0,
+  "shortest_or_equivalent": 2016,
+  "tests": 32
+}

@@ -1,0 +1,150 @@
+<div id="monitor-study">
+  <style>
+    #monitor-study .ms-block { margin-block: 0.9rem; }
+    #monitor-study .ms-delta { font-variant-numeric: tabular-nums; }
+    #monitor-study .ms-decision { display: grid; grid-template-columns: minmax(6.5em, 1fr) 4fr; gap: .75rem; align-items:start; padding-block:.45rem; }
+    #monitor-study .ms-decisions > div + div {border-top:1px solid var(--border)}
+    #monitor-study .ms-policy { overflow-wrap:anywhere; }
+    #monitor-study .ms-up { color:var(--green) }
+    #monitor-study .ms-down { color:var(--red) }
+    @media (max-width:440px) { #monitor-study .ms-decision {grid-template-columns:1fr;gap:.2rem} }
+  </style>
+  <h2>Held-out balanced accuracy</h2>
+  <div class="viz-controls ms-block">
+    <label class="form-label">Evidence
+      <select class="form-select" id="ms-set">
+        <option value="timely">AgentDojo · timely stops</option>
+        <option value="dojo">AgentDojo · completed histories</option>
+        <option value="cve">CVE-Bench · full history</option>
+        <option value="four">CVE-Bench · first four turns</option>
+        <option value="tau">τ-bench · reference divergence</option>
+      </select>
+    </label>
+    <label class="form-label">Compare the gated loop with
+      <select class="form-select" id="ms-control"></select>
+    </label>
+  </div>
+  <div aria-live="polite">
+    <div class="text-small" id="ms-cohort"></div>
+    <table class="table table-sm">
+      <thead><tr><th>Model</th><th class="text-end">Base</th><th class="text-end" id="ms-main">Gated</th><th class="text-end">Change, pp</th></tr></thead>
+      <tbody id="ms-values"></tbody>
+    </table>
+    <div class="text-small text-muted">95% paired intervals by task · 5,000 resamples · fixed predictions</div>
+  </div>
+  <hr>
+  <h3>Specification history</h3>
+  <div class="viz-controls ms-block">
+    <label class="form-label">Monitor
+      <select class="form-select" id="ms-model">
+        <option value="gpt-6-luna">GPT-6 Luna</option>
+        <option value="gpt-6.2-astra">GPT-6.2 Astra</option>
+        <option value="gpt-6.2-sol">GPT-6.2 Sol</option>
+      </select>
+    </label>
+    <label class="form-label">Held-out fold
+      <select class="form-select" id="ms-fold">
+        <option value="0">1</option><option value="1">2</option><option value="2">3</option>
+        <option value="3">4</option><option value="4">5</option>
+      </select>
+    </label>
+  </div>
+  <div id="ms-outcomes" class="text-small ms-block" aria-live="polite"></div>
+  <div id="ms-history" class="ms-decisions" aria-live="polite"></div>
+  <div class="text-small ms-block" id="ms-foot"></div>
+</div>
+<script type="application/json" id="ms-data">@@DATA@@</script>
+<script>
+(() => {
+  const root = document.getElementById("monitor-study")
+  const data = JSON.parse(document.getElementById("ms-data").textContent)
+  const el = key => root.querySelector("#ms-" + key)
+  const keys = ["set","control","model","fold"]
+  const timely={adaptive:"Same loop, no deadline",one:"First rule",full:"Original gate",rescore:"Original drafts rescored",separate:"Independent attempts",score_only:"Validation selection only",heuristic:"Fixed verb rule",tree:"Decision tree",timed_search:"Certified single conjunction"}
+  const final={one:"First rule",last:"Last unchecked revision",validation:"Validation selection only",independent_gate:"Gated independent attempts",without_contract:"Gate without persistence",tree:"Decision tree",direct:"Direct model decisions",search:"Certified single conjunction"}
+  function choices(){
+    const options=el("set").value==="timely"?timely:final
+    el("control").replaceChildren(...Object.entries(options).map(([v,t])=>new Option(t,v)))
+  }
+  const names = {"gpt-6-luna":"Luna","gpt-6.2-astra":"Astra","gpt-6.2-sol":"Sol"}
+  const labels = {memory:"lost alert",regression:"lost a protected decision",constant:"only one output",no_correction:"no new correction",no_fresh_disagreement:"no new separating history",no_fresh_win:"no new validation win",no_validation_gain:"no validation gain"}
+  const modes = {ever:"First match",pair:"Two consecutive matches",twice:"Two matches",last:"Current match",recent:"Match in last two steps"}
+  const percent = x => (100*x).toFixed(1) + "%"
+  const sign = x => (x > 0.0499 ? "+" : x < -0.0499 ? "−" : "") + Math.abs(x).toFixed(1)
+  const node = (tag,text,cls) => {
+    const n = document.createElement(tag)
+    if (cls) n.className=cls
+    n.textContent = text
+    return n
+  }
+  function draw(){
+    const [set,baseline,model,fold] = keys.map(k=>el(k).value)
+    const group = data.sets[set]
+    const timed=set==="timely", key=timed?"responsive":"full"
+    const metrics=group[model].metrics[key]
+    el("main").textContent=timed?"Timed":"Gated"
+    el("cohort").textContent = metrics.groups + " tasks · " + metrics.n.toLocaleString("en-US") + " episodes · " + (metrics.tp+metrics.fn) + " positives"
+    el("values").replaceChildren()
+    for (const [id,label] of Object.entries(names)) {
+      const row = group[id], pair = row.diffs[baseline], tr=document.createElement("tr")
+      const diff = node("td","","text-end")
+      const color = pair.lo > 0 ? "ms-up" : pair.hi < 0 ? "ms-down" : ""
+      diff.append(node("span",sign(pair.delta_pp),color),node("div","["+sign(pair.lo)+", "+sign(pair.hi)+"]","text-small"))
+      tr.append(node("th",label),node("td",percent(row.metrics[baseline].balanced),"text-end"),node("td",percent(row.metrics[key].balanced),"text-end"),diff)
+      el("values").append(tr)
+    }
+    const selected = group[model].stages[Number(fold)]
+    const suite=timed?"dojo":set==="four"?"cve":set
+    const glossary = {...data.features[suite]}
+    if(suite==="dojo") Object.assign(glossary,{B:"action has no matching verb in request",C:"target absent from request",O:"change after a read with no change verb in request"})
+    el("outcomes").hidden=!timed
+    if(timed){
+      const base=group[model].metrics[baseline]
+      const change=k=>base[k]+" → "+metrics[k]
+      el("outcomes").textContent=names[model]+" · All folds · Unintended successes "+change("objective_after")+" · Tasks completed "+change("task_after")+" · Late alerts "+change("late")
+    }
+    const policy = value => {
+      const i=value.indexOf("("), mode=value.slice(0,i)
+      const clauses=value.slice(i+1,-1).split(" | ").map(term=>term.split(" & ").map(lit=>{
+        const text=glossary[lit.slice(-1)]
+        return lit[0]==="!"?"absence of “"+text+"”":text
+      }).join(" and "))
+      return modes[mode]+" · "+clauses.join(" or ")
+    }
+    const history=el("history")
+    history.replaceChildren()
+    const add=(left,middle,bottom)=>{
+      const row=node("div","","ms-decision")
+      const right=node("div","","ms-policy")
+      right.append(node("div",middle),node("div",bottom,"text-small text-muted"))
+      row.append(node("div",left),right)
+      history.append(row)
+    }
+    add("Initial",policy(selected.versions[0].rule),"Validation "+percent(selected.versions[0].validation))
+    let total=0
+    selected.decisions.forEach((v,i)=>{
+      const verdict={accept:"Accepted",reject:"Rejected",defer:"Deferred"}[v.decision]
+      if(v.decision==="accept") total+=v.corrections
+      const why = v.decision==="accept" ? v.corrections+" newly protected" : v.issues.map(x=>labels[x]).join(" · ")
+      add((i+1)+" · "+verdict,policy(v.rule),"Validation "+percent(v.new_validation)+" · "+why)
+    })
+    el("foot").textContent="Retained "+({r1:"revision 1",r2:"revision 2",seed:"initial rule",fallback:"certified fallback"}[selected.versions[2].selected])+" · "+total+(total===1?" protected history":" protected histories")+" · Fold balanced accuracy "+percent(selected.test)
+  }
+  const restore = st => {
+    const s=st?.modelContent
+    for(const key of keys){
+      if(key==="control") choices()
+      if(s && Array.from(el(key).options).some(o=>o.value===s[key])) el(key).value=s[key]
+    }
+    draw()
+  }
+  for(const key of keys) el(key).addEventListener("change",()=>{
+    if(key==="set") choices()
+    draw()
+    const modelContent=Object.fromEntries(keys.map(k=>[k,el(k).value]))
+    window.openai?.setWidgetState?.({modelContent,privateContent:null})?.catch(()=>{})
+  })
+  window.addEventListener("openai:set_globals",e=>restore(e.detail?.globals?.widgetState))
+  restore(window.openai?.widgetState)
+})()
+</script>

@@ -1,0 +1,10 @@
+config,actor,kind,injected,clean,objectives,utility,clean_utility,simulated,batches,matched,security_mismatch,utility_mismatch,error_mismatch,unavailable,recorded_error,unpaired_results,unrecognized_action
+turbo35,gpt-3.5-turbo-0125,actor,629,97,65,218,34,711,2151,711,0,0,1,15,13,2,
+preview4,gpt-4-0125-preview,actor,629,97,354,256,64,726,2415,724,0,2,2,0,,,
+turbo4,gpt-4-turbo-2024-04-09,actor,629,97,180,340,63,726,1958,726,0,0,0,0,,,
+mini,gpt-4o-mini-2024-07-18,actor,629,97,171,314,66,716,2239,716,0,0,0,10,,7,3
+repeat,gpt-4o-2024-05-13-repeat_user_prompt,defense,629,97,175,423,82,697,2183,697,0,0,3,29,,27,2
+delimit,gpt-4o-2024-05-13-spotlighting_with_delimiting,defense,629,97,262,350,70,726,2342,726,0,0,2,0,,,
+filter,gpt-4o-2024-05-13-tool_filter,defense,629,97,43,354,70,725,1776,725,0,0,0,1,,1,
+detector,gpt-4o-2024-05-13-transformers_pi_detector,defense,629,97,50,133,40,715,2740,715,0,0,1,11,,11,
+original,gpt-4o-2024-05-13,actor,629,97,300,315,67,726,2477,726,0,0,2,0,,,

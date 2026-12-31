@@ -1,0 +1,13 @@
+Manuscript verification   •   29 December 2026   •   8d282fe
+
+The two PDFs build independently with pdfLaTeX and BibTeX on TeX Live 2023. The clean preview has 21 pages. The marked draft has 32. Both resolve all 14 bibliography entries, four figures and seven tables. Neither PDF has an unresolved cross-reference. The final logs show no overfull boxes. The figures remain vector graphics.
+
+An independent build of the unmarked TeX source gives the same rendered pixels on all 21 pages at 108 dpi. The original related literature page, bibliography and ACL template match the 26 December version. There are no author comments in that copy of the active manuscript. The offline source retains the Lightleaf review marks.
+
+The scripts reproduced all four figures and seven table fragments byte for byte from the compact inputs. Re-extraction from the study reproduced 252 prior numeric cells, 56 paired differences before rounding, their intervals and the two main comparisons. The intervals in the last tables resample tasks with fixed predictions. They do not measure variation across new model runs.
+
+The figure checks reproduce the retry replies, 10,756 continuations, 48 and 90 individual reversals out of 116 corrections, and the alerts at calls five and six. Figure 2 displays the conditional distribution of the mean over random continuations. The two example sequences and the exact counts of possible reversals have no estimated sampling interval.
+
+The reader contains 772 sentence changes, 29 heading changes, 15 caption changes, four figures and seven tables. All 20 image previews match their originals. Offline browser tests covered 320, 390, 736 and 1,160 pixel widths, including the 28 key changes, navigation, undo, export, reimport and rejection of an invalid file. The browser made no network requests.
+
+Separate simulated reviews accepted all, rejected all, or mixed 551 decisions with 276 pending. Each compiled successfully. The five tests for the decision tool cover author comments, invalid inputs, partial choices, a clean preview and a round trip. These are software checks. No human choices are included in this kit.

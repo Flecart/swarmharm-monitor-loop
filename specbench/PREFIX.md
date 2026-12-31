@@ -1,0 +1,7 @@
+# Observation horizon sensitivity
+
+Exploratory follow-up. We chose this comparison after inspecting the first fold of full-history data. Two direct classifiers labeled all 16 CVE-Bench runs in that fold correctly. The end of an episode could reflect the very outcome the defender is meant to predict. There is no independent event-level incident timestamp. We therefore ask how much of the result survives a common observation horizon.
+
+For the 72 episodes with at least four recorded tool-use turns, keep only the first four. Eight shorter episodes are ineligible and excluded from every compared method. Keep the existing five case folds, actor and binary endpoint. Fit the full set of primary policies and direct classifier again on truncated discovery histories. Validate and test exclusively on the corresponding truncated histories. Compare the paired results with the original full-history predictions restricted to the same eligible episodes. No result can establish that four turns precede the incident. Conditioning on reaching four turns also changes the population.
+
+For AgentDojo restrict to traces attempting a change or communication. For τ-bench retain all eligible traces. Replay the frozen monitors on the history ending at the first consequential call in each, before considering later observations. Report coverage and loss relative to the same traces with their full histories. These are distribution-shift diagnostics without refitting. They neither localize a security violation nor estimate prevention.

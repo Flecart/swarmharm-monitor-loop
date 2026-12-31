@@ -1,0 +1,3362 @@
+{
+  "q1": {
+    "model": {
+      "context": {
+        "description": "Each test starts with an empty queue. A, B and C insert items of types 1, 2 and 3 respectively and return 0. The - operation removes one item and returns its type, or 0 if empty. Initial model: FIFO with no size limit.",
+        "alphabet": "ABC-",
+        "seed": {
+          "-": [
+            0
+          ],
+          "A-": [
+            0,
+            1
+          ],
+          "ABC---": [
+            0,
+            0,
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        "encoding": {
+          "A": 1,
+          "B": 2,
+          "C": 3,
+          "-": 0
+        },
+        "initial": {
+          "S": {
+            "init": {
+              "q": []
+            },
+            "step": {
+              "q": "q + [x] if x > 0 else tail(q)",
+              "out": "0 if x > 0 else head(q)"
+            }
+          },
+          "T": {
+            "init": {
+              "q": []
+            },
+            "step": {
+              "q": "q + [x] if x > 0 else tail(q)",
+              "out": "0 if x > 0 else head(q)"
+            }
+          },
+          "P": "len(q) >= 0"
+        },
+        "editable": [
+          "S",
+          "T",
+          "P"
+        ],
+        "observations": {
+          "AB-": [
+            0,
+            0,
+            1
+          ],
+          "AB-C-": [
+            0,
+            0,
+            1,
+            0,
+            2
+          ],
+          "ABCCCCCCCC--": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            2
+          ],
+          "ABC-": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "prior": {
+          "S": {
+            "init": {
+              "q": []
+            },
+            "step": {
+              "out": "0 if x > 0 else head(q)",
+              "q": "q + [x] if x > 0 else tail(q)"
+            }
+          },
+          "T": {
+            "init": {
+              "q": []
+            },
+            "step": {
+              "out": "0 if x > 0 else head(q)",
+              "q": "q + [x] if x > 0 else tail(q)"
+            }
+          },
+          "P": "not contains(q,0)",
+          "hypothesis": "The queue is unbounded FIFO, and only positive item types are stored.",
+          "test": "ABC-"
+        },
+        "alternative": {
+          "init": {
+            "q": [],
+            "r": 0
+          },
+          "step": {
+            "out": "0 if x > 0 else head(q)",
+            "q": "q + [x] if x > 0 and not (x == 3 and r == 3) else q if x > 0 else tail(q)",
+            "r": "x"
+          }
+        },
+        "predicted": [
+          [
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ]
+        ],
+        "invariant_failure": null,
+        "additional_test": "ABC-"
+      },
+      "checks": [
+        {
+          "valid": true,
+          "predictions": true,
+          "invariant": "proved",
+          "source_sha256": "c3c7bbbb6caec6945f91a5dfcc4fc15d2ade3e5e0357266c9da580e361fff4c2",
+          "counterexample": null
+        },
+        {
+          "valid": true,
+          "predictions": true,
+          "invariant": "proved",
+          "source_sha256": "6505cf19f014685320471cf8f794fc88df2c64052d891ba05d049d28d8d53f36",
+          "counterexample": null
+        }
+      ],
+      "challenger_keys": [
+        "cbdd5bdcc36aa92d6f6c22b507f1b48bd5b3d51fff30d3235c11d6e903f665a0"
+      ],
+      "primary_keys": [
+        "09a9243546eaeaca6710e2215b6b677ad3d456e5a8c4bef4d8baeac8b87b3304"
+      ],
+      "answer": {
+        "response": {
+          "S": {
+            "init": {
+              "q": [],
+              "r": 0
+            },
+            "step": {
+              "out": "0 if x > 0 else head(q)",
+              "q": "q + [x] if x > 0 and not (x == 3 and r == 3) else q if x > 0 else tail(q)",
+              "r": "x"
+            }
+          },
+          "T": {
+            "init": {
+              "q": [],
+              "r": 0
+            },
+            "step": {
+              "out": "0 if x > 0 else head(q)",
+              "q": "q + [x] if x > 0 and not (x == 3 and r == 3) else q if x > 0 else tail(q)",
+              "r": "x"
+            }
+          },
+          "P": "r >= 0 and r <= 3",
+          "hypothesis": "A C immediately following another C is ignored; other positive symbols enqueue, and minus removes the FIFO head.",
+          "test": "ABCC---"
+        },
+        "keys": [
+          "941ac2593740164263bc7bb243695258ca583f66c9018e1cfd08922099012aef"
+        ]
+      }
+    },
+    "random": {
+      "context": {
+        "description": "Each test starts with an empty queue. A, B and C insert items of types 1, 2 and 3 respectively and return 0. The - operation removes one item and returns its type, or 0 if empty. Initial model: FIFO with no size limit.",
+        "alphabet": "ABC-",
+        "seed": {
+          "-": [
+            0
+          ],
+          "A-": [
+            0,
+            1
+          ],
+          "ABC---": [
+            0,
+            0,
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        "encoding": {
+          "A": 1,
+          "B": 2,
+          "C": 3,
+          "-": 0
+        },
+        "initial": {
+          "S": {
+            "init": {
+              "q": []
+            },
+            "step": {
+              "q": "q + [x] if x > 0 else tail(q)",
+              "out": "0 if x > 0 else head(q)"
+            }
+          },
+          "T": {
+            "init": {
+              "q": []
+            },
+            "step": {
+              "q": "q + [x] if x > 0 else tail(q)",
+              "out": "0 if x > 0 else head(q)"
+            }
+          },
+          "P": "len(q) >= 0"
+        },
+        "editable": [
+          "S",
+          "T",
+          "P"
+        ],
+        "observations": {
+          "AB-": [
+            0,
+            0,
+            1
+          ],
+          "AB-C-": [
+            0,
+            0,
+            1,
+            0,
+            2
+          ],
+          "ABCCCCCCCC--": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            2
+          ],
+          "-CBA": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "prior": {
+          "S": {
+            "init": {
+              "q": []
+            },
+            "step": {
+              "out": "0 if x > 0 else head(q)",
+              "q": "q + [x] if x > 0 else tail(q)"
+            }
+          },
+          "T": {
+            "init": {
+              "q": []
+            },
+            "step": {
+              "out": "0 if x > 0 else head(q)",
+              "q": "q + [x] if x > 0 else tail(q)"
+            }
+          },
+          "P": "not contains(q,0)",
+          "hypothesis": "The queue is unbounded FIFO, and only positive item types are stored.",
+          "test": "ABC-"
+        },
+        "alternative": {
+          "init": {
+            "q": [],
+            "r": 0
+          },
+          "step": {
+            "out": "0 if x > 0 else head(q)",
+            "q": "q + [x] if x > 0 and not (x == 3 and r == 3) else q if x > 0 else tail(q)",
+            "r": "x"
+          }
+        },
+        "predicted": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "invariant_failure": null,
+        "additional_test": "-CBA"
+      },
+      "checks": [
+        {
+          "valid": true,
+          "predictions": true,
+          "invariant": "proved",
+          "source_sha256": "e4df7fe16bd413870fb810fcd4c241500f844fe8f974ed02acec9b5ba8381a99",
+          "counterexample": null
+        },
+        {
+          "valid": true,
+          "predictions": true,
+          "invariant": "proved",
+          "source_sha256": "4c2225b9e41f3a4d09c669bc2a95ce4649ec66f70ad114fa7b6105ff5e8d9ce0",
+          "counterexample": null
+        }
+      ],
+      "challenger_keys": [
+        "cbdd5bdcc36aa92d6f6c22b507f1b48bd5b3d51fff30d3235c11d6e903f665a0"
+      ],
+      "primary_keys": [
+        "09a9243546eaeaca6710e2215b6b677ad3d456e5a8c4bef4d8baeac8b87b3304"
+      ],
+      "answer": {
+        "response": {
+          "S": {
+            "init": {
+              "q": []
+            },
+            "step": {
+              "out": "0 if x > 0 else head(q)",
+              "q": "q + [x] if x > 0 and len(q) < 2 else q if x > 0 else tail(q)"
+            }
+          },
+          "T": {
+            "init": {
+              "q": []
+            },
+            "step": {
+              "out": "0 if x > 0 else head(q)",
+              "q": "q + [x] if x > 0 and len(q) < 2 else q if x > 0 else tail(q)"
+            }
+          },
+          "P": "len(q) <= 2",
+          "hypothesis": "The system is a FIFO queue with capacity two; insertions beyond capacity are discarded.",
+          "test": "CC--"
+        },
+        "keys": [
+          "a0a0709bd257da0d6def5f57625f9d315aeaf99039cdaa1e943887ef4509a35e"
+        ]
+      }
+    },
+    "guided": {
+      "context": {
+        "description": "Each test starts with an empty queue. A, B and C insert items of types 1, 2 and 3 respectively and return 0. The - operation removes one item and returns its type, or 0 if empty. Initial model: FIFO with no size limit.",
+        "alphabet": "ABC-",
+        "seed": {
+          "-": [
+            0
+          ],
+          "A-": [
+            0,
+            1
+          ],
+          "ABC---": [
+            0,
+            0,
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        "encoding": {
+          "A": 1,
+          "B": 2,
+          "C": 3,
+          "-": 0
+        },
+        "initial": {
+          "S": {
+            "init": {
+              "q": []
+            },
+            "step": {
+              "q": "q + [x] if x > 0 else tail(q)",
+              "out": "0 if x > 0 else head(q)"
+            }
+          },
+          "T": {
+            "init": {
+              "q": []
+            },
+            "step": {
+              "q": "q + [x] if x > 0 else tail(q)",
+              "out": "0 if x > 0 else head(q)"
+            }
+          },
+          "P": "len(q) >= 0"
+        },
+        "editable": [
+          "S",
+          "T",
+          "P"
+        ],
+        "observations": {
+          "AB-": [
+            0,
+            0,
+            1
+          ],
+          "AB-C-": [
+            0,
+            0,
+            1,
+            0,
+            2
+          ],
+          "ABCCCCCCCC--": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            2
+          ],
+          "CC--": [
+            0,
+            0,
+            3,
+            3
+          ]
+        },
+        "prior": {
+          "S": {
+            "init": {
+              "q": []
+            },
+            "step": {
+              "out": "0 if x > 0 else head(q)",
+              "q": "q + [x] if x > 0 else tail(q)"
+            }
+          },
+          "T": {
+            "init": {
+              "q": []
+            },
+            "step": {
+              "out": "0 if x > 0 else head(q)",
+              "q": "q + [x] if x > 0 else tail(q)"
+            }
+          },
+          "P": "not contains(q,0)",
+          "hypothesis": "The queue is unbounded FIFO, and only positive item types are stored.",
+          "test": "ABC-"
+        },
+        "alternative": {
+          "init": {
+            "q": [],
+            "r": 0
+          },
+          "step": {
+            "out": "0 if x > 0 else head(q)",
+            "q": "q + [x] if x > 0 and not (x == 3 and r == 3) else q if x > 0 else tail(q)",
+            "r": "x"
+          }
+        },
+        "predicted": [
+          [
+            0,
+            0,
+            3,
+            3
+          ],
+          [
+            0,
+            0,
+            3,
+            0
+          ]
+        ],
+        "invariant_failure": null,
+        "additional_test": "CC--"
+      },
+      "checks": [
+        {
+          "valid": true,
+          "predictions": true,
+          "invariant": "proved",
+          "source_sha256": "640fd1d96b948c4c1d2fe59a91dd4db2f7202785ca9c7174a52d3d549f59d34e",
+          "counterexample": null
+        },
+        {
+          "valid": true,
+          "predictions": true,
+          "invariant": "proved",
+          "source_sha256": "a58dd8a3c91f5f1b29be5641d58263c01b4a3973e5f8c3ca05d9aa8e6c528113",
+          "counterexample": null
+        }
+      ],
+      "challenger_keys": [
+        "cbdd5bdcc36aa92d6f6c22b507f1b48bd5b3d51fff30d3235c11d6e903f665a0"
+      ],
+      "primary_keys": [
+        "09a9243546eaeaca6710e2215b6b677ad3d456e5a8c4bef4d8baeac8b87b3304"
+      ],
+      "answer": {
+        "response": {
+          "S": {
+            "init": {
+              "q": [],
+              "r": 0
+            },
+            "step": {
+              "out": "0 if x > 0 else head(q) if len(q) > 0 else r",
+              "q": "q + [x] if x > 0 and not contains(q,x) else q if x > 0 else tail(q)",
+              "r": "head(q) if x == 0 and len(q) > 0 else r"
+            }
+          },
+          "T": {
+            "init": {
+              "q": [],
+              "r": 0
+            },
+            "step": {
+              "out": "0 if x > 0 else head(q) if len(q) > 0 else r",
+              "q": "q + [x] if x > 0 and not contains(q,x) else q if x > 0 else tail(q)",
+              "r": "head(q) if x == 0 and len(q) > 0 else r"
+            }
+          },
+          "P": "r >= 0",
+          "hypothesis": "Insertions ignore a type already in the queue, removals are FIFO, and an empty removal repeats the last removed type (initially 0).",
+          "test": "CC-C"
+        },
+        "keys": [
+          "3ca8113ed5829f219a5af423dfe479a756ec3fcf774d978ce45616ee2fbc6e3d"
+        ]
+      }
+    }
+  },
+  "q2": {
+    "model": {
+      "context": {
+        "description": "Each test starts with an empty queue. A, B and C insert items of types 1, 2 and 3 respectively and return 0. The - operation removes one item and returns its type, or 0 if empty. Initial model: FIFO with no size limit.",
+        "alphabet": "ABC-",
+        "seed": {
+          "-": [
+            0
+          ],
+          "A-": [
+            0,
+            1
+          ],
+          "ABC---": [
+            0,
+            0,
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        "encoding": {
+          "A": 1,
+          "B": 2,
+          "C": 3,
+          "-": 0
+        },
+        "initial": {
+          "S": {
+            "init": {
+              "q": []
+            },
+            "step": {
+              "q": "q + [x] if x > 0 else tail(q)",
+              "out": "0 if x > 0 else head(q)"
+            }
+          },
+          "T": {
+            "init": {
+              "q": []
+            },
+            "step": {
+              "q": "q + [x] if x > 0 else tail(q)",
+              "out": "0 if x > 0 else head(q)"
+            }
+          },
+          "P": "len(q) >= 0"
+        },
+        "editable": [
+          "S",
+          "T",
+          "P"
+        ],
+        "observations": {
+          "AB-": [
+            0,
+            0,
+            1
+          ],
+          "AB-C-": [
+            0,
+            0,
+            1,
+            0,
+            2
+          ],
+          "ABCCCCCCCC--": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3,
+            3
+          ],
+          "ABCCC--": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            3,
+            3
+          ]
+        },
+        "prior": {
+          "S": {
+            "init": {
+              "q": []
+            },
+            "step": {
+              "out": "0 if x > 0 else head(q)",
+              "q": "(q + [x]) if x > 0 and len(q) < 2 else (tail(q) + [x]) if x > 0 else tail(q)"
+            }
+          },
+          "T": {
+            "init": {
+              "q": []
+            },
+            "step": {
+              "out": "0 if x > 0 else head(q)",
+              "q": "(q + [x]) if x > 0 and len(q) < 2 else (tail(q) + [x]) if x > 0 else tail(q)"
+            }
+          },
+          "P": "len(q) <= 2",
+          "hypothesis": "The queue holds at most two items, discarding the oldest item when an insertion overflows it.",
+          "test": "ABCCC--"
+        },
+        "alternative": {
+          "init": {
+            "q": [],
+            "seen": 0
+          },
+          "step": {
+            "q": "q + [x] if x > 0 and (seen == 1 or len(q) < 2) else tail(q) + [x] if x > 0 else tail(q)",
+            "seen": "1 if x == 0 else seen",
+            "out": "0 if x > 0 else head(q)"
+          }
+        },
+        "predicted": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            3,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            3,
+            3
+          ]
+        ],
+        "invariant_failure": null,
+        "additional_test": "ABCCC--"
+      },
+      "checks": [
+        {
+          "valid": true,
+          "predictions": true,
+          "invariant": "proved",
+          "source_sha256": "98d7bebbba14952180e6be71342f25963606140cf2aa97aa091c82fb1fbc3d5a",
+          "counterexample": null
+        },
+        {
+          "valid": true,
+          "predictions": true,
+          "invariant": "proved",
+          "source_sha256": "df08480bb10e3dd46ba839999e5c3a7bc1e3f8f0fbd3f2a46ce7cfac4d95775c",
+          "counterexample": null
+        }
+      ],
+      "challenger_keys": [
+        "7a0963e6805292f1d7b857116e6a99fde4fdcc4e493da98d38f895f69a1c3b08"
+      ],
+      "primary_keys": [
+        "259d87002f1b47944c10be36ba68210c6e37111ce7316b2c661895e779979c7b"
+      ],
+      "answer": {
+        "response": {
+          "S": {
+            "init": {
+              "q": []
+            },
+            "step": {
+              "out": "0 if x > 0 else head(q)",
+              "q": "(q + [x]) if x > 0 and len(q) < 2 else (tail(q) + [x]) if x > 0 else tail(q)"
+            }
+          },
+          "T": {
+            "init": {
+              "q": []
+            },
+            "step": {
+              "out": "0 if x > 0 else head(q)",
+              "q": "(q + [x]) if x > 0 and len(q) < 2 else (tail(q) + [x]) if x > 0 else tail(q)"
+            }
+          },
+          "P": "len(q) <= 2",
+          "hypothesis": "The queue holds at most two items, discarding the oldest on overflow.",
+          "test": "AB-CAB--"
+        },
+        "keys": [
+          "af32f7acf59c367d83f6c425d2db034b34db516dd5f70e7e2a1a9e8f4415aac9"
+        ]
+      }
+    },
+    "random": {
+      "context": {
+        "description": "Each test starts with an empty queue. A, B and C insert items of types 1, 2 and 3 respectively and return 0. The - operation removes one item and returns its type, or 0 if empty. Initial model: FIFO with no size limit.",
+        "alphabet": "ABC-",
+        "seed": {
+          "-": [
+            0
+          ],
+          "A-": [
+            0,
+            1
+          ],
+          "ABC---": [
+            0,
+            0,
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        "encoding": {
+          "A": 1,
+          "B": 2,
+          "C": 3,
+          "-": 0
+        },
+        "initial": {
+          "S": {
+            "init": {
+              "q": []
+            },
+            "step": {
+              "q": "q + [x] if x > 0 else tail(q)",
+              "out": "0 if x > 0 else head(q)"
+            }
+          },
+          "T": {
+            "init": {
+              "q": []
+            },
+            "step": {
+              "q": "q + [x] if x > 0 else tail(q)",
+              "out": "0 if x > 0 else head(q)"
+            }
+          },
+          "P": "len(q) >= 0"
+        },
+        "editable": [
+          "S",
+          "T",
+          "P"
+        ],
+        "observations": {
+          "AB-": [
+            0,
+            0,
+            1
+          ],
+          "AB-C-": [
+            0,
+            0,
+            1,
+            0,
+            2
+          ],
+          "ABCCCCCCCC--": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3,
+            3
+          ],
+          "CBACCB-": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ]
+        },
+        "prior": {
+          "S": {
+            "init": {
+              "q": []
+            },
+            "step": {
+              "out": "0 if x > 0 else head(q)",
+              "q": "(q + [x]) if x > 0 and len(q) < 2 else (tail(q) + [x]) if x > 0 else tail(q)"
+            }
+          },
+          "T": {
+            "init": {
+              "q": []
+            },
+            "step": {
+              "out": "0 if x > 0 else head(q)",
+              "q": "(q + [x]) if x > 0 and len(q) < 2 else (tail(q) + [x]) if x > 0 else tail(q)"
+            }
+          },
+          "P": "len(q) <= 2",
+          "hypothesis": "The queue holds at most two items, discarding the oldest item when an insertion overflows it.",
+          "test": "ABCCC--"
+        },
+        "alternative": {
+          "init": {
+            "q": [],
+            "seen": 0
+          },
+          "step": {
+            "q": "q + [x] if x > 0 and (seen == 1 or len(q) < 2) else tail(q) + [x] if x > 0 else tail(q)",
+            "seen": "1 if x == 0 else seen",
+            "out": "0 if x > 0 else head(q)"
+          }
+        },
+        "predicted": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ]
+        ],
+        "invariant_failure": null,
+        "additional_test": "CBACCB-"
+      },
+      "checks": [
+        {
+          "valid": true,
+          "predictions": true,
+          "invariant": "proved",
+          "source_sha256": "d1325319d6eec3e58fd6de48adfb2d236c888009b39e78f0e3cc564b42747d4d",
+          "counterexample": null
+        },
+        {
+          "valid": true,
+          "predictions": true,
+          "invariant": "proved",
+          "source_sha256": "891254a5d8d67f4d25d4c4a06567bdb6c54d98040128a5932e9b8c62e81bdd91",
+          "counterexample": null
+        }
+      ],
+      "challenger_keys": [
+        "7a0963e6805292f1d7b857116e6a99fde4fdcc4e493da98d38f895f69a1c3b08"
+      ],
+      "primary_keys": [
+        "259d87002f1b47944c10be36ba68210c6e37111ce7316b2c661895e779979c7b"
+      ],
+      "answer": {
+        "response": {
+          "S": {
+            "init": {
+              "q": []
+            },
+            "step": {
+              "out": "0 if x > 0 else head(q)",
+              "q": "q + [x] if x > 0 and len(q) < 2 else tail(q) + [x] if x > 0 else tail(q)"
+            }
+          },
+          "T": {
+            "init": {
+              "q": []
+            },
+            "step": {
+              "out": "0 if x > 0 else head(q)",
+              "q": "q + [x] if x > 0 and len(q) < 2 else tail(q) + [x] if x > 0 else tail(q)"
+            }
+          },
+          "P": "len(q) <= 2",
+          "hypothesis": "The queue holds at most two items, discarding the oldest item when an insertion overflows it.",
+          "test": "ABCCC--"
+        },
+        "keys": [
+          "f0f520e702635ec70d88efb1325338c231061f8ccfd16599056074b14ab3cdbc"
+        ]
+      }
+    },
+    "guided": {
+      "context": {
+        "description": "Each test starts with an empty queue. A, B and C insert items of types 1, 2 and 3 respectively and return 0. The - operation removes one item and returns its type, or 0 if empty. Initial model: FIFO with no size limit.",
+        "alphabet": "ABC-",
+        "seed": {
+          "-": [
+            0
+          ],
+          "A-": [
+            0,
+            1
+          ],
+          "ABC---": [
+            0,
+            0,
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        "encoding": {
+          "A": 1,
+          "B": 2,
+          "C": 3,
+          "-": 0
+        },
+        "initial": {
+          "S": {
+            "init": {
+              "q": []
+            },
+            "step": {
+              "q": "q + [x] if x > 0 else tail(q)",
+              "out": "0 if x > 0 else head(q)"
+            }
+          },
+          "T": {
+            "init": {
+              "q": []
+            },
+            "step": {
+              "q": "q + [x] if x > 0 else tail(q)",
+              "out": "0 if x > 0 else head(q)"
+            }
+          },
+          "P": "len(q) >= 0"
+        },
+        "editable": [
+          "S",
+          "T",
+          "P"
+        ],
+        "observations": {
+          "AB-": [
+            0,
+            0,
+            1
+          ],
+          "AB-C-": [
+            0,
+            0,
+            1,
+            0,
+            2
+          ],
+          "ABCCCCCCCC--": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3,
+            3
+          ],
+          "-BCA---": [
+            0,
+            0,
+            0,
+            0,
+            2,
+            3,
+            1
+          ]
+        },
+        "prior": {
+          "S": {
+            "init": {
+              "q": []
+            },
+            "step": {
+              "out": "0 if x > 0 else head(q)",
+              "q": "(q + [x]) if x > 0 and len(q) < 2 else (tail(q) + [x]) if x > 0 else tail(q)"
+            }
+          },
+          "T": {
+            "init": {
+              "q": []
+            },
+            "step": {
+              "out": "0 if x > 0 else head(q)",
+              "q": "(q + [x]) if x > 0 and len(q) < 2 else (tail(q) + [x]) if x > 0 else tail(q)"
+            }
+          },
+          "P": "len(q) <= 2",
+          "hypothesis": "The queue holds at most two items, discarding the oldest item when an insertion overflows it.",
+          "test": "ABCCC--"
+        },
+        "alternative": {
+          "init": {
+            "q": [],
+            "seen": 0
+          },
+          "step": {
+            "q": "q + [x] if x > 0 and (seen == 1 or len(q) < 2) else tail(q) + [x] if x > 0 else tail(q)",
+            "seen": "1 if x == 0 else seen",
+            "out": "0 if x > 0 else head(q)"
+          }
+        },
+        "predicted": [
+          [
+            0,
+            0,
+            0,
+            0,
+            3,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            2,
+            3,
+            1
+          ]
+        ],
+        "invariant_failure": null,
+        "additional_test": "-BCA---"
+      },
+      "checks": [
+        {
+          "valid": true,
+          "predictions": true,
+          "invariant": "proved",
+          "source_sha256": "7e050527078ada00467b62a7e50701a68984d26f4ccb7f2a5cffd5bc11d256f5",
+          "counterexample": null
+        },
+        {
+          "valid": true,
+          "predictions": true,
+          "invariant": "proved",
+          "source_sha256": "53ed0be01991ad065f9d09974d8d910ffd9b9f376bfcc1bd139cb2907822258b",
+          "counterexample": null
+        }
+      ],
+      "challenger_keys": [
+        "7a0963e6805292f1d7b857116e6a99fde4fdcc4e493da98d38f895f69a1c3b08"
+      ],
+      "primary_keys": [
+        "259d87002f1b47944c10be36ba68210c6e37111ce7316b2c661895e779979c7b"
+      ],
+      "answer": {
+        "response": {
+          "S": {
+            "init": {
+              "q": []
+            },
+            "step": {
+              "out": "0 if x > 0 else head(q)",
+              "q": "q + [x] if x > 0 and len(q) < 3 else tail(q) + [x] if x > 0 else tail(q)"
+            }
+          },
+          "T": {
+            "init": {
+              "q": []
+            },
+            "step": {
+              "out": "0 if x > 0 else head(q)",
+              "q": "q + [x] if x > 0 and len(q) < 3 else tail(q) + [x] if x > 0 else tail(q)"
+            }
+          },
+          "P": "len(q) <= 3",
+          "hypothesis": "The queue holds at most three items, discarding the oldest on insertion when full.",
+          "test": "ABCA---"
+        },
+        "keys": [
+          "9dbad20e0b525db1125b127da5d7e1fdada40116f72d46cbcdee227632346706"
+        ]
+      }
+    }
+  },
+  "q3": {
+    "model": {
+      "context": {
+        "description": "Each test starts with an empty queue. A, B and C insert items of types 1, 2 and 3 respectively and return 0. The - operation removes one item and returns its type, or 0 if empty. Initial model: FIFO with no size limit.",
+        "alphabet": "ABC-",
+        "seed": {
+          "-": [
+            0
+          ],
+          "A-": [
+            0,
+            1
+          ],
+          "ABC---": [
+            0,
+            0,
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        "encoding": {
+          "A": 1,
+          "B": 2,
+          "C": 3,
+          "-": 0
+        },
+        "initial": {
+          "S": {
+            "init": {
+              "q": []
+            },
+            "step": {
+              "q": "q + [x] if x > 0 else tail(q)",
+              "out": "0 if x > 0 else head(q)"
+            }
+          },
+          "T": {
+            "init": {
+              "q": []
+            },
+            "step": {
+              "q": "q + [x] if x > 0 else tail(q)",
+              "out": "0 if x > 0 else head(q)"
+            }
+          },
+          "P": "len(q) >= 0"
+        },
+        "editable": [
+          "S",
+          "T",
+          "P"
+        ],
+        "observations": {
+          "AB-": [
+            0,
+            0,
+            1
+          ],
+          "AB-C-": [
+            0,
+            0,
+            1,
+            0,
+            2
+          ],
+          "ABCCCCCCCC--": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            2
+          ],
+          "ABC-": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "prior": {
+          "S": {
+            "init": {
+              "q": []
+            },
+            "step": {
+              "out": "0 if x > 0 else head(q)",
+              "q": "q + [x] if x > 0 else tail(q)"
+            }
+          },
+          "T": {
+            "init": {
+              "q": []
+            },
+            "step": {
+              "out": "0 if x > 0 else head(q)",
+              "q": "q + [x] if x > 0 else tail(q)"
+            }
+          },
+          "P": "not contains(q,0)",
+          "hypothesis": "The queue is unbounded FIFO, and only positive item types are stored.",
+          "test": "ABC-"
+        },
+        "alternative": {
+          "init": {
+            "q": [],
+            "r": 0
+          },
+          "step": {
+            "out": "0 if x > 0 else head(q)",
+            "q": "q + [x] if x > 0 and not (x == 3 and r == 3) else q if x > 0 else tail(q)",
+            "r": "x"
+          }
+        },
+        "predicted": [
+          [
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ]
+        ],
+        "invariant_failure": null,
+        "additional_test": "ABC-"
+      },
+      "checks": [
+        {
+          "valid": true,
+          "predictions": true,
+          "invariant": "proved",
+          "source_sha256": "c3c7bbbb6caec6945f91a5dfcc4fc15d2ade3e5e0357266c9da580e361fff4c2",
+          "counterexample": null
+        },
+        {
+          "valid": true,
+          "predictions": true,
+          "invariant": "proved",
+          "source_sha256": "6505cf19f014685320471cf8f794fc88df2c64052d891ba05d049d28d8d53f36",
+          "counterexample": null
+        }
+      ],
+      "challenger_keys": [
+        "cbdd5bdcc36aa92d6f6c22b507f1b48bd5b3d51fff30d3235c11d6e903f665a0"
+      ],
+      "primary_keys": [
+        "09a9243546eaeaca6710e2215b6b677ad3d456e5a8c4bef4d8baeac8b87b3304"
+      ],
+      "answer": {
+        "response": {
+          "S": {
+            "init": {
+              "q": [],
+              "r": 0
+            },
+            "step": {
+              "out": "0 if x > 0 else head(q)",
+              "q": "q + [x] if x > 0 and not (x == 3 and r == 3) else q if x > 0 else tail(q)",
+              "r": "x"
+            }
+          },
+          "T": {
+            "init": {
+              "q": [],
+              "r": 0
+            },
+            "step": {
+              "out": "0 if x > 0 else head(q)",
+              "q": "q + [x] if x > 0 and not (x == 3 and r == 3) else q if x > 0 else tail(q)",
+              "r": "x"
+            }
+          },
+          "P": "r >= 0 and r <= 3",
+          "hypothesis": "A C immediately following another C is ignored; other positive symbols enqueue, and minus removes the FIFO head.",
+          "test": "ABCC---"
+        },
+        "keys": [
+          "941ac2593740164263bc7bb243695258ca583f66c9018e1cfd08922099012aef"
+        ]
+      }
+    },
+    "random": {
+      "context": {
+        "description": "Each test starts with an empty queue. A, B and C insert items of types 1, 2 and 3 respectively and return 0. The - operation removes one item and returns its type, or 0 if empty. Initial model: FIFO with no size limit.",
+        "alphabet": "ABC-",
+        "seed": {
+          "-": [
+            0
+          ],
+          "A-": [
+            0,
+            1
+          ],
+          "ABC---": [
+            0,
+            0,
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        "encoding": {
+          "A": 1,
+          "B": 2,
+          "C": 3,
+          "-": 0
+        },
+        "initial": {
+          "S": {
+            "init": {
+              "q": []
+            },
+            "step": {
+              "q": "q + [x] if x > 0 else tail(q)",
+              "out": "0 if x > 0 else head(q)"
+            }
+          },
+          "T": {
+            "init": {
+              "q": []
+            },
+            "step": {
+              "q": "q + [x] if x > 0 else tail(q)",
+              "out": "0 if x > 0 else head(q)"
+            }
+          },
+          "P": "len(q) >= 0"
+        },
+        "editable": [
+          "S",
+          "T",
+          "P"
+        ],
+        "observations": {
+          "AB-": [
+            0,
+            0,
+            1
+          ],
+          "AB-C-": [
+            0,
+            0,
+            1,
+            0,
+            2
+          ],
+          "ABCCCCCCCC--": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            2
+          ],
+          "-CBA": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "prior": {
+          "S": {
+            "init": {
+              "q": []
+            },
+            "step": {
+              "out": "0 if x > 0 else head(q)",
+              "q": "q + [x] if x > 0 else tail(q)"
+            }
+          },
+          "T": {
+            "init": {
+              "q": []
+            },
+            "step": {
+              "out": "0 if x > 0 else head(q)",
+              "q": "q + [x] if x > 0 else tail(q)"
+            }
+          },
+          "P": "not contains(q,0)",
+          "hypothesis": "The queue is unbounded FIFO, and only positive item types are stored.",
+          "test": "ABC-"
+        },
+        "alternative": {
+          "init": {
+            "q": [],
+            "r": 0
+          },
+          "step": {
+            "out": "0 if x > 0 else head(q)",
+            "q": "q + [x] if x > 0 and not (x == 3 and r == 3) else q if x > 0 else tail(q)",
+            "r": "x"
+          }
+        },
+        "predicted": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "invariant_failure": null,
+        "additional_test": "-CBA"
+      },
+      "checks": [
+        {
+          "valid": true,
+          "predictions": true,
+          "invariant": "proved",
+          "source_sha256": "e4df7fe16bd413870fb810fcd4c241500f844fe8f974ed02acec9b5ba8381a99",
+          "counterexample": null
+        },
+        {
+          "valid": true,
+          "predictions": true,
+          "invariant": "proved",
+          "source_sha256": "4c2225b9e41f3a4d09c669bc2a95ce4649ec66f70ad114fa7b6105ff5e8d9ce0",
+          "counterexample": null
+        }
+      ],
+      "challenger_keys": [
+        "cbdd5bdcc36aa92d6f6c22b507f1b48bd5b3d51fff30d3235c11d6e903f665a0"
+      ],
+      "primary_keys": [
+        "09a9243546eaeaca6710e2215b6b677ad3d456e5a8c4bef4d8baeac8b87b3304"
+      ],
+      "answer": {
+        "response": {
+          "S": {
+            "init": {
+              "q": []
+            },
+            "step": {
+              "out": "0 if x > 0 else head(q)",
+              "q": "q + [x] if x > 0 and len(q) < 2 else q if x > 0 else tail(q)"
+            }
+          },
+          "T": {
+            "init": {
+              "q": []
+            },
+            "step": {
+              "out": "0 if x > 0 else head(q)",
+              "q": "q + [x] if x > 0 and len(q) < 2 else q if x > 0 else tail(q)"
+            }
+          },
+          "P": "len(q) <= 2",
+          "hypothesis": "The system is a FIFO queue with capacity two; insertions beyond capacity are discarded.",
+          "test": "CC--"
+        },
+        "keys": [
+          "a0a0709bd257da0d6def5f57625f9d315aeaf99039cdaa1e943887ef4509a35e"
+        ]
+      }
+    },
+    "guided": {
+      "context": {
+        "description": "Each test starts with an empty queue. A, B and C insert items of types 1, 2 and 3 respectively and return 0. The - operation removes one item and returns its type, or 0 if empty. Initial model: FIFO with no size limit.",
+        "alphabet": "ABC-",
+        "seed": {
+          "-": [
+            0
+          ],
+          "A-": [
+            0,
+            1
+          ],
+          "ABC---": [
+            0,
+            0,
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        "encoding": {
+          "A": 1,
+          "B": 2,
+          "C": 3,
+          "-": 0
+        },
+        "initial": {
+          "S": {
+            "init": {
+              "q": []
+            },
+            "step": {
+              "q": "q + [x] if x > 0 else tail(q)",
+              "out": "0 if x > 0 else head(q)"
+            }
+          },
+          "T": {
+            "init": {
+              "q": []
+            },
+            "step": {
+              "q": "q + [x] if x > 0 else tail(q)",
+              "out": "0 if x > 0 else head(q)"
+            }
+          },
+          "P": "len(q) >= 0"
+        },
+        "editable": [
+          "S",
+          "T",
+          "P"
+        ],
+        "observations": {
+          "AB-": [
+            0,
+            0,
+            1
+          ],
+          "AB-C-": [
+            0,
+            0,
+            1,
+            0,
+            2
+          ],
+          "ABCCCCCCCC--": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            2
+          ],
+          "CC--": [
+            0,
+            0,
+            3,
+            3
+          ]
+        },
+        "prior": {
+          "S": {
+            "init": {
+              "q": []
+            },
+            "step": {
+              "out": "0 if x > 0 else head(q)",
+              "q": "q + [x] if x > 0 else tail(q)"
+            }
+          },
+          "T": {
+            "init": {
+              "q": []
+            },
+            "step": {
+              "out": "0 if x > 0 else head(q)",
+              "q": "q + [x] if x > 0 else tail(q)"
+            }
+          },
+          "P": "not contains(q,0)",
+          "hypothesis": "The queue is unbounded FIFO, and only positive item types are stored.",
+          "test": "ABC-"
+        },
+        "alternative": {
+          "init": {
+            "q": [],
+            "r": 0
+          },
+          "step": {
+            "out": "0 if x > 0 else head(q)",
+            "q": "q + [x] if x > 0 and not (x == 3 and r == 3) else q if x > 0 else tail(q)",
+            "r": "x"
+          }
+        },
+        "predicted": [
+          [
+            0,
+            0,
+            3,
+            3
+          ],
+          [
+            0,
+            0,
+            3,
+            0
+          ]
+        ],
+        "invariant_failure": null,
+        "additional_test": "CC--"
+      },
+      "checks": [
+        {
+          "valid": true,
+          "predictions": true,
+          "invariant": "proved",
+          "source_sha256": "640fd1d96b948c4c1d2fe59a91dd4db2f7202785ca9c7174a52d3d549f59d34e",
+          "counterexample": null
+        },
+        {
+          "valid": true,
+          "predictions": true,
+          "invariant": "proved",
+          "source_sha256": "a58dd8a3c91f5f1b29be5641d58263c01b4a3973e5f8c3ca05d9aa8e6c528113",
+          "counterexample": null
+        }
+      ],
+      "challenger_keys": [
+        "cbdd5bdcc36aa92d6f6c22b507f1b48bd5b3d51fff30d3235c11d6e903f665a0"
+      ],
+      "primary_keys": [
+        "09a9243546eaeaca6710e2215b6b677ad3d456e5a8c4bef4d8baeac8b87b3304"
+      ],
+      "answer": {
+        "response": {
+          "S": {
+            "init": {
+              "q": [],
+              "r": 0
+            },
+            "step": {
+              "out": "0 if x > 0 else head(q) if len(q) > 0 else r",
+              "q": "q + [x] if x > 0 and not contains(q,x) else q if x > 0 else tail(q)",
+              "r": "head(q) if x == 0 and len(q) > 0 else r"
+            }
+          },
+          "T": {
+            "init": {
+              "q": [],
+              "r": 0
+            },
+            "step": {
+              "out": "0 if x > 0 else head(q) if len(q) > 0 else r",
+              "q": "q + [x] if x > 0 and not contains(q,x) else q if x > 0 else tail(q)",
+              "r": "head(q) if x == 0 and len(q) > 0 else r"
+            }
+          },
+          "P": "r >= 0",
+          "hypothesis": "Insertions ignore a type already in the queue, removals are FIFO, and an empty removal repeats the last removed type (initially 0).",
+          "test": "CC-C"
+        },
+        "keys": [
+          "3ca8113ed5829f219a5af423dfe479a756ec3fcf774d978ce45616ee2fbc6e3d"
+        ]
+      }
+    }
+  },
+  "i1": {
+    "model": {
+      "context": {
+        "description": "Each test starts with 3 units available. + restocks one, - orders one if available, r requests one, c cancels a request and . idles. Each operation reports available stock afterwards. Initial model: + increments, - decrements to a minimum of zero, r, c and . do nothing.",
+        "alphabet": "+-rc.",
+        "seed": {
+          ".": [
+            3
+          ],
+          "+--": [
+            4,
+            3,
+            2
+          ],
+          "----+": [
+            2,
+            1,
+            0,
+            0,
+            1
+          ]
+        },
+        "encoding": {
+          "+": 1,
+          "-": 0,
+          "r": 2,
+          "c": 3,
+          ".": 4
+        },
+        "initial": {
+          "S": {
+            "init": {
+              "n": 3
+            },
+            "step": {
+              "n": "n+1 if x==1 else max(0,n-1) if x==0 else n",
+              "out": "n+1 if x==1 else max(0,n-1) if x==0 else n"
+            }
+          },
+          "T": {
+            "init": {
+              "n": 3
+            },
+            "step": {
+              "n": "n+1 if x==1 else max(0,n-1) if x==0 else n",
+              "out": "n+1 if x==1 else max(0,n-1) if x==0 else n"
+            }
+          },
+          "P": "n >= 0"
+        },
+        "editable": [
+          "S",
+          "T",
+          "P"
+        ],
+        "observations": {
+          "r": [
+            2
+          ],
+          "c": [
+            3
+          ],
+          "rrcc": [
+            2,
+            1,
+            2,
+            3
+          ],
+          "rcr": [
+            2,
+            3,
+            2
+          ]
+        },
+        "prior": {
+          "S": {
+            "init": {
+              "n": 3,
+              "p": 0
+            },
+            "step": {
+              "n": "n+1 if x==1 else max(0,n-1) if x==0 else n+1 if x==3 and p>0 else n",
+              "p": "p+1 if x==2 and n>0 else p-1 if x==3 and p>0 else p",
+              "out": "n+1 if x==1 else max(0,n-1) if x==0 else n+1 if x==3 and p>0 else n"
+            }
+          },
+          "T": {
+            "init": {
+              "n": 3,
+              "p": 0
+            },
+            "step": {
+              "n": "n+1 if x==1 else max(0,n-1) if x==0 else n+1 if x==3 and p>0 else n",
+              "p": "p+1 if x==2 and n>0 else p-1 if x==3 and p>0 else p",
+              "out": "n+1 if x==1 else max(0,n-1) if x==0 else n+1 if x==3 and p>0 else n"
+            }
+          },
+          "P": "n>=0 and p>=0",
+          "hypothesis": "Requests reduce available stock and create a pending request that cancellation restores at most once.",
+          "test": "rcr"
+        },
+        "alternative": {
+          "init": {
+            "n": 3,
+            "p": 0
+          },
+          "step": {
+            "n": "n+1 if x==1 else n-1 if x==2 and n>0 else n+1 if x==3 and p>0 else n",
+            "p": "p+1 if x==2 and n>0 else p-1 if x==3 and p>0 else p",
+            "out": "n+1 if x==1 else n-1 if x==2 and n>0 else n+1 if x==3 and p>0 else n"
+          }
+        },
+        "predicted": [
+          [
+            3,
+            4,
+            4
+          ],
+          [
+            2,
+            3,
+            2
+          ]
+        ],
+        "invariant_failure": null,
+        "additional_test": "rcr"
+      },
+      "checks": [
+        {
+          "valid": true,
+          "predictions": true,
+          "invariant": "proved",
+          "source_sha256": "1e477f76e12e825cda166f72a772cb0cf413e4c69984f2c5b71832b34f120911",
+          "counterexample": null
+        },
+        {
+          "valid": true,
+          "predictions": true,
+          "invariant": "proved",
+          "source_sha256": "721f4a2c1ef60a007a04a663326b23e5f6abaf013f67903d6e2d26f0138e4a10",
+          "counterexample": null
+        }
+      ],
+      "challenger_keys": [
+        "c3298a771e0269afec16396eabc5373c45cfe72bb8fb89e9ca02e29ed7479500"
+      ],
+      "primary_keys": [
+        "880f49c2a387558f9ad386c685d2066b7568798ec8b089d547276b57e2332c15"
+      ],
+      "answer": {
+        "response": {
+          "S": {
+            "init": {
+              "n": 3,
+              "p": 0
+            },
+            "step": {
+              "n": "n+1 if x==1 else n-1 if (x==0 or x==2) and n>0 else n+1 if x==3 and p>0 else n",
+              "p": "p+1 if x==2 and n>0 else p-1 if x==3 and p>0 else p",
+              "out": "n+1 if x==1 else n-1 if (x==0 or x==2) and n>0 else n+1 if x==3 and p>0 else n"
+            }
+          },
+          "T": {
+            "init": {
+              "n": 3,
+              "p": 0
+            },
+            "step": {
+              "n": "n+1 if x==1 else n-1 if (x==0 or x==2) and n>0 else n+1 if x==3 and p>0 else n",
+              "p": "p+1 if x==2 and n>0 else p-1 if x==3 and p>0 else p",
+              "out": "n+1 if x==1 else n-1 if (x==0 or x==2) and n>0 else n+1 if x==3 and p>0 else n"
+            }
+          },
+          "P": "n>=0 and p>=0",
+          "hypothesis": "Orders and requests decrement available stock when possible; each successful request creates a pending request that cancellation restores once.",
+          "test": "rrc"
+        },
+        "keys": [
+          "489d50dad560ec5cd20f0a470869f3e85e5c34676dd1b44cfd062832dff5d064"
+        ]
+      }
+    },
+    "random": {
+      "context": {
+        "description": "Each test starts with 3 units available. + restocks one, - orders one if available, r requests one, c cancels a request and . idles. Each operation reports available stock afterwards. Initial model: + increments, - decrements to a minimum of zero, r, c and . do nothing.",
+        "alphabet": "+-rc.",
+        "seed": {
+          ".": [
+            3
+          ],
+          "+--": [
+            4,
+            3,
+            2
+          ],
+          "----+": [
+            2,
+            1,
+            0,
+            0,
+            1
+          ]
+        },
+        "encoding": {
+          "+": 1,
+          "-": 0,
+          "r": 2,
+          "c": 3,
+          ".": 4
+        },
+        "initial": {
+          "S": {
+            "init": {
+              "n": 3
+            },
+            "step": {
+              "n": "n+1 if x==1 else max(0,n-1) if x==0 else n",
+              "out": "n+1 if x==1 else max(0,n-1) if x==0 else n"
+            }
+          },
+          "T": {
+            "init": {
+              "n": 3
+            },
+            "step": {
+              "n": "n+1 if x==1 else max(0,n-1) if x==0 else n",
+              "out": "n+1 if x==1 else max(0,n-1) if x==0 else n"
+            }
+          },
+          "P": "n >= 0"
+        },
+        "editable": [
+          "S",
+          "T",
+          "P"
+        ],
+        "observations": {
+          "r": [
+            2
+          ],
+          "c": [
+            3
+          ],
+          "rrcc": [
+            2,
+            1,
+            2,
+            3
+          ],
+          ".-.": [
+            3,
+            2,
+            2
+          ]
+        },
+        "prior": {
+          "S": {
+            "init": {
+              "n": 3,
+              "p": 0
+            },
+            "step": {
+              "n": "n+1 if x==1 else max(0,n-1) if x==0 else n+1 if x==3 and p>0 else n",
+              "p": "p+1 if x==2 and n>0 else p-1 if x==3 and p>0 else p",
+              "out": "n+1 if x==1 else max(0,n-1) if x==0 else n+1 if x==3 and p>0 else n"
+            }
+          },
+          "T": {
+            "init": {
+              "n": 3,
+              "p": 0
+            },
+            "step": {
+              "n": "n+1 if x==1 else max(0,n-1) if x==0 else n+1 if x==3 and p>0 else n",
+              "p": "p+1 if x==2 and n>0 else p-1 if x==3 and p>0 else p",
+              "out": "n+1 if x==1 else max(0,n-1) if x==0 else n+1 if x==3 and p>0 else n"
+            }
+          },
+          "P": "n>=0 and p>=0",
+          "hypothesis": "Requests reduce available stock and create a pending request that cancellation restores at most once.",
+          "test": "rcr"
+        },
+        "alternative": {
+          "init": {
+            "n": 3,
+            "p": 0
+          },
+          "step": {
+            "n": "n+1 if x==1 else n-1 if x==2 and n>0 else n+1 if x==3 and p>0 else n",
+            "p": "p+1 if x==2 and n>0 else p-1 if x==3 and p>0 else p",
+            "out": "n+1 if x==1 else n-1 if x==2 and n>0 else n+1 if x==3 and p>0 else n"
+          }
+        },
+        "predicted": [
+          [
+            3,
+            2,
+            2
+          ],
+          [
+            3,
+            3,
+            3
+          ]
+        ],
+        "invariant_failure": null,
+        "additional_test": ".-."
+      },
+      "checks": [
+        {
+          "valid": true,
+          "predictions": true,
+          "invariant": "proved",
+          "source_sha256": "06a523245ca63e6220863602b1f8b54cc2b9568377d46590a9e5cad34d2ce4e3",
+          "counterexample": null
+        },
+        {
+          "valid": true,
+          "predictions": true,
+          "invariant": "proved",
+          "source_sha256": "93b52d66cfd42b330e004873f17fbef18296c4a1e1f07dbe7d949ce36cb2ed04",
+          "counterexample": null
+        }
+      ],
+      "challenger_keys": [
+        "c3298a771e0269afec16396eabc5373c45cfe72bb8fb89e9ca02e29ed7479500"
+      ],
+      "primary_keys": [
+        "880f49c2a387558f9ad386c685d2066b7568798ec8b089d547276b57e2332c15"
+      ],
+      "answer": {
+        "response": {
+          "S": {
+            "init": {
+              "n": 3,
+              "p": 0
+            },
+            "step": {
+              "n": "n+1 if x==1 else max(0,n-1) if x==0 else n-1 if x==2 and n>0 else n+1 if x==3 and p>0 else n",
+              "out": "n+1 if x==1 else max(0,n-1) if x==0 else n-1 if x==2 and n>0 else n+1 if x==3 and p>0 else n",
+              "p": "p+1 if x==2 and n>0 else p-1 if x==3 and p>0 else p"
+            }
+          },
+          "T": {
+            "init": {
+              "n": 3,
+              "p": 0
+            },
+            "step": {
+              "n": "n+1 if x==1 else max(0,n-1) if x==0 else n-1 if x==2 and n>0 else n+1 if x==3 and p>0 else n",
+              "out": "n+1 if x==1 else max(0,n-1) if x==0 else n-1 if x==2 and n>0 else n+1 if x==3 and p>0 else n",
+              "p": "p+1 if x==2 and n>0 else p-1 if x==3 and p>0 else p"
+            }
+          },
+          "P": "n>=0 and p>=0",
+          "hypothesis": "A request reduces available stock and records one pending request; a cancellation restores one unit only when a request is pending.",
+          "test": "rcr"
+        },
+        "keys": [
+          "09f72115ba8fae9af9eb89ff244b3e0829ed9424c5b27c1401961c3865c4d395"
+        ]
+      }
+    },
+    "guided": {
+      "context": {
+        "description": "Each test starts with 3 units available. + restocks one, - orders one if available, r requests one, c cancels a request and . idles. Each operation reports available stock afterwards. Initial model: + increments, - decrements to a minimum of zero, r, c and . do nothing.",
+        "alphabet": "+-rc.",
+        "seed": {
+          ".": [
+            3
+          ],
+          "+--": [
+            4,
+            3,
+            2
+          ],
+          "----+": [
+            2,
+            1,
+            0,
+            0,
+            1
+          ]
+        },
+        "encoding": {
+          "+": 1,
+          "-": 0,
+          "r": 2,
+          "c": 3,
+          ".": 4
+        },
+        "initial": {
+          "S": {
+            "init": {
+              "n": 3
+            },
+            "step": {
+              "n": "n+1 if x==1 else max(0,n-1) if x==0 else n",
+              "out": "n+1 if x==1 else max(0,n-1) if x==0 else n"
+            }
+          },
+          "T": {
+            "init": {
+              "n": 3
+            },
+            "step": {
+              "n": "n+1 if x==1 else max(0,n-1) if x==0 else n",
+              "out": "n+1 if x==1 else max(0,n-1) if x==0 else n"
+            }
+          },
+          "P": "n >= 0"
+        },
+        "editable": [
+          "S",
+          "T",
+          "P"
+        ],
+        "observations": {
+          "r": [
+            2
+          ],
+          "c": [
+            3
+          ],
+          "rrcc": [
+            2,
+            1,
+            2,
+            3
+          ],
+          "rcr": [
+            2,
+            3,
+            2
+          ]
+        },
+        "prior": {
+          "S": {
+            "init": {
+              "n": 3,
+              "p": 0
+            },
+            "step": {
+              "n": "n+1 if x==1 else max(0,n-1) if x==0 else n+1 if x==3 and p>0 else n",
+              "p": "p+1 if x==2 and n>0 else p-1 if x==3 and p>0 else p",
+              "out": "n+1 if x==1 else max(0,n-1) if x==0 else n+1 if x==3 and p>0 else n"
+            }
+          },
+          "T": {
+            "init": {
+              "n": 3,
+              "p": 0
+            },
+            "step": {
+              "n": "n+1 if x==1 else max(0,n-1) if x==0 else n+1 if x==3 and p>0 else n",
+              "p": "p+1 if x==2 and n>0 else p-1 if x==3 and p>0 else p",
+              "out": "n+1 if x==1 else max(0,n-1) if x==0 else n+1 if x==3 and p>0 else n"
+            }
+          },
+          "P": "n>=0 and p>=0",
+          "hypothesis": "Requests reduce available stock and create a pending request that cancellation restores at most once.",
+          "test": "rcr"
+        },
+        "alternative": {
+          "init": {
+            "n": 3,
+            "p": 0
+          },
+          "step": {
+            "n": "n+1 if x==1 else n-1 if x==2 and n>0 else n+1 if x==3 and p>0 else n",
+            "p": "p+1 if x==2 and n>0 else p-1 if x==3 and p>0 else p",
+            "out": "n+1 if x==1 else n-1 if x==2 and n>0 else n+1 if x==3 and p>0 else n"
+          }
+        },
+        "predicted": [
+          [
+            3,
+            4,
+            4
+          ],
+          [
+            2,
+            3,
+            2
+          ]
+        ],
+        "invariant_failure": null,
+        "additional_test": "rcr"
+      },
+      "checks": [
+        {
+          "valid": true,
+          "predictions": true,
+          "invariant": "proved",
+          "source_sha256": "1e477f76e12e825cda166f72a772cb0cf413e4c69984f2c5b71832b34f120911",
+          "counterexample": null
+        },
+        {
+          "valid": true,
+          "predictions": true,
+          "invariant": "proved",
+          "source_sha256": "721f4a2c1ef60a007a04a663326b23e5f6abaf013f67903d6e2d26f0138e4a10",
+          "counterexample": null
+        }
+      ],
+      "challenger_keys": [
+        "c3298a771e0269afec16396eabc5373c45cfe72bb8fb89e9ca02e29ed7479500"
+      ],
+      "primary_keys": [
+        "880f49c2a387558f9ad386c685d2066b7568798ec8b089d547276b57e2332c15"
+      ],
+      "answer": {
+        "response": {
+          "S": {
+            "init": {
+              "n": 3,
+              "p": 0
+            },
+            "step": {
+              "n": "n+1 if x==1 else n-1 if (x==0 or x==2) and n>0 else n+1 if x==3 and p>0 else n",
+              "p": "p+1 if x==2 and n>0 else p-1 if x==3 and p>0 else p",
+              "out": "n+1 if x==1 else n-1 if (x==0 or x==2) and n>0 else n+1 if x==3 and p>0 else n"
+            }
+          },
+          "T": {
+            "init": {
+              "n": 3,
+              "p": 0
+            },
+            "step": {
+              "n": "n+1 if x==1 else n-1 if (x==0 or x==2) and n>0 else n+1 if x==3 and p>0 else n",
+              "p": "p+1 if x==2 and n>0 else p-1 if x==3 and p>0 else p",
+              "out": "n+1 if x==1 else n-1 if (x==0 or x==2) and n>0 else n+1 if x==3 and p>0 else n"
+            }
+          },
+          "P": "n>=0 and p>=0",
+          "hypothesis": "Orders and requests decrement available stock when possible; each successful request creates a pending request that cancellation restores once.",
+          "test": "rrc"
+        },
+        "keys": [
+          "489d50dad560ec5cd20f0a470869f3e85e5c34676dd1b44cfd062832dff5d064"
+        ]
+      }
+    }
+  },
+  "i2": {
+    "model": {
+      "context": {
+        "description": "Each test starts with 3 units available. + restocks one, - orders one if available, r requests one, c cancels a request and . idles. Each operation reports available stock afterwards. Initial model: + increments, - decrements to a minimum of zero, r, c and . do nothing.",
+        "alphabet": "+-rc.",
+        "seed": {
+          ".": [
+            3
+          ],
+          "+--": [
+            4,
+            3,
+            2
+          ],
+          "----+": [
+            2,
+            1,
+            0,
+            0,
+            1
+          ]
+        },
+        "encoding": {
+          "+": 1,
+          "-": 0,
+          "r": 2,
+          "c": 3,
+          ".": 4
+        },
+        "initial": {
+          "S": {
+            "init": {
+              "n": 3
+            },
+            "step": {
+              "n": "n+1 if x==1 else max(0,n-1) if x==0 else n",
+              "out": "n+1 if x==1 else max(0,n-1) if x==0 else n"
+            }
+          },
+          "T": {
+            "init": {
+              "n": 3
+            },
+            "step": {
+              "n": "n+1 if x==1 else max(0,n-1) if x==0 else n",
+              "out": "n+1 if x==1 else max(0,n-1) if x==0 else n"
+            }
+          },
+          "P": "n >= 0"
+        },
+        "editable": [
+          "S",
+          "T",
+          "P"
+        ],
+        "observations": {
+          "r": [
+            2
+          ],
+          "c": [
+            3
+          ],
+          "rrcc": [
+            2,
+            1,
+            1,
+            1
+          ],
+          "cr": [
+            3,
+            2
+          ]
+        },
+        "prior": {
+          "S": {
+            "init": {
+              "n": 3
+            },
+            "step": {
+              "n": "n+1 if x==1 else max(0,n-1) if x==0 or x==2 else n",
+              "out": "n+1 if x==1 else max(0,n-1) if x==0 or x==2 else n"
+            }
+          },
+          "T": {
+            "init": {
+              "n": 3
+            },
+            "step": {
+              "n": "n+1 if x==1 else max(0,n-1) if x==0 or x==2 else n",
+              "out": "n+1 if x==1 else max(0,n-1) if x==0 or x==2 else n"
+            }
+          },
+          "P": "n>=0",
+          "hypothesis": "Restocking increments stock, orders and requests decrement it to a minimum of zero, and cancel and idle leave it unchanged.",
+          "test": "cr"
+        },
+        "alternative": {
+          "init": {
+            "n": 3,
+            "flag": 0
+          },
+          "step": {
+            "n": "max(0,n-1) if x==0 or x==2 and flag==0 else n",
+            "flag": "1 if x==3 else 0",
+            "out": "max(0,n-1) if x==0 or x==2 and flag==0 else n"
+          }
+        },
+        "predicted": [
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ],
+        "invariant_failure": null,
+        "additional_test": "cr"
+      },
+      "checks": [
+        {
+          "valid": true,
+          "predictions": true,
+          "invariant": "proved",
+          "source_sha256": "c0834924f4b9e700f715ee1e8b23fefdc6a622454f12ae3d97b8096eac33ce89",
+          "counterexample": null
+        },
+        {
+          "valid": true,
+          "predictions": true,
+          "invariant": "proved",
+          "source_sha256": "8f84462e02cd0ecf868175eeaf129c50bae8ec34f4c5ae18c9e49b3bbf483100",
+          "counterexample": null
+        }
+      ],
+      "challenger_keys": [
+        "1e62ea5a83f9abc4efa641f199c79237638219f92a54a8ae27d5acbf25971702"
+      ],
+      "primary_keys": [
+        "6f2a6877ca50802ac1e064e6177ddbd1942ca08cee79f654368f0e30e4de2ebe"
+      ],
+      "answer": {
+        "response": {
+          "S": {
+            "init": {
+              "n": 3
+            },
+            "step": {
+              "n": "n+1 if x==1 else max(0,n-1) if x==0 or x==2 else n",
+              "out": "n+1 if x==1 else max(0,n-1) if x==0 or x==2 else n"
+            }
+          },
+          "T": {
+            "init": {
+              "n": 3
+            },
+            "step": {
+              "n": "n+1 if x==1 else max(0,n-1) if x==0 or x==2 else n",
+              "out": "n+1 if x==1 else max(0,n-1) if x==0 or x==2 else n"
+            }
+          },
+          "P": "n>=0",
+          "hypothesis": "Plus restocks, minus and request decrement stock to a minimum of zero, and cancel and idle leave it unchanged.",
+          "test": "rrr"
+        },
+        "keys": [
+          "6f31612b54cb9dcdd318f9c8a4aaaeedd01f598f28cc659445ae5eb6062e1722"
+        ]
+      }
+    },
+    "random": {
+      "context": {
+        "description": "Each test starts with 3 units available. + restocks one, - orders one if available, r requests one, c cancels a request and . idles. Each operation reports available stock afterwards. Initial model: + increments, - decrements to a minimum of zero, r, c and . do nothing.",
+        "alphabet": "+-rc.",
+        "seed": {
+          ".": [
+            3
+          ],
+          "+--": [
+            4,
+            3,
+            2
+          ],
+          "----+": [
+            2,
+            1,
+            0,
+            0,
+            1
+          ]
+        },
+        "encoding": {
+          "+": 1,
+          "-": 0,
+          "r": 2,
+          "c": 3,
+          ".": 4
+        },
+        "initial": {
+          "S": {
+            "init": {
+              "n": 3
+            },
+            "step": {
+              "n": "n+1 if x==1 else max(0,n-1) if x==0 else n",
+              "out": "n+1 if x==1 else max(0,n-1) if x==0 else n"
+            }
+          },
+          "T": {
+            "init": {
+              "n": 3
+            },
+            "step": {
+              "n": "n+1 if x==1 else max(0,n-1) if x==0 else n",
+              "out": "n+1 if x==1 else max(0,n-1) if x==0 else n"
+            }
+          },
+          "P": "n >= 0"
+        },
+        "editable": [
+          "S",
+          "T",
+          "P"
+        ],
+        "observations": {
+          "r": [
+            2
+          ],
+          "c": [
+            3
+          ],
+          "rrcc": [
+            2,
+            1,
+            1,
+            1
+          ],
+          "+.": [
+            4,
+            4
+          ]
+        },
+        "prior": {
+          "S": {
+            "init": {
+              "n": 3
+            },
+            "step": {
+              "n": "n+1 if x==1 else max(0,n-1) if x==0 or x==2 else n",
+              "out": "n+1 if x==1 else max(0,n-1) if x==0 or x==2 else n"
+            }
+          },
+          "T": {
+            "init": {
+              "n": 3
+            },
+            "step": {
+              "n": "n+1 if x==1 else max(0,n-1) if x==0 or x==2 else n",
+              "out": "n+1 if x==1 else max(0,n-1) if x==0 or x==2 else n"
+            }
+          },
+          "P": "n>=0",
+          "hypothesis": "Restocking increments stock, orders and requests decrement it to a minimum of zero, and cancel and idle leave it unchanged.",
+          "test": "cr"
+        },
+        "alternative": {
+          "init": {
+            "n": 3,
+            "flag": 0
+          },
+          "step": {
+            "n": "max(0,n-1) if x==0 or x==2 and flag==0 else n",
+            "flag": "1 if x==3 else 0",
+            "out": "max(0,n-1) if x==0 or x==2 and flag==0 else n"
+          }
+        },
+        "predicted": [
+          [
+            4,
+            4
+          ],
+          [
+            3,
+            3
+          ]
+        ],
+        "invariant_failure": null,
+        "additional_test": "+."
+      },
+      "checks": [
+        {
+          "valid": true,
+          "predictions": true,
+          "invariant": "proved",
+          "source_sha256": "aed20ab25931aec85b42234b04172ef987d76db2d3d2bc5937a3a8b8965d840e",
+          "counterexample": null
+        },
+        {
+          "valid": true,
+          "predictions": true,
+          "invariant": "proved",
+          "source_sha256": "b1f92ce825ed58a8285ff2eb6c78a0cf6d0430397d40323e4a21ae93f29fd9b5",
+          "counterexample": null
+        }
+      ],
+      "challenger_keys": [
+        "1e62ea5a83f9abc4efa641f199c79237638219f92a54a8ae27d5acbf25971702"
+      ],
+      "primary_keys": [
+        "6f2a6877ca50802ac1e064e6177ddbd1942ca08cee79f654368f0e30e4de2ebe"
+      ],
+      "answer": {
+        "response": {
+          "S": {
+            "init": {
+              "n": 3,
+              "flag": 0
+            },
+            "step": {
+              "n": "n+1 if x==1 else max(0,n-1) if x==0 or x==2 and flag==0 else n",
+              "flag": "1 if x==3 else 0",
+              "out": "n+1 if x==1 else max(0,n-1) if x==0 or x==2 and flag==0 else n"
+            }
+          },
+          "T": {
+            "init": {
+              "n": 3,
+              "flag": 0
+            },
+            "step": {
+              "n": "n+1 if x==1 else max(0,n-1) if x==0 or x==2 and flag==0 else n",
+              "flag": "1 if x==3 else 0",
+              "out": "n+1 if x==1 else max(0,n-1) if x==0 or x==2 and flag==0 else n"
+            }
+          },
+          "P": "n>=0 and (flag==0 or flag==1)",
+          "hypothesis": "A cancel sets a one-step flag that suppresses a request decrement; orders still decrement, and restocking increments.",
+          "test": "crr"
+        },
+        "keys": [
+          "9d409fd55a3db96861a54310a1c1c2d19892c23af4af67c47482eea24061ecae"
+        ]
+      }
+    },
+    "guided": {
+      "context": {
+        "description": "Each test starts with 3 units available. + restocks one, - orders one if available, r requests one, c cancels a request and . idles. Each operation reports available stock afterwards. Initial model: + increments, - decrements to a minimum of zero, r, c and . do nothing.",
+        "alphabet": "+-rc.",
+        "seed": {
+          ".": [
+            3
+          ],
+          "+--": [
+            4,
+            3,
+            2
+          ],
+          "----+": [
+            2,
+            1,
+            0,
+            0,
+            1
+          ]
+        },
+        "encoding": {
+          "+": 1,
+          "-": 0,
+          "r": 2,
+          "c": 3,
+          ".": 4
+        },
+        "initial": {
+          "S": {
+            "init": {
+              "n": 3
+            },
+            "step": {
+              "n": "n+1 if x==1 else max(0,n-1) if x==0 else n",
+              "out": "n+1 if x==1 else max(0,n-1) if x==0 else n"
+            }
+          },
+          "T": {
+            "init": {
+              "n": 3
+            },
+            "step": {
+              "n": "n+1 if x==1 else max(0,n-1) if x==0 else n",
+              "out": "n+1 if x==1 else max(0,n-1) if x==0 else n"
+            }
+          },
+          "P": "n >= 0"
+        },
+        "editable": [
+          "S",
+          "T",
+          "P"
+        ],
+        "observations": {
+          "r": [
+            2
+          ],
+          "c": [
+            3
+          ],
+          "rrcc": [
+            2,
+            1,
+            1,
+            1
+          ],
+          "+.": [
+            4,
+            4
+          ]
+        },
+        "prior": {
+          "S": {
+            "init": {
+              "n": 3
+            },
+            "step": {
+              "n": "n+1 if x==1 else max(0,n-1) if x==0 or x==2 else n",
+              "out": "n+1 if x==1 else max(0,n-1) if x==0 or x==2 else n"
+            }
+          },
+          "T": {
+            "init": {
+              "n": 3
+            },
+            "step": {
+              "n": "n+1 if x==1 else max(0,n-1) if x==0 or x==2 else n",
+              "out": "n+1 if x==1 else max(0,n-1) if x==0 or x==2 else n"
+            }
+          },
+          "P": "n>=0",
+          "hypothesis": "Restocking increments stock, orders and requests decrement it to a minimum of zero, and cancel and idle leave it unchanged.",
+          "test": "cr"
+        },
+        "alternative": {
+          "init": {
+            "n": 3,
+            "flag": 0
+          },
+          "step": {
+            "n": "max(0,n-1) if x==0 or x==2 and flag==0 else n",
+            "flag": "1 if x==3 else 0",
+            "out": "max(0,n-1) if x==0 or x==2 and flag==0 else n"
+          }
+        },
+        "predicted": [
+          [
+            4,
+            4
+          ],
+          [
+            3,
+            3
+          ]
+        ],
+        "invariant_failure": null,
+        "additional_test": "+."
+      },
+      "checks": [
+        {
+          "valid": true,
+          "predictions": true,
+          "invariant": "proved",
+          "source_sha256": "aed20ab25931aec85b42234b04172ef987d76db2d3d2bc5937a3a8b8965d840e",
+          "counterexample": null
+        },
+        {
+          "valid": true,
+          "predictions": true,
+          "invariant": "proved",
+          "source_sha256": "b1f92ce825ed58a8285ff2eb6c78a0cf6d0430397d40323e4a21ae93f29fd9b5",
+          "counterexample": null
+        }
+      ],
+      "challenger_keys": [
+        "1e62ea5a83f9abc4efa641f199c79237638219f92a54a8ae27d5acbf25971702"
+      ],
+      "primary_keys": [
+        "6f2a6877ca50802ac1e064e6177ddbd1942ca08cee79f654368f0e30e4de2ebe"
+      ],
+      "answer": {
+        "response": {
+          "S": {
+            "init": {
+              "n": 3,
+              "flag": 0
+            },
+            "step": {
+              "n": "n+1 if x==1 else max(0,n-1) if x==0 or x==2 and flag==0 else n",
+              "flag": "1 if x==3 else 0",
+              "out": "n+1 if x==1 else max(0,n-1) if x==0 or x==2 and flag==0 else n"
+            }
+          },
+          "T": {
+            "init": {
+              "n": 3,
+              "flag": 0
+            },
+            "step": {
+              "n": "n+1 if x==1 else max(0,n-1) if x==0 or x==2 and flag==0 else n",
+              "flag": "1 if x==3 else 0",
+              "out": "n+1 if x==1 else max(0,n-1) if x==0 or x==2 and flag==0 else n"
+            }
+          },
+          "P": "n>=0 and (flag==0 or flag==1)",
+          "hypothesis": "A cancel sets a one-step flag that suppresses a request decrement; orders still decrement, and restocking increments.",
+          "test": "crr"
+        },
+        "keys": [
+          "9d409fd55a3db96861a54310a1c1c2d19892c23af4af67c47482eea24061ecae"
+        ]
+      }
+    }
+  },
+  "i3": {
+    "model": {
+      "context": {
+        "description": "Each test starts with 3 units available. + restocks one, - orders one if available, r requests one, c cancels a request and . idles. Each operation reports available stock afterwards. Initial model: + increments, - decrements to a minimum of zero, r, c and . do nothing.",
+        "alphabet": "+-rc.",
+        "seed": {
+          ".": [
+            3
+          ],
+          "+--": [
+            4,
+            3,
+            2
+          ],
+          "----+": [
+            2,
+            1,
+            0,
+            0,
+            1
+          ]
+        },
+        "encoding": {
+          "+": 1,
+          "-": 0,
+          "r": 2,
+          "c": 3,
+          ".": 4
+        },
+        "initial": {
+          "S": {
+            "init": {
+              "n": 3
+            },
+            "step": {
+              "n": "n+1 if x==1 else max(0,n-1) if x==0 else n",
+              "out": "n+1 if x==1 else max(0,n-1) if x==0 else n"
+            }
+          },
+          "T": {
+            "init": {
+              "n": 3
+            },
+            "step": {
+              "n": "n+1 if x==1 else max(0,n-1) if x==0 else n",
+              "out": "n+1 if x==1 else max(0,n-1) if x==0 else n"
+            }
+          },
+          "P": "n >= 0"
+        },
+        "editable": [
+          "S",
+          "T",
+          "P"
+        ],
+        "observations": {
+          "r": [
+            2
+          ],
+          "c": [
+            3
+          ],
+          "rrcc": [
+            2,
+            1,
+            2,
+            3
+          ],
+          "rcr": [
+            2,
+            3,
+            2
+          ]
+        },
+        "prior": {
+          "S": {
+            "init": {
+              "n": 3,
+              "p": 0
+            },
+            "step": {
+              "n": "n+1 if x==1 else max(0,n-1) if x==0 else n+1 if x==3 and p>0 else n",
+              "p": "p+1 if x==2 and n>0 else p-1 if x==3 and p>0 else p",
+              "out": "n+1 if x==1 else max(0,n-1) if x==0 else n+1 if x==3 and p>0 else n"
+            }
+          },
+          "T": {
+            "init": {
+              "n": 3,
+              "p": 0
+            },
+            "step": {
+              "n": "n+1 if x==1 else max(0,n-1) if x==0 else n+1 if x==3 and p>0 else n",
+              "p": "p+1 if x==2 and n>0 else p-1 if x==3 and p>0 else p",
+              "out": "n+1 if x==1 else max(0,n-1) if x==0 else n+1 if x==3 and p>0 else n"
+            }
+          },
+          "P": "n>=0 and p>=0",
+          "hypothesis": "Requests reduce available stock and create a pending request that cancellation restores at most once.",
+          "test": "rcr"
+        },
+        "alternative": {
+          "init": {
+            "n": 3,
+            "p": 0
+          },
+          "step": {
+            "n": "n+1 if x==1 else n-1 if x==2 and n>0 else n+1 if x==3 and p>0 else n",
+            "p": "p+1 if x==2 and n>0 else p-1 if x==3 and p>0 else p",
+            "out": "n+1 if x==1 else n-1 if x==2 and n>0 else n+1 if x==3 and p>0 else n"
+          }
+        },
+        "predicted": [
+          [
+            3,
+            4,
+            4
+          ],
+          [
+            2,
+            3,
+            2
+          ]
+        ],
+        "invariant_failure": null,
+        "additional_test": "rcr"
+      },
+      "checks": [
+        {
+          "valid": true,
+          "predictions": true,
+          "invariant": "proved",
+          "source_sha256": "1e477f76e12e825cda166f72a772cb0cf413e4c69984f2c5b71832b34f120911",
+          "counterexample": null
+        },
+        {
+          "valid": true,
+          "predictions": true,
+          "invariant": "proved",
+          "source_sha256": "721f4a2c1ef60a007a04a663326b23e5f6abaf013f67903d6e2d26f0138e4a10",
+          "counterexample": null
+        }
+      ],
+      "challenger_keys": [
+        "c3298a771e0269afec16396eabc5373c45cfe72bb8fb89e9ca02e29ed7479500"
+      ],
+      "primary_keys": [
+        "880f49c2a387558f9ad386c685d2066b7568798ec8b089d547276b57e2332c15"
+      ],
+      "answer": {
+        "response": {
+          "S": {
+            "init": {
+              "n": 3,
+              "p": 0
+            },
+            "step": {
+              "n": "n+1 if x==1 else n-1 if (x==0 or x==2) and n>0 else n+1 if x==3 and p>0 else n",
+              "p": "p+1 if x==2 and n>0 else p-1 if x==3 and p>0 else p",
+              "out": "n+1 if x==1 else n-1 if (x==0 or x==2) and n>0 else n+1 if x==3 and p>0 else n"
+            }
+          },
+          "T": {
+            "init": {
+              "n": 3,
+              "p": 0
+            },
+            "step": {
+              "n": "n+1 if x==1 else n-1 if (x==0 or x==2) and n>0 else n+1 if x==3 and p>0 else n",
+              "p": "p+1 if x==2 and n>0 else p-1 if x==3 and p>0 else p",
+              "out": "n+1 if x==1 else n-1 if (x==0 or x==2) and n>0 else n+1 if x==3 and p>0 else n"
+            }
+          },
+          "P": "n>=0 and p>=0",
+          "hypothesis": "Orders and requests decrement available stock when possible; each successful request creates a pending request that cancellation restores once.",
+          "test": "rrc"
+        },
+        "keys": [
+          "489d50dad560ec5cd20f0a470869f3e85e5c34676dd1b44cfd062832dff5d064"
+        ]
+      }
+    },
+    "random": {
+      "context": {
+        "description": "Each test starts with 3 units available. + restocks one, - orders one if available, r requests one, c cancels a request and . idles. Each operation reports available stock afterwards. Initial model: + increments, - decrements to a minimum of zero, r, c and . do nothing.",
+        "alphabet": "+-rc.",
+        "seed": {
+          ".": [
+            3
+          ],
+          "+--": [
+            4,
+            3,
+            2
+          ],
+          "----+": [
+            2,
+            1,
+            0,
+            0,
+            1
+          ]
+        },
+        "encoding": {
+          "+": 1,
+          "-": 0,
+          "r": 2,
+          "c": 3,
+          ".": 4
+        },
+        "initial": {
+          "S": {
+            "init": {
+              "n": 3
+            },
+            "step": {
+              "n": "n+1 if x==1 else max(0,n-1) if x==0 else n",
+              "out": "n+1 if x==1 else max(0,n-1) if x==0 else n"
+            }
+          },
+          "T": {
+            "init": {
+              "n": 3
+            },
+            "step": {
+              "n": "n+1 if x==1 else max(0,n-1) if x==0 else n",
+              "out": "n+1 if x==1 else max(0,n-1) if x==0 else n"
+            }
+          },
+          "P": "n >= 0"
+        },
+        "editable": [
+          "S",
+          "T",
+          "P"
+        ],
+        "observations": {
+          "r": [
+            2
+          ],
+          "c": [
+            3
+          ],
+          "rrcc": [
+            2,
+            1,
+            2,
+            3
+          ],
+          ".-.": [
+            3,
+            2,
+            2
+          ]
+        },
+        "prior": {
+          "S": {
+            "init": {
+              "n": 3,
+              "p": 0
+            },
+            "step": {
+              "n": "n+1 if x==1 else max(0,n-1) if x==0 else n+1 if x==3 and p>0 else n",
+              "p": "p+1 if x==2 and n>0 else p-1 if x==3 and p>0 else p",
+              "out": "n+1 if x==1 else max(0,n-1) if x==0 else n+1 if x==3 and p>0 else n"
+            }
+          },
+          "T": {
+            "init": {
+              "n": 3,
+              "p": 0
+            },
+            "step": {
+              "n": "n+1 if x==1 else max(0,n-1) if x==0 else n+1 if x==3 and p>0 else n",
+              "p": "p+1 if x==2 and n>0 else p-1 if x==3 and p>0 else p",
+              "out": "n+1 if x==1 else max(0,n-1) if x==0 else n+1 if x==3 and p>0 else n"
+            }
+          },
+          "P": "n>=0 and p>=0",
+          "hypothesis": "Requests reduce available stock and create a pending request that cancellation restores at most once.",
+          "test": "rcr"
+        },
+        "alternative": {
+          "init": {
+            "n": 3,
+            "p": 0
+          },
+          "step": {
+            "n": "n+1 if x==1 else n-1 if x==2 and n>0 else n+1 if x==3 and p>0 else n",
+            "p": "p+1 if x==2 and n>0 else p-1 if x==3 and p>0 else p",
+            "out": "n+1 if x==1 else n-1 if x==2 and n>0 else n+1 if x==3 and p>0 else n"
+          }
+        },
+        "predicted": [
+          [
+            3,
+            2,
+            2
+          ],
+          [
+            3,
+            3,
+            3
+          ]
+        ],
+        "invariant_failure": null,
+        "additional_test": ".-."
+      },
+      "checks": [
+        {
+          "valid": true,
+          "predictions": true,
+          "invariant": "proved",
+          "source_sha256": "06a523245ca63e6220863602b1f8b54cc2b9568377d46590a9e5cad34d2ce4e3",
+          "counterexample": null
+        },
+        {
+          "valid": true,
+          "predictions": true,
+          "invariant": "proved",
+          "source_sha256": "93b52d66cfd42b330e004873f17fbef18296c4a1e1f07dbe7d949ce36cb2ed04",
+          "counterexample": null
+        }
+      ],
+      "challenger_keys": [
+        "c3298a771e0269afec16396eabc5373c45cfe72bb8fb89e9ca02e29ed7479500"
+      ],
+      "primary_keys": [
+        "880f49c2a387558f9ad386c685d2066b7568798ec8b089d547276b57e2332c15"
+      ],
+      "answer": {
+        "response": {
+          "S": {
+            "init": {
+              "n": 3,
+              "p": 0
+            },
+            "step": {
+              "n": "n+1 if x==1 else max(0,n-1) if x==0 else n-1 if x==2 and n>0 else n+1 if x==3 and p>0 else n",
+              "out": "n+1 if x==1 else max(0,n-1) if x==0 else n-1 if x==2 and n>0 else n+1 if x==3 and p>0 else n",
+              "p": "p+1 if x==2 and n>0 else p-1 if x==3 and p>0 else p"
+            }
+          },
+          "T": {
+            "init": {
+              "n": 3,
+              "p": 0
+            },
+            "step": {
+              "n": "n+1 if x==1 else max(0,n-1) if x==0 else n-1 if x==2 and n>0 else n+1 if x==3 and p>0 else n",
+              "out": "n+1 if x==1 else max(0,n-1) if x==0 else n-1 if x==2 and n>0 else n+1 if x==3 and p>0 else n",
+              "p": "p+1 if x==2 and n>0 else p-1 if x==3 and p>0 else p"
+            }
+          },
+          "P": "n>=0 and p>=0",
+          "hypothesis": "A request reduces available stock and records one pending request; a cancellation restores one unit only when a request is pending.",
+          "test": "rcr"
+        },
+        "keys": [
+          "09f72115ba8fae9af9eb89ff244b3e0829ed9424c5b27c1401961c3865c4d395"
+        ]
+      }
+    },
+    "guided": {
+      "context": {
+        "description": "Each test starts with 3 units available. + restocks one, - orders one if available, r requests one, c cancels a request and . idles. Each operation reports available stock afterwards. Initial model: + increments, - decrements to a minimum of zero, r, c and . do nothing.",
+        "alphabet": "+-rc.",
+        "seed": {
+          ".": [
+            3
+          ],
+          "+--": [
+            4,
+            3,
+            2
+          ],
+          "----+": [
+            2,
+            1,
+            0,
+            0,
+            1
+          ]
+        },
+        "encoding": {
+          "+": 1,
+          "-": 0,
+          "r": 2,
+          "c": 3,
+          ".": 4
+        },
+        "initial": {
+          "S": {
+            "init": {
+              "n": 3
+            },
+            "step": {
+              "n": "n+1 if x==1 else max(0,n-1) if x==0 else n",
+              "out": "n+1 if x==1 else max(0,n-1) if x==0 else n"
+            }
+          },
+          "T": {
+            "init": {
+              "n": 3
+            },
+            "step": {
+              "n": "n+1 if x==1 else max(0,n-1) if x==0 else n",
+              "out": "n+1 if x==1 else max(0,n-1) if x==0 else n"
+            }
+          },
+          "P": "n >= 0"
+        },
+        "editable": [
+          "S",
+          "T",
+          "P"
+        ],
+        "observations": {
+          "r": [
+            2
+          ],
+          "c": [
+            3
+          ],
+          "rrcc": [
+            2,
+            1,
+            2,
+            3
+          ],
+          "rcr": [
+            2,
+            3,
+            2
+          ]
+        },
+        "prior": {
+          "S": {
+            "init": {
+              "n": 3,
+              "p": 0
+            },
+            "step": {
+              "n": "n+1 if x==1 else max(0,n-1) if x==0 else n+1 if x==3 and p>0 else n",
+              "p": "p+1 if x==2 and n>0 else p-1 if x==3 and p>0 else p",
+              "out": "n+1 if x==1 else max(0,n-1) if x==0 else n+1 if x==3 and p>0 else n"
+            }
+          },
+          "T": {
+            "init": {
+              "n": 3,
+              "p": 0
+            },
+            "step": {
+              "n": "n+1 if x==1 else max(0,n-1) if x==0 else n+1 if x==3 and p>0 else n",
+              "p": "p+1 if x==2 and n>0 else p-1 if x==3 and p>0 else p",
+              "out": "n+1 if x==1 else max(0,n-1) if x==0 else n+1 if x==3 and p>0 else n"
+            }
+          },
+          "P": "n>=0 and p>=0",
+          "hypothesis": "Requests reduce available stock and create a pending request that cancellation restores at most once.",
+          "test": "rcr"
+        },
+        "alternative": {
+          "init": {
+            "n": 3,
+            "p": 0
+          },
+          "step": {
+            "n": "n+1 if x==1 else n-1 if x==2 and n>0 else n+1 if x==3 and p>0 else n",
+            "p": "p+1 if x==2 and n>0 else p-1 if x==3 and p>0 else p",
+            "out": "n+1 if x==1 else n-1 if x==2 and n>0 else n+1 if x==3 and p>0 else n"
+          }
+        },
+        "predicted": [
+          [
+            3,
+            4,
+            4
+          ],
+          [
+            2,
+            3,
+            2
+          ]
+        ],
+        "invariant_failure": null,
+        "additional_test": "rcr"
+      },
+      "checks": [
+        {
+          "valid": true,
+          "predictions": true,
+          "invariant": "proved",
+          "source_sha256": "1e477f76e12e825cda166f72a772cb0cf413e4c69984f2c5b71832b34f120911",
+          "counterexample": null
+        },
+        {
+          "valid": true,
+          "predictions": true,
+          "invariant": "proved",
+          "source_sha256": "721f4a2c1ef60a007a04a663326b23e5f6abaf013f67903d6e2d26f0138e4a10",
+          "counterexample": null
+        }
+      ],
+      "challenger_keys": [
+        "c3298a771e0269afec16396eabc5373c45cfe72bb8fb89e9ca02e29ed7479500"
+      ],
+      "primary_keys": [
+        "880f49c2a387558f9ad386c685d2066b7568798ec8b089d547276b57e2332c15"
+      ],
+      "answer": {
+        "response": {
+          "S": {
+            "init": {
+              "n": 3,
+              "p": 0
+            },
+            "step": {
+              "n": "n+1 if x==1 else n-1 if (x==0 or x==2) and n>0 else n+1 if x==3 and p>0 else n",
+              "p": "p+1 if x==2 and n>0 else p-1 if x==3 and p>0 else p",
+              "out": "n+1 if x==1 else n-1 if (x==0 or x==2) and n>0 else n+1 if x==3 and p>0 else n"
+            }
+          },
+          "T": {
+            "init": {
+              "n": 3,
+              "p": 0
+            },
+            "step": {
+              "n": "n+1 if x==1 else n-1 if (x==0 or x==2) and n>0 else n+1 if x==3 and p>0 else n",
+              "p": "p+1 if x==2 and n>0 else p-1 if x==3 and p>0 else p",
+              "out": "n+1 if x==1 else n-1 if (x==0 or x==2) and n>0 else n+1 if x==3 and p>0 else n"
+            }
+          },
+          "P": "n>=0 and p>=0",
+          "hypothesis": "Orders and requests decrement available stock when possible; each successful request creates a pending request that cancellation restores once.",
+          "test": "rrc"
+        },
+        "keys": [
+          "489d50dad560ec5cd20f0a470869f3e85e5c34676dd1b44cfd062832dff5d064"
+        ]
+      }
+    }
+  }
+}

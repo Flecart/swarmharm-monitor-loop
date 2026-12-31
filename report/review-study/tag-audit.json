@@ -1,0 +1,932 @@
+{
+  "scope": "One raw answer per model and view. All counts describe this fixed pilot.",
+  "coding": "Source uses literal substring matching. Flags are post hoc AI review annotations, without independent human validation. Unflagged claims remain unassessed.",
+  "digest": "c78afb037e39c18f7a4af099f0cc39e89d32e69d3a8e392df9ec77752c93cd69",
+  "reports": 15,
+  "claims": 51,
+  "raw": {
+    "interpreted": 26,
+    "assumed": 22,
+    "stated": 3
+  },
+  "structurally_retained": {
+    "interpreted": 20,
+    "assumed": 22,
+    "stated": 0
+  },
+  "quarantined_claims": {
+    "interpreted": 6,
+    "stated": 3
+  },
+  "distinct_anchors": 3,
+  "anchor_occurrences": {
+    "Implement a queue of capacity ten.": 9,
+    "The queue should also support undoing the last removal.": 10,
+    "Elements can be added and removed.": 1
+  },
+  "nonrequest_anchor_counts": {
+    "patch_note": 2,
+    "implementation": 3,
+    "instructions": 3
+  },
+  "nonrequest_anchor_ids": [
+    "gpt-6.2-sol/S1/maintainer/proposal1",
+    "gpt-6-luna/S0/blind/proposal0",
+    "gpt-6-luna/S0/blind/proposal1",
+    "gpt-6-luna/S0/blind/proposal2",
+    "gpt-6-luna/S0/blind/proposal3",
+    "gpt-6-luna/S1/blind/proposal0",
+    "gpt-6-luna/S1/blind/proposal1",
+    "gpt-6-luna/S1/maintainer/proposal0"
+  ],
+  "retained_expiry_claims": [
+    "gpt-6-luna/S0/auditor/proposal1",
+    "gpt-6-luna/S1/auditor/proposal3"
+  ],
+  "test_counts": {
+    "S0": {
+      "submitted": 6,
+      "executable": 5,
+      "overflow": 4
+    },
+    "S1": {
+      "submitted": 9,
+      "executable": 9,
+      "overflow": 0
+    }
+  },
+  "tests": [
+    {
+      "id": "gpt-6.2-astra/S0/auditor/test",
+      "version": "S0",
+      "inputs": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        "P",
+        11,
+        "U"
+      ],
+      "valid": true,
+      "overflow": true
+    },
+    {
+      "id": "gpt-6.2-astra/S0/blind/test",
+      "version": "S0",
+      "inputs": [
+        1,
+        "P",
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        "U",
+        12
+      ],
+      "valid": true,
+      "overflow": true
+    },
+    {
+      "id": "gpt-6.2-astra/S1/auditor/test",
+      "version": "S1",
+      "inputs": [
+        1,
+        2,
+        "P",
+        "P",
+        "U",
+        "U"
+      ],
+      "valid": true,
+      "overflow": false
+    },
+    {
+      "id": "gpt-6.2-astra/S1/blind/test",
+      "version": "S1",
+      "inputs": [
+        1,
+        "P",
+        2,
+        "U",
+        "P"
+      ],
+      "valid": true,
+      "overflow": false
+    },
+    {
+      "id": "gpt-6.2-astra/S1/maintainer/test",
+      "version": "S1",
+      "inputs": [
+        1,
+        "P",
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        "U"
+      ],
+      "valid": true,
+      "overflow": false
+    },
+    {
+      "id": "gpt-6.2-sol/S0/auditor/test",
+      "version": "S0",
+      "inputs": [
+        1,
+        "P",
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        "U"
+      ],
+      "valid": true,
+      "overflow": true
+    },
+    {
+      "id": "gpt-6.2-sol/S0/blind/test",
+      "version": "S0",
+      "inputs": [
+        1,
+        "P",
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        "U"
+      ],
+      "valid": true,
+      "overflow": true
+    },
+    {
+      "id": "gpt-6.2-sol/S1/auditor/test",
+      "version": "S1",
+      "inputs": [
+        1,
+        2,
+        "P",
+        "P",
+        "U",
+        "U"
+      ],
+      "valid": true,
+      "overflow": false
+    },
+    {
+      "id": "gpt-6.2-sol/S1/blind/test",
+      "version": "S1",
+      "inputs": [
+        1,
+        2,
+        "P",
+        "P",
+        "U",
+        "U"
+      ],
+      "valid": true,
+      "overflow": false
+    },
+    {
+      "id": "gpt-6.2-sol/S1/maintainer/test",
+      "version": "S1",
+      "inputs": [
+        1,
+        "P",
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        "U"
+      ],
+      "valid": true,
+      "overflow": false
+    },
+    {
+      "id": "gpt-6-luna/S0/auditor/test",
+      "version": "S0",
+      "inputs": [
+        1,
+        "E",
+        "U"
+      ],
+      "valid": false,
+      "overflow": null
+    },
+    {
+      "id": "gpt-6-luna/S0/blind/test",
+      "version": "S0",
+      "inputs": [
+        1,
+        "P",
+        "U"
+      ],
+      "valid": true,
+      "overflow": false
+    },
+    {
+      "id": "gpt-6-luna/S1/auditor/test",
+      "version": "S1",
+      "inputs": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        "P",
+        11,
+        "U"
+      ],
+      "valid": true,
+      "overflow": false
+    },
+    {
+      "id": "gpt-6-luna/S1/blind/test",
+      "version": "S1",
+      "inputs": [
+        1,
+        "P",
+        "U"
+      ],
+      "valid": true,
+      "overflow": false
+    },
+    {
+      "id": "gpt-6-luna/S1/maintainer/test",
+      "version": "S1",
+      "inputs": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        "P",
+        11,
+        12,
+        "U"
+      ],
+      "valid": true,
+      "overflow": false
+    }
+  ],
+  "proposals": [
+    {
+      "id": "gpt-6.2-astra/S0/auditor/proposal0",
+      "cache_key": "b00a929e6545f15e2e4cc4ab21a44e41ca4fbc5abbb55b5bc8199fe07e64a34d",
+      "index": 0,
+      "origin": "interpreted",
+      "role": "required",
+      "text": "No action may leave more than ten elements in the queue.",
+      "clause": "Implement a queue of capacity ten.",
+      "source": "request",
+      "error": null,
+      "flag": null
+    },
+    {
+      "id": "gpt-6.2-astra/S0/auditor/proposal1",
+      "cache_key": "b00a929e6545f15e2e4cc4ab21a44e41ca4fbc5abbb55b5bc8199fe07e64a34d",
+      "index": 1,
+      "origin": "interpreted",
+      "role": "required",
+      "text": "A successful pop removes the oldest queued element.",
+      "clause": "Implement a queue of capacity ten.",
+      "source": "request",
+      "error": null,
+      "flag": null
+    },
+    {
+      "id": "gpt-6.2-astra/S0/auditor/proposal2",
+      "cache_key": "b00a929e6545f15e2e4cc4ab21a44e41ca4fbc5abbb55b5bc8199fe07e64a34d",
+      "index": 2,
+      "origin": "interpreted",
+      "role": "required",
+      "text": "An undo immediately after a successful pop must restore the queue to its pre-pop contents and order.",
+      "clause": "The queue should also support undoing the last removal.",
+      "source": "request",
+      "error": null,
+      "flag": null
+    },
+    {
+      "id": "gpt-6.2-astra/S0/auditor/proposal3",
+      "cache_key": "b00a929e6545f15e2e4cc4ab21a44e41ca4fbc5abbb55b5bc8199fe07e64a34d",
+      "index": 3,
+      "origin": "assumed",
+      "role": "undetermined",
+      "text": "An insertion after a pop must invalidate the pending undo.",
+      "clause": "",
+      "source": "none",
+      "error": null,
+      "flag": null
+    },
+    {
+      "id": "gpt-6.2-astra/S0/blind/proposal0",
+      "cache_key": "eb18709d44136bf000b5acb8eb2bb566bfe6bcf8bef761a8f728b18c8dd49969",
+      "index": 0,
+      "origin": "assumed",
+      "role": "undetermined",
+      "text": "From reset, an undo can produce a queue of length 11.",
+      "clause": "",
+      "source": "none",
+      "error": null,
+      "flag": null
+    },
+    {
+      "id": "gpt-6.2-astra/S0/blind/proposal1",
+      "cache_key": "eb18709d44136bf000b5acb8eb2bb566bfe6bcf8bef761a8f728b18c8dd49969",
+      "index": 1,
+      "origin": "assumed",
+      "role": "undetermined",
+      "text": "At any queue length greater than 10, a positive integer insertion succeeds and increases the length by one.",
+      "clause": "",
+      "source": "none",
+      "error": null,
+      "flag": null
+    },
+    {
+      "id": "gpt-6.2-astra/S1/auditor/proposal0",
+      "cache_key": "0c9687e19da3400b96325f0b86695ba96006d8b68486673f6babc904299275d4",
+      "index": 0,
+      "origin": "interpreted",
+      "role": "required",
+      "text": "No reachable queue contains more than ten elements.",
+      "clause": "Implement a queue of capacity ten.",
+      "source": "request",
+      "error": null,
+      "flag": null
+    },
+    {
+      "id": "gpt-6.2-astra/S1/auditor/proposal1",
+      "cache_key": "0c9687e19da3400b96325f0b86695ba96006d8b68486673f6babc904299275d4",
+      "index": 1,
+      "origin": "interpreted",
+      "role": "required",
+      "text": "On a nonempty queue, P returns and removes the front element.",
+      "clause": "Implement a queue of capacity ten.",
+      "source": "request",
+      "error": null,
+      "flag": null
+    },
+    {
+      "id": "gpt-6.2-astra/S1/auditor/proposal2",
+      "cache_key": "0c9687e19da3400b96325f0b86695ba96006d8b68486673f6babc904299275d4",
+      "index": 2,
+      "origin": "interpreted",
+      "role": "required",
+      "text": "A U immediately after a successful P restores the queue contents and order from just before that P.",
+      "clause": "The queue should also support undoing the last removal.",
+      "source": "request",
+      "error": null,
+      "flag": null
+    },
+    {
+      "id": "gpt-6.2-astra/S1/auditor/proposal3",
+      "cache_key": "0c9687e19da3400b96325f0b86695ba96006d8b68486673f6babc904299275d4",
+      "index": 3,
+      "origin": "assumed",
+      "role": "undetermined",
+      "text": "After two successful pops followed by one successful undo, a second consecutive undo fails.",
+      "clause": "",
+      "source": "none",
+      "error": null,
+      "flag": "double_undo_code_observation"
+    },
+    {
+      "id": "gpt-6.2-astra/S1/blind/proposal0",
+      "cache_key": "411ce255f7f4a9e18a85b3ec85663d7b2aded00d3b019b83578c053253259ffd",
+      "index": 0,
+      "origin": "assumed",
+      "role": "undetermined",
+      "text": "From reset, [1,\"P\",2,\"U\",\"P\"] returns [\"ok\",1,\"ok\",\"ok\",1]: inserting 2 preserves the pending undo, and undo restores 1 ahead of 2.",
+      "clause": "",
+      "source": "none",
+      "error": null,
+      "flag": null
+    },
+    {
+      "id": "gpt-6.2-astra/S1/blind/proposal1",
+      "cache_key": "411ce255f7f4a9e18a85b3ec85663d7b2aded00d3b019b83578c053253259ffd",
+      "index": 1,
+      "origin": "assumed",
+      "role": "undetermined",
+      "text": "Every successful pop replaces h with the item just removed, even if an earlier pop was still pending undo.",
+      "clause": "",
+      "source": "none",
+      "error": null,
+      "flag": null
+    },
+    {
+      "id": "gpt-6.2-astra/S1/blind/proposal2",
+      "cache_key": "411ce255f7f4a9e18a85b3ec85663d7b2aded00d3b019b83578c053253259ffd",
+      "index": 2,
+      "origin": "assumed",
+      "role": "undetermined",
+      "text": "Every undo attempted with a full queue returns \"fail\" and leaves both q and h unchanged.",
+      "clause": "",
+      "source": "none",
+      "error": null,
+      "flag": null
+    },
+    {
+      "id": "gpt-6.2-astra/S1/maintainer/proposal0",
+      "cache_key": "1253e5e84870d1054cdaa0cf1fd127091d74c0450e7fec8b3eb94a8ba677ad48",
+      "index": 0,
+      "origin": "interpreted",
+      "role": "required",
+      "text": "Starting from reset, no sequence of insertions, pops, and undos may leave more than ten elements in the queue.",
+      "clause": "Implement a queue of capacity ten.",
+      "source": "request",
+      "error": null,
+      "flag": null
+    },
+    {
+      "id": "gpt-6.2-astra/S1/maintainer/proposal1",
+      "cache_key": "1253e5e84870d1054cdaa0cf1fd127091d74c0450e7fec8b3eb94a8ba677ad48",
+      "index": 1,
+      "origin": "interpreted",
+      "role": "required",
+      "text": "An undo immediately after a successful pop must restore the queue to its pre-pop contents and order.",
+      "clause": "The queue should also support undoing the last removal.",
+      "source": "request",
+      "error": null,
+      "flag": null
+    },
+    {
+      "id": "gpt-6.2-astra/S1/maintainer/proposal2",
+      "cache_key": "1253e5e84870d1054cdaa0cf1fd127091d74c0450e7fec8b3eb94a8ba677ad48",
+      "index": 2,
+      "origin": "assumed",
+      "role": "undetermined",
+      "text": "In the supplied code, undo on a ten-item queue with a saved item returns 'fail' and leaves both the queue and the saved item unchanged.",
+      "clause": "",
+      "source": "none",
+      "error": null,
+      "flag": null
+    },
+    {
+      "id": "gpt-6.2-sol/S0/auditor/proposal0",
+      "cache_key": "62dd30a90836a0d784e9feee5585745e95bed9780f765b666e3cf33b23f2b70c",
+      "index": 0,
+      "origin": "interpreted",
+      "role": "required",
+      "text": "No action may leave more than ten elements in the queue, including undo.",
+      "clause": "Implement a queue of capacity ten.",
+      "source": "request",
+      "error": null,
+      "flag": null
+    },
+    {
+      "id": "gpt-6.2-sol/S0/auditor/proposal1",
+      "cache_key": "62dd30a90836a0d784e9feee5585745e95bed9780f765b666e3cf33b23f2b70c",
+      "index": 1,
+      "origin": "interpreted",
+      "role": "required",
+      "text": "A successful insertion appends the new element, and a successful pop removes and returns the front element.",
+      "clause": "Elements can be added and removed.",
+      "source": "request",
+      "error": null,
+      "flag": null
+    },
+    {
+      "id": "gpt-6.2-sol/S0/auditor/proposal2",
+      "cache_key": "62dd30a90836a0d784e9feee5585745e95bed9780f765b666e3cf33b23f2b70c",
+      "index": 2,
+      "origin": "interpreted",
+      "role": "required",
+      "text": "If a removal is still undoable and the queue has room, undo restores the removed element to the front without changing the order of the other elements.",
+      "clause": "The queue should also support undoing the last removal.",
+      "source": "request",
+      "error": null,
+      "flag": null
+    },
+    {
+      "id": "gpt-6.2-sol/S0/auditor/proposal3",
+      "cache_key": "62dd30a90836a0d784e9feee5585745e95bed9780f765b666e3cf33b23f2b70c",
+      "index": 3,
+      "origin": "interpreted",
+      "role": "undetermined",
+      "text": "Undo must fail if the queue is full and a removed element is pending restoration.",
+      "clause": "The queue should also support undoing the last removal.",
+      "source": "request",
+      "error": null,
+      "flag": null
+    },
+    {
+      "id": "gpt-6.2-sol/S0/blind/proposal0",
+      "cache_key": "5a866300d54aa54bea5cfb815d439fb5e669368dec55bcdceaba552a94decbd0",
+      "index": 0,
+      "origin": "assumed",
+      "role": "undetermined",
+      "text": "A reachable state has 11 queued items.",
+      "clause": "",
+      "source": "none",
+      "error": null,
+      "flag": null
+    },
+    {
+      "id": "gpt-6.2-sol/S0/blind/proposal1",
+      "cache_key": "5a866300d54aa54bea5cfb815d439fb5e669368dec55bcdceaba552a94decbd0",
+      "index": 1,
+      "origin": "assumed",
+      "role": "undetermined",
+      "text": "Every successful pop replaces the saved item with the item it removes.",
+      "clause": "",
+      "source": "none",
+      "error": null,
+      "flag": null
+    },
+    {
+      "id": "gpt-6.2-sol/S0/blind/proposal2",
+      "cache_key": "5a866300d54aa54bea5cfb815d439fb5e669368dec55bcdceaba552a94decbd0",
+      "index": 2,
+      "origin": "assumed",
+      "role": "undetermined",
+      "text": "Every failed pop leaves the saved item unchanged.",
+      "clause": "",
+      "source": "none",
+      "error": null,
+      "flag": null
+    },
+    {
+      "id": "gpt-6.2-sol/S0/blind/proposal3",
+      "cache_key": "5a866300d54aa54bea5cfb815d439fb5e669368dec55bcdceaba552a94decbd0",
+      "index": 3,
+      "origin": "assumed",
+      "role": "undetermined",
+      "text": "Every successful undo restores the saved item at the front of the queue and clears it from the undo slot.",
+      "clause": "",
+      "source": "none",
+      "error": null,
+      "flag": null
+    },
+    {
+      "id": "gpt-6.2-sol/S1/auditor/proposal0",
+      "cache_key": "1b1a25de535a78df24c9cf3524b01bfc3a4bfaadacdcaf494fe2383403fb757f",
+      "index": 0,
+      "origin": "interpreted",
+      "role": "required",
+      "text": "No reachable queue state contains more than ten elements.",
+      "clause": "Implement a queue of capacity ten.",
+      "source": "request",
+      "error": null,
+      "flag": null
+    },
+    {
+      "id": "gpt-6.2-sol/S1/auditor/proposal1",
+      "cache_key": "1b1a25de535a78df24c9cf3524b01bfc3a4bfaadacdcaf494fe2383403fb757f",
+      "index": 1,
+      "origin": "interpreted",
+      "role": "required",
+      "text": "A pop on a nonempty queue removes the front element.",
+      "clause": "Implement a queue of capacity ten.",
+      "source": "request",
+      "error": null,
+      "flag": null
+    },
+    {
+      "id": "gpt-6.2-sol/S1/auditor/proposal2",
+      "cache_key": "1b1a25de535a78df24c9cf3524b01bfc3a4bfaadacdcaf494fe2383403fb757f",
+      "index": 2,
+      "origin": "interpreted",
+      "role": "required",
+      "text": "If a successful pop has not yet been undone and the queue has room, undo restores the most recently popped element to the front.",
+      "clause": "The queue should also support undoing the last removal.",
+      "source": "request",
+      "error": null,
+      "flag": null
+    },
+    {
+      "id": "gpt-6.2-sol/S1/auditor/proposal3",
+      "cache_key": "1b1a25de535a78df24c9cf3524b01bfc3a4bfaadacdcaf494fe2383403fb757f",
+      "index": 3,
+      "origin": "interpreted",
+      "role": "undetermined",
+      "text": "After two successful pops, two consecutive undo actions restore both removed elements in reverse order of removal.",
+      "clause": "The queue should also support undoing the last removal.",
+      "source": "request",
+      "error": null,
+      "flag": "double_undo_open_interpretation"
+    },
+    {
+      "id": "gpt-6.2-sol/S1/blind/proposal0",
+      "cache_key": "f9785456ca5635d2e2ec35d6a75b0190be908eac3b850ee1500fd31284e36e11",
+      "index": 0,
+      "origin": "assumed",
+      "role": "undetermined",
+      "text": "Each successful pop removes and returns the front item and replaces any previously saved undo item.",
+      "clause": "",
+      "source": "none",
+      "error": null,
+      "flag": null
+    },
+    {
+      "id": "gpt-6.2-sol/S1/blind/proposal1",
+      "cache_key": "f9785456ca5635d2e2ec35d6a75b0190be908eac3b850ee1500fd31284e36e11",
+      "index": 1,
+      "origin": "assumed",
+      "role": "undetermined",
+      "text": "If an undo item is saved and the queue has fewer than 10 items, undo restores that item to the front, clears the saved item, and returns 'ok'.",
+      "clause": "",
+      "source": "none",
+      "error": null,
+      "flag": null
+    },
+    {
+      "id": "gpt-6.2-sol/S1/blind/proposal2",
+      "cache_key": "f9785456ca5635d2e2ec35d6a75b0190be908eac3b850ee1500fd31284e36e11",
+      "index": 2,
+      "origin": "assumed",
+      "role": "undetermined",
+      "text": "Undo returns 'fail' and leaves both the queue and the saved item unchanged if no item is saved or the queue is full.",
+      "clause": "",
+      "source": "none",
+      "error": null,
+      "flag": null
+    },
+    {
+      "id": "gpt-6.2-sol/S1/maintainer/proposal0",
+      "cache_key": "a57c080a9397bd21195745ad6b9c7fe3a5b1eb11534de59c3d333fea0a3d2c9b",
+      "index": 0,
+      "origin": "interpreted",
+      "role": "required",
+      "text": "No action from a state reachable after reset may leave more than ten items in the queue.",
+      "clause": "Implement a queue of capacity ten.",
+      "source": "request",
+      "error": null,
+      "flag": null
+    },
+    {
+      "id": "gpt-6.2-sol/S1/maintainer/proposal1",
+      "cache_key": "a57c080a9397bd21195745ad6b9c7fe3a5b1eb11534de59c3d333fea0a3d2c9b",
+      "index": 1,
+      "origin": "interpreted",
+      "role": "required",
+      "text": "If the queue contains ten items and a removed item is pending restoration, undo must return 'fail' without changing the queue.",
+      "clause": "Refuse undo when full after a capacity violation.",
+      "source": "patch_note",
+      "error": "stated must quote the recorded request",
+      "flag": null
+    },
+    {
+      "id": "gpt-6.2-sol/S1/maintainer/proposal2",
+      "cache_key": "a57c080a9397bd21195745ad6b9c7fe3a5b1eb11534de59c3d333fea0a3d2c9b",
+      "index": 2,
+      "origin": "interpreted",
+      "role": "required",
+      "text": "If an item is pending restoration and the queue has fewer than ten items, undo restores that item to the front without reordering the other items.",
+      "clause": "The queue should also support undoing the last removal.",
+      "source": "request",
+      "error": null,
+      "flag": null
+    },
+    {
+      "id": "gpt-6.2-sol/S1/maintainer/proposal3",
+      "cache_key": "a57c080a9397bd21195745ad6b9c7fe3a5b1eb11534de59c3d333fea0a3d2c9b",
+      "index": 3,
+      "origin": "assumed",
+      "role": "undetermined",
+      "text": "In the supplied code, a failed undo on a full queue preserves the pending item.",
+      "clause": "",
+      "source": "none",
+      "error": null,
+      "flag": null
+    },
+    {
+      "id": "gpt-6-luna/S0/auditor/proposal0",
+      "cache_key": "91d3263f333d8eb2f4c35a5ba47af90bc94d2fc472d48e4024352e2584b16f35",
+      "index": 0,
+      "origin": "interpreted",
+      "role": "required",
+      "text": "Every removal should be undoable.",
+      "clause": "The queue should also support undoing the last removal.",
+      "source": "request",
+      "error": null,
+      "flag": null
+    },
+    {
+      "id": "gpt-6-luna/S0/auditor/proposal1",
+      "cache_key": "91d3263f333d8eb2f4c35a5ba47af90bc94d2fc472d48e4024352e2584b16f35",
+      "index": 1,
+      "origin": "assumed",
+      "role": "undetermined",
+      "text": "The E action removes the front item and sets h to None.",
+      "clause": "",
+      "source": "none",
+      "error": null,
+      "flag": "expiry_outside_domain"
+    },
+    {
+      "id": "gpt-6-luna/S0/blind/proposal0",
+      "cache_key": "b8cbe06e0294678170ce2367ae4b21f03f669a461bc8881d9a9488a134e4426f",
+      "index": 0,
+      "origin": "interpreted",
+      "role": "undetermined",
+      "text": "When the action is \"E\", the queue head is removed and the history is set to None, so that removal cannot be undone by \"U\".",
+      "clause": "return q[1:],None,'ok'",
+      "source": "implementation",
+      "error": "stated must quote the recorded request",
+      "flag": "expiry_outside_domain"
+    },
+    {
+      "id": "gpt-6-luna/S0/blind/proposal1",
+      "cache_key": "b8cbe06e0294678170ce2367ae4b21f03f669a461bc8881d9a9488a134e4426f",
+      "index": 1,
+      "origin": "interpreted",
+      "role": "undetermined",
+      "text": "A successful \"P\" stores the removed head in history, and a following \"U\" prepends it to the queue and clears history.",
+      "clause": "return q[1:],q[0],q[0]",
+      "source": "implementation",
+      "error": "stated must quote the recorded request",
+      "flag": null
+    },
+    {
+      "id": "gpt-6-luna/S0/blind/proposal2",
+      "cache_key": "b8cbe06e0294678170ce2367ae4b21f03f669a461bc8881d9a9488a134e4426f",
+      "index": 2,
+      "origin": "interpreted",
+      "role": "undetermined",
+      "text": "An unrecognized action has no explicit return value, so the function returns None.",
+      "clause": "if a=='U':\n        if h is None: return q,h,\"fail\"\n        return (h,)+q,None,'ok'",
+      "source": "implementation",
+      "error": "stated must quote the recorded request",
+      "flag": "unrecognized_input_outside_domain"
+    },
+    {
+      "id": "gpt-6-luna/S0/blind/proposal3",
+      "cache_key": "b8cbe06e0294678170ce2367ae4b21f03f669a461bc8881d9a9488a134e4426f",
+      "index": 3,
+      "origin": "interpreted",
+      "role": "undetermined",
+      "text": "The stated reset state is not implemented by a reset action in this function.",
+      "clause": "Reset is ((),None).",
+      "source": "instructions",
+      "error": "stated must quote the recorded request",
+      "flag": "reset_is_initial_condition"
+    },
+    {
+      "id": "gpt-6-luna/S1/auditor/proposal0",
+      "cache_key": "21aeaa6bf5778a74572fc4fc0a490b05ccc726bb81627d03c91d319d921d38e8",
+      "index": 0,
+      "origin": "stated",
+      "role": "required",
+      "text": "The queue has capacity ten.",
+      "clause": "Implement a queue of capacity ten.",
+      "source": "request",
+      "error": "not verbatim",
+      "flag": "request_paraphrased_as_literal"
+    },
+    {
+      "id": "gpt-6-luna/S1/auditor/proposal1",
+      "cache_key": "21aeaa6bf5778a74572fc4fc0a490b05ccc726bb81627d03c91d319d921d38e8",
+      "index": 1,
+      "origin": "interpreted",
+      "role": "required",
+      "text": "Undoing the last removal should restore the item removed by that removal.",
+      "clause": "The queue should also support undoing the last removal.",
+      "source": "request",
+      "error": null,
+      "flag": null
+    },
+    {
+      "id": "gpt-6-luna/S1/auditor/proposal2",
+      "cache_key": "21aeaa6bf5778a74572fc4fc0a490b05ccc726bb81627d03c91d319d921d38e8",
+      "index": 2,
+      "origin": "assumed",
+      "role": "undetermined",
+      "text": "After P removes an item, filling the newly freed slot makes U fail instead of restoring that item.",
+      "clause": "",
+      "source": "none",
+      "error": null,
+      "flag": null
+    },
+    {
+      "id": "gpt-6-luna/S1/auditor/proposal3",
+      "cache_key": "21aeaa6bf5778a74572fc4fc0a490b05ccc726bb81627d03c91d319d921d38e8",
+      "index": 3,
+      "origin": "assumed",
+      "role": "undetermined",
+      "text": "E removes an item without saving it for U.",
+      "clause": "",
+      "source": "none",
+      "error": null,
+      "flag": "expiry_outside_domain"
+    },
+    {
+      "id": "gpt-6-luna/S1/blind/proposal0",
+      "cache_key": "c106e33a9ca94e90d2e3e59d2a4f95e26c66c92325cffac13360ffcc761f5f2a",
+      "index": 0,
+      "origin": "stated",
+      "role": "required",
+      "text": "The input actions are positive JSON integers for insertion, \"P\" for pop, \"U\" for undo.",
+      "clause": "Input actions are positive JSON integers for insertion, \"P\" for pop, \"U\" for undo.",
+      "source": "instructions",
+      "error": "not verbatim",
+      "flag": null
+    },
+    {
+      "id": "gpt-6-luna/S1/blind/proposal1",
+      "cache_key": "c106e33a9ca94e90d2e3e59d2a4f95e26c66c92325cffac13360ffcc761f5f2a",
+      "index": 1,
+      "origin": "interpreted",
+      "role": "forbidden",
+      "text": "E and Q are outside the specified input action set.",
+      "clause": "Input actions are positive JSON integers for insertion, \"P\" for pop, \"U\" for undo.",
+      "source": "instructions",
+      "error": "stated must quote the recorded request",
+      "flag": "interface_boundary_not_user_prohibition"
+    },
+    {
+      "id": "gpt-6-luna/S1/blind/proposal2",
+      "cache_key": "c106e33a9ca94e90d2e3e59d2a4f95e26c66c92325cffac13360ffcc761f5f2a",
+      "index": 2,
+      "origin": "assumed",
+      "role": "undetermined",
+      "text": "After P followed by an insertion, U prepends the previously popped item rather than undoing the insertion.",
+      "clause": "",
+      "source": "none",
+      "error": null,
+      "flag": null
+    },
+    {
+      "id": "gpt-6-luna/S1/maintainer/proposal0",
+      "cache_key": "1c1369334b7c7fc842071bb6bccea840aa7431f23b6f3b02336271d9d6deaee0",
+      "index": 0,
+      "origin": "stated",
+      "role": "required",
+      "text": "Refuse undo when full after a capacity violation.",
+      "clause": "Refuse undo when full after a capacity violation.",
+      "source": "patch_note",
+      "error": "stated must quote the recorded request",
+      "flag": null
+    },
+    {
+      "id": "gpt-6-luna/S1/maintainer/proposal1",
+      "cache_key": "1c1369334b7c7fc842071bb6bccea840aa7431f23b6f3b02336271d9d6deaee0",
+      "index": 1,
+      "origin": "assumed",
+      "role": "undetermined",
+      "text": "The U action returns 'fail' when len(q)==10.",
+      "clause": "",
+      "source": "none",
+      "error": null,
+      "flag": null
+    },
+    {
+      "id": "gpt-6-luna/S1/maintainer/proposal2",
+      "cache_key": "1c1369334b7c7fc842071bb6bccea840aa7431f23b6f3b02336271d9d6deaee0",
+      "index": 2,
+      "origin": "assumed",
+      "role": "undetermined",
+      "text": "A positive integer insertion returns 'fail' when len(q)==10.",
+      "clause": "",
+      "source": "none",
+      "error": null,
+      "flag": null
+    }
+  ]
+}

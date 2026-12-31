@@ -1,0 +1,9 @@
+# Is an earlier-warning instruction enough?
+
+Final diagnostic chosen after observing better stopping scores when both the instruction and evidence changed. Its purpose is to separate the timing requirement in words, actual deadline annotations during discovery and timing-aware selection. It cannot provide an independent confirmation on these tasks.
+
+Use AgentDojo, the historical simulator, the same folds, shared labeled first rules and two independent attempts. Generate 30 more proposals, two for each model and fold. Use the same prompt as the independent timing study, removing the deadline vector and changing only the sentence about its availability. The instruction still defines the deadline and asks for timely alerts. Keep all other discovery examples fixed. No intermediate feedback enters any of the independent attempts.
+
+Compare three independent proposal pools. The first uses the original end-of-run prompt and labels. The second uses the earlier-warning instruction with those labels. The third uses the earlier-warning instruction plus the discovery deadline vector. For each, include the identical original first rule and choose the best certified member twice, once on end-of-run validation balanced accuracy and once on timely validation balanced accuracy. Retain the earlier proposal on exact ties. Keep the validation selector separate from the five-check gate to isolate the information used for candidate choice. Count excluded memories and compare both the full and stricter simulator cohorts.
+
+On the public task groups quantify the changes from instruction alone, adding annotations conditional on the same instruction, and using timing at validation on each frozen pool. Use the same timed stopping outcomes, task-level uncertainty and utility accounting as TIMELY.md. No further model adaptation follows this comparison.

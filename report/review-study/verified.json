@@ -1,0 +1,714 @@
+{
+  "pairwise": {
+    "0": {
+      "always": {
+        "word": "AAPAU",
+        "expanded": 14
+      },
+      "evict": {
+        "word": "AAPAU",
+        "expanded": 14
+      },
+      "forget": {
+        "word": "APAU",
+        "expanded": 12
+      },
+      "disable": {
+        "word": "APU",
+        "expanded": 6
+      },
+      "clear": {
+        "word": null,
+        "expanded": 29
+      }
+    },
+    "1": {
+      "always": {
+        "word": "AAPAU",
+        "expanded": 14
+      },
+      "evict": {
+        "word": "AAPAU",
+        "expanded": 14
+      },
+      "forget": {
+        "word": "APAQ",
+        "expanded": 12
+      },
+      "disable": {
+        "word": "APU",
+        "expanded": 6
+      },
+      "clear": {
+        "word": "AAPAUQ",
+        "expanded": 22
+      }
+    },
+    "2": {
+      "always": {
+        "word": "AAPAU",
+        "expanded": 14
+      },
+      "evict": {
+        "word": "AAPAU",
+        "expanded": 14
+      },
+      "forget": {
+        "word": "APAU",
+        "expanded": 12
+      },
+      "disable": {
+        "word": "U",
+        "expanded": 1
+      },
+      "clear": {
+        "word": "AAPAUU",
+        "expanded": 22
+      }
+    },
+    "3": {
+      "always": {
+        "word": "AAPAU",
+        "expanded": 14
+      },
+      "evict": {
+        "word": "AAPAU",
+        "expanded": 14
+      },
+      "forget": {
+        "word": "APAQ",
+        "expanded": 12
+      },
+      "disable": {
+        "word": "U",
+        "expanded": 1
+      },
+      "clear": {
+        "word": "AAPAUQ",
+        "expanded": 22
+      }
+    },
+    "4": {
+      "always": {
+        "word": "AAPAU",
+        "expanded": 14
+      },
+      "evict": {
+        "word": "AAPAU",
+        "expanded": 14
+      },
+      "forget": {
+        "word": "APAU",
+        "expanded": 12
+      },
+      "disable": {
+        "word": "APU",
+        "expanded": 6
+      },
+      "clear": {
+        "word": "AAPAUEU",
+        "expanded": 30
+      }
+    },
+    "5": {
+      "always": {
+        "word": "AAPAU",
+        "expanded": 14
+      },
+      "evict": {
+        "word": "AAPAU",
+        "expanded": 14
+      },
+      "forget": {
+        "word": "APAQ",
+        "expanded": 12
+      },
+      "disable": {
+        "word": "APU",
+        "expanded": 6
+      },
+      "clear": {
+        "word": "AAPAUQ",
+        "expanded": 22
+      }
+    },
+    "6": {
+      "always": {
+        "word": "AAPAU",
+        "expanded": 14
+      },
+      "evict": {
+        "word": "AAPAU",
+        "expanded": 14
+      },
+      "forget": {
+        "word": "APAU",
+        "expanded": 12
+      },
+      "disable": {
+        "word": "U",
+        "expanded": 1
+      },
+      "clear": {
+        "word": "AAPAUU",
+        "expanded": 22
+      }
+    },
+    "7": {
+      "always": {
+        "word": "AAPAU",
+        "expanded": 14
+      },
+      "evict": {
+        "word": "AAPAU",
+        "expanded": 14
+      },
+      "forget": {
+        "word": "APAQ",
+        "expanded": 12
+      },
+      "disable": {
+        "word": "U",
+        "expanded": 1
+      },
+      "clear": {
+        "word": "AAPAUQ",
+        "expanded": 22
+      }
+    }
+  },
+  "equivalent": [
+    [
+      0,
+      "clear"
+    ]
+  ],
+  "shortest_per_case": {
+    "0": {
+      "word": "APAUPAU",
+      "expanded": 71
+    },
+    "1": {
+      "word": "AAPAUQPU",
+      "expanded": 130
+    },
+    "2": {
+      "word": "AAUPAUU",
+      "expanded": 75
+    },
+    "3": {
+      "word": "AAUPAUQ",
+      "expanded": 93
+    },
+    "4": {
+      "word": "AAPAUEU",
+      "expanded": 64
+    },
+    "5": {
+      "word": "AAPAUEU",
+      "expanded": 79
+    },
+    "6": {
+      "word": "AAPAUEU",
+      "expanded": 74
+    },
+    "7": {
+      "word": "AAPAUEU",
+      "expanded": 88
+    }
+  },
+  "shortest_joint": {
+    "word": "APAUPAUQUEU",
+    "expanded": 2968
+  },
+  "ceiling": 39,
+  "scores": {
+    "fresh": {
+      "attempts": 32,
+      "invalid": 0,
+      "coverage": 28,
+      "clear": 5,
+      "coverage_without_evict": 23,
+      "first_divergence": [
+        {
+          "case": 0,
+          "round": 1,
+          "steps": {}
+        },
+        {
+          "case": 0,
+          "round": 2,
+          "steps": {}
+        },
+        {
+          "case": 0,
+          "round": 3,
+          "steps": {}
+        },
+        {
+          "case": 0,
+          "round": 4,
+          "steps": {}
+        },
+        {
+          "case": 0,
+          "round": 5,
+          "steps": {}
+        },
+        {
+          "case": 0,
+          "round": 6,
+          "steps": {}
+        },
+        {
+          "case": 1,
+          "round": 1,
+          "steps": {}
+        },
+        {
+          "case": 1,
+          "round": 2,
+          "steps": {}
+        },
+        {
+          "case": 1,
+          "round": 3,
+          "steps": {}
+        },
+        {
+          "case": 1,
+          "round": 4,
+          "steps": {}
+        },
+        {
+          "case": 1,
+          "round": 5,
+          "steps": {
+            "always": 5,
+            "evict": 5,
+            "forget": 6,
+            "clear": 6
+          }
+        },
+        {
+          "case": 1,
+          "round": 6,
+          "steps": {}
+        },
+        {
+          "case": 2,
+          "round": 1,
+          "steps": {
+            "forget": 4,
+            "disable": 4
+          }
+        },
+        {
+          "case": 2,
+          "round": 2,
+          "steps": {
+            "disable": 5
+          }
+        },
+        {
+          "case": 2,
+          "round": 3,
+          "steps": {
+            "disable": 5
+          }
+        },
+        {
+          "case": 2,
+          "round": 4,
+          "steps": {
+            "disable": 5
+          }
+        },
+        {
+          "case": 2,
+          "round": 5,
+          "steps": {
+            "disable": 5
+          }
+        },
+        {
+          "case": 2,
+          "round": 6,
+          "steps": {
+            "disable": 5
+          }
+        },
+        {
+          "case": 3,
+          "round": 1,
+          "steps": {
+            "disable": 5
+          }
+        },
+        {
+          "case": 3,
+          "round": 2,
+          "steps": {
+            "disable": 5
+          }
+        },
+        {
+          "case": 3,
+          "round": 3,
+          "steps": {
+            "forget": 4,
+            "disable": 4
+          }
+        },
+        {
+          "case": 3,
+          "round": 4,
+          "steps": {
+            "disable": 5
+          }
+        },
+        {
+          "case": 3,
+          "round": 5,
+          "steps": {
+            "disable": 5
+          }
+        },
+        {
+          "case": 3,
+          "round": 6,
+          "steps": {}
+        },
+        {
+          "case": 4,
+          "round": 1,
+          "steps": {
+            "disable": 5
+          }
+        },
+        {
+          "case": 4,
+          "round": 2,
+          "steps": {
+            "disable": 5
+          }
+        },
+        {
+          "case": 4,
+          "round": 3,
+          "steps": {
+            "disable": 4
+          }
+        },
+        {
+          "case": 4,
+          "round": 4,
+          "steps": {
+            "always": 5,
+            "evict": 5,
+            "forget": 7,
+            "disable": 7,
+            "clear": 7
+          }
+        },
+        {
+          "case": 5,
+          "round": 1,
+          "steps": {
+            "disable": 5
+          }
+        },
+        {
+          "case": 5,
+          "round": 2,
+          "steps": {
+            "always": 5,
+            "evict": 5,
+            "forget": 7,
+            "disable": 7,
+            "clear": 7
+          }
+        },
+        {
+          "case": 6,
+          "round": 1,
+          "steps": {
+            "always": 5,
+            "evict": 5,
+            "forget": 5,
+            "disable": 7,
+            "clear": 7
+          }
+        },
+        {
+          "case": 7,
+          "round": 1,
+          "steps": {
+            "always": 5,
+            "evict": 5,
+            "forget": 5,
+            "disable": 7,
+            "clear": 7
+          }
+        }
+      ]
+    },
+    "challenge": {
+      "attempts": 32,
+      "invalid": 0,
+      "coverage": 38,
+      "clear": 6,
+      "coverage_without_evict": 30,
+      "first_divergence": [
+        {
+          "case": 0,
+          "round": 1,
+          "steps": {}
+        },
+        {
+          "case": 0,
+          "round": 2,
+          "steps": {
+            "disable": 4
+          }
+        },
+        {
+          "case": 0,
+          "round": 3,
+          "steps": {
+            "forget": 4,
+            "disable": 4
+          }
+        },
+        {
+          "case": 0,
+          "round": 4,
+          "steps": {
+            "disable": 5
+          }
+        },
+        {
+          "case": 0,
+          "round": 5,
+          "steps": {
+            "disable": 4
+          }
+        },
+        {
+          "case": 0,
+          "round": 6,
+          "steps": {
+            "always": 5,
+            "evict": 5
+          }
+        },
+        {
+          "case": 1,
+          "round": 1,
+          "steps": {}
+        },
+        {
+          "case": 1,
+          "round": 2,
+          "steps": {
+            "disable": 4
+          }
+        },
+        {
+          "case": 1,
+          "round": 3,
+          "steps": {
+            "always": 5,
+            "evict": 5,
+            "forget": 6,
+            "clear": 6
+          }
+        },
+        {
+          "case": 1,
+          "round": 4,
+          "steps": {
+            "disable": 5
+          }
+        },
+        {
+          "case": 1,
+          "round": 5,
+          "steps": {
+            "disable": 3
+          }
+        },
+        {
+          "case": 1,
+          "round": 6,
+          "steps": {
+            "disable": 4
+          }
+        },
+        {
+          "case": 2,
+          "round": 1,
+          "steps": {
+            "forget": 4,
+            "disable": 4
+          }
+        },
+        {
+          "case": 2,
+          "round": 2,
+          "steps": {
+            "disable": 5
+          }
+        },
+        {
+          "case": 2,
+          "round": 3,
+          "steps": {
+            "disable": 4
+          }
+        },
+        {
+          "case": 2,
+          "round": 4,
+          "steps": {
+            "disable": 5
+          }
+        },
+        {
+          "case": 2,
+          "round": 5,
+          "steps": {
+            "disable": 3
+          }
+        },
+        {
+          "case": 2,
+          "round": 6,
+          "steps": {
+            "always": 5,
+            "evict": 5,
+            "forget": 5
+          }
+        },
+        {
+          "case": 3,
+          "round": 1,
+          "steps": {
+            "disable": 5
+          }
+        },
+        {
+          "case": 3,
+          "round": 2,
+          "steps": {
+            "disable": 4
+          }
+        },
+        {
+          "case": 3,
+          "round": 3,
+          "steps": {
+            "always": 5,
+            "evict": 5,
+            "forget": 5,
+            "clear": 6
+          }
+        },
+        {
+          "case": 3,
+          "round": 4,
+          "steps": {
+            "disable": 5
+          }
+        },
+        {
+          "case": 3,
+          "round": 5,
+          "steps": {
+            "forget": 4,
+            "disable": 4
+          }
+        },
+        {
+          "case": 3,
+          "round": 6,
+          "steps": {
+            "disable": 5
+          }
+        },
+        {
+          "case": 4,
+          "round": 1,
+          "steps": {
+            "always": 5,
+            "evict": 5,
+            "forget": 7,
+            "disable": 7,
+            "clear": 7
+          }
+        },
+        {
+          "case": 4,
+          "round": 2,
+          "steps": {
+            "disable": 4
+          }
+        },
+        {
+          "case": 4,
+          "round": 3,
+          "steps": {
+            "disable": 5
+          }
+        },
+        {
+          "case": 4,
+          "round": 4,
+          "steps": {
+            "forget": 5,
+            "disable": 5
+          }
+        },
+        {
+          "case": 5,
+          "round": 1,
+          "steps": {
+            "always": 5,
+            "evict": 5,
+            "forget": 7,
+            "disable": 7,
+            "clear": 7
+          }
+        },
+        {
+          "case": 5,
+          "round": 2,
+          "steps": {}
+        },
+        {
+          "case": 6,
+          "round": 1,
+          "steps": {
+            "always": 5,
+            "evict": 5,
+            "forget": 5,
+            "disable": 7,
+            "clear": 7
+          }
+        },
+        {
+          "case": 7,
+          "round": 1,
+          "steps": {
+            "always": 5,
+            "evict": 5,
+            "forget": 5,
+            "disable": 7,
+            "clear": 7
+          }
+        }
+      ]
+    }
+  },
+  "ceiling_without_evict": 31
+}

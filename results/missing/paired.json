@@ -1,0 +1,3506 @@
+[
+  {
+    "case": "q1",
+    "first": "gpt-6.2-astra",
+    "second": "gpt-6.2-sol",
+    "tests": {
+      "model": "CB-A---",
+      "random": "BBCCBAA",
+      "guided": "CB-A---"
+    },
+    "observed_errors": [
+      0,
+      0
+    ],
+    "predictions": {
+      "model": [
+        [
+          0,
+          0,
+          2,
+          0,
+          1,
+          3,
+          0
+        ],
+        [
+          0,
+          0,
+          2,
+          0,
+          1,
+          3,
+          0
+        ]
+      ],
+      "random": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "guided": [
+        [
+          0,
+          0,
+          2,
+          0,
+          1,
+          3,
+          0
+        ],
+        [
+          0,
+          0,
+          2,
+          0,
+          1,
+          3,
+          0
+        ]
+      ]
+    },
+    "hashes": [
+      "0d56886eff5b3b05d0be965b4bcdd96bd7feb540506c99e7bd4a2faac4b30aff",
+      "0d56886eff5b3b05d0be965b4bcdd96bd7feb540506c99e7bd4a2faac4b30aff"
+    ],
+    "choice": {
+      "initial": 0,
+      "training": 0,
+      "model": 0,
+      "random": 0,
+      "guided": 0
+    },
+    "scores": {
+      "initial": 50,
+      "training": 50,
+      "model": 50,
+      "random": 50,
+      "guided": 50
+    }
+  },
+  {
+    "case": "q1",
+    "first": "gpt-6.2-astra",
+    "second": "gpt-6-luna",
+    "tests": {
+      "model": "CB-A---",
+      "random": "BBCCBAA",
+      "guided": "CB-A---"
+    },
+    "observed_errors": [
+      0,
+      0
+    ],
+    "predictions": {
+      "model": [
+        [
+          0,
+          0,
+          2,
+          0,
+          1,
+          3,
+          0
+        ],
+        [
+          0,
+          0,
+          2,
+          0,
+          1,
+          3,
+          0
+        ]
+      ],
+      "random": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "guided": [
+        [
+          0,
+          0,
+          2,
+          0,
+          1,
+          3,
+          0
+        ],
+        [
+          0,
+          0,
+          2,
+          0,
+          1,
+          3,
+          0
+        ]
+      ]
+    },
+    "hashes": [
+      "0d56886eff5b3b05d0be965b4bcdd96bd7feb540506c99e7bd4a2faac4b30aff",
+      "4abb17cdf2908d6b9ec9d6dc0004f4c62cdb25f35692c1e7415bb0cc38430f9f"
+    ],
+    "choice": {
+      "initial": 0,
+      "training": 0,
+      "model": 0,
+      "random": 0,
+      "guided": 0
+    },
+    "scores": {
+      "initial": 50,
+      "training": 50,
+      "model": 50,
+      "random": 50,
+      "guided": 50
+    }
+  },
+  {
+    "case": "q2",
+    "first": "gpt-6.2-astra",
+    "second": "gpt-6.2-sol",
+    "tests": {
+      "model": "ABCA----",
+      "random": "BCCAC-BC",
+      "guided": "ABCA----"
+    },
+    "observed_errors": [
+      0,
+      0
+    ],
+    "predictions": {
+      "model": [
+        [
+          0,
+          0,
+          0,
+          0,
+          2,
+          3,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          2,
+          3,
+          1,
+          0
+        ]
+      ],
+      "random": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          0,
+          0
+        ]
+      ],
+      "guided": [
+        [
+          0,
+          0,
+          0,
+          0,
+          2,
+          3,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          2,
+          3,
+          1,
+          0
+        ]
+      ]
+    },
+    "hashes": [
+      "d5409b33d020d78d40e16c26f7a7cbad3f6bb7d8ee946ce51e0daa86bfe98a26",
+      "705a47e44714499206c5b485b8552cef7a3101678df2ebb1baecc1324f250792"
+    ],
+    "choice": {
+      "initial": 0,
+      "training": 0,
+      "model": 0,
+      "random": 0,
+      "guided": 0
+    },
+    "scores": {
+      "initial": 50,
+      "training": 50,
+      "model": 50,
+      "random": 50,
+      "guided": 50
+    }
+  },
+  {
+    "case": "q2",
+    "first": "gpt-6.2-astra",
+    "second": "gpt-6-luna",
+    "tests": {
+      "model": "ABCA----",
+      "random": "BCCAC-BC",
+      "guided": "ABCA----"
+    },
+    "observed_errors": [
+      0,
+      0
+    ],
+    "predictions": {
+      "model": [
+        [
+          0,
+          0,
+          0,
+          0,
+          2,
+          3,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          2,
+          3,
+          1,
+          0
+        ]
+      ],
+      "random": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          0,
+          0
+        ]
+      ],
+      "guided": [
+        [
+          0,
+          0,
+          0,
+          0,
+          2,
+          3,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          2,
+          3,
+          1,
+          0
+        ]
+      ]
+    },
+    "hashes": [
+      "d5409b33d020d78d40e16c26f7a7cbad3f6bb7d8ee946ce51e0daa86bfe98a26",
+      "ca3be55bd3425f9f306a5de49c4eb0fd679f0eccab8602011aab974b2b0e9dfb"
+    ],
+    "choice": {
+      "initial": 0,
+      "training": 0,
+      "model": 0,
+      "random": 0,
+      "guided": 0
+    },
+    "scores": {
+      "initial": 50,
+      "training": 50,
+      "model": 50,
+      "random": 50,
+      "guided": 50
+    }
+  },
+  {
+    "case": "q3",
+    "first": "gpt-6.2-astra",
+    "second": "gpt-6.2-sol",
+    "tests": {
+      "model": "-CBBA--A---",
+      "random": "BC-C---CCAA",
+      "guided": "-CBBA--A---"
+    },
+    "observed_errors": [
+      0,
+      0
+    ],
+    "predictions": {
+      "model": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          2,
+          0,
+          3,
+          1,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          2,
+          0,
+          3,
+          1,
+          2
+        ]
+      ],
+      "random": [
+        [
+          0,
+          0,
+          2,
+          0,
+          3,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          2,
+          0,
+          3,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "guided": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          2,
+          0,
+          3,
+          1,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          2,
+          0,
+          3,
+          1,
+          2
+        ]
+      ]
+    },
+    "hashes": [
+      "303447e895040b7f3b5867496e922a10eec14ef359d453d4082b185dc50aa28f",
+      "3b244aaa080c57bc72f76d9a53ec7938ab5e4fbc7ed6dbc0f9ee9ae8931a4f22"
+    ],
+    "choice": {
+      "initial": 0,
+      "training": 0,
+      "model": 0,
+      "random": 0,
+      "guided": 0
+    },
+    "scores": {
+      "initial": 50,
+      "training": 50,
+      "model": 50,
+      "random": 50,
+      "guided": 50
+    }
+  },
+  {
+    "case": "q3",
+    "first": "gpt-6.2-astra",
+    "second": "gpt-6-luna",
+    "tests": {
+      "model": "-CBBA--A---",
+      "random": "BC-C---CCAA",
+      "guided": "B-CABA---B-"
+    },
+    "observed_errors": [
+      0,
+      3
+    ],
+    "predictions": {
+      "model": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          2,
+          0,
+          3,
+          1,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          2,
+          0,
+          2,
+          1,
+          1
+        ]
+      ],
+      "random": [
+        [
+          0,
+          0,
+          2,
+          0,
+          3,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          2,
+          0,
+          3,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "guided": [
+        [
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          1,
+          3,
+          1,
+          0,
+          2
+        ],
+        [
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          3,
+          1,
+          2,
+          0,
+          1
+        ]
+      ]
+    },
+    "hashes": [
+      "6a9d63c9d9857985510410d506f149bd22236aaed5ba64f6c38cc841642c4724",
+      "66b0fd86b536941f4bee378095c198f4ecef68cdc2dcca21ca7471ba4b0f3022"
+    ],
+    "choice": {
+      "initial": 0,
+      "training": 0,
+      "model": 0,
+      "random": 0,
+      "guided": 0
+    },
+    "scores": {
+      "initial": 50,
+      "training": 50,
+      "model": 50,
+      "random": 50,
+      "guided": 50
+    }
+  },
+  {
+    "case": "i1",
+    "first": "gpt-6.2-astra",
+    "second": "gpt-6.2-sol",
+    "tests": {
+      "model": "++rrrrrccccc",
+      "random": "c+.+-+ccc---",
+      "guided": "++rrrrrccccc"
+    },
+    "observed_errors": [
+      0,
+      0
+    ],
+    "predictions": {
+      "model": [
+        [
+          4,
+          5,
+          4,
+          3,
+          2,
+          1,
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          4,
+          5,
+          4,
+          3,
+          2,
+          1,
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      "random": [
+        [
+          3,
+          4,
+          4,
+          5,
+          4,
+          5,
+          5,
+          5,
+          5,
+          4,
+          3,
+          2
+        ],
+        [
+          3,
+          4,
+          4,
+          5,
+          4,
+          5,
+          5,
+          5,
+          5,
+          4,
+          3,
+          2
+        ]
+      ],
+      "guided": [
+        [
+          4,
+          5,
+          4,
+          3,
+          2,
+          1,
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          4,
+          5,
+          4,
+          3,
+          2,
+          1,
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      ]
+    },
+    "hashes": [
+      "518bf053054e14d4052ef69d80b26e52de7902b4252fb427532be96f719355bb",
+      "d01fa35f468c10bfc1587d12a8424c7434d067fa3148ed8e8a2212ce990526ac"
+    ],
+    "choice": {
+      "initial": 0,
+      "training": 0,
+      "model": 0,
+      "random": 0,
+      "guided": 0
+    },
+    "scores": {
+      "initial": 50,
+      "training": 50,
+      "model": 50,
+      "random": 50,
+      "guided": 50
+    }
+  },
+  {
+    "case": "i1",
+    "first": "gpt-6.2-astra",
+    "second": "gpt-6-luna",
+    "tests": {
+      "model": "++rrrrrccccc",
+      "random": "c+.+-+ccc---",
+      "guided": "+c-.r+-+.r++"
+    },
+    "observed_errors": [
+      0,
+      2
+    ],
+    "predictions": {
+      "model": [
+        [
+          4,
+          5,
+          4,
+          3,
+          2,
+          1,
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          3,
+          3,
+          2,
+          1,
+          0,
+          0,
+          0,
+          1,
+          2,
+          3,
+          3,
+          3
+        ]
+      ],
+      "random": [
+        [
+          3,
+          4,
+          4,
+          5,
+          4,
+          5,
+          5,
+          5,
+          5,
+          4,
+          3,
+          2
+        ],
+        [
+          3,
+          3,
+          3,
+          3,
+          2,
+          3,
+          3,
+          3,
+          3,
+          2,
+          1,
+          0
+        ]
+      ],
+      "guided": [
+        [
+          4,
+          4,
+          3,
+          3,
+          2,
+          3,
+          2,
+          3,
+          3,
+          2,
+          3,
+          4
+        ],
+        [
+          3,
+          3,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          3
+        ]
+      ]
+    },
+    "hashes": [
+      "2e75afeea822b694a81670febddd525973c48ab5f72e893bd2cc84a50051d678",
+      "a12f19ccc374df21cde0cd62bdf3fdb90e8a7f2f5953c551bcddc5ffa1fd6fe2"
+    ],
+    "choice": {
+      "initial": 0,
+      "training": 0,
+      "model": 0,
+      "random": 0,
+      "guided": 0
+    },
+    "scores": {
+      "initial": 50,
+      "training": 50,
+      "model": 50,
+      "random": 50,
+      "guided": 50
+    }
+  },
+  {
+    "case": "i2",
+    "first": "gpt-6.2-astra",
+    "second": "gpt-6.2-sol",
+    "tests": {
+      "model": "rrrrc..c..",
+      "random": ".cccc-c.c.",
+      "guided": "--rcrrc+r+"
+    },
+    "observed_errors": [
+      0,
+      0
+    ],
+    "predictions": {
+      "model": [
+        [
+          2,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          2
+        ],
+        [
+          2,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          2
+        ]
+      ],
+      "random": [
+        [
+          3,
+          3,
+          3,
+          3,
+          3,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          3,
+          3,
+          3,
+          3,
+          3,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      ],
+      "guided": [
+        [
+          2,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          2
+        ]
+      ]
+    },
+    "hashes": [
+      "a40082cd4bf13bd7e13ecf42a421184cd583b00a5899707700cb6315ddc3f359",
+      "0493b57aa084df72e1a3cd0dc0b48cc27bc1e81a940ed756d9df37b4cd9b75a3"
+    ],
+    "choice": {
+      "initial": 0,
+      "training": 0,
+      "model": 0,
+      "random": 0,
+      "guided": 1
+    },
+    "scores": {
+      "initial": 44,
+      "training": 44,
+      "model": 44,
+      "random": 44,
+      "guided": 50
+    }
+  },
+  {
+    "case": "i2",
+    "first": "gpt-6.2-astra",
+    "second": "gpt-6-luna",
+    "tests": {
+      "model": "rrrrc..c..",
+      "random": ".cccc-c.c.",
+      "guided": "+r+.rc-+++"
+    },
+    "observed_errors": [
+      0,
+      5
+    ],
+    "predictions": {
+      "model": [
+        [
+          2,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          2
+        ],
+        [
+          2,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "random": [
+        [
+          3,
+          3,
+          3,
+          3,
+          3,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          3,
+          3,
+          3,
+          3,
+          3,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      ],
+      "guided": [
+        [
+          4,
+          3,
+          4,
+          4,
+          3,
+          3,
+          2,
+          4,
+          5,
+          6
+        ],
+        [
+          3,
+          2,
+          2,
+          2,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "hashes": [
+      "bb1c2e5feb98a5f720ea4d6cc8b9e00a504678915bbda3f3660a2728b12361df",
+      "9993669e6b3cbafba53bed9030d33022447b0d59d972d9fa599576691ceab8dc"
+    ],
+    "choice": {
+      "initial": 0,
+      "training": 0,
+      "model": 0,
+      "random": 0,
+      "guided": 0
+    },
+    "scores": {
+      "initial": 44,
+      "training": 44,
+      "model": 44,
+      "random": 44,
+      "guided": 44
+    }
+  },
+  {
+    "case": "i3",
+    "first": "gpt-6.2-astra",
+    "second": "gpt-6.2-sol",
+    "tests": {
+      "model": "++rrrrrc.cc",
+      "random": "c.+r-+-c-c+",
+      "guided": "++rrrrrc.cc"
+    },
+    "observed_errors": [
+      0,
+      0
+    ],
+    "predictions": {
+      "model": [
+        [
+          4,
+          5,
+          4,
+          3,
+          2,
+          1,
+          0,
+          2,
+          2,
+          4,
+          5
+        ],
+        [
+          4,
+          5,
+          4,
+          3,
+          2,
+          1,
+          0,
+          2,
+          2,
+          4,
+          5
+        ]
+      ],
+      "random": [
+        [
+          3,
+          3,
+          4,
+          3,
+          2,
+          3,
+          2,
+          3,
+          2,
+          2,
+          3
+        ],
+        [
+          3,
+          3,
+          4,
+          3,
+          2,
+          3,
+          2,
+          3,
+          2,
+          2,
+          3
+        ]
+      ],
+      "guided": [
+        [
+          4,
+          5,
+          4,
+          3,
+          2,
+          1,
+          0,
+          2,
+          2,
+          4,
+          5
+        ],
+        [
+          4,
+          5,
+          4,
+          3,
+          2,
+          1,
+          0,
+          2,
+          2,
+          4,
+          5
+        ]
+      ]
+    },
+    "hashes": [
+      "2a30b8b3f19d3b62134fafde025f9796b75ce7a4bbfe1e29dd14978e5681933e",
+      "e0f276d967479773f6a82b7dc12b62ead576e2d8766f62968d98b8e42fe1149b"
+    ],
+    "choice": {
+      "initial": 0,
+      "training": 0,
+      "model": 0,
+      "random": 0,
+      "guided": 0
+    },
+    "scores": {
+      "initial": 8,
+      "training": 8,
+      "model": 8,
+      "random": 8,
+      "guided": 8
+    }
+  },
+  {
+    "case": "i3",
+    "first": "gpt-6.2-astra",
+    "second": "gpt-6-luna",
+    "tests": {
+      "model": "++rrrrrc.cc",
+      "random": "c.+r-+-c-c+",
+      "guided": "rcrcr.c-r+c"
+    },
+    "observed_errors": [
+      0,
+      3
+    ],
+    "predictions": {
+      "model": [
+        [
+          4,
+          5,
+          4,
+          3,
+          2,
+          1,
+          0,
+          2,
+          2,
+          4,
+          5
+        ],
+        [
+          4,
+          5,
+          4,
+          3,
+          2,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "random": [
+        [
+          3,
+          3,
+          4,
+          3,
+          2,
+          3,
+          2,
+          3,
+          2,
+          2,
+          3
+        ],
+        [
+          3,
+          3,
+          4,
+          3,
+          2,
+          3,
+          2,
+          2,
+          1,
+          1,
+          2
+        ]
+      ],
+      "guided": [
+        [
+          2,
+          3,
+          2,
+          3,
+          2,
+          2,
+          3,
+          2,
+          1,
+          2,
+          3
+        ],
+        [
+          2,
+          2,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          2
+        ]
+      ]
+    },
+    "hashes": [
+      "db33cd40d9d565682d3c930e15afc39799aadccb1a29a169a115065dda4aa334",
+      "8790af41973fd04366a07969eebe9ff2703de864453e731a58fb18b2f8be2d93"
+    ],
+    "choice": {
+      "initial": 0,
+      "training": 0,
+      "model": 0,
+      "random": 0,
+      "guided": 0
+    },
+    "scores": {
+      "initial": 8,
+      "training": 8,
+      "model": 8,
+      "random": 8,
+      "guided": 8
+    }
+  },
+  {
+    "case": "q1",
+    "first": "gpt-6.2-sol",
+    "second": "gpt-6.2-astra",
+    "tests": {
+      "model": "CC-A-B---",
+      "random": "AA-A--BAC",
+      "guided": "CC-A-B---"
+    },
+    "observed_errors": [
+      0,
+      0
+    ],
+    "predictions": {
+      "model": [
+        [
+          0,
+          0,
+          3,
+          0,
+          1,
+          0,
+          2,
+          3,
+          0
+        ],
+        [
+          0,
+          0,
+          3,
+          0,
+          1,
+          0,
+          2,
+          3,
+          0
+        ]
+      ],
+      "random": [
+        [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "guided": [
+        [
+          0,
+          0,
+          3,
+          0,
+          1,
+          0,
+          2,
+          3,
+          0
+        ],
+        [
+          0,
+          0,
+          3,
+          0,
+          1,
+          0,
+          2,
+          3,
+          0
+        ]
+      ]
+    },
+    "hashes": [
+      "98960e19263431e026646b408546070b841c26ed6c6a4cbbbba158026b0a83a7",
+      "98960e19263431e026646b408546070b841c26ed6c6a4cbbbba158026b0a83a7"
+    ],
+    "choice": {
+      "initial": 0,
+      "training": 0,
+      "model": 0,
+      "random": 0,
+      "guided": 0
+    },
+    "scores": {
+      "initial": 50,
+      "training": 50,
+      "model": 50,
+      "random": 50,
+      "guided": 50
+    }
+  },
+  {
+    "case": "q1",
+    "first": "gpt-6.2-sol",
+    "second": "gpt-6-luna",
+    "tests": {
+      "model": "CC-A-B---",
+      "random": "AA-A--BAC",
+      "guided": "CC-A-B---"
+    },
+    "observed_errors": [
+      0,
+      0
+    ],
+    "predictions": {
+      "model": [
+        [
+          0,
+          0,
+          3,
+          0,
+          1,
+          0,
+          2,
+          3,
+          0
+        ],
+        [
+          0,
+          0,
+          3,
+          0,
+          1,
+          0,
+          2,
+          3,
+          0
+        ]
+      ],
+      "random": [
+        [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "guided": [
+        [
+          0,
+          0,
+          3,
+          0,
+          1,
+          0,
+          2,
+          3,
+          0
+        ],
+        [
+          0,
+          0,
+          3,
+          0,
+          1,
+          0,
+          2,
+          3,
+          0
+        ]
+      ]
+    },
+    "hashes": [
+      "98960e19263431e026646b408546070b841c26ed6c6a4cbbbba158026b0a83a7",
+      "2fc1d29e993c3b33ff18a8768283a8f2a23dc1f924f7307ff9ea4d6c9ed51c3b"
+    ],
+    "choice": {
+      "initial": 0,
+      "training": 0,
+      "model": 0,
+      "random": 0,
+      "guided": 0
+    },
+    "scores": {
+      "initial": 50,
+      "training": 50,
+      "model": 50,
+      "random": 50,
+      "guided": 50
+    }
+  },
+  {
+    "case": "q2",
+    "first": "gpt-6.2-sol",
+    "second": "gpt-6.2-astra",
+    "tests": {
+      "model": "ABC-AAC----",
+      "random": "BAACACCCBAB",
+      "guided": "ABC-AAC----"
+    },
+    "observed_errors": [
+      0,
+      0
+    ],
+    "predictions": {
+      "model": [
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          3,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          3,
+          0
+        ]
+      ],
+      "random": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "guided": [
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          3,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          3,
+          0
+        ]
+      ]
+    },
+    "hashes": [
+      "8026629f0092323823068d0c9cd14d69061ec4393d104edf3156b203e7fbb8ff",
+      "798b474551685e055b846d0a15ae0f69070484ebcc907105fbdf0dbbacc5c387"
+    ],
+    "choice": {
+      "initial": 0,
+      "training": 0,
+      "model": 0,
+      "random": 0,
+      "guided": 0
+    },
+    "scores": {
+      "initial": 50,
+      "training": 50,
+      "model": 50,
+      "random": 50,
+      "guided": 50
+    }
+  },
+  {
+    "case": "q2",
+    "first": "gpt-6.2-sol",
+    "second": "gpt-6-luna",
+    "tests": {
+      "model": "ABC-AAC----",
+      "random": "BAACACCCBAB",
+      "guided": "ABC-AAC----"
+    },
+    "observed_errors": [
+      0,
+      0
+    ],
+    "predictions": {
+      "model": [
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          3,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          3,
+          0
+        ]
+      ],
+      "random": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "guided": [
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          3,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          3,
+          0
+        ]
+      ]
+    },
+    "hashes": [
+      "8026629f0092323823068d0c9cd14d69061ec4393d104edf3156b203e7fbb8ff",
+      "b384a8d57cc3c2c6d46e6de48f76fde7e487b5e3a9588974b960081dad327ffb"
+    ],
+    "choice": {
+      "initial": 0,
+      "training": 0,
+      "model": 0,
+      "random": 0,
+      "guided": 0
+    },
+    "scores": {
+      "initial": 50,
+      "training": 50,
+      "model": 50,
+      "random": 50,
+      "guided": 50
+    }
+  },
+  {
+    "case": "q3",
+    "first": "gpt-6.2-sol",
+    "second": "gpt-6.2-astra",
+    "tests": {
+      "model": "-A-CBA---",
+      "random": "-AAABCCAC",
+      "guided": "-A-CBA---"
+    },
+    "observed_errors": [
+      0,
+      0
+    ],
+    "predictions": {
+      "model": [
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          3,
+          1,
+          2
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          3,
+          2
+        ]
+      ],
+      "random": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "guided": [
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          3,
+          1,
+          2
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          3,
+          2
+        ]
+      ]
+    },
+    "hashes": [
+      "812a21c3fe8c22b6e2cd81aea3ad73eacd4bc1626ab79872b6d2307e7257efd9",
+      "5f88da89bdfff323e75564ce5aa3b0a5c906c031a2db0c77a1f8a1f3ad4d4218"
+    ],
+    "choice": {
+      "initial": 0,
+      "training": 0,
+      "model": 1,
+      "random": 0,
+      "guided": 1
+    },
+    "scores": {
+      "initial": 28,
+      "training": 28,
+      "model": 50,
+      "random": 28,
+      "guided": 50
+    }
+  },
+  {
+    "case": "q3",
+    "first": "gpt-6.2-sol",
+    "second": "gpt-6-luna",
+    "tests": {
+      "model": "-A-CBA---",
+      "random": "-AAABCCAC",
+      "guided": "CCBA--C--"
+    },
+    "observed_errors": [
+      0,
+      3
+    ],
+    "predictions": {
+      "model": [
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          3,
+          1,
+          2
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          3,
+          2,
+          1
+        ]
+      ],
+      "random": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "guided": [
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          2,
+          0,
+          3,
+          3
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          3,
+          3,
+          0,
+          2,
+          1
+        ]
+      ]
+    },
+    "hashes": [
+      "80f2bb6959183ca58896f44b410bad714f6f46c4ab9cc2010d84b5d24f29e199",
+      "785f71b57afeae21e601bbec9d0bb2a82bbe19ef1c11092c124241df6fb443ac"
+    ],
+    "choice": {
+      "initial": 0,
+      "training": 0,
+      "model": 0,
+      "random": 0,
+      "guided": 0
+    },
+    "scores": {
+      "initial": 28,
+      "training": 28,
+      "model": 28,
+      "random": 28,
+      "guided": 28
+    }
+  },
+  {
+    "case": "i1",
+    "first": "gpt-6.2-sol",
+    "second": "gpt-6.2-astra",
+    "tests": {
+      "model": "rrrrcccc",
+      "random": ".--+rcr-",
+      "guided": "rrrrcccc"
+    },
+    "observed_errors": [
+      0,
+      0
+    ],
+    "predictions": {
+      "model": [
+        [
+          2,
+          1,
+          0,
+          0,
+          1,
+          2,
+          3,
+          3
+        ],
+        [
+          2,
+          1,
+          0,
+          0,
+          1,
+          2,
+          3,
+          3
+        ]
+      ],
+      "random": [
+        [
+          3,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          0
+        ],
+        [
+          3,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          0
+        ]
+      ],
+      "guided": [
+        [
+          2,
+          1,
+          0,
+          0,
+          1,
+          2,
+          3,
+          3
+        ],
+        [
+          2,
+          1,
+          0,
+          0,
+          1,
+          2,
+          3,
+          3
+        ]
+      ]
+    },
+    "hashes": [
+      "f724c6c7fc0a8308f994483439f66ef48aa8ee2658395641dfba45670e781f00",
+      "6dd5ebbfc6778c2c89e8eafb1ee85e4f6696bf4fac9d934e3d8bd5d926053a95"
+    ],
+    "choice": {
+      "initial": 0,
+      "training": 0,
+      "model": 0,
+      "random": 0,
+      "guided": 0
+    },
+    "scores": {
+      "initial": 50,
+      "training": 50,
+      "model": 50,
+      "random": 50,
+      "guided": 50
+    }
+  },
+  {
+    "case": "i1",
+    "first": "gpt-6.2-sol",
+    "second": "gpt-6-luna",
+    "tests": {
+      "model": "rrrrcccc",
+      "random": ".--+rcr-",
+      "guided": "crc+cr+."
+    },
+    "observed_errors": [
+      0,
+      0
+    ],
+    "predictions": {
+      "model": [
+        [
+          2,
+          1,
+          0,
+          0,
+          1,
+          2,
+          3,
+          3
+        ],
+        [
+          2,
+          1,
+          0,
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      ],
+      "random": [
+        [
+          3,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          0
+        ],
+        [
+          3,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          0
+        ]
+      ],
+      "guided": [
+        [
+          3,
+          2,
+          3,
+          4,
+          4,
+          3,
+          4,
+          4
+        ],
+        [
+          4,
+          3,
+          4,
+          5,
+          6,
+          5,
+          6,
+          6
+        ]
+      ]
+    },
+    "hashes": [
+      "643928ad6446079bad4a9d33592e03feaad8847df796f627b85142d89587853b",
+      "fa022b0f4c2c28d628ad0612a6f1ef204ab8b986a368c1dfb9d2724eb2a523d6"
+    ],
+    "choice": {
+      "initial": 0,
+      "training": 0,
+      "model": 0,
+      "random": 0,
+      "guided": 0
+    },
+    "scores": {
+      "initial": 50,
+      "training": 50,
+      "model": 50,
+      "random": 50,
+      "guided": 50
+    }
+  },
+  {
+    "case": "i2",
+    "first": "gpt-6.2-sol",
+    "second": "gpt-6.2-astra",
+    "tests": {
+      "model": "---r+rcc",
+      "random": "..cccrc+",
+      "guided": "rccr+++."
+    },
+    "observed_errors": [
+      0,
+      0
+    ],
+    "predictions": {
+      "model": [
+        [
+          2,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          2,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1
+        ]
+      ],
+      "random": [
+        [
+          3,
+          3,
+          3,
+          3,
+          3,
+          2,
+          3,
+          4
+        ],
+        [
+          3,
+          3,
+          3,
+          3,
+          3,
+          2,
+          2,
+          3
+        ]
+      ],
+      "guided": [
+        [
+          2,
+          3,
+          3,
+          2,
+          3,
+          4,
+          5,
+          5
+        ],
+        [
+          2,
+          2,
+          2,
+          1,
+          2,
+          3,
+          4,
+          4
+        ]
+      ]
+    },
+    "hashes": [
+      "0bf6bafb8279d44d56cecea1080f6b5d7ee78dd94f8ddef0878df998eb4ee0a2",
+      "74cba857316ef9c18ebb2c5ac54a8819699d5a69da30d8c7cdee0ef656dc3493"
+    ],
+    "choice": {
+      "initial": 0,
+      "training": 0,
+      "model": 0,
+      "random": 1,
+      "guided": 0
+    },
+    "scores": {
+      "initial": 3,
+      "training": 3,
+      "model": 3,
+      "random": 5,
+      "guided": 3
+    }
+  },
+  {
+    "case": "i2",
+    "first": "gpt-6.2-sol",
+    "second": "gpt-6-luna",
+    "tests": {
+      "model": "---r+rcc",
+      "random": "..cccrc+",
+      "guided": "rccr+++."
+    },
+    "observed_errors": [
+      0,
+      1
+    ],
+    "predictions": {
+      "model": [
+        [
+          2,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          2,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "random": [
+        [
+          3,
+          3,
+          3,
+          3,
+          3,
+          2,
+          3,
+          4
+        ],
+        [
+          3,
+          3,
+          3,
+          3,
+          4,
+          3,
+          4,
+          5
+        ]
+      ],
+      "guided": [
+        [
+          2,
+          3,
+          3,
+          2,
+          3,
+          4,
+          5,
+          5
+        ],
+        [
+          2,
+          2,
+          2,
+          1,
+          2,
+          3,
+          4,
+          4
+        ]
+      ]
+    },
+    "hashes": [
+      "0bf6bafb8279d44d56cecea1080f6b5d7ee78dd94f8ddef0878df998eb4ee0a2",
+      "a11b4d372f3876226d56fbfbde80f1503c4b13aae8a930dd3f8699aec681f1e1"
+    ],
+    "choice": {
+      "initial": 0,
+      "training": 0,
+      "model": 0,
+      "random": 0,
+      "guided": 0
+    },
+    "scores": {
+      "initial": 3,
+      "training": 3,
+      "model": 3,
+      "random": 3,
+      "guided": 3
+    }
+  },
+  {
+    "case": "i3",
+    "first": "gpt-6.2-sol",
+    "second": "gpt-6.2-astra",
+    "tests": {
+      "model": "++rrrr-cc",
+      "random": "cc+rc.+-r",
+      "guided": "++rrrr-cc"
+    },
+    "observed_errors": [
+      0,
+      0
+    ],
+    "predictions": {
+      "model": [
+        [
+          4,
+          5,
+          4,
+          3,
+          2,
+          1,
+          0,
+          2,
+          4
+        ],
+        [
+          4,
+          5,
+          4,
+          3,
+          2,
+          1,
+          0,
+          2,
+          4
+        ]
+      ],
+      "random": [
+        [
+          3,
+          3,
+          4,
+          3,
+          4,
+          4,
+          5,
+          4,
+          3
+        ],
+        [
+          3,
+          3,
+          4,
+          3,
+          4,
+          4,
+          5,
+          4,
+          3
+        ]
+      ],
+      "guided": [
+        [
+          4,
+          5,
+          4,
+          3,
+          2,
+          1,
+          0,
+          2,
+          4
+        ],
+        [
+          4,
+          5,
+          4,
+          3,
+          2,
+          1,
+          0,
+          2,
+          4
+        ]
+      ]
+    },
+    "hashes": [
+      "23d7785b2204041d08bf8ba703abba26e7b5c451449b8ec65922b036138f07bc",
+      "23d7785b2204041d08bf8ba703abba26e7b5c451449b8ec65922b036138f07bc"
+    ],
+    "choice": {
+      "initial": 0,
+      "training": 0,
+      "model": 0,
+      "random": 0,
+      "guided": 0
+    },
+    "scores": {
+      "initial": 10,
+      "training": 10,
+      "model": 10,
+      "random": 10,
+      "guided": 10
+    }
+  },
+  {
+    "case": "i3",
+    "first": "gpt-6.2-sol",
+    "second": "gpt-6-luna",
+    "tests": {
+      "model": "++rrrr-cc",
+      "random": "cc+rc.+-r",
+      "guided": "++-.c.rrc"
+    },
+    "observed_errors": [
+      0,
+      4
+    ],
+    "predictions": {
+      "model": [
+        [
+          4,
+          5,
+          4,
+          3,
+          2,
+          1,
+          0,
+          2,
+          4
+        ],
+        [
+          3,
+          3,
+          2,
+          1,
+          0,
+          0,
+          0,
+          1,
+          2
+        ]
+      ],
+      "random": [
+        [
+          3,
+          3,
+          4,
+          3,
+          4,
+          4,
+          5,
+          4,
+          3
+        ],
+        [
+          3,
+          3,
+          3,
+          2,
+          3,
+          3,
+          3,
+          2,
+          1
+        ]
+      ],
+      "guided": [
+        [
+          4,
+          5,
+          4,
+          4,
+          4,
+          4,
+          3,
+          2,
+          4
+        ],
+        [
+          3,
+          3,
+          2,
+          2,
+          3,
+          3,
+          2,
+          1,
+          2
+        ]
+      ]
+    },
+    "hashes": [
+      "8a211a0eea92d7e091f0d6d8ceb03d05f0c24978487e783050f1e55922d82b32",
+      "c3eb48af6db3db05d6cac56cdf82ef9b2a98931ac78b22934258f5f2414352e8"
+    ],
+    "choice": {
+      "initial": 0,
+      "training": 0,
+      "model": 0,
+      "random": 0,
+      "guided": 0
+    },
+    "scores": {
+      "initial": 10,
+      "training": 10,
+      "model": 10,
+      "random": 10,
+      "guided": 10
+    }
+  },
+  {
+    "case": "q1",
+    "first": "gpt-6-luna",
+    "second": "gpt-6.2-astra",
+    "tests": {
+      "model": "ABC-",
+      "random": "-CBA",
+      "guided": "ABC-"
+    },
+    "observed_errors": [
+      0,
+      0
+    ],
+    "predictions": {
+      "model": [
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "random": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "guided": [
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ]
+    },
+    "hashes": [
+      "8112605eb487922602040f2e42637af5b4a5939acd8ae8ecd8b3f22c953ef068",
+      "96ba61159a79f55673c758aa592c1c792ada420b70262fb270e95271c63340e0"
+    ],
+    "choice": {
+      "initial": 0,
+      "training": 0,
+      "model": 0,
+      "random": 0,
+      "guided": 0
+    },
+    "scores": {
+      "initial": 4,
+      "training": 4,
+      "model": 4,
+      "random": 4,
+      "guided": 4
+    }
+  },
+  {
+    "case": "q1",
+    "first": "gpt-6-luna",
+    "second": "gpt-6.2-sol",
+    "tests": {
+      "model": "ABC-",
+      "random": "-CBA",
+      "guided": "ABC-"
+    },
+    "observed_errors": [
+      0,
+      0
+    ],
+    "predictions": {
+      "model": [
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "random": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "guided": [
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ]
+    },
+    "hashes": [
+      "8112605eb487922602040f2e42637af5b4a5939acd8ae8ecd8b3f22c953ef068",
+      "96ba61159a79f55673c758aa592c1c792ada420b70262fb270e95271c63340e0"
+    ],
+    "choice": {
+      "initial": 0,
+      "training": 0,
+      "model": 0,
+      "random": 0,
+      "guided": 0
+    },
+    "scores": {
+      "initial": 4,
+      "training": 4,
+      "model": 4,
+      "random": 4,
+      "guided": 4
+    }
+  },
+  {
+    "case": "q2",
+    "first": "gpt-6-luna",
+    "second": "gpt-6.2-astra",
+    "tests": {
+      "model": "ABCCC--",
+      "random": "CBACCB-",
+      "guided": "ACA-C--"
+    },
+    "observed_errors": [
+      1,
+      0
+    ],
+    "predictions": {
+      "model": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          3
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          2
+        ]
+      ],
+      "random": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3
+        ]
+      ],
+      "guided": [
+        [
+          0,
+          0,
+          0,
+          3,
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          3,
+          1
+        ]
+      ]
+    },
+    "hashes": [
+      "65f75397f3f65330cc78830ea749e6cadc8ebc0c34bf2c93bae9358feb284874",
+      "9f5871698942ffe2bca6e50f832056edf62e7318e708454040fefe93074875d6"
+    ],
+    "choice": {
+      "initial": 0,
+      "training": 1,
+      "model": 0,
+      "random": 1,
+      "guided": 1
+    },
+    "scores": {
+      "initial": 2,
+      "training": 14,
+      "model": 2,
+      "random": 14,
+      "guided": 14
+    }
+  },
+  {
+    "case": "q2",
+    "first": "gpt-6-luna",
+    "second": "gpt-6.2-sol",
+    "tests": {
+      "model": "ABCCC--",
+      "random": "CBACCB-",
+      "guided": "ACA-C--"
+    },
+    "observed_errors": [
+      1,
+      0
+    ],
+    "predictions": {
+      "model": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          3
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          2
+        ]
+      ],
+      "random": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3
+        ]
+      ],
+      "guided": [
+        [
+          0,
+          0,
+          0,
+          3,
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          3,
+          1
+        ]
+      ]
+    },
+    "hashes": [
+      "65f75397f3f65330cc78830ea749e6cadc8ebc0c34bf2c93bae9358feb284874",
+      "b9d74d87394dc7581f35da988b29ba82711ae87cad4f9a7ca66b0c6dc5357620"
+    ],
+    "choice": {
+      "initial": 0,
+      "training": 1,
+      "model": 0,
+      "random": 1,
+      "guided": 1
+    },
+    "scores": {
+      "initial": 2,
+      "training": 14,
+      "model": 2,
+      "random": 14,
+      "guided": 14
+    }
+  },
+  {
+    "case": "q3",
+    "first": "gpt-6-luna",
+    "second": "gpt-6.2-astra",
+    "tests": {
+      "model": "ABC-",
+      "random": "-CBA",
+      "guided": "ABC-"
+    },
+    "observed_errors": [
+      0,
+      0
+    ],
+    "predictions": {
+      "model": [
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "random": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "guided": [
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ]
+    },
+    "hashes": [
+      "8112605eb487922602040f2e42637af5b4a5939acd8ae8ecd8b3f22c953ef068",
+      "96ba61159a79f55673c758aa592c1c792ada420b70262fb270e95271c63340e0"
+    ],
+    "choice": {
+      "initial": 0,
+      "training": 0,
+      "model": 0,
+      "random": 0,
+      "guided": 0
+    },
+    "scores": {
+      "initial": 6,
+      "training": 6,
+      "model": 6,
+      "random": 6,
+      "guided": 6
+    }
+  },
+  {
+    "case": "q3",
+    "first": "gpt-6-luna",
+    "second": "gpt-6.2-sol",
+    "tests": {
+      "model": "ABC-",
+      "random": "-CBA",
+      "guided": "ABC-"
+    },
+    "observed_errors": [
+      0,
+      0
+    ],
+    "predictions": {
+      "model": [
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "random": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "guided": [
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ]
+    },
+    "hashes": [
+      "8112605eb487922602040f2e42637af5b4a5939acd8ae8ecd8b3f22c953ef068",
+      "96ba61159a79f55673c758aa592c1c792ada420b70262fb270e95271c63340e0"
+    ],
+    "choice": {
+      "initial": 0,
+      "training": 0,
+      "model": 0,
+      "random": 0,
+      "guided": 0
+    },
+    "scores": {
+      "initial": 6,
+      "training": 6,
+      "model": 6,
+      "random": 6,
+      "guided": 6
+    }
+  },
+  {
+    "case": "i1",
+    "first": "gpt-6-luna",
+    "second": "gpt-6.2-astra",
+    "tests": {
+      "model": "rcr",
+      "random": ".-.",
+      "guided": "rcr"
+    },
+    "observed_errors": [
+      2,
+      0
+    ],
+    "predictions": {
+      "model": [
+        [
+          3,
+          4,
+          4
+        ],
+        [
+          2,
+          3,
+          2
+        ]
+      ],
+      "random": [
+        [
+          3,
+          2,
+          2
+        ],
+        [
+          3,
+          2,
+          2
+        ]
+      ],
+      "guided": [
+        [
+          3,
+          4,
+          4
+        ],
+        [
+          2,
+          3,
+          2
+        ]
+      ]
+    },
+    "hashes": [
+      "3f08d25d39dae3a6e1671c2bc1a286e8a66b4140c8ece5636b4f1926c8ce655a",
+      "5b357bb79206a43357452498f724daf9d8d1997afcd5db4689e44552c0d1f1ec"
+    ],
+    "choice": {
+      "initial": 0,
+      "training": 1,
+      "model": 1,
+      "random": 1,
+      "guided": 1
+    },
+    "scores": {
+      "initial": 0,
+      "training": 50,
+      "model": 50,
+      "random": 50,
+      "guided": 50
+    }
+  },
+  {
+    "case": "i1",
+    "first": "gpt-6-luna",
+    "second": "gpt-6.2-sol",
+    "tests": {
+      "model": "rcr",
+      "random": ".-.",
+      "guided": "rcr"
+    },
+    "observed_errors": [
+      2,
+      0
+    ],
+    "predictions": {
+      "model": [
+        [
+          3,
+          4,
+          4
+        ],
+        [
+          2,
+          3,
+          2
+        ]
+      ],
+      "random": [
+        [
+          3,
+          2,
+          2
+        ],
+        [
+          3,
+          2,
+          2
+        ]
+      ],
+      "guided": [
+        [
+          3,
+          4,
+          4
+        ],
+        [
+          2,
+          3,
+          2
+        ]
+      ]
+    },
+    "hashes": [
+      "3f08d25d39dae3a6e1671c2bc1a286e8a66b4140c8ece5636b4f1926c8ce655a",
+      "614f598a4ddff1d2ddbf3ecfa822476b7b217b870189c05b96655e619893745c"
+    ],
+    "choice": {
+      "initial": 0,
+      "training": 1,
+      "model": 1,
+      "random": 1,
+      "guided": 1
+    },
+    "scores": {
+      "initial": 0,
+      "training": 50,
+      "model": 50,
+      "random": 50,
+      "guided": 50
+    }
+  },
+  {
+    "case": "i2",
+    "first": "gpt-6-luna",
+    "second": "gpt-6.2-astra",
+    "tests": {
+      "model": "cr",
+      "random": "+.",
+      "guided": "cr"
+    },
+    "observed_errors": [
+      0,
+      0
+    ],
+    "predictions": {
+      "model": [
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "random": [
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          4
+        ]
+      ],
+      "guided": [
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          2
+        ]
+      ]
+    },
+    "hashes": [
+      "42b8b56bbb0020c6baa7f3d715f4956cc1d31853b6cf32d0260a51a96ed47cb0",
+      "42b8b56bbb0020c6baa7f3d715f4956cc1d31853b6cf32d0260a51a96ed47cb0"
+    ],
+    "choice": {
+      "initial": 0,
+      "training": 0,
+      "model": 0,
+      "random": 0,
+      "guided": 0
+    },
+    "scores": {
+      "initial": 8,
+      "training": 8,
+      "model": 8,
+      "random": 8,
+      "guided": 8
+    }
+  },
+  {
+    "case": "i2",
+    "first": "gpt-6-luna",
+    "second": "gpt-6.2-sol",
+    "tests": {
+      "model": "cr",
+      "random": "+.",
+      "guided": "cr"
+    },
+    "observed_errors": [
+      0,
+      0
+    ],
+    "predictions": {
+      "model": [
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "random": [
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          4
+        ]
+      ],
+      "guided": [
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          2
+        ]
+      ]
+    },
+    "hashes": [
+      "42b8b56bbb0020c6baa7f3d715f4956cc1d31853b6cf32d0260a51a96ed47cb0",
+      "42b8b56bbb0020c6baa7f3d715f4956cc1d31853b6cf32d0260a51a96ed47cb0"
+    ],
+    "choice": {
+      "initial": 0,
+      "training": 0,
+      "model": 0,
+      "random": 0,
+      "guided": 0
+    },
+    "scores": {
+      "initial": 8,
+      "training": 8,
+      "model": 8,
+      "random": 8,
+      "guided": 8
+    }
+  },
+  {
+    "case": "i3",
+    "first": "gpt-6-luna",
+    "second": "gpt-6.2-astra",
+    "tests": {
+      "model": "rcr",
+      "random": ".-.",
+      "guided": "rcr"
+    },
+    "observed_errors": [
+      2,
+      0
+    ],
+    "predictions": {
+      "model": [
+        [
+          3,
+          4,
+          4
+        ],
+        [
+          2,
+          3,
+          2
+        ]
+      ],
+      "random": [
+        [
+          3,
+          2,
+          2
+        ],
+        [
+          3,
+          2,
+          2
+        ]
+      ],
+      "guided": [
+        [
+          3,
+          4,
+          4
+        ],
+        [
+          2,
+          3,
+          2
+        ]
+      ]
+    },
+    "hashes": [
+      "3f08d25d39dae3a6e1671c2bc1a286e8a66b4140c8ece5636b4f1926c8ce655a",
+      "5b357bb79206a43357452498f724daf9d8d1997afcd5db4689e44552c0d1f1ec"
+    ],
+    "choice": {
+      "initial": 0,
+      "training": 1,
+      "model": 1,
+      "random": 1,
+      "guided": 1
+    },
+    "scores": {
+      "initial": 0,
+      "training": 6,
+      "model": 6,
+      "random": 6,
+      "guided": 6
+    }
+  },
+  {
+    "case": "i3",
+    "first": "gpt-6-luna",
+    "second": "gpt-6.2-sol",
+    "tests": {
+      "model": "rcr",
+      "random": ".-.",
+      "guided": "rcr"
+    },
+    "observed_errors": [
+      2,
+      0
+    ],
+    "predictions": {
+      "model": [
+        [
+          3,
+          4,
+          4
+        ],
+        [
+          2,
+          3,
+          2
+        ]
+      ],
+      "random": [
+        [
+          3,
+          2,
+          2
+        ],
+        [
+          3,
+          2,
+          2
+        ]
+      ],
+      "guided": [
+        [
+          3,
+          4,
+          4
+        ],
+        [
+          2,
+          3,
+          2
+        ]
+      ]
+    },
+    "hashes": [
+      "3f08d25d39dae3a6e1671c2bc1a286e8a66b4140c8ece5636b4f1926c8ce655a",
+      "614f598a4ddff1d2ddbf3ecfa822476b7b217b870189c05b96655e619893745c"
+    ],
+    "choice": {
+      "initial": 0,
+      "training": 1,
+      "model": 1,
+      "random": 1,
+      "guided": 1
+    },
+    "scores": {
+      "initial": 0,
+      "training": 6,
+      "model": 6,
+      "random": 6,
+      "guided": 6
+    }
+  }
+]

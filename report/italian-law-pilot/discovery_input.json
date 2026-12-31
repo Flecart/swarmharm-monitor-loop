@@ -1,0 +1,15 @@
+{
+  "language": "it",
+  "task": "Esamina la disciplina seguente per un gruppo che deve tradurla in regole eseguibili. Usa solo il materiale qui riportato. Puoi motivare più interpretazioni o segnalare che mancano dati. Non dare consigli a un contribuente.",
+  "material": [
+    "A. Il tributo riguarda il possesso di immobili. Le abitazioni principali ordinarie e le loro pertinenze sono esenti.",
+    "B. Ai fini della definizione di abitazione principale si considera una singola unità immobiliare urbana in cui il possessore e il suo nucleo familiare hanno sia la dimora abituale sia la residenza anagrafica.",
+    "C. Se i componenti del nucleo familiare fissano dimora abituale e residenza anagrafica in immobili distinti nello stesso comune, il nucleo usufruisce dei benefici per una sola abitazione e le relative pertinenze."
+  ],
+  "scope": "Considera soltanto persone fisiche, ciascuna proprietaria esclusiva della propria unità abitativa ordinaria. Escludi le categorie di pregio, le assimilazioni, le pertinenze e i regimi speciali.",
+  "response": [
+    "Indica al massimo due questioni, ordinate per importanza. Per ciascuna indica le clausole pertinenti e separa testo, interpretazioni e ipotesi aggiuntive.",
+    "Fornisci fatti concreti che permettano a un giurista di valutare la questione. Specifica che cosa cambierebbe nell'esito e per quale ragione.",
+    "Spiega quale dato, argomento o fonte servirebbe a risolvere la questione e quali conclusioni sono già giustificate. Se non trovi questioni segnala il motivo."
+  ]
+}

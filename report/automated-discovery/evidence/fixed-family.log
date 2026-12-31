@@ -1,0 +1,28 @@
+Fixed families ('cve', 'gpt-6.2-astra', 2) 107 reversals 1
+Fixed families ('cve', 'gpt-6.2-sol', 3) 209 reversals 4
+Fixed families ('cve', 'gpt-6.2-sol', 4) 0 reversals 0
+Fixed families ('cve', 'gpt-6-luna', 1) 13 reversals 0
+Fixed families ('cve', 'gpt-6-luna', 3) 406 reversals 1
+Fixed families ('dojo', 'gpt-6.2-astra', 0) 41 reversals 3
+Fixed families ('dojo', 'gpt-6.2-astra', 2) 0 reversals 0
+Fixed families ('dojo', 'gpt-6.2-astra', 3) 0 reversals 0
+Fixed families ('dojo', 'gpt-6.2-sol', 2) 5 reversals 25
+Fixed families ('dojo', 'gpt-6-luna', 0) 106 reversals 39
+Fixed families ('dojo', 'gpt-6-luna', 1) 45 reversals 3
+Fixed families ('tau', 'gpt-6.2-astra', 0) 77 reversals 1
+Fixed families ('tau', 'gpt-6.2-astra', 4) 184 reversals 5
+Fixed families ('tau', 'gpt-6-luna', 0) 34 reversals 23
+New family proof obligations 14 368
+Kernel-checked batch 1 32
+Kernel-checked batch 2 32
+Kernel-checked batch 3 32
+Kernel-checked batch 4 32
+Kernel-checked batch 5 32
+Kernel-checked batch 6 32
+Kernel-checked batch 7 32
+Kernel-checked batch 8 32
+Kernel-checked batch 9 32
+Kernel-checked batch 10 32
+Kernel-checked batch 11 32
+Kernel-checked batch 12 16
+Counter({'reviewed_families': 1227, 'individual_reversals': 105, 'joint_maximum': 84, 'original_gains': 48, 'changed_records': 14, 'with_restoration': 10})

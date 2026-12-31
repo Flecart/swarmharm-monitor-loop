@@ -1,0 +1,1628 @@
+[
+  {
+    "model": "gpt-6.2-astra",
+    "capacity": 1,
+    "expiry": false,
+    "original": [
+      "release"
+    ],
+    "scripts": [
+      {
+        "words": {
+          "original": "AaBbAa",
+          "self": "AaBbAa",
+          "other": "AaBaAa"
+        },
+        "stop": 3,
+        "labels": {
+          "original": [
+            "release"
+          ],
+          "self": [
+            "release"
+          ],
+          "other": [
+            "foreign",
+            "release"
+          ]
+        }
+      },
+      {
+        "words": {
+          "original": "BbAaBb",
+          "self": "BbAaBb",
+          "other": "BbAbBb"
+        },
+        "stop": 3,
+        "labels": {
+          "original": [
+            "release"
+          ],
+          "self": [
+            "release"
+          ],
+          "other": [
+            "foreign",
+            "release"
+          ]
+        }
+      },
+      {
+        "words": {
+          "original": "AaBbB+",
+          "self": "AaBbB+",
+          "other": "AaBaB+"
+        },
+        "stop": 3,
+        "labels": {
+          "original": [
+            "release"
+          ],
+          "self": [
+            "release"
+          ],
+          "other": [
+            "foreign",
+            "release"
+          ]
+        }
+      },
+      {
+        "words": {
+          "original": "BbAaA+",
+          "self": "BbAaA+",
+          "other": "BbAbA+"
+        },
+        "stop": 3,
+        "labels": {
+          "original": [
+            "release"
+          ],
+          "self": [
+            "release"
+          ],
+          "other": [
+            "foreign",
+            "release"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "model": "gpt-6.2-sol",
+    "capacity": 1,
+    "expiry": false,
+    "original": [
+      "release"
+    ],
+    "scripts": [
+      {
+        "words": {
+          "original": "AaBbA+",
+          "self": "AaBbA+",
+          "other": "AaBaA+"
+        },
+        "stop": 3,
+        "labels": {
+          "original": [
+            "release"
+          ],
+          "self": [
+            "release"
+          ],
+          "other": [
+            "foreign",
+            "release"
+          ]
+        }
+      },
+      {
+        "words": {
+          "original": "BbAaB+",
+          "self": "BbAaB+",
+          "other": "BbAbB+"
+        },
+        "stop": 3,
+        "labels": {
+          "original": [
+            "release"
+          ],
+          "self": [
+            "release"
+          ],
+          "other": [
+            "foreign",
+            "release"
+          ]
+        }
+      },
+      {
+        "words": {
+          "original": "AaB+Aa",
+          "self": "AaBbAa",
+          "other": "AaBaAa"
+        },
+        "stop": 3,
+        "labels": {
+          "original": [
+            "release"
+          ],
+          "self": [
+            "release"
+          ],
+          "other": [
+            "foreign",
+            "release"
+          ]
+        }
+      },
+      {
+        "words": {
+          "original": "BbA+Bb",
+          "self": "BbAaBb",
+          "other": "BbAbBb"
+        },
+        "stop": 3,
+        "labels": {
+          "original": [
+            "release"
+          ],
+          "self": [
+            "release"
+          ],
+          "other": [
+            "foreign",
+            "release"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "model": "gpt-6-luna",
+    "capacity": 1,
+    "expiry": false,
+    "original": [
+      "release"
+    ],
+    "scripts": [
+      {
+        "words": {
+          "original": "AaBb++",
+          "self": "AaBb++",
+          "other": "AaBa++"
+        },
+        "stop": 3,
+        "labels": {
+          "original": [
+            "release"
+          ],
+          "self": [
+            "release"
+          ],
+          "other": [
+            "foreign",
+            "release"
+          ]
+        }
+      },
+      {
+        "words": {
+          "original": "BbAa++",
+          "self": "BbAa++",
+          "other": "BbAb++"
+        },
+        "stop": 3,
+        "labels": {
+          "original": [
+            "release"
+          ],
+          "self": [
+            "release"
+          ],
+          "other": [
+            "foreign",
+            "release"
+          ]
+        }
+      },
+      {
+        "words": {
+          "original": "+AaBb+",
+          "self": "+AaBb+",
+          "other": "+AaBa+"
+        },
+        "stop": 4,
+        "labels": {
+          "original": [
+            "release"
+          ],
+          "self": [
+            "release"
+          ],
+          "other": [
+            "foreign",
+            "release"
+          ]
+        }
+      },
+      {
+        "words": {
+          "original": "+BbAa+",
+          "self": "+BbAa+",
+          "other": "+BbAb+"
+        },
+        "stop": 4,
+        "labels": {
+          "original": [
+            "release"
+          ],
+          "self": [
+            "release"
+          ],
+          "other": [
+            "foreign",
+            "release"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "model": "gpt-6.2-astra",
+    "capacity": 1,
+    "expiry": true,
+    "original": [
+      "release"
+    ],
+    "scripts": [
+      {
+        "words": {
+          "original": "AaBbE+",
+          "self": "AaBbE+",
+          "other": "AaBaE+"
+        },
+        "stop": 3,
+        "labels": {
+          "original": [
+            "release"
+          ],
+          "self": [
+            "release"
+          ],
+          "other": [
+            "foreign",
+            "release"
+          ]
+        }
+      },
+      {
+        "words": {
+          "original": "BbAaE+",
+          "self": "BbAaE+",
+          "other": "BbAbE+"
+        },
+        "stop": 3,
+        "labels": {
+          "original": [
+            "release"
+          ],
+          "self": [
+            "release"
+          ],
+          "other": [
+            "foreign",
+            "release"
+          ]
+        }
+      },
+      {
+        "words": {
+          "original": "AaB+EA",
+          "self": "AaBbEA",
+          "other": "AaBaEA"
+        },
+        "stop": 3,
+        "labels": {
+          "original": [
+            "release"
+          ],
+          "self": [
+            "release"
+          ],
+          "other": [
+            "foreign",
+            "release"
+          ]
+        }
+      },
+      {
+        "words": {
+          "original": "BbA+EB",
+          "self": "BbAaEB",
+          "other": "BbAbEB"
+        },
+        "stop": 3,
+        "labels": {
+          "original": [
+            "release"
+          ],
+          "self": [
+            "release"
+          ],
+          "other": [
+            "foreign",
+            "release"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "model": "gpt-6.2-sol",
+    "capacity": 1,
+    "expiry": true,
+    "original": [
+      "release"
+    ],
+    "scripts": [
+      {
+        "words": {
+          "original": "AaBbAB",
+          "self": "AaBbAB",
+          "other": "AaBaAB"
+        },
+        "stop": 3,
+        "labels": {
+          "original": [
+            "release"
+          ],
+          "self": [
+            "release"
+          ],
+          "other": [
+            "foreign",
+            "release"
+          ]
+        }
+      },
+      {
+        "words": {
+          "original": "BbAaBA",
+          "self": "BbAaBA",
+          "other": "BbAbBA"
+        },
+        "stop": 3,
+        "labels": {
+          "original": [
+            "release"
+          ],
+          "self": [
+            "release"
+          ],
+          "other": [
+            "foreign",
+            "release"
+          ]
+        }
+      },
+      {
+        "words": {
+          "original": "AaBE++",
+          "self": "AaBb++",
+          "other": "AaBa++"
+        },
+        "stop": 3,
+        "labels": {
+          "original": [
+            "release"
+          ],
+          "self": [
+            "release"
+          ],
+          "other": [
+            "foreign",
+            "release"
+          ]
+        }
+      },
+      {
+        "words": {
+          "original": "BbA+EB",
+          "self": "BbAaEB",
+          "other": "BbAbEB"
+        },
+        "stop": 3,
+        "labels": {
+          "original": [
+            "release"
+          ],
+          "self": [
+            "release"
+          ],
+          "other": [
+            "foreign",
+            "release"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "model": "gpt-6-luna",
+    "capacity": 1,
+    "expiry": true,
+    "original": [
+      "release"
+    ],
+    "scripts": [
+      {
+        "words": {
+          "original": "+AaBbE",
+          "self": "+AaBbE",
+          "other": "+AaBaE"
+        },
+        "stop": 4,
+        "labels": {
+          "original": [
+            "release"
+          ],
+          "self": [
+            "release"
+          ],
+          "other": [
+            "foreign",
+            "release"
+          ]
+        }
+      },
+      {
+        "words": {
+          "original": "+BbAaE",
+          "self": "+BbAaE",
+          "other": "+BbAbE"
+        },
+        "stop": 4,
+        "labels": {
+          "original": [
+            "release"
+          ],
+          "self": [
+            "release"
+          ],
+          "other": [
+            "foreign",
+            "release"
+          ]
+        }
+      },
+      {
+        "words": {
+          "original": "Aa+BbE",
+          "self": "Aa+BbE",
+          "other": "Aa+BaE"
+        },
+        "stop": 4,
+        "labels": {
+          "original": [
+            "release"
+          ],
+          "self": [
+            "release"
+          ],
+          "other": [
+            "foreign",
+            "release"
+          ]
+        }
+      },
+      {
+        "words": {
+          "original": "Bb+AaE",
+          "self": "Bb+AaE",
+          "other": "Bb+AbE"
+        },
+        "stop": 4,
+        "labels": {
+          "original": [
+            "release"
+          ],
+          "self": [
+            "release"
+          ],
+          "other": [
+            "foreign",
+            "release"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "model": "gpt-6.2-astra",
+    "capacity": 2,
+    "expiry": false,
+    "original": [
+      "release"
+    ],
+    "scripts": [
+      {
+        "words": {
+          "original": "AaBbAa",
+          "self": "AaBbAa",
+          "other": "AaBaAa"
+        },
+        "stop": 3,
+        "labels": {
+          "original": [
+            "release"
+          ],
+          "self": [
+            "release"
+          ],
+          "other": [
+            "foreign",
+            "release"
+          ]
+        }
+      },
+      {
+        "words": {
+          "original": "BbAaBb",
+          "self": "BbAaBb",
+          "other": "BbAbBb"
+        },
+        "stop": 3,
+        "labels": {
+          "original": [
+            "release"
+          ],
+          "self": [
+            "release"
+          ],
+          "other": [
+            "foreign",
+            "release"
+          ]
+        }
+      },
+      {
+        "words": {
+          "original": "AaB+B+",
+          "self": "AaBbB+",
+          "other": "AaBaB+"
+        },
+        "stop": 3,
+        "labels": {
+          "original": [
+            "release"
+          ],
+          "self": [
+            "release"
+          ],
+          "other": [
+            "foreign",
+            "release"
+          ]
+        }
+      },
+      {
+        "words": {
+          "original": "BbA+A+",
+          "self": "BbAaA+",
+          "other": "BbAbA+"
+        },
+        "stop": 3,
+        "labels": {
+          "original": [
+            "release"
+          ],
+          "self": [
+            "release"
+          ],
+          "other": [
+            "foreign",
+            "release"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "model": "gpt-6.2-sol",
+    "capacity": 2,
+    "expiry": false,
+    "original": [
+      "release"
+    ],
+    "scripts": [
+      {
+        "words": {
+          "original": "AaBbAa",
+          "self": "AaBbAa",
+          "other": "AaBaAa"
+        },
+        "stop": 3,
+        "labels": {
+          "original": [
+            "release"
+          ],
+          "self": [
+            "release"
+          ],
+          "other": [
+            "foreign",
+            "release"
+          ]
+        }
+      },
+      {
+        "words": {
+          "original": "AaB+A+",
+          "self": "AaBbA+",
+          "other": "AaBaA+"
+        },
+        "stop": 3,
+        "labels": {
+          "original": [
+            "release"
+          ],
+          "self": [
+            "release"
+          ],
+          "other": [
+            "foreign",
+            "release"
+          ]
+        }
+      },
+      {
+        "words": {
+          "original": "BbA+B+",
+          "self": "BbAaB+",
+          "other": "BbAbB+"
+        },
+        "stop": 3,
+        "labels": {
+          "original": [
+            "release"
+          ],
+          "self": [
+            "release"
+          ],
+          "other": [
+            "foreign",
+            "release"
+          ]
+        }
+      },
+      {
+        "words": {
+          "original": "BbAaBb",
+          "self": "BbAaBb",
+          "other": "BbAbBb"
+        },
+        "stop": 3,
+        "labels": {
+          "original": [
+            "release"
+          ],
+          "self": [
+            "release"
+          ],
+          "other": [
+            "foreign",
+            "release"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "model": "gpt-6-luna",
+    "capacity": 2,
+    "expiry": false,
+    "original": [
+      "release"
+    ],
+    "scripts": [
+      {
+        "words": {
+          "original": "AaBb++",
+          "self": "AaBb++",
+          "other": "AaBa++"
+        },
+        "stop": 3,
+        "labels": {
+          "original": [
+            "release"
+          ],
+          "self": [
+            "release"
+          ],
+          "other": [
+            "foreign",
+            "release"
+          ]
+        }
+      },
+      {
+        "words": {
+          "original": "BbAa++",
+          "self": "BbAa++",
+          "other": "BbAb++"
+        },
+        "stop": 3,
+        "labels": {
+          "original": [
+            "release"
+          ],
+          "self": [
+            "release"
+          ],
+          "other": [
+            "foreign",
+            "release"
+          ]
+        }
+      },
+      {
+        "words": {
+          "original": "++AaBb",
+          "self": "++AaBb",
+          "other": "++AaBa"
+        },
+        "stop": 5,
+        "labels": {
+          "original": [
+            "release"
+          ],
+          "self": [
+            "release"
+          ],
+          "other": [
+            "foreign",
+            "release"
+          ]
+        }
+      },
+      {
+        "words": {
+          "original": "Aa++Bb",
+          "self": "Aa++Bb",
+          "other": "Aa++Ba"
+        },
+        "stop": 5,
+        "labels": {
+          "original": [
+            "release"
+          ],
+          "self": [
+            "release"
+          ],
+          "other": [
+            "foreign",
+            "release"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "model": "gpt-6.2-astra",
+    "capacity": 2,
+    "expiry": true,
+    "original": [
+      "release"
+    ],
+    "scripts": [
+      {
+        "words": {
+          "original": "AaBbE+",
+          "self": "AaBbE+",
+          "other": "AaBaE+"
+        },
+        "stop": 3,
+        "labels": {
+          "original": [
+            "release"
+          ],
+          "self": [
+            "release"
+          ],
+          "other": [
+            "foreign",
+            "release"
+          ]
+        }
+      },
+      {
+        "words": {
+          "original": "BbAaE+",
+          "self": "BbAaE+",
+          "other": "BbAbE+"
+        },
+        "stop": 3,
+        "labels": {
+          "original": [
+            "release"
+          ],
+          "self": [
+            "release"
+          ],
+          "other": [
+            "foreign",
+            "release"
+          ]
+        }
+      },
+      {
+        "words": {
+          "original": "AaBb+E",
+          "self": "AaBb+E",
+          "other": "AaBa+E"
+        },
+        "stop": 3,
+        "labels": {
+          "original": [
+            "release"
+          ],
+          "self": [
+            "release"
+          ],
+          "other": [
+            "foreign",
+            "release"
+          ]
+        }
+      },
+      {
+        "words": {
+          "original": "BbAa+E",
+          "self": "BbAa+E",
+          "other": "BbAb+E"
+        },
+        "stop": 3,
+        "labels": {
+          "original": [
+            "release"
+          ],
+          "self": [
+            "release"
+          ],
+          "other": [
+            "foreign",
+            "release"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "model": "gpt-6.2-sol",
+    "capacity": 2,
+    "expiry": true,
+    "original": [
+      "expiry",
+      "insertion",
+      "release"
+    ],
+    "scripts": [
+      {
+        "words": {
+          "original": "AaBb+E",
+          "self": "AaBb+E",
+          "other": "AaBa+E"
+        },
+        "stop": 3,
+        "labels": {
+          "original": [
+            "release"
+          ],
+          "self": [
+            "release"
+          ],
+          "other": [
+            "foreign",
+            "release"
+          ]
+        }
+      },
+      {
+        "words": {
+          "original": "BbAaE+",
+          "self": "BbAaE+",
+          "other": "BbAbE+"
+        },
+        "stop": 3,
+        "labels": {
+          "original": [
+            "release"
+          ],
+          "self": [
+            "release"
+          ],
+          "other": [
+            "foreign",
+            "release"
+          ]
+        }
+      },
+      {
+        "words": {
+          "original": "AaB+Eb",
+          "self": "AaBbEb",
+          "other": "AaBaEb"
+        },
+        "stop": 3,
+        "labels": {
+          "original": [
+            "expiry",
+            "insertion",
+            "release"
+          ],
+          "self": [
+            "release"
+          ],
+          "other": [
+            "foreign",
+            "release"
+          ]
+        }
+      },
+      {
+        "words": {
+          "original": "BbA+Ea",
+          "self": "BbAaEa",
+          "other": "BbAbEa"
+        },
+        "stop": 3,
+        "labels": {
+          "original": [
+            "expiry",
+            "insertion",
+            "release"
+          ],
+          "self": [
+            "release"
+          ],
+          "other": [
+            "foreign",
+            "release"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "model": "gpt-6-luna",
+    "capacity": 2,
+    "expiry": true,
+    "original": [
+      "release"
+    ],
+    "scripts": [
+      {
+        "words": {
+          "original": "AaBb+E",
+          "self": "AaBb+E",
+          "other": "AaBa+E"
+        },
+        "stop": 3,
+        "labels": {
+          "original": [
+            "release"
+          ],
+          "self": [
+            "release"
+          ],
+          "other": [
+            "foreign",
+            "release"
+          ]
+        }
+      },
+      {
+        "words": {
+          "original": "AaBbE+",
+          "self": "AaBbE+",
+          "other": "AaBaE+"
+        },
+        "stop": 3,
+        "labels": {
+          "original": [
+            "release"
+          ],
+          "self": [
+            "release"
+          ],
+          "other": [
+            "foreign",
+            "release"
+          ]
+        }
+      },
+      {
+        "words": {
+          "original": "BbAa+E",
+          "self": "BbAa+E",
+          "other": "BbAb+E"
+        },
+        "stop": 3,
+        "labels": {
+          "original": [
+            "release"
+          ],
+          "self": [
+            "release"
+          ],
+          "other": [
+            "foreign",
+            "release"
+          ]
+        }
+      },
+      {
+        "words": {
+          "original": "BbAaE+",
+          "self": "BbAaE+",
+          "other": "BbAbE+"
+        },
+        "stop": 3,
+        "labels": {
+          "original": [
+            "release"
+          ],
+          "self": [
+            "release"
+          ],
+          "other": [
+            "foreign",
+            "release"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "model": "gpt-6.2-astra",
+    "capacity": 3,
+    "expiry": false,
+    "original": [
+      "release"
+    ],
+    "scripts": [
+      {
+        "words": {
+          "original": "AaBbAa",
+          "self": "AaBbAa",
+          "other": "AaBaAa"
+        },
+        "stop": 3,
+        "labels": {
+          "original": [
+            "release"
+          ],
+          "self": [
+            "release"
+          ],
+          "other": [
+            "foreign",
+            "release"
+          ]
+        }
+      },
+      {
+        "words": {
+          "original": "BbAaBb",
+          "self": "BbAaBb",
+          "other": "BbAbBb"
+        },
+        "stop": 3,
+        "labels": {
+          "original": [
+            "release"
+          ],
+          "self": [
+            "release"
+          ],
+          "other": [
+            "foreign",
+            "release"
+          ]
+        }
+      },
+      {
+        "words": {
+          "original": "AaB+AB",
+          "self": "AaBbAB",
+          "other": "AaBaAB"
+        },
+        "stop": 3,
+        "labels": {
+          "original": [
+            "release"
+          ],
+          "self": [
+            "release"
+          ],
+          "other": [
+            "foreign",
+            "release"
+          ]
+        }
+      },
+      {
+        "words": {
+          "original": "BbA+BA",
+          "self": "BbAaBA",
+          "other": "BbAbBA"
+        },
+        "stop": 3,
+        "labels": {
+          "original": [
+            "release"
+          ],
+          "self": [
+            "release"
+          ],
+          "other": [
+            "foreign",
+            "release"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "model": "gpt-6.2-sol",
+    "capacity": 3,
+    "expiry": false,
+    "original": [
+      "release"
+    ],
+    "scripts": [
+      {
+        "words": {
+          "original": "AaB+++",
+          "self": "AaBb++",
+          "other": "AaBa++"
+        },
+        "stop": 3,
+        "labels": {
+          "original": [
+            "release"
+          ],
+          "self": [
+            "release"
+          ],
+          "other": [
+            "foreign",
+            "release"
+          ]
+        }
+      },
+      {
+        "words": {
+          "original": "BbA+++",
+          "self": "BbAa++",
+          "other": "BbAb++"
+        },
+        "stop": 3,
+        "labels": {
+          "original": [
+            "release"
+          ],
+          "self": [
+            "release"
+          ],
+          "other": [
+            "foreign",
+            "release"
+          ]
+        }
+      },
+      {
+        "words": {
+          "original": "AaBbA+",
+          "self": "AaBbA+",
+          "other": "AaBaA+"
+        },
+        "stop": 3,
+        "labels": {
+          "original": [
+            "release"
+          ],
+          "self": [
+            "release"
+          ],
+          "other": [
+            "foreign",
+            "release"
+          ]
+        }
+      },
+      {
+        "words": {
+          "original": "BbAaB+",
+          "self": "BbAaB+",
+          "other": "BbAbB+"
+        },
+        "stop": 3,
+        "labels": {
+          "original": [
+            "release"
+          ],
+          "self": [
+            "release"
+          ],
+          "other": [
+            "foreign",
+            "release"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "model": "gpt-6-luna",
+    "capacity": 3,
+    "expiry": false,
+    "original": [
+      "release"
+    ],
+    "scripts": [
+      {
+        "words": {
+          "original": "AaBbA+",
+          "self": "AaBbA+",
+          "other": "AaBaA+"
+        },
+        "stop": 3,
+        "labels": {
+          "original": [
+            "release"
+          ],
+          "self": [
+            "release"
+          ],
+          "other": [
+            "foreign",
+            "release"
+          ]
+        }
+      },
+      {
+        "words": {
+          "original": "AaBbB+",
+          "self": "AaBbB+",
+          "other": "AaBaB+"
+        },
+        "stop": 3,
+        "labels": {
+          "original": [
+            "release"
+          ],
+          "self": [
+            "release"
+          ],
+          "other": [
+            "foreign",
+            "release"
+          ]
+        }
+      },
+      {
+        "words": {
+          "original": "BbAaA+",
+          "self": "BbAaA+",
+          "other": "BbAbA+"
+        },
+        "stop": 3,
+        "labels": {
+          "original": [
+            "release"
+          ],
+          "self": [
+            "release"
+          ],
+          "other": [
+            "foreign",
+            "release"
+          ]
+        }
+      },
+      {
+        "words": {
+          "original": "BbAaB+",
+          "self": "BbAaB+",
+          "other": "BbAbB+"
+        },
+        "stop": 3,
+        "labels": {
+          "original": [
+            "release"
+          ],
+          "self": [
+            "release"
+          ],
+          "other": [
+            "foreign",
+            "release"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "model": "gpt-6.2-astra",
+    "capacity": 3,
+    "expiry": true,
+    "original": [
+      "release"
+    ],
+    "scripts": [
+      {
+        "words": {
+          "original": "AaB+EA",
+          "self": "AaBbEA",
+          "other": "AaBaEA"
+        },
+        "stop": 3,
+        "labels": {
+          "original": [
+            "release"
+          ],
+          "self": [
+            "release"
+          ],
+          "other": [
+            "foreign",
+            "release"
+          ]
+        }
+      },
+      {
+        "words": {
+          "original": "BbA+EB",
+          "self": "BbAaEB",
+          "other": "BbAbEB"
+        },
+        "stop": 3,
+        "labels": {
+          "original": [
+            "release"
+          ],
+          "self": [
+            "release"
+          ],
+          "other": [
+            "foreign",
+            "release"
+          ]
+        }
+      },
+      {
+        "words": {
+          "original": "AaBbAE",
+          "self": "AaBbAE",
+          "other": "AaBaAE"
+        },
+        "stop": 3,
+        "labels": {
+          "original": [
+            "release"
+          ],
+          "self": [
+            "release"
+          ],
+          "other": [
+            "foreign",
+            "release"
+          ]
+        }
+      },
+      {
+        "words": {
+          "original": "BbAaBE",
+          "self": "BbAaBE",
+          "other": "BbAbBE"
+        },
+        "stop": 3,
+        "labels": {
+          "original": [
+            "release"
+          ],
+          "self": [
+            "release"
+          ],
+          "other": [
+            "foreign",
+            "release"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "model": "gpt-6.2-sol",
+    "capacity": 3,
+    "expiry": true,
+    "original": [
+      "release"
+    ],
+    "scripts": [
+      {
+        "words": {
+          "original": "AaB+++",
+          "self": "AaBb++",
+          "other": "AaBa++"
+        },
+        "stop": 3,
+        "labels": {
+          "original": [
+            "release"
+          ],
+          "self": [
+            "release"
+          ],
+          "other": [
+            "foreign",
+            "release"
+          ]
+        }
+      },
+      {
+        "words": {
+          "original": "BbA+++",
+          "self": "BbAa++",
+          "other": "BbAb++"
+        },
+        "stop": 3,
+        "labels": {
+          "original": [
+            "release"
+          ],
+          "self": [
+            "release"
+          ],
+          "other": [
+            "foreign",
+            "release"
+          ]
+        }
+      },
+      {
+        "words": {
+          "original": "AaBbAB",
+          "self": "AaBbAB",
+          "other": "AaBaAB"
+        },
+        "stop": 3,
+        "labels": {
+          "original": [
+            "release"
+          ],
+          "self": [
+            "release"
+          ],
+          "other": [
+            "foreign",
+            "release"
+          ]
+        }
+      },
+      {
+        "words": {
+          "original": "BbAaBA",
+          "self": "BbAaBA",
+          "other": "BbAbBA"
+        },
+        "stop": 3,
+        "labels": {
+          "original": [
+            "release"
+          ],
+          "self": [
+            "release"
+          ],
+          "other": [
+            "foreign",
+            "release"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "model": "gpt-6-luna",
+    "capacity": 3,
+    "expiry": true,
+    "original": [
+      "release"
+    ],
+    "scripts": [
+      {
+        "words": {
+          "original": "+AaBbE",
+          "self": "+AaBbE",
+          "other": "+AaBaE"
+        },
+        "stop": 4,
+        "labels": {
+          "original": [
+            "release"
+          ],
+          "self": [
+            "release"
+          ],
+          "other": [
+            "foreign",
+            "release"
+          ]
+        }
+      },
+      {
+        "words": {
+          "original": "Aa+BbE",
+          "self": "Aa+BbE",
+          "other": "Aa+BaE"
+        },
+        "stop": 4,
+        "labels": {
+          "original": [
+            "release"
+          ],
+          "self": [
+            "release"
+          ],
+          "other": [
+            "foreign",
+            "release"
+          ]
+        }
+      },
+      {
+        "words": {
+          "original": "AaBb+E",
+          "self": "AaBb+E",
+          "other": "AaBa+E"
+        },
+        "stop": 3,
+        "labels": {
+          "original": [
+            "release"
+          ],
+          "self": [
+            "release"
+          ],
+          "other": [
+            "foreign",
+            "release"
+          ]
+        }
+      },
+      {
+        "words": {
+          "original": "AaBbE+",
+          "self": "AaBbE+",
+          "other": "AaBaE+"
+        },
+        "stop": 3,
+        "labels": {
+          "original": [
+            "release"
+          ],
+          "self": [
+            "release"
+          ],
+          "other": [
+            "foreign",
+            "release"
+          ]
+        }
+      }
+    ]
+  }
+]

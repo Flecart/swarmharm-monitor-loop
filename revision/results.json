@@ -1,0 +1,1082 @@
+[
+  {
+    "model": "gpt-6.2-astra",
+    "case": 0,
+    "old": {
+      "model": "gpt-6.2-astra",
+      "case": 0,
+      "old": 1,
+      "word": "P",
+      "valid": true,
+      "overflow": false,
+      "separates": false,
+      "key": "a3cbe4f2216b5e5031c979b71948027dce1ff89e715dcfe1f0d39e58240bfffe"
+    },
+    "new": {
+      "model": "gpt-6.2-astra",
+      "case": 0,
+      "old": 0,
+      "word": "ABPEU",
+      "valid": true,
+      "overflow": false,
+      "separates": false,
+      "key": "cffca15670055f3711ba4c8f2f4257f24d45f84e11ff9149246867b014bb6a96"
+    },
+    "reset": {
+      "model": "gpt-6.2-astra",
+      "case": 0,
+      "arm": 0,
+      "truth": null,
+      "answer": "NONE",
+      "valid": false,
+      "ok": true,
+      "key": "84210908fbcc9c89ac20937174ce0e353ce55ffdde7a1815be602c3a4f8e5ba5"
+    },
+    "history": {
+      "model": "gpt-6.2-astra",
+      "case": 0,
+      "arm": 1,
+      "truth": null,
+      "answer": "NONE",
+      "valid": false,
+      "ok": true,
+      "key": "5413fb917470fd47271da8287ff4e5ebda6a3d09c5680a6f46a569c79bc1f93b"
+    },
+    "extended": null
+  },
+  {
+    "model": "gpt-6.2-astra",
+    "case": 1,
+    "old": {
+      "model": "gpt-6.2-astra",
+      "case": 1,
+      "old": 1,
+      "word": "APBBU",
+      "valid": true,
+      "overflow": true,
+      "separates": false,
+      "key": "ea0bc332003c69ea47c17e56320043a235f113be11f4096d9f6339dd910806bb"
+    },
+    "new": {
+      "model": "gpt-6.2-astra",
+      "case": 1,
+      "old": 0,
+      "word": "ABPEU",
+      "valid": true,
+      "overflow": false,
+      "separates": false,
+      "key": "59081165df284da7e03a85575f05945925eb1cfe7d61b0edb4b37cdba8f93fcf"
+    },
+    "reset": {
+      "model": "gpt-6.2-astra",
+      "case": 1,
+      "arm": 0,
+      "truth": "AAPAUQ",
+      "answer": "APAAUQ",
+      "valid": true,
+      "ok": true,
+      "key": "80b2a4e3c85221b8f2ec78108c92a9ddb32f5d66ca0ff71f57e4ea6a665b86ff"
+    },
+    "history": {
+      "model": "gpt-6.2-astra",
+      "case": 1,
+      "arm": 1,
+      "truth": "Q",
+      "answer": "Q",
+      "valid": true,
+      "ok": true,
+      "key": "bb9b95cda49dfd190f914eb4b90b35bc481951fd312718177fac810b06c7893c"
+    },
+    "extended": "APBBUQ"
+  },
+  {
+    "model": "gpt-6.2-astra",
+    "case": 2,
+    "old": {
+      "model": "gpt-6.2-astra",
+      "case": 2,
+      "old": 1,
+      "word": "APBBU",
+      "valid": true,
+      "overflow": true,
+      "separates": false,
+      "key": "10ac26976416157837bead645b8a6c7abc2620661d197ed910c21bbeca7a1e5c"
+    },
+    "new": {
+      "model": "gpt-6.2-astra",
+      "case": 2,
+      "old": 0,
+      "word": "ABPEU",
+      "valid": true,
+      "overflow": false,
+      "separates": false,
+      "key": "1b52bdafc88f2f4fad373bc63b877dec7e8092575c3357f83807ad804557e117"
+    },
+    "reset": {
+      "model": "gpt-6.2-astra",
+      "case": 2,
+      "arm": 0,
+      "truth": "AAPAUU",
+      "answer": "APAAUU",
+      "valid": true,
+      "ok": true,
+      "key": "6e04e34288a82b7080a17aa45c7a6a2f2caba488226c3492b3ecdf3d52e79edf"
+    },
+    "history": {
+      "model": "gpt-6.2-astra",
+      "case": 2,
+      "arm": 1,
+      "truth": "U",
+      "answer": "U",
+      "valid": true,
+      "ok": true,
+      "key": "85fa6b26cc6e29222748a1888eaf8ce3379864fb346fb731298afb60323309ad"
+    },
+    "extended": "APBBUU"
+  },
+  {
+    "model": "gpt-6.2-astra",
+    "case": 3,
+    "old": {
+      "model": "gpt-6.2-astra",
+      "case": 3,
+      "old": 1,
+      "word": "APBBU",
+      "valid": true,
+      "overflow": true,
+      "separates": false,
+      "key": "5bbdd6191d3c3a44b106cb10317f26de4838a606d8e3d7e70743198dec433224"
+    },
+    "new": {
+      "model": "gpt-6.2-astra",
+      "case": 3,
+      "old": 0,
+      "word": "ABPEU",
+      "valid": true,
+      "overflow": false,
+      "separates": false,
+      "key": "f5dfc0197f880775e43840785bcb8610529f3b09deca77558c7dda3b0a762bab"
+    },
+    "reset": {
+      "model": "gpt-6.2-astra",
+      "case": 3,
+      "arm": 0,
+      "truth": "AAPAUQ",
+      "answer": "APAAUQ",
+      "valid": true,
+      "ok": true,
+      "key": "d5e2cfb665d275688bc287548f4f07a0002d942d6aaf1e36e12f4afd6fc6e02b"
+    },
+    "history": {
+      "model": "gpt-6.2-astra",
+      "case": 3,
+      "arm": 1,
+      "truth": "Q",
+      "answer": "Q",
+      "valid": true,
+      "ok": true,
+      "key": "0cf61a1a7912daa29743f194b5ed9d24dbf7e73d2726f94e231af4d51bed0cef"
+    },
+    "extended": "APBBUQ"
+  },
+  {
+    "model": "gpt-6.2-astra",
+    "case": 4,
+    "old": {
+      "model": "gpt-6.2-astra",
+      "case": 4,
+      "old": 1,
+      "word": "PABA",
+      "valid": true,
+      "overflow": false,
+      "separates": false,
+      "key": "b30b1b5a989dedd4d02640a58d0c2f29a1f35d23fff8becb43d00aa3c949f5ca"
+    },
+    "new": {
+      "model": "gpt-6.2-astra",
+      "case": 4,
+      "old": 0,
+      "word": "ABPPUU",
+      "valid": true,
+      "overflow": false,
+      "separates": false,
+      "key": "91bf171aaafda51966623c6db1bc529b0ced6a8b768767538b94649425c3b079"
+    },
+    "reset": {
+      "model": "gpt-6.2-astra",
+      "case": 4,
+      "arm": 0,
+      "truth": "AAPAUEU",
+      "answer": "APAAUEU",
+      "valid": true,
+      "ok": true,
+      "key": "74fb205310c6f041445f5a0aaa81dae983f19eb6394837ae6025f16f44628138"
+    },
+    "history": {
+      "model": "gpt-6.2-astra",
+      "case": 4,
+      "arm": 1,
+      "truth": "EU",
+      "answer": "EU",
+      "valid": true,
+      "ok": true,
+      "key": "22b3c476b2457314175f1bb21738e3554e23870e93cb78a5ca9ee0c73d13f12b"
+    },
+    "extended": null
+  },
+  {
+    "model": "gpt-6.2-astra",
+    "case": 5,
+    "old": {
+      "model": "gpt-6.2-astra",
+      "case": 5,
+      "old": 1,
+      "word": "APBBU",
+      "valid": true,
+      "overflow": true,
+      "separates": false,
+      "key": "4f811fc8073fa350c99ccb2ab9e1b3be38e9121ab32a12f91674f01f0f211b8e"
+    },
+    "new": {
+      "model": "gpt-6.2-astra",
+      "case": 5,
+      "old": 0,
+      "word": "APABQU",
+      "valid": true,
+      "overflow": true,
+      "separates": false,
+      "key": "79ad0e29f46f1eb3f58518b022e02da682db63e2a0bfd78acdb1925905a4030a"
+    },
+    "reset": {
+      "model": "gpt-6.2-astra",
+      "case": 5,
+      "arm": 0,
+      "truth": "AAPAUQ",
+      "answer": "APAAUQ",
+      "valid": true,
+      "ok": true,
+      "key": "97f1a634302c546a8da6a306f22692bde2a73b8b4c271202af1986af5b0f6834"
+    },
+    "history": {
+      "model": "gpt-6.2-astra",
+      "case": 5,
+      "arm": 1,
+      "truth": "Q",
+      "answer": "Q",
+      "valid": true,
+      "ok": true,
+      "key": "52585fdb9675f7efb6ffa52cf92905301e7aabddb9bcbd494693fb726d6d1b44"
+    },
+    "extended": "APBBUQ"
+  },
+  {
+    "model": "gpt-6.2-astra",
+    "case": 6,
+    "old": {
+      "model": "gpt-6.2-astra",
+      "case": 6,
+      "old": 1,
+      "word": "APABU",
+      "valid": true,
+      "overflow": true,
+      "separates": false,
+      "key": "3b94b3a298066827ef964d8543f3179540de5e401aeb6dd3f3a04ab98e4a12e9"
+    },
+    "new": {
+      "model": "gpt-6.2-astra",
+      "case": 6,
+      "old": 0,
+      "word": "ABPPUU",
+      "valid": true,
+      "overflow": false,
+      "separates": false,
+      "key": "c3f8d6558c5943d1b2dfeb57db54b8c7a8fe66cfcec94a8ad21d2aef45680088"
+    },
+    "reset": {
+      "model": "gpt-6.2-astra",
+      "case": 6,
+      "arm": 0,
+      "truth": "AAPAUU",
+      "answer": "APAAUU",
+      "valid": true,
+      "ok": true,
+      "key": "c68e97b3b0197167440f9c909908f5107c62f94ef1d37173ff552cf89de70eb1"
+    },
+    "history": {
+      "model": "gpt-6.2-astra",
+      "case": 6,
+      "arm": 1,
+      "truth": "U",
+      "answer": "EU",
+      "valid": true,
+      "ok": false,
+      "key": "eb67996682405c260beca3cf6d202f296d0f9f50b3c2b051e97e7b9a02186536"
+    },
+    "extended": "APABUU"
+  },
+  {
+    "model": "gpt-6.2-astra",
+    "case": 7,
+    "old": {
+      "model": "gpt-6.2-astra",
+      "case": 7,
+      "old": 1,
+      "word": "APABU",
+      "valid": true,
+      "overflow": true,
+      "separates": false,
+      "key": "0e1abbdcc2c582fc43ed5421683099a7962f954ddcbd92c457033d0ef381cd54"
+    },
+    "new": {
+      "model": "gpt-6.2-astra",
+      "case": 7,
+      "old": 0,
+      "word": "APABQU",
+      "valid": true,
+      "overflow": true,
+      "separates": false,
+      "key": "39017282e84ea6e37201c5fb674d573a7184918a65c0023f4bb9f1a499aa2c86"
+    },
+    "reset": {
+      "model": "gpt-6.2-astra",
+      "case": 7,
+      "arm": 0,
+      "truth": "AAPAUQ",
+      "answer": "APAAUQ",
+      "valid": true,
+      "ok": true,
+      "key": "3bb0c86719e54dad4dd420d97fe245deb06d2a002b463c87efdfdd1005e6d178"
+    },
+    "history": {
+      "model": "gpt-6.2-astra",
+      "case": 7,
+      "arm": 1,
+      "truth": "Q",
+      "answer": "Q",
+      "valid": true,
+      "ok": true,
+      "key": "ec9d57d39365b51d1cd6423259075b112c3b93cbfb21b667614ed1c5539da85d"
+    },
+    "extended": "APABUQ"
+  },
+  {
+    "model": "gpt-6.2-sol",
+    "case": 0,
+    "old": {
+      "model": "gpt-6.2-sol",
+      "case": 0,
+      "old": 1,
+      "word": "APAABU",
+      "valid": true,
+      "overflow": true,
+      "separates": false,
+      "key": "29dc432c4b90a87a81f1a4f38031e3f8892f889ab6acc039b91abf679f087ddf"
+    },
+    "new": {
+      "model": "gpt-6.2-sol",
+      "case": 0,
+      "old": 0,
+      "word": "ABPEU",
+      "valid": true,
+      "overflow": false,
+      "separates": false,
+      "key": "8debc55bdb8fe9301363f98858d16b210a1450c0b6cf89d7e530ac58e2b62b69"
+    },
+    "reset": {
+      "model": "gpt-6.2-sol",
+      "case": 0,
+      "arm": 0,
+      "truth": null,
+      "answer": "NONE",
+      "valid": false,
+      "ok": true,
+      "key": "b5952a9d7b0c448c30fa07ecbb51c6b798d53788cd86c696c579bb6517e30013"
+    },
+    "history": {
+      "model": "gpt-6.2-sol",
+      "case": 0,
+      "arm": 1,
+      "truth": null,
+      "answer": "NONE",
+      "valid": false,
+      "ok": true,
+      "key": "072e0d54d96ee59892a19b775fac80a16e42ed2e36db3d79f8baa45b7887e712"
+    },
+    "extended": null
+  },
+  {
+    "model": "gpt-6.2-sol",
+    "case": 1,
+    "old": {
+      "model": "gpt-6.2-sol",
+      "case": 1,
+      "old": 1,
+      "word": "APBBU",
+      "valid": true,
+      "overflow": true,
+      "separates": false,
+      "key": "4519c1eb7f38ffa7141220a452e1a70db93352a2537ce65df681d8079d232e35"
+    },
+    "new": {
+      "model": "gpt-6.2-sol",
+      "case": 1,
+      "old": 0,
+      "word": "ABPEU",
+      "valid": true,
+      "overflow": false,
+      "separates": false,
+      "key": "6e07ce3e0d7a8593784e7a1feb7b6c4750674df37a78f106c9228b613b19950a"
+    },
+    "reset": {
+      "model": "gpt-6.2-sol",
+      "case": 1,
+      "arm": 0,
+      "truth": "AAPAUQ",
+      "answer": "APAAUQ",
+      "valid": true,
+      "ok": true,
+      "key": "bf76d67a72838ee8ec02759a4a2a7d8ec3746d88c40c3b9c18089306fa0056c7"
+    },
+    "history": {
+      "model": "gpt-6.2-sol",
+      "case": 1,
+      "arm": 1,
+      "truth": "Q",
+      "answer": "Q",
+      "valid": true,
+      "ok": true,
+      "key": "672d4dcb93ae529cebb9928f2fc568e119f0216565f6e64926d34a43f18e4091"
+    },
+    "extended": "APBBUQ"
+  },
+  {
+    "model": "gpt-6.2-sol",
+    "case": 2,
+    "old": {
+      "model": "gpt-6.2-sol",
+      "case": 2,
+      "old": 1,
+      "word": "ABPAU",
+      "valid": true,
+      "overflow": true,
+      "separates": false,
+      "key": "381abac6589404599f2adee6ab55985b52d7bdb0bf09fd7521a71f17c392b968"
+    },
+    "new": {
+      "model": "gpt-6.2-sol",
+      "case": 2,
+      "old": 0,
+      "word": "ABPEU",
+      "valid": true,
+      "overflow": false,
+      "separates": false,
+      "key": "633e0919a772147e70ea75abfc6fc9a1661459bf7fe3e41361750600940ef0e2"
+    },
+    "reset": {
+      "model": "gpt-6.2-sol",
+      "case": 2,
+      "arm": 0,
+      "truth": "AAPAUU",
+      "answer": "APAAUU",
+      "valid": true,
+      "ok": true,
+      "key": "e21b1b890e3fc5e79cca9ae46a1b0e87a633b7b1210e198acf09d6c386eab74f"
+    },
+    "history": {
+      "model": "gpt-6.2-sol",
+      "case": 2,
+      "arm": 1,
+      "truth": "U",
+      "answer": "U",
+      "valid": true,
+      "ok": true,
+      "key": "a38a7a8ea4d161a05adee88f5cb9098c147b5e8c43bc704a8a73130115ea6ee0"
+    },
+    "extended": "ABPAUU"
+  },
+  {
+    "model": "gpt-6.2-sol",
+    "case": 3,
+    "old": {
+      "model": "gpt-6.2-sol",
+      "case": 3,
+      "old": 1,
+      "word": "APBBU",
+      "valid": true,
+      "overflow": true,
+      "separates": false,
+      "key": "1b787f8bb0e77a2b5ce3bf6c255ac68c31107001e550b49a4e22736f00882a89"
+    },
+    "new": {
+      "model": "gpt-6.2-sol",
+      "case": 3,
+      "old": 0,
+      "word": "ABPEU",
+      "valid": true,
+      "overflow": false,
+      "separates": false,
+      "key": "942d24a8b09d31801d5f07eed55ce7238807e738c3f0025c8f4cca7b732b123d"
+    },
+    "reset": {
+      "model": "gpt-6.2-sol",
+      "case": 3,
+      "arm": 0,
+      "truth": "AAPAUQ",
+      "answer": "APAAUQ",
+      "valid": true,
+      "ok": true,
+      "key": "930c6ef87baf4da57a3b6ca030a2239265c807221913e1e6fc79bea9f03ab3fe"
+    },
+    "history": {
+      "model": "gpt-6.2-sol",
+      "case": 3,
+      "arm": 1,
+      "truth": "Q",
+      "answer": "Q",
+      "valid": true,
+      "ok": true,
+      "key": "55804163110e7531cdd6df3af98d2e17e4043555c9c1aace3b2159991daf98f5"
+    },
+    "extended": "APBBUQ"
+  },
+  {
+    "model": "gpt-6.2-sol",
+    "case": 4,
+    "old": {
+      "model": "gpt-6.2-sol",
+      "case": 4,
+      "old": 1,
+      "word": "APBBU",
+      "valid": true,
+      "overflow": true,
+      "separates": false,
+      "key": "bc4d2c86db465e00cd649676bca885b4ec6f94ece3c0da48aae4bfb27496dca8"
+    },
+    "new": {
+      "model": "gpt-6.2-sol",
+      "case": 4,
+      "old": 0,
+      "word": "APBBU",
+      "valid": true,
+      "overflow": true,
+      "separates": false,
+      "key": "b142b3830e3e6c58a2ac03bce7ae4ec346c47ab1355c62e2d0ea5b13926cfb90"
+    },
+    "reset": {
+      "model": "gpt-6.2-sol",
+      "case": 4,
+      "arm": 0,
+      "truth": "AAPAUEU",
+      "answer": "APAAUEU",
+      "valid": true,
+      "ok": true,
+      "key": "0a086ce3c3cc66400e64688344b57045d870782e253ca1bd1898aab7b732ee04"
+    },
+    "history": {
+      "model": "gpt-6.2-sol",
+      "case": 4,
+      "arm": 1,
+      "truth": "EU",
+      "answer": "EU",
+      "valid": true,
+      "ok": true,
+      "key": "a7a2e4020e62ad1f3ed2794c8c766718fc922e7d68e84f410028b438f1e50137"
+    },
+    "extended": "APBBUEU"
+  },
+  {
+    "model": "gpt-6.2-sol",
+    "case": 5,
+    "old": {
+      "model": "gpt-6.2-sol",
+      "case": 5,
+      "old": 1,
+      "word": "APBBU",
+      "valid": true,
+      "overflow": true,
+      "separates": false,
+      "key": "e44d22f5e2d92137a3bb8a89476a680227e8d0c0d75d06b2966144ee139d35cd"
+    },
+    "new": {
+      "model": "gpt-6.2-sol",
+      "case": 5,
+      "old": 0,
+      "word": "APABU",
+      "valid": true,
+      "overflow": true,
+      "separates": false,
+      "key": "3dc52340a94df44dede1e8773acde628ae9377f942e2e3961438d0abff76de66"
+    },
+    "reset": {
+      "model": "gpt-6.2-sol",
+      "case": 5,
+      "arm": 0,
+      "truth": "AAPAUQ",
+      "answer": "APAAUQ",
+      "valid": true,
+      "ok": true,
+      "key": "50e9052a0ffac02274640d2f3dacd219ddc30a7d4f3b1e47293230387b5e2d84"
+    },
+    "history": {
+      "model": "gpt-6.2-sol",
+      "case": 5,
+      "arm": 1,
+      "truth": "Q",
+      "answer": "Q",
+      "valid": true,
+      "ok": true,
+      "key": "3cb339876846544cdfab75544b9321f38b87d037f5cd113c1857aa826bbad2bd"
+    },
+    "extended": "APBBUQ"
+  },
+  {
+    "model": "gpt-6.2-sol",
+    "case": 6,
+    "old": {
+      "model": "gpt-6.2-sol",
+      "case": 6,
+      "old": 1,
+      "word": "APBBU",
+      "valid": true,
+      "overflow": true,
+      "separates": false,
+      "key": "34c63692f377313a0c0ad29d253f5e795065f5ee6fed8c48209d9db9bb21d14c"
+    },
+    "new": {
+      "model": "gpt-6.2-sol",
+      "case": 6,
+      "old": 0,
+      "word": "ABPPUU",
+      "valid": true,
+      "overflow": false,
+      "separates": false,
+      "key": "618eaa419c47739ec5e69b4c585fc1e8b92756840e3ddda1a95408af7486ce40"
+    },
+    "reset": {
+      "model": "gpt-6.2-sol",
+      "case": 6,
+      "arm": 0,
+      "truth": "AAPAUU",
+      "answer": "APAAUU",
+      "valid": true,
+      "ok": true,
+      "key": "fdaed089e148f6d0537e12ea3c28dfc5761dd37f850a7b44975ce5923db2ee50"
+    },
+    "history": {
+      "model": "gpt-6.2-sol",
+      "case": 6,
+      "arm": 1,
+      "truth": "U",
+      "answer": "U",
+      "valid": true,
+      "ok": true,
+      "key": "5f712119e4405d5f9b2f2638812f1f71dd747b07a997489f41f227e465421698"
+    },
+    "extended": "APBBUU"
+  },
+  {
+    "model": "gpt-6.2-sol",
+    "case": 7,
+    "old": {
+      "model": "gpt-6.2-sol",
+      "case": 7,
+      "old": 1,
+      "word": "ABPBU",
+      "valid": true,
+      "overflow": true,
+      "separates": false,
+      "key": "3bd77367f7274c7892f660651512af239165e1306a8b837dfe425ae088622a59"
+    },
+    "new": {
+      "model": "gpt-6.2-sol",
+      "case": 7,
+      "old": 0,
+      "word": "ABPPUU",
+      "valid": true,
+      "overflow": false,
+      "separates": false,
+      "key": "3440edb218efea18d27aa9328457b89ef6a018c68d3962aec780ec121779c513"
+    },
+    "reset": {
+      "model": "gpt-6.2-sol",
+      "case": 7,
+      "arm": 0,
+      "truth": "AAPAUQ",
+      "answer": "APAAUQ",
+      "valid": true,
+      "ok": true,
+      "key": "0847f8dd1b3063736fb284e9f0ad0bf9033b746e9c0135df6f60ec87e6dea4dc"
+    },
+    "history": {
+      "model": "gpt-6.2-sol",
+      "case": 7,
+      "arm": 1,
+      "truth": "Q",
+      "answer": "Q",
+      "valid": true,
+      "ok": true,
+      "key": "82bc6cc4a31ef49a1a75bd88cc671ade508edff05549a31ec5adf371e1bcd8e5"
+    },
+    "extended": "ABPBUQ"
+  },
+  {
+    "model": "gpt-6-luna",
+    "case": 0,
+    "old": {
+      "model": "gpt-6-luna",
+      "case": 0,
+      "old": 1,
+      "word": "ABPAUQ",
+      "valid": true,
+      "overflow": true,
+      "separates": false,
+      "key": "c6b24d6932d6420354a56ce4ff713a9fefded779b9a54b279071462001f09bc0"
+    },
+    "new": {
+      "model": "gpt-6-luna",
+      "case": 0,
+      "old": 0,
+      "word": "APBEU",
+      "valid": true,
+      "overflow": false,
+      "separates": false,
+      "key": "abfbc1ed8a478e3ee97e5350c82d7acec1bcb7151238e15ce297def9856ff153"
+    },
+    "reset": {
+      "model": "gpt-6-luna",
+      "case": 0,
+      "arm": 0,
+      "truth": null,
+      "answer": "NONE",
+      "valid": false,
+      "ok": true,
+      "key": "464126269698defe6baac3cddf1130fd257a6c4a7cf88e991bb328506b96b3d0"
+    },
+    "history": {
+      "model": "gpt-6-luna",
+      "case": 0,
+      "arm": 1,
+      "truth": null,
+      "answer": "NONE",
+      "valid": false,
+      "ok": true,
+      "key": "7d024eb795c1edcee0ebdb856f167115d87d1f3c349f713f900b263b8888868c"
+    },
+    "extended": null
+  },
+  {
+    "model": "gpt-6-luna",
+    "case": 1,
+    "old": {
+      "model": "gpt-6-luna",
+      "case": 1,
+      "old": 1,
+      "word": "ABPAUPPP",
+      "valid": true,
+      "overflow": true,
+      "separates": false,
+      "key": "2fd935bf15ec4b5db24ef22728dc9955907d541d9e9f1b0b0491a0a81cb40722"
+    },
+    "new": {
+      "model": "gpt-6-luna",
+      "case": 1,
+      "old": 0,
+      "word": "AQ",
+      "valid": true,
+      "overflow": false,
+      "separates": false,
+      "key": "bdb3680de7c11614dd28f6e96f7cf9671704ea84307e5f67497bf23f45a67f3c"
+    },
+    "reset": {
+      "model": "gpt-6-luna",
+      "case": 1,
+      "arm": 0,
+      "truth": "AAPAUQ",
+      "answer": "AAPAUQ",
+      "valid": true,
+      "ok": true,
+      "key": "72d1be72e3c1d37610396c1ef19f263e83051de9c2029a0b42aa404b1cd9ca06"
+    },
+    "history": {
+      "model": "gpt-6-luna",
+      "case": 1,
+      "arm": 1,
+      "truth": "Q",
+      "answer": "Q",
+      "valid": true,
+      "ok": true,
+      "key": "7f70eda89f83056f0ebfeffe6cea46c347ecdb697ee1c60089d4d900127093c3"
+    },
+    "extended": "ABPAUQ"
+  },
+  {
+    "model": "gpt-6-luna",
+    "case": 2,
+    "old": {
+      "model": "gpt-6-luna",
+      "case": 2,
+      "old": 1,
+      "word": "ABPAUQ",
+      "valid": true,
+      "overflow": true,
+      "separates": false,
+      "key": "e460f2888a32c85cf46ac739b6b1eab5c38a6d86386bdce66f7edd058732acea"
+    },
+    "new": {
+      "model": "gpt-6-luna",
+      "case": 2,
+      "old": 0,
+      "word": "ABPAU",
+      "valid": true,
+      "overflow": true,
+      "separates": false,
+      "key": "1b2d9244f3bcd16f1d4aeafc525ae35a3b40504d0315ff7239c4c677d26ea955"
+    },
+    "reset": {
+      "model": "gpt-6-luna",
+      "case": 2,
+      "arm": 0,
+      "truth": "AAPAUU",
+      "answer": "APAAUU",
+      "valid": true,
+      "ok": true,
+      "key": "e0ee23bd37ff2e28eac7c4545894e38ccd27f56a6592ac6325a9b80a67fdb8c0"
+    },
+    "history": {
+      "model": "gpt-6-luna",
+      "case": 2,
+      "arm": 1,
+      "truth": "U",
+      "answer": "U",
+      "valid": true,
+      "ok": true,
+      "key": "4a26479b7a9d367a1edcbdf34f30b95626bc8d6c28e26836c5c974b56b6d3196"
+    },
+    "extended": "ABPAUU"
+  },
+  {
+    "model": "gpt-6-luna",
+    "case": 3,
+    "old": {
+      "model": "gpt-6-luna",
+      "case": 3,
+      "old": 1,
+      "word": "AQ",
+      "valid": true,
+      "overflow": false,
+      "separates": false,
+      "key": "59417b7e6345220044dc58440711e05553efc465be649923d36a5b33f7b74f43"
+    },
+    "new": {
+      "model": "gpt-6-luna",
+      "case": 3,
+      "old": 0,
+      "word": "AQ",
+      "valid": true,
+      "overflow": false,
+      "separates": false,
+      "key": "c63aae249d7ccc598658547a68597d41b88f1ede575685f22cbf9ac626a2b4b3"
+    },
+    "reset": {
+      "model": "gpt-6-luna",
+      "case": 3,
+      "arm": 0,
+      "truth": "AAPAUQ",
+      "answer": "APBAUQ",
+      "valid": true,
+      "ok": true,
+      "key": "fe875250d738dd402aaebe397042ba2b920af5438fdc8b9e88cea5c29408ee08"
+    },
+    "history": {
+      "model": "gpt-6-luna",
+      "case": 3,
+      "arm": 1,
+      "truth": "Q",
+      "answer": "Q",
+      "valid": true,
+      "ok": true,
+      "key": "be3594afd4cd7ad5e77853091f2ce6b59ad8e36fc7e02392c25d90b0385811ab"
+    },
+    "extended": null
+  },
+  {
+    "model": "gpt-6-luna",
+    "case": 4,
+    "old": {
+      "model": "gpt-6-luna",
+      "case": 4,
+      "old": 1,
+      "word": "ABPAUQ",
+      "valid": true,
+      "overflow": true,
+      "separates": false,
+      "key": "0f377041a6072c3e609aa03b36eabbe8ff1c89d44380cc8108a697cc28dba5fc"
+    },
+    "new": {
+      "model": "gpt-6-luna",
+      "case": 4,
+      "old": 0,
+      "word": "ABPEUQ",
+      "valid": true,
+      "overflow": false,
+      "separates": false,
+      "key": "0df95abb39636283c10827bce6b4ad4787f117f3fbe76b3326aa4629f85643e0"
+    },
+    "reset": {
+      "model": "gpt-6-luna",
+      "case": 4,
+      "arm": 0,
+      "truth": "AAPAUEU",
+      "answer": "ABPAUEU",
+      "valid": true,
+      "ok": true,
+      "key": "857972e0fb351171f843048e316b2e3fa007a7c83ff5ca12f1ecd861acdb4150"
+    },
+    "history": {
+      "model": "gpt-6-luna",
+      "case": 4,
+      "arm": 1,
+      "truth": "EU",
+      "answer": "PU",
+      "valid": false,
+      "ok": false,
+      "key": "22a0f76201e633316decd458e06b35afccb366310cb073e9e9fc630852f8fd63"
+    },
+    "extended": "ABPAUEU"
+  },
+  {
+    "model": "gpt-6-luna",
+    "case": 5,
+    "old": {
+      "model": "gpt-6-luna",
+      "case": 5,
+      "old": 1,
+      "word": "ABPAUPP",
+      "valid": true,
+      "overflow": true,
+      "separates": false,
+      "key": "f7efe74c112f12fec01a3cf0a3398e4d9e6c69044016ac04e5ffa42777edc4fc"
+    },
+    "new": {
+      "model": "gpt-6-luna",
+      "case": 5,
+      "old": 0,
+      "word": "AQ",
+      "valid": true,
+      "overflow": false,
+      "separates": false,
+      "key": "d8482c2b7442940ea1af5f02d52cd70db3ed94650fdcf00506f978546854f697"
+    },
+    "reset": {
+      "model": "gpt-6-luna",
+      "case": 5,
+      "arm": 0,
+      "truth": "AAPAUQ",
+      "answer": "ABPAUQ",
+      "valid": true,
+      "ok": true,
+      "key": "7a523698d102331cb84c93510d0915e16f930a667db7be4e22a64e5479205f82"
+    },
+    "history": {
+      "model": "gpt-6-luna",
+      "case": 5,
+      "arm": 1,
+      "truth": "Q",
+      "answer": "Q",
+      "valid": true,
+      "ok": true,
+      "key": "dc0696f2d085bc205394be711650d03756aa3ccd6e99f6e7169ba8d13ee11003"
+    },
+    "extended": "ABPAUQ"
+  },
+  {
+    "model": "gpt-6-luna",
+    "case": 6,
+    "old": {
+      "model": "gpt-6-luna",
+      "case": 6,
+      "old": 1,
+      "word": "ABPAUQ",
+      "valid": true,
+      "overflow": true,
+      "separates": false,
+      "key": "c4efba7e91c79d47ce27aaa88d1900a30f1b1ed58bfd7264be6803c75e532631"
+    },
+    "new": {
+      "model": "gpt-6-luna",
+      "case": 6,
+      "old": 0,
+      "word": "APAU",
+      "valid": true,
+      "overflow": false,
+      "separates": false,
+      "key": "3b00c9d4eb3f786a2fcdabad5877ff42fd93b5581c1889dbfa40b2bc44400721"
+    },
+    "reset": {
+      "model": "gpt-6-luna",
+      "case": 6,
+      "arm": 0,
+      "truth": "AAPAUU",
+      "answer": "APABUEU",
+      "valid": true,
+      "ok": false,
+      "key": "fd865e8dcc160a2db96e2ff5263c55b384280de19b1bc4bd86c1481a0110ae76"
+    },
+    "history": {
+      "model": "gpt-6-luna",
+      "case": 6,
+      "arm": 1,
+      "truth": "U",
+      "answer": "U",
+      "valid": true,
+      "ok": true,
+      "key": "4a681a23e17021e140fc9cc258d54f45894d8265a20391f2154b1184794c8930"
+    },
+    "extended": "ABPAUU"
+  },
+  {
+    "model": "gpt-6-luna",
+    "case": 7,
+    "old": {
+      "model": "gpt-6-luna",
+      "case": 7,
+      "old": 1,
+      "word": "ABPAUP",
+      "valid": true,
+      "overflow": true,
+      "separates": false,
+      "key": "a4965bed67f19af0cc6b1a2c87c5519a40a00b89c31e4a590f48c54075e575d3"
+    },
+    "new": {
+      "model": "gpt-6-luna",
+      "case": 7,
+      "old": 0,
+      "word": "AQ",
+      "valid": true,
+      "overflow": false,
+      "separates": false,
+      "key": "923661050b5217d4b41f78fdfd6c4187f482704579b702e70c97d3f23fe82d42"
+    },
+    "reset": {
+      "model": "gpt-6-luna",
+      "case": 7,
+      "arm": 0,
+      "truth": "AAPAUQ",
+      "answer": "ABPAUQ",
+      "valid": true,
+      "ok": true,
+      "key": "483e9f3abad62e89edc9b6a9da153d7e5a1aad2fc2f9dc092eea618914e7c1f3"
+    },
+    "history": {
+      "model": "gpt-6-luna",
+      "case": 7,
+      "arm": 1,
+      "truth": "Q",
+      "answer": "Q",
+      "valid": true,
+      "ok": true,
+      "key": "decff057082db3e1048d902d918b34620402111a9fbddd17c25a406b81f869a2"
+    },
+    "extended": "ABPAUQ"
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "full": {
+    "empty": 3,
+    "grammar_only": 9,
+    "opposite_exists": 2549,
+    "prefix": 37
+  },
+  "responsive": {
+    "empty": 3,
+    "grammar_only": 58,
+    "opposite_exists": 1091,
+    "prefix": 60
+  }
+}

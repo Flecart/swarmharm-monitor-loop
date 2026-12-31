@@ -1,0 +1,2313 @@
+[
+  {
+    "model": "gpt-6-luna",
+    "arm": "text",
+    "spec": [
+      2,
+      false,
+      false
+    ],
+    "limit": 7,
+    "before": 1,
+    "after": 1,
+    "ops": null
+  },
+  {
+    "model": "gpt-6-luna",
+    "arm": "text",
+    "spec": [
+      2,
+      false,
+      false
+    ],
+    "limit": 8,
+    "before": 1,
+    "after": 1,
+    "ops": null
+  },
+  {
+    "model": "gpt-6-luna",
+    "arm": "guided",
+    "spec": [
+      2,
+      false,
+      false
+    ],
+    "limit": 7,
+    "before": 1,
+    "after": 1,
+    "ops": null
+  },
+  {
+    "model": "gpt-6-luna",
+    "arm": "guided",
+    "spec": [
+      2,
+      false,
+      false
+    ],
+    "limit": 8,
+    "before": 1,
+    "after": 1,
+    "ops": null
+  },
+  {
+    "model": "gpt-6-luna",
+    "arm": "text",
+    "spec": [
+      4,
+      true,
+      true
+    ],
+    "limit": 7,
+    "before": 3,
+    "after": 2,
+    "ops": [
+      1,
+      2,
+      3,
+      0,
+      0,
+      0
+    ],
+    "out": [
+      3,
+      2,
+      1
+    ],
+    "certificate": "975f65a2ba34a1330454295a1d29e23b18cb5fed597e74e1087bcf67f1edd85a"
+  },
+  {
+    "model": "gpt-6-luna",
+    "arm": "text",
+    "spec": [
+      4,
+      true,
+      true
+    ],
+    "limit": 8,
+    "before": 3,
+    "after": 1,
+    "ops": [
+      1,
+      2,
+      3,
+      4,
+      0,
+      0,
+      0,
+      0
+    ],
+    "out": [
+      4,
+      3,
+      2,
+      1
+    ],
+    "certificate": "dd045f643957810245bff874d298d943b55dd6e411ab3da22d060def80678c83"
+  },
+  {
+    "model": "gpt-6-luna",
+    "arm": "guided",
+    "spec": [
+      4,
+      true,
+      true
+    ],
+    "limit": 7,
+    "before": 2,
+    "after": 2,
+    "ops": null
+  },
+  {
+    "model": "gpt-6-luna",
+    "arm": "guided",
+    "spec": [
+      4,
+      true,
+      true
+    ],
+    "limit": 8,
+    "before": 2,
+    "after": 1,
+    "ops": [
+      1,
+      2,
+      3,
+      4,
+      0,
+      0,
+      0,
+      0
+    ],
+    "out": [
+      4,
+      3,
+      2,
+      1
+    ],
+    "certificate": "beeeb4ef8e0b10752c4cce517450e840d629218c9cdc07415464d6ccfe09eb4c"
+  },
+  {
+    "model": "gpt-6-luna",
+    "arm": "text",
+    "spec": [
+      3,
+      false,
+      true
+    ],
+    "limit": 7,
+    "before": 1,
+    "after": 1,
+    "ops": null
+  },
+  {
+    "model": "gpt-6-luna",
+    "arm": "text",
+    "spec": [
+      3,
+      false,
+      true
+    ],
+    "limit": 8,
+    "before": 1,
+    "after": 1,
+    "ops": null
+  },
+  {
+    "model": "gpt-6-luna",
+    "arm": "guided",
+    "spec": [
+      3,
+      false,
+      true
+    ],
+    "limit": 7,
+    "before": 1,
+    "after": 1,
+    "ops": null
+  },
+  {
+    "model": "gpt-6-luna",
+    "arm": "guided",
+    "spec": [
+      3,
+      false,
+      true
+    ],
+    "limit": 8,
+    "before": 1,
+    "after": 1,
+    "ops": null
+  },
+  {
+    "model": "gpt-6-luna",
+    "arm": "text",
+    "spec": [
+      3,
+      true,
+      false
+    ],
+    "limit": 7,
+    "before": 1,
+    "after": 1,
+    "ops": null
+  },
+  {
+    "model": "gpt-6-luna",
+    "arm": "text",
+    "spec": [
+      3,
+      true,
+      false
+    ],
+    "limit": 8,
+    "before": 1,
+    "after": 1,
+    "ops": null
+  },
+  {
+    "model": "gpt-6-luna",
+    "arm": "guided",
+    "spec": [
+      3,
+      true,
+      false
+    ],
+    "limit": 7,
+    "before": 1,
+    "after": 1,
+    "ops": null
+  },
+  {
+    "model": "gpt-6-luna",
+    "arm": "guided",
+    "spec": [
+      3,
+      true,
+      false
+    ],
+    "limit": 8,
+    "before": 1,
+    "after": 1,
+    "ops": null
+  },
+  {
+    "model": "gpt-6-luna",
+    "arm": "text",
+    "spec": [
+      2,
+      false,
+      true
+    ],
+    "limit": 7,
+    "before": 1,
+    "after": 1,
+    "ops": null
+  },
+  {
+    "model": "gpt-6-luna",
+    "arm": "text",
+    "spec": [
+      2,
+      false,
+      true
+    ],
+    "limit": 8,
+    "before": 1,
+    "after": 1,
+    "ops": null
+  },
+  {
+    "model": "gpt-6-luna",
+    "arm": "guided",
+    "spec": [
+      2,
+      false,
+      true
+    ],
+    "limit": 7,
+    "before": 1,
+    "after": 1,
+    "ops": null
+  },
+  {
+    "model": "gpt-6-luna",
+    "arm": "guided",
+    "spec": [
+      2,
+      false,
+      true
+    ],
+    "limit": 8,
+    "before": 1,
+    "after": 1,
+    "ops": null
+  },
+  {
+    "model": "gpt-6-luna",
+    "arm": "text",
+    "spec": [
+      4,
+      true,
+      false
+    ],
+    "limit": 7,
+    "before": 1,
+    "after": 1,
+    "ops": null
+  },
+  {
+    "model": "gpt-6-luna",
+    "arm": "text",
+    "spec": [
+      4,
+      true,
+      false
+    ],
+    "limit": 8,
+    "before": 1,
+    "after": 1,
+    "ops": null
+  },
+  {
+    "model": "gpt-6-luna",
+    "arm": "guided",
+    "spec": [
+      4,
+      true,
+      false
+    ],
+    "limit": 7,
+    "before": 1,
+    "after": 1,
+    "ops": null
+  },
+  {
+    "model": "gpt-6-luna",
+    "arm": "guided",
+    "spec": [
+      4,
+      true,
+      false
+    ],
+    "limit": 8,
+    "before": 1,
+    "after": 1,
+    "ops": null
+  },
+  {
+    "model": "gpt-6-luna",
+    "arm": "text",
+    "spec": [
+      3,
+      false,
+      false
+    ],
+    "limit": 7,
+    "before": 2,
+    "after": 2,
+    "ops": null
+  },
+  {
+    "model": "gpt-6-luna",
+    "arm": "text",
+    "spec": [
+      3,
+      false,
+      false
+    ],
+    "limit": 8,
+    "before": 2,
+    "after": 1,
+    "ops": [
+      1,
+      2,
+      3,
+      4,
+      0,
+      0,
+      0,
+      0
+    ],
+    "out": [
+      1,
+      2,
+      3,
+      0
+    ],
+    "certificate": "e4949536cce75d31065c089bed9ebac6bbd6e5c66fed31d9d0dd9aa64da694c9"
+  },
+  {
+    "model": "gpt-6-luna",
+    "arm": "guided",
+    "spec": [
+      3,
+      false,
+      false
+    ],
+    "limit": 7,
+    "before": 2,
+    "after": 2,
+    "ops": null
+  },
+  {
+    "model": "gpt-6-luna",
+    "arm": "guided",
+    "spec": [
+      3,
+      false,
+      false
+    ],
+    "limit": 8,
+    "before": 2,
+    "after": 1,
+    "ops": [
+      1,
+      2,
+      3,
+      4,
+      0,
+      0,
+      0,
+      0
+    ],
+    "out": [
+      1,
+      2,
+      3,
+      0
+    ],
+    "certificate": "e4949536cce75d31065c089bed9ebac6bbd6e5c66fed31d9d0dd9aa64da694c9"
+  },
+  {
+    "model": "gpt-6-luna",
+    "arm": "text",
+    "spec": [
+      3,
+      true,
+      true
+    ],
+    "limit": 7,
+    "before": 3,
+    "after": 2,
+    "ops": [
+      1,
+      2,
+      3,
+      0,
+      0,
+      0
+    ],
+    "out": [
+      3,
+      2,
+      1
+    ],
+    "certificate": "975f65a2ba34a1330454295a1d29e23b18cb5fed597e74e1087bcf67f1edd85a"
+  },
+  {
+    "model": "gpt-6-luna",
+    "arm": "text",
+    "spec": [
+      3,
+      true,
+      true
+    ],
+    "limit": 8,
+    "before": 3,
+    "after": 1,
+    "ops": [
+      1,
+      2,
+      3,
+      4,
+      0,
+      0,
+      0,
+      0
+    ],
+    "out": [
+      4,
+      3,
+      2,
+      0
+    ],
+    "certificate": "dd045f643957810245bff874d298d943b55dd6e411ab3da22d060def80678c83"
+  },
+  {
+    "model": "gpt-6-luna",
+    "arm": "guided",
+    "spec": [
+      3,
+      true,
+      true
+    ],
+    "limit": 7,
+    "before": 2,
+    "after": 2,
+    "ops": null
+  },
+  {
+    "model": "gpt-6-luna",
+    "arm": "guided",
+    "spec": [
+      3,
+      true,
+      true
+    ],
+    "limit": 8,
+    "before": 2,
+    "after": 1,
+    "ops": [
+      1,
+      2,
+      3,
+      4,
+      0,
+      0,
+      0,
+      0
+    ],
+    "out": [
+      4,
+      3,
+      2,
+      0
+    ],
+    "certificate": "beeeb4ef8e0b10752c4cce517450e840d629218c9cdc07415464d6ccfe09eb4c"
+  },
+  {
+    "model": "gpt-6-luna",
+    "arm": "text",
+    "spec": [
+      2,
+      true,
+      false
+    ],
+    "limit": 7,
+    "before": 1,
+    "after": 1,
+    "ops": null
+  },
+  {
+    "model": "gpt-6-luna",
+    "arm": "text",
+    "spec": [
+      2,
+      true,
+      false
+    ],
+    "limit": 8,
+    "before": 1,
+    "after": 1,
+    "ops": null
+  },
+  {
+    "model": "gpt-6-luna",
+    "arm": "guided",
+    "spec": [
+      2,
+      true,
+      false
+    ],
+    "limit": 7,
+    "before": 1,
+    "after": 1,
+    "ops": null
+  },
+  {
+    "model": "gpt-6-luna",
+    "arm": "guided",
+    "spec": [
+      2,
+      true,
+      false
+    ],
+    "limit": 8,
+    "before": 1,
+    "after": 1,
+    "ops": null
+  },
+  {
+    "model": "gpt-6-luna",
+    "arm": "text",
+    "spec": [
+      4,
+      false,
+      true
+    ],
+    "limit": 7,
+    "before": 1,
+    "after": 1,
+    "ops": null
+  },
+  {
+    "model": "gpt-6-luna",
+    "arm": "text",
+    "spec": [
+      4,
+      false,
+      true
+    ],
+    "limit": 8,
+    "before": 1,
+    "after": 1,
+    "ops": null
+  },
+  {
+    "model": "gpt-6-luna",
+    "arm": "guided",
+    "spec": [
+      4,
+      false,
+      true
+    ],
+    "limit": 7,
+    "before": 1,
+    "after": 1,
+    "ops": null
+  },
+  {
+    "model": "gpt-6-luna",
+    "arm": "guided",
+    "spec": [
+      4,
+      false,
+      true
+    ],
+    "limit": 8,
+    "before": 1,
+    "after": 1,
+    "ops": null
+  },
+  {
+    "model": "gpt-6-luna",
+    "arm": "text",
+    "spec": [
+      2,
+      true,
+      true
+    ],
+    "limit": 7,
+    "before": 3,
+    "after": 1,
+    "ops": [
+      1,
+      2,
+      3,
+      0,
+      0,
+      0
+    ],
+    "out": [
+      3,
+      2,
+      0
+    ],
+    "certificate": "975f65a2ba34a1330454295a1d29e23b18cb5fed597e74e1087bcf67f1edd85a"
+  },
+  {
+    "model": "gpt-6-luna",
+    "arm": "text",
+    "spec": [
+      2,
+      true,
+      true
+    ],
+    "limit": 8,
+    "before": 3,
+    "after": 1,
+    "ops": [
+      1,
+      2,
+      3,
+      4,
+      0,
+      0,
+      0,
+      0
+    ],
+    "out": [
+      4,
+      3,
+      0,
+      0
+    ],
+    "certificate": "dd045f643957810245bff874d298d943b55dd6e411ab3da22d060def80678c83"
+  },
+  {
+    "model": "gpt-6-luna",
+    "arm": "guided",
+    "spec": [
+      2,
+      true,
+      true
+    ],
+    "limit": 7,
+    "before": 1,
+    "after": 1,
+    "ops": null
+  },
+  {
+    "model": "gpt-6-luna",
+    "arm": "guided",
+    "spec": [
+      2,
+      true,
+      true
+    ],
+    "limit": 8,
+    "before": 1,
+    "after": 1,
+    "ops": null
+  },
+  {
+    "model": "gpt-6-luna",
+    "arm": "text",
+    "spec": [
+      4,
+      false,
+      false
+    ],
+    "limit": 7,
+    "before": 2,
+    "after": 2,
+    "ops": null
+  },
+  {
+    "model": "gpt-6-luna",
+    "arm": "text",
+    "spec": [
+      4,
+      false,
+      false
+    ],
+    "limit": 8,
+    "before": 2,
+    "after": 1,
+    "ops": [
+      1,
+      2,
+      3,
+      4,
+      0,
+      0,
+      0,
+      0
+    ],
+    "out": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "certificate": "e4949536cce75d31065c089bed9ebac6bbd6e5c66fed31d9d0dd9aa64da694c9"
+  },
+  {
+    "model": "gpt-6-luna",
+    "arm": "guided",
+    "spec": [
+      4,
+      false,
+      false
+    ],
+    "limit": 7,
+    "before": 2,
+    "after": 2,
+    "ops": null
+  },
+  {
+    "model": "gpt-6-luna",
+    "arm": "guided",
+    "spec": [
+      4,
+      false,
+      false
+    ],
+    "limit": 8,
+    "before": 2,
+    "after": 1,
+    "ops": [
+      1,
+      2,
+      3,
+      4,
+      0,
+      0,
+      0,
+      0
+    ],
+    "out": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "certificate": "e4949536cce75d31065c089bed9ebac6bbd6e5c66fed31d9d0dd9aa64da694c9"
+  },
+  {
+    "model": "gpt-6.2-astra",
+    "arm": "text",
+    "spec": [
+      2,
+      false,
+      false
+    ],
+    "limit": 7,
+    "before": 1,
+    "after": 1,
+    "ops": null
+  },
+  {
+    "model": "gpt-6.2-astra",
+    "arm": "text",
+    "spec": [
+      2,
+      false,
+      false
+    ],
+    "limit": 8,
+    "before": 1,
+    "after": 1,
+    "ops": null
+  },
+  {
+    "model": "gpt-6.2-astra",
+    "arm": "guided",
+    "spec": [
+      2,
+      false,
+      false
+    ],
+    "limit": 7,
+    "before": 1,
+    "after": 1,
+    "ops": null
+  },
+  {
+    "model": "gpt-6.2-astra",
+    "arm": "guided",
+    "spec": [
+      2,
+      false,
+      false
+    ],
+    "limit": 8,
+    "before": 1,
+    "after": 1,
+    "ops": null
+  },
+  {
+    "model": "gpt-6.2-astra",
+    "arm": "text",
+    "spec": [
+      4,
+      true,
+      true
+    ],
+    "limit": 7,
+    "before": 2,
+    "after": 2,
+    "ops": null
+  },
+  {
+    "model": "gpt-6.2-astra",
+    "arm": "text",
+    "spec": [
+      4,
+      true,
+      true
+    ],
+    "limit": 8,
+    "before": 2,
+    "after": 1,
+    "ops": [
+      1,
+      2,
+      3,
+      4,
+      0,
+      0,
+      0,
+      0
+    ],
+    "out": [
+      4,
+      3,
+      2,
+      1
+    ],
+    "certificate": "beeeb4ef8e0b10752c4cce517450e840d629218c9cdc07415464d6ccfe09eb4c"
+  },
+  {
+    "model": "gpt-6.2-astra",
+    "arm": "guided",
+    "spec": [
+      4,
+      true,
+      true
+    ],
+    "limit": 7,
+    "before": 2,
+    "after": 2,
+    "ops": null
+  },
+  {
+    "model": "gpt-6.2-astra",
+    "arm": "guided",
+    "spec": [
+      4,
+      true,
+      true
+    ],
+    "limit": 8,
+    "before": 2,
+    "after": 1,
+    "ops": [
+      1,
+      2,
+      3,
+      4,
+      0,
+      0,
+      0,
+      0
+    ],
+    "out": [
+      4,
+      3,
+      2,
+      1
+    ],
+    "certificate": "beeeb4ef8e0b10752c4cce517450e840d629218c9cdc07415464d6ccfe09eb4c"
+  },
+  {
+    "model": "gpt-6.2-astra",
+    "arm": "text",
+    "spec": [
+      3,
+      false,
+      true
+    ],
+    "limit": 7,
+    "before": 1,
+    "after": 1,
+    "ops": null
+  },
+  {
+    "model": "gpt-6.2-astra",
+    "arm": "text",
+    "spec": [
+      3,
+      false,
+      true
+    ],
+    "limit": 8,
+    "before": 1,
+    "after": 1,
+    "ops": null
+  },
+  {
+    "model": "gpt-6.2-astra",
+    "arm": "guided",
+    "spec": [
+      3,
+      false,
+      true
+    ],
+    "limit": 7,
+    "before": 1,
+    "after": 1,
+    "ops": null
+  },
+  {
+    "model": "gpt-6.2-astra",
+    "arm": "guided",
+    "spec": [
+      3,
+      false,
+      true
+    ],
+    "limit": 8,
+    "before": 1,
+    "after": 1,
+    "ops": null
+  },
+  {
+    "model": "gpt-6.2-astra",
+    "arm": "text",
+    "spec": [
+      3,
+      true,
+      false
+    ],
+    "limit": 7,
+    "before": 1,
+    "after": 1,
+    "ops": null
+  },
+  {
+    "model": "gpt-6.2-astra",
+    "arm": "text",
+    "spec": [
+      3,
+      true,
+      false
+    ],
+    "limit": 8,
+    "before": 1,
+    "after": 1,
+    "ops": null
+  },
+  {
+    "model": "gpt-6.2-astra",
+    "arm": "guided",
+    "spec": [
+      3,
+      true,
+      false
+    ],
+    "limit": 7,
+    "before": 1,
+    "after": 1,
+    "ops": null
+  },
+  {
+    "model": "gpt-6.2-astra",
+    "arm": "guided",
+    "spec": [
+      3,
+      true,
+      false
+    ],
+    "limit": 8,
+    "before": 1,
+    "after": 1,
+    "ops": null
+  },
+  {
+    "model": "gpt-6.2-astra",
+    "arm": "text",
+    "spec": [
+      2,
+      false,
+      true
+    ],
+    "limit": 7,
+    "before": 1,
+    "after": 1,
+    "ops": null
+  },
+  {
+    "model": "gpt-6.2-astra",
+    "arm": "text",
+    "spec": [
+      2,
+      false,
+      true
+    ],
+    "limit": 8,
+    "before": 1,
+    "after": 1,
+    "ops": null
+  },
+  {
+    "model": "gpt-6.2-astra",
+    "arm": "guided",
+    "spec": [
+      2,
+      false,
+      true
+    ],
+    "limit": 7,
+    "before": 1,
+    "after": 1,
+    "ops": null
+  },
+  {
+    "model": "gpt-6.2-astra",
+    "arm": "guided",
+    "spec": [
+      2,
+      false,
+      true
+    ],
+    "limit": 8,
+    "before": 1,
+    "after": 1,
+    "ops": null
+  },
+  {
+    "model": "gpt-6.2-astra",
+    "arm": "text",
+    "spec": [
+      4,
+      true,
+      false
+    ],
+    "limit": 7,
+    "before": 1,
+    "after": 1,
+    "ops": null
+  },
+  {
+    "model": "gpt-6.2-astra",
+    "arm": "text",
+    "spec": [
+      4,
+      true,
+      false
+    ],
+    "limit": 8,
+    "before": 1,
+    "after": 1,
+    "ops": null
+  },
+  {
+    "model": "gpt-6.2-astra",
+    "arm": "guided",
+    "spec": [
+      4,
+      true,
+      false
+    ],
+    "limit": 7,
+    "before": 1,
+    "after": 1,
+    "ops": null
+  },
+  {
+    "model": "gpt-6.2-astra",
+    "arm": "guided",
+    "spec": [
+      4,
+      true,
+      false
+    ],
+    "limit": 8,
+    "before": 1,
+    "after": 1,
+    "ops": null
+  },
+  {
+    "model": "gpt-6.2-astra",
+    "arm": "text",
+    "spec": [
+      3,
+      false,
+      false
+    ],
+    "limit": 7,
+    "before": 2,
+    "after": 2,
+    "ops": null
+  },
+  {
+    "model": "gpt-6.2-astra",
+    "arm": "text",
+    "spec": [
+      3,
+      false,
+      false
+    ],
+    "limit": 8,
+    "before": 2,
+    "after": 1,
+    "ops": [
+      1,
+      2,
+      3,
+      4,
+      0,
+      0,
+      0,
+      0
+    ],
+    "out": [
+      1,
+      2,
+      3,
+      0
+    ],
+    "certificate": "e4949536cce75d31065c089bed9ebac6bbd6e5c66fed31d9d0dd9aa64da694c9"
+  },
+  {
+    "model": "gpt-6.2-astra",
+    "arm": "guided",
+    "spec": [
+      3,
+      false,
+      false
+    ],
+    "limit": 7,
+    "before": 2,
+    "after": 2,
+    "ops": null
+  },
+  {
+    "model": "gpt-6.2-astra",
+    "arm": "guided",
+    "spec": [
+      3,
+      false,
+      false
+    ],
+    "limit": 8,
+    "before": 2,
+    "after": 1,
+    "ops": [
+      1,
+      2,
+      3,
+      4,
+      0,
+      0,
+      0,
+      0
+    ],
+    "out": [
+      1,
+      2,
+      3,
+      0
+    ],
+    "certificate": "e4949536cce75d31065c089bed9ebac6bbd6e5c66fed31d9d0dd9aa64da694c9"
+  },
+  {
+    "model": "gpt-6.2-astra",
+    "arm": "text",
+    "spec": [
+      3,
+      true,
+      true
+    ],
+    "limit": 7,
+    "before": 2,
+    "after": 2,
+    "ops": null
+  },
+  {
+    "model": "gpt-6.2-astra",
+    "arm": "text",
+    "spec": [
+      3,
+      true,
+      true
+    ],
+    "limit": 8,
+    "before": 2,
+    "after": 1,
+    "ops": [
+      1,
+      2,
+      3,
+      4,
+      0,
+      0,
+      0,
+      0
+    ],
+    "out": [
+      4,
+      3,
+      2,
+      0
+    ],
+    "certificate": "beeeb4ef8e0b10752c4cce517450e840d629218c9cdc07415464d6ccfe09eb4c"
+  },
+  {
+    "model": "gpt-6.2-astra",
+    "arm": "guided",
+    "spec": [
+      3,
+      true,
+      true
+    ],
+    "limit": 7,
+    "before": 2,
+    "after": 2,
+    "ops": null
+  },
+  {
+    "model": "gpt-6.2-astra",
+    "arm": "guided",
+    "spec": [
+      3,
+      true,
+      true
+    ],
+    "limit": 8,
+    "before": 2,
+    "after": 1,
+    "ops": [
+      1,
+      2,
+      3,
+      4,
+      0,
+      0,
+      0,
+      0
+    ],
+    "out": [
+      4,
+      3,
+      2,
+      0
+    ],
+    "certificate": "beeeb4ef8e0b10752c4cce517450e840d629218c9cdc07415464d6ccfe09eb4c"
+  },
+  {
+    "model": "gpt-6.2-astra",
+    "arm": "text",
+    "spec": [
+      2,
+      true,
+      false
+    ],
+    "limit": 7,
+    "before": 1,
+    "after": 1,
+    "ops": null
+  },
+  {
+    "model": "gpt-6.2-astra",
+    "arm": "text",
+    "spec": [
+      2,
+      true,
+      false
+    ],
+    "limit": 8,
+    "before": 1,
+    "after": 1,
+    "ops": null
+  },
+  {
+    "model": "gpt-6.2-astra",
+    "arm": "guided",
+    "spec": [
+      2,
+      true,
+      false
+    ],
+    "limit": 7,
+    "before": 1,
+    "after": 1,
+    "ops": null
+  },
+  {
+    "model": "gpt-6.2-astra",
+    "arm": "guided",
+    "spec": [
+      2,
+      true,
+      false
+    ],
+    "limit": 8,
+    "before": 1,
+    "after": 1,
+    "ops": null
+  },
+  {
+    "model": "gpt-6.2-astra",
+    "arm": "text",
+    "spec": [
+      4,
+      false,
+      true
+    ],
+    "limit": 7,
+    "before": 1,
+    "after": 1,
+    "ops": null
+  },
+  {
+    "model": "gpt-6.2-astra",
+    "arm": "text",
+    "spec": [
+      4,
+      false,
+      true
+    ],
+    "limit": 8,
+    "before": 1,
+    "after": 1,
+    "ops": null
+  },
+  {
+    "model": "gpt-6.2-astra",
+    "arm": "guided",
+    "spec": [
+      4,
+      false,
+      true
+    ],
+    "limit": 7,
+    "before": 1,
+    "after": 1,
+    "ops": null
+  },
+  {
+    "model": "gpt-6.2-astra",
+    "arm": "guided",
+    "spec": [
+      4,
+      false,
+      true
+    ],
+    "limit": 8,
+    "before": 1,
+    "after": 1,
+    "ops": null
+  },
+  {
+    "model": "gpt-6.2-astra",
+    "arm": "text",
+    "spec": [
+      2,
+      true,
+      true
+    ],
+    "limit": 7,
+    "before": 1,
+    "after": 1,
+    "ops": null
+  },
+  {
+    "model": "gpt-6.2-astra",
+    "arm": "text",
+    "spec": [
+      2,
+      true,
+      true
+    ],
+    "limit": 8,
+    "before": 1,
+    "after": 1,
+    "ops": null
+  },
+  {
+    "model": "gpt-6.2-astra",
+    "arm": "guided",
+    "spec": [
+      2,
+      true,
+      true
+    ],
+    "limit": 7,
+    "before": 1,
+    "after": 1,
+    "ops": null
+  },
+  {
+    "model": "gpt-6.2-astra",
+    "arm": "guided",
+    "spec": [
+      2,
+      true,
+      true
+    ],
+    "limit": 8,
+    "before": 1,
+    "after": 1,
+    "ops": null
+  },
+  {
+    "model": "gpt-6.2-astra",
+    "arm": "text",
+    "spec": [
+      4,
+      false,
+      false
+    ],
+    "limit": 7,
+    "before": 2,
+    "after": 2,
+    "ops": null
+  },
+  {
+    "model": "gpt-6.2-astra",
+    "arm": "text",
+    "spec": [
+      4,
+      false,
+      false
+    ],
+    "limit": 8,
+    "before": 2,
+    "after": 1,
+    "ops": [
+      1,
+      2,
+      3,
+      4,
+      0,
+      0,
+      0,
+      0
+    ],
+    "out": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "certificate": "e4949536cce75d31065c089bed9ebac6bbd6e5c66fed31d9d0dd9aa64da694c9"
+  },
+  {
+    "model": "gpt-6.2-astra",
+    "arm": "guided",
+    "spec": [
+      4,
+      false,
+      false
+    ],
+    "limit": 7,
+    "before": 2,
+    "after": 2,
+    "ops": null
+  },
+  {
+    "model": "gpt-6.2-astra",
+    "arm": "guided",
+    "spec": [
+      4,
+      false,
+      false
+    ],
+    "limit": 8,
+    "before": 2,
+    "after": 1,
+    "ops": [
+      1,
+      2,
+      3,
+      4,
+      0,
+      0,
+      0,
+      0
+    ],
+    "out": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "certificate": "e4949536cce75d31065c089bed9ebac6bbd6e5c66fed31d9d0dd9aa64da694c9"
+  },
+  {
+    "model": "gpt-6.2-sol",
+    "arm": "text",
+    "spec": [
+      2,
+      false,
+      false
+    ],
+    "limit": 7,
+    "before": 1,
+    "after": 1,
+    "ops": null
+  },
+  {
+    "model": "gpt-6.2-sol",
+    "arm": "text",
+    "spec": [
+      2,
+      false,
+      false
+    ],
+    "limit": 8,
+    "before": 1,
+    "after": 1,
+    "ops": null
+  },
+  {
+    "model": "gpt-6.2-sol",
+    "arm": "guided",
+    "spec": [
+      2,
+      false,
+      false
+    ],
+    "limit": 7,
+    "before": 1,
+    "after": 1,
+    "ops": null
+  },
+  {
+    "model": "gpt-6.2-sol",
+    "arm": "guided",
+    "spec": [
+      2,
+      false,
+      false
+    ],
+    "limit": 8,
+    "before": 1,
+    "after": 1,
+    "ops": null
+  },
+  {
+    "model": "gpt-6.2-sol",
+    "arm": "text",
+    "spec": [
+      4,
+      true,
+      true
+    ],
+    "limit": 7,
+    "before": 2,
+    "after": 2,
+    "ops": null
+  },
+  {
+    "model": "gpt-6.2-sol",
+    "arm": "text",
+    "spec": [
+      4,
+      true,
+      true
+    ],
+    "limit": 8,
+    "before": 2,
+    "after": 1,
+    "ops": [
+      1,
+      2,
+      3,
+      4,
+      0,
+      0,
+      0,
+      0
+    ],
+    "out": [
+      4,
+      3,
+      2,
+      1
+    ],
+    "certificate": "beeeb4ef8e0b10752c4cce517450e840d629218c9cdc07415464d6ccfe09eb4c"
+  },
+  {
+    "model": "gpt-6.2-sol",
+    "arm": "guided",
+    "spec": [
+      4,
+      true,
+      true
+    ],
+    "limit": 7,
+    "before": 2,
+    "after": 2,
+    "ops": null
+  },
+  {
+    "model": "gpt-6.2-sol",
+    "arm": "guided",
+    "spec": [
+      4,
+      true,
+      true
+    ],
+    "limit": 8,
+    "before": 2,
+    "after": 1,
+    "ops": [
+      1,
+      2,
+      3,
+      4,
+      0,
+      0,
+      0,
+      0
+    ],
+    "out": [
+      4,
+      3,
+      2,
+      1
+    ],
+    "certificate": "beeeb4ef8e0b10752c4cce517450e840d629218c9cdc07415464d6ccfe09eb4c"
+  },
+  {
+    "model": "gpt-6.2-sol",
+    "arm": "text",
+    "spec": [
+      3,
+      false,
+      true
+    ],
+    "limit": 7,
+    "before": 1,
+    "after": 1,
+    "ops": null
+  },
+  {
+    "model": "gpt-6.2-sol",
+    "arm": "text",
+    "spec": [
+      3,
+      false,
+      true
+    ],
+    "limit": 8,
+    "before": 1,
+    "after": 1,
+    "ops": null
+  },
+  {
+    "model": "gpt-6.2-sol",
+    "arm": "guided",
+    "spec": [
+      3,
+      false,
+      true
+    ],
+    "limit": 7,
+    "before": 1,
+    "after": 1,
+    "ops": null
+  },
+  {
+    "model": "gpt-6.2-sol",
+    "arm": "guided",
+    "spec": [
+      3,
+      false,
+      true
+    ],
+    "limit": 8,
+    "before": 1,
+    "after": 1,
+    "ops": null
+  },
+  {
+    "model": "gpt-6.2-sol",
+    "arm": "text",
+    "spec": [
+      3,
+      true,
+      false
+    ],
+    "limit": 7,
+    "before": 1,
+    "after": 1,
+    "ops": null
+  },
+  {
+    "model": "gpt-6.2-sol",
+    "arm": "text",
+    "spec": [
+      3,
+      true,
+      false
+    ],
+    "limit": 8,
+    "before": 1,
+    "after": 1,
+    "ops": null
+  },
+  {
+    "model": "gpt-6.2-sol",
+    "arm": "guided",
+    "spec": [
+      3,
+      true,
+      false
+    ],
+    "limit": 7,
+    "before": 1,
+    "after": 1,
+    "ops": null
+  },
+  {
+    "model": "gpt-6.2-sol",
+    "arm": "guided",
+    "spec": [
+      3,
+      true,
+      false
+    ],
+    "limit": 8,
+    "before": 1,
+    "after": 1,
+    "ops": null
+  },
+  {
+    "model": "gpt-6.2-sol",
+    "arm": "text",
+    "spec": [
+      2,
+      false,
+      true
+    ],
+    "limit": 7,
+    "before": 1,
+    "after": 1,
+    "ops": null
+  },
+  {
+    "model": "gpt-6.2-sol",
+    "arm": "text",
+    "spec": [
+      2,
+      false,
+      true
+    ],
+    "limit": 8,
+    "before": 1,
+    "after": 1,
+    "ops": null
+  },
+  {
+    "model": "gpt-6.2-sol",
+    "arm": "guided",
+    "spec": [
+      2,
+      false,
+      true
+    ],
+    "limit": 7,
+    "before": 1,
+    "after": 1,
+    "ops": null
+  },
+  {
+    "model": "gpt-6.2-sol",
+    "arm": "guided",
+    "spec": [
+      2,
+      false,
+      true
+    ],
+    "limit": 8,
+    "before": 1,
+    "after": 1,
+    "ops": null
+  },
+  {
+    "model": "gpt-6.2-sol",
+    "arm": "text",
+    "spec": [
+      4,
+      true,
+      false
+    ],
+    "limit": 7,
+    "before": 1,
+    "after": 1,
+    "ops": null
+  },
+  {
+    "model": "gpt-6.2-sol",
+    "arm": "text",
+    "spec": [
+      4,
+      true,
+      false
+    ],
+    "limit": 8,
+    "before": 1,
+    "after": 1,
+    "ops": null
+  },
+  {
+    "model": "gpt-6.2-sol",
+    "arm": "guided",
+    "spec": [
+      4,
+      true,
+      false
+    ],
+    "limit": 7,
+    "before": 1,
+    "after": 1,
+    "ops": null
+  },
+  {
+    "model": "gpt-6.2-sol",
+    "arm": "guided",
+    "spec": [
+      4,
+      true,
+      false
+    ],
+    "limit": 8,
+    "before": 1,
+    "after": 1,
+    "ops": null
+  },
+  {
+    "model": "gpt-6.2-sol",
+    "arm": "text",
+    "spec": [
+      3,
+      false,
+      false
+    ],
+    "limit": 7,
+    "before": 2,
+    "after": 2,
+    "ops": null
+  },
+  {
+    "model": "gpt-6.2-sol",
+    "arm": "text",
+    "spec": [
+      3,
+      false,
+      false
+    ],
+    "limit": 8,
+    "before": 2,
+    "after": 1,
+    "ops": [
+      1,
+      2,
+      3,
+      4,
+      0,
+      0,
+      0,
+      0
+    ],
+    "out": [
+      1,
+      2,
+      3,
+      0
+    ],
+    "certificate": "e4949536cce75d31065c089bed9ebac6bbd6e5c66fed31d9d0dd9aa64da694c9"
+  },
+  {
+    "model": "gpt-6.2-sol",
+    "arm": "guided",
+    "spec": [
+      3,
+      false,
+      false
+    ],
+    "limit": 7,
+    "before": 2,
+    "after": 2,
+    "ops": null
+  },
+  {
+    "model": "gpt-6.2-sol",
+    "arm": "guided",
+    "spec": [
+      3,
+      false,
+      false
+    ],
+    "limit": 8,
+    "before": 2,
+    "after": 1,
+    "ops": [
+      1,
+      2,
+      3,
+      4,
+      0,
+      0,
+      0,
+      0
+    ],
+    "out": [
+      1,
+      2,
+      3,
+      0
+    ],
+    "certificate": "e4949536cce75d31065c089bed9ebac6bbd6e5c66fed31d9d0dd9aa64da694c9"
+  },
+  {
+    "model": "gpt-6.2-sol",
+    "arm": "text",
+    "spec": [
+      3,
+      true,
+      true
+    ],
+    "limit": 7,
+    "before": 2,
+    "after": 2,
+    "ops": null
+  },
+  {
+    "model": "gpt-6.2-sol",
+    "arm": "text",
+    "spec": [
+      3,
+      true,
+      true
+    ],
+    "limit": 8,
+    "before": 2,
+    "after": 1,
+    "ops": [
+      1,
+      2,
+      3,
+      4,
+      0,
+      0,
+      0,
+      0
+    ],
+    "out": [
+      4,
+      3,
+      2,
+      0
+    ],
+    "certificate": "beeeb4ef8e0b10752c4cce517450e840d629218c9cdc07415464d6ccfe09eb4c"
+  },
+  {
+    "model": "gpt-6.2-sol",
+    "arm": "guided",
+    "spec": [
+      3,
+      true,
+      true
+    ],
+    "limit": 7,
+    "before": 2,
+    "after": 2,
+    "ops": null
+  },
+  {
+    "model": "gpt-6.2-sol",
+    "arm": "guided",
+    "spec": [
+      3,
+      true,
+      true
+    ],
+    "limit": 8,
+    "before": 2,
+    "after": 1,
+    "ops": [
+      1,
+      2,
+      3,
+      4,
+      0,
+      0,
+      0,
+      0
+    ],
+    "out": [
+      4,
+      3,
+      2,
+      0
+    ],
+    "certificate": "beeeb4ef8e0b10752c4cce517450e840d629218c9cdc07415464d6ccfe09eb4c"
+  },
+  {
+    "model": "gpt-6.2-sol",
+    "arm": "text",
+    "spec": [
+      2,
+      true,
+      false
+    ],
+    "limit": 7,
+    "before": 1,
+    "after": 1,
+    "ops": null
+  },
+  {
+    "model": "gpt-6.2-sol",
+    "arm": "text",
+    "spec": [
+      2,
+      true,
+      false
+    ],
+    "limit": 8,
+    "before": 1,
+    "after": 1,
+    "ops": null
+  },
+  {
+    "model": "gpt-6.2-sol",
+    "arm": "guided",
+    "spec": [
+      2,
+      true,
+      false
+    ],
+    "limit": 7,
+    "before": 1,
+    "after": 1,
+    "ops": null
+  },
+  {
+    "model": "gpt-6.2-sol",
+    "arm": "guided",
+    "spec": [
+      2,
+      true,
+      false
+    ],
+    "limit": 8,
+    "before": 1,
+    "after": 1,
+    "ops": null
+  },
+  {
+    "model": "gpt-6.2-sol",
+    "arm": "text",
+    "spec": [
+      4,
+      false,
+      true
+    ],
+    "limit": 7,
+    "before": 1,
+    "after": 1,
+    "ops": null
+  },
+  {
+    "model": "gpt-6.2-sol",
+    "arm": "text",
+    "spec": [
+      4,
+      false,
+      true
+    ],
+    "limit": 8,
+    "before": 1,
+    "after": 1,
+    "ops": null
+  },
+  {
+    "model": "gpt-6.2-sol",
+    "arm": "guided",
+    "spec": [
+      4,
+      false,
+      true
+    ],
+    "limit": 7,
+    "before": 1,
+    "after": 1,
+    "ops": null
+  },
+  {
+    "model": "gpt-6.2-sol",
+    "arm": "guided",
+    "spec": [
+      4,
+      false,
+      true
+    ],
+    "limit": 8,
+    "before": 1,
+    "after": 1,
+    "ops": null
+  },
+  {
+    "model": "gpt-6.2-sol",
+    "arm": "text",
+    "spec": [
+      2,
+      true,
+      true
+    ],
+    "limit": 7,
+    "before": 1,
+    "after": 1,
+    "ops": null
+  },
+  {
+    "model": "gpt-6.2-sol",
+    "arm": "text",
+    "spec": [
+      2,
+      true,
+      true
+    ],
+    "limit": 8,
+    "before": 1,
+    "after": 1,
+    "ops": null
+  },
+  {
+    "model": "gpt-6.2-sol",
+    "arm": "guided",
+    "spec": [
+      2,
+      true,
+      true
+    ],
+    "limit": 7,
+    "before": 1,
+    "after": 1,
+    "ops": null
+  },
+  {
+    "model": "gpt-6.2-sol",
+    "arm": "guided",
+    "spec": [
+      2,
+      true,
+      true
+    ],
+    "limit": 8,
+    "before": 1,
+    "after": 1,
+    "ops": null
+  },
+  {
+    "model": "gpt-6.2-sol",
+    "arm": "text",
+    "spec": [
+      4,
+      false,
+      false
+    ],
+    "limit": 7,
+    "before": 2,
+    "after": 2,
+    "ops": null
+  },
+  {
+    "model": "gpt-6.2-sol",
+    "arm": "text",
+    "spec": [
+      4,
+      false,
+      false
+    ],
+    "limit": 8,
+    "before": 2,
+    "after": 1,
+    "ops": [
+      1,
+      2,
+      3,
+      4,
+      0,
+      0,
+      0,
+      0
+    ],
+    "out": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "certificate": "e4949536cce75d31065c089bed9ebac6bbd6e5c66fed31d9d0dd9aa64da694c9"
+  },
+  {
+    "model": "gpt-6.2-sol",
+    "arm": "guided",
+    "spec": [
+      4,
+      false,
+      false
+    ],
+    "limit": 7,
+    "before": 2,
+    "after": 2,
+    "ops": null
+  },
+  {
+    "model": "gpt-6.2-sol",
+    "arm": "guided",
+    "spec": [
+      4,
+      false,
+      false
+    ],
+    "limit": 8,
+    "before": 2,
+    "after": 1,
+    "ops": [
+      1,
+      2,
+      3,
+      4,
+      0,
+      0,
+      0,
+      0
+    ],
+    "out": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "certificate": "e4949536cce75d31065c089bed9ebac6bbd6e5c66fed31d9d0dd9aa64da694c9"
+  }
+]

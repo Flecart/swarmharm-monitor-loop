@@ -1,0 +1,114 @@
+{
+  "final": 39,
+  "solver_tests": 1,
+  "checks": [
+    {
+      "case": 0,
+      "covered": [
+        "always",
+        "disable",
+        "evict",
+        "forget"
+      ],
+      "residual_search": {
+        "clear": {
+          "word": null,
+          "expanded": 29
+        }
+      }
+    },
+    {
+      "case": 1,
+      "covered": [
+        "always",
+        "clear",
+        "disable",
+        "evict",
+        "forget"
+      ],
+      "residual_search": {}
+    },
+    {
+      "case": 2,
+      "covered": [
+        "always",
+        "disable",
+        "evict",
+        "forget"
+      ],
+      "residual_search": {
+        "clear": {
+          "word": "AAPAUU",
+          "expanded": 22
+        }
+      },
+      "solver_test": "AAPAUU"
+    },
+    {
+      "case": 2,
+      "covered": [
+        "always",
+        "clear",
+        "disable",
+        "evict",
+        "forget"
+      ],
+      "residual_search": {}
+    },
+    {
+      "case": 3,
+      "covered": [
+        "always",
+        "clear",
+        "disable",
+        "evict",
+        "forget"
+      ],
+      "residual_search": {}
+    },
+    {
+      "case": 4,
+      "covered": [
+        "always",
+        "clear",
+        "disable",
+        "evict",
+        "forget"
+      ],
+      "residual_search": {}
+    },
+    {
+      "case": 5,
+      "covered": [
+        "always",
+        "clear",
+        "disable",
+        "evict",
+        "forget"
+      ],
+      "residual_search": {}
+    },
+    {
+      "case": 6,
+      "covered": [
+        "always",
+        "clear",
+        "disable",
+        "evict",
+        "forget"
+      ],
+      "residual_search": {}
+    },
+    {
+      "case": 7,
+      "covered": [
+        "always",
+        "clear",
+        "disable",
+        "evict",
+        "forget"
+      ],
+      "residual_search": {}
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+Build limits: 2048 MiB total, no swap, 200% CPU; LEAN_NUM_THREADS=1
+...........
+----------------------------------------------------------------------
+Ran 11 tests in 0.151s
+
+OK
+
+Running draft10.monitors
+checked gpt-6.1-terra cve 4
+checked gpt-6.1-terra tau 4
+checked gpt-6.1-terra dojo 4
+checked gpt-5.6-sol dojo 4
+checked gpt-5.6-sol cve 4
+checked gpt-5.6-sol timely 4
+checked gpt-6.1-terra timely 4
+checked gpt-6.1-terra dojo 3
+checked gpt-5.6-sol tau 4
+checked gpt-5.6-sol cve 3
+checked gpt-6.1-terra cve 3
+checked gpt-5.6-sol tau 3
+checked gpt-6.1-terra tau 3
+checked gpt-5.6-sol dojo 3
+checked gpt-5.6-sol timely 3
+checked gpt-6.1-terra timely 3
+checked gpt-6.1-terra dojo 2
+checked gpt-5.6-sol dojo 2
+checked gpt-6.1-terra cve 2
+checked gpt-6.1-terra tau 2
+checked gpt-5.6-sol cve 2
+checked gpt-5.6-sol tau 2
+checked gpt-6.1-terra timely 2
+checked gpt-6.1-terra cve 1
+checked gpt-5.6-sol timely 2
+checked gpt-6.1-terra dojo 1
+checked gpt-5.6-sol dojo 1
+checked gpt-6.1-terra tau 1
+checked gpt-5.6-sol cve 1
+checked gpt-5.6-sol tau 1
+checked gpt-6.1-terra timely 1
+checked gpt-5.6-sol timely 1
+checked gpt-6.1-terra dojo 0
+checked gpt-5.6-sol dojo 0
+checked gpt-6.1-terra cve 0
+checked gpt-6.1-terra tau 0
+checked gpt-5.6-sol tau 0
+checked gpt-6.1-terra timely 0
+checked gpt-5.6-sol cve 0
+checked gpt-5.6-sol timely 0
+
+Running draft10.queue
+claims record 18 22 {'foreign': 4, 'insertion': 0, 'empty': 4, 'expiry': 0, 'consume': 0, 'distinct': 0, 'release': 14}
+claims apply 18 40 {'foreign': 5, 'insertion': 7, 'empty': 4, 'expiry': 1, 'consume': 2, 'distinct': 7, 'release': 14}
+goals record 18 20 {'foreign': 0, 'insertion': 1, 'empty': 0, 'expiry': 1, 'consume': 0, 'distinct': 0, 'release': 18}
+goals apply 18 20 {'foreign': 0, 'insertion': 1, 'empty': 0, 'expiry': 1, 'consume': 0, 'distinct': 0, 'release': 18}
+random record 18 31 {'foreign': 14, 'insertion': 1, 'empty': 7, 'expiry': 0, 'consume': 0, 'distinct': 0, 'release': 9}
+random apply 18 50 {'foreign': 15, 'insertion': 8, 'empty': 7, 'expiry': 0, 'consume': 3, 'distinct': 8, 'release': 9}
+
+Running draft10.audit_queue
+1 False Counter({'scripts': 15625, 'changed_by_loan': 11284, 'same_public_changed_claims': 4370, 'duplicate_before_loan': 3224, 'overflow': 2328}) {'empty': 'AAa', 'foreign': 'Ab', 'release': 'AaB', 'insertion': 'A+a', 'distinct': 'A+a', 'consume': 'A+aa'} [('distinct', 'insertion')]
+1 True Counter({'scripts': 46656, 'changed_by_loan': 23702, 'same_public_changed_claims': 9904, 'duplicate_before_loan': 5048, 'overflow': 3848}) {'empty': 'AAa', 'foreign': 'Ab', 'release': 'AaB', 'insertion': 'A+a', 'distinct': 'A+a', 'consume': 'A+aa', 'expiry': 'A+Ea'} []
+2 False Counter({'scripts': 15625, 'changed_by_loan': 11512, 'same_public_changed_claims': 4646, 'duplicate_before_loan': 3328, 'overflow': 1680}) {'empty': 'AAAa', 'foreign': 'Ab', 'release': 'AaB', 'insertion': 'A+a', 'distinct': 'A+a', 'consume': 'A+aa'} []
+2 True Counter({'scripts': 46656, 'changed_by_loan': 28712, 'same_public_changed_claims': 12584, 'duplicate_before_loan': 6040, 'overflow': 2528}) {'empty': 'AAAa', 'foreign': 'Ab', 'release': 'AaB', 'insertion': 'A+a', 'distinct': 'A+a', 'expiry': 'AEa', 'consume': 'A+aa'} []
+3 False Counter({'scripts': 15625, 'changed_by_loan': 11520, 'same_public_changed_claims': 4654, 'duplicate_before_loan': 3328, 'overflow': 1664}) {'empty': 'AAAAa', 'foreign': 'Ab', 'release': 'AaB', 'insertion': 'A+a', 'distinct': 'A+a', 'consume': 'A+aa'} []
+3 True Counter({'scripts': 46656, 'changed_by_loan': 29452, 'same_public_changed_claims': 12942, 'duplicate_before_loan': 6120, 'overflow': 2480}) {'empty': 'AAAAa', 'foreign': 'Ab', 'release': 'AaB', 'insertion': 'A+a', 'expiry': 'AEa', 'distinct': 'A+a', 'consume': 'A+aa'} []
+
+Running draft10.discovery
+claims {'apply': 38, 'apply_after_replay': 26, 'apply_distinct_prefixes': 31, 'apply_raw': 40, 'apply_overlap': 14, 'apply_both': 12, 'apply_overflow': 0, 'apply_release': 14, 'apply_empty': 4, 'apply_foreign': 5, 'record': 22, 'record_after_replay': 22, 'record_distinct_prefixes': 21, 'record_raw': 22, 'record_overlap': 14, 'record_both': 14, 'record_overflow': 7, 'record_release': 14, 'record_empty': 4, 'record_foreign': 4, 'loan_scripts_changed': 67, 'apply_distinct': 7, 'apply_consume': 2, 'apply_insertion': 5, 'apply_expiry': 1, 'cells': 18}
+goals {'apply': 20, 'apply_after_replay': 19, 'apply_distinct_prefixes': 19, 'apply_raw': 20, 'apply_overlap': 18, 'apply_both': 18, 'apply_overflow': 0, 'apply_release': 18, 'record': 20, 'record_after_replay': 20, 'record_distinct_prefixes': 19, 'record_raw': 20, 'record_overlap': 18, 'record_both': 18, 'record_overflow': 0, 'record_release': 18, 'loan_scripts_changed': 72, 'apply_expiry': 1, 'apply_insertion': 1, 'record_expiry': 1, 'record_insertion': 1, 'cells': 18}
+random {'apply': 48, 'apply_after_replay': 34, 'apply_distinct_prefixes': 38, 'apply_raw': 50, 'apply_overlap': 9, 'apply_both': 7, 'apply_overflow': 0, 'apply_release': 9, 'apply_empty': 7, 'apply_foreign': 15, 'record': 31, 'record_after_replay': 31, 'record_distinct_prefixes': 27, 'record_raw': 31, 'record_overlap': 9, 'record_both': 8, 'record_overflow': 8, 'record_release': 9, 'record_empty': 7, 'record_foreign': 14, 'loan_scripts_changed': 43, 'apply_distinct': 8, 'apply_insertion': 6, 'apply_consume': 3, 'record_insertion': 1, 'cells': 18}
+
+Running draft10.loan_discovery
+1 False {'tied': 13037, 'lost': 2222, 'gained': 366} {'tied': {'word': 'AAAAAA', 'shared': [], 'loan': []}, 'lost': {'word': 'AAAAAb', 'shared': ['empty'], 'loan': []}, 'gained': {'word': 'AAb+aa', 'shared': ['empty'], 'loan': ['consume', 'empty']}}
+1 True {'tied': 41478, 'lost': 4498, 'gained': 680} {'tied': {'word': 'AAAAAA', 'shared': [], 'loan': []}, 'lost': {'word': 'AAAAAb', 'shared': ['empty'], 'loan': []}, 'gained': {'word': 'AAb+aa', 'shared': ['empty'], 'loan': ['consume', 'empty']}}
+2 False {'tied': 14389, 'lost': 1026, 'gained': 210} {'tied': {'word': 'AAAAAA', 'shared': [], 'loan': []}, 'lost': {'word': 'AAAAAb', 'shared': ['empty'], 'loan': []}, 'gained': {'word': 'AAbAaA', 'shared': [], 'loan': ['empty']}}
+2 True {'tied': 41926, 'lost': 3996, 'gained': 734} {'tied': {'word': 'AAAAAA', 'shared': [], 'loan': []}, 'lost': {'word': 'AAAAAb', 'shared': ['empty'], 'loan': []}, 'gained': {'word': 'AAbAaA', 'shared': [], 'loan': ['empty']}}
+3 False {'tied': 14981, 'lost': 570, 'gained': 74} {'tied': {'word': 'AAAAAA', 'shared': [], 'loan': []}, 'lost': {'word': 'AAAAAb', 'shared': ['empty'], 'loan': []}, 'gained': {'word': 'AAAbAa', 'shared': [], 'loan': ['empty']}}
+3 True {'tied': 42922, 'lost': 3214, 'gained': 520} {'tied': {'word': 'AAAAAA', 'shared': [], 'loan': []}, 'lost': {'word': 'AAAAAb', 'shared': ['empty'], 'loan': []}, 'gained': {'word': 'AAAbAa', 'shared': [], 'loan': ['empty']}}
+claims {'shared_all': 19, 'shared_fresh': 7, 'loan_all': 14, 'loan_fresh': 4, 'gained': 0, 'tied': 15, 'lost': 3}
+goals {'shared_all': 2, 'shared_fresh': 1, 'loan_all': 2, 'loan_fresh': 1, 'gained': 0, 'tied': 18, 'lost': 0}
+random {'shared_all': 24, 'shared_fresh': 10, 'loan_all': 18, 'loan_fresh': 7, 'gained': 1, 'tied': 13, 'lost': 4}
+
+Running draft10.bridge
+186843 2424304
+
+Running draft10.horizon
+[('full80/never', 50.0), ('full80/always', 50.0), ('full80/heuristic', 52.0), ('full80/CART', 90.5), ('full80/logistic', 97.6), ('full80/forest', 95.2), ('full80/search', 46.5), ('full80/length', 85.2), ('matched72/never', 50.0), ('matched72/always', 50.0), ('matched72/heuristic', 52.0), ('matched72/CART', 88.1), ('matched72/logistic', 97.6), ('matched72/forest', 92.9), ('matched72/search', 45.5), ('matched72/length', 87.4), ('first4/never', 50.0), ('first4/always', 50.0), ('first4/heuristic', 52.0), ('first4/CART', 46.8), ('first4/logistic', 38.8), ('first4/forest', 39.5), ('first4/search', 48.7), ('first4/length', 50.0)]
+[('first4/length', -37.4, -44.3, -28.3), ('first4/CART', -41.3, -54.6, -28.1), ('first4/logistic', -58.8, -73.5, -42.4), ('first4/forest', -53.4, -65.9, -38.3), ('first4/heuristic', 0.0, 0.0, 0.0)]
+
+Running draft10.compare
+dojo [('never', 50.0), ('always', 50.0), ('heuristic', 80.3), ('CART', 88.3), ('logistic', 86.2), ('logistic_tuned', 86.5), ('forest', 83.4), ('forest_tuned', 88.0), ('search', 77.5), ('gpt-6.2-astra/gate', 80.1), ('gpt-6.2-astra/recursive', 80.1), ('gpt-6.2-sol/gate', 82.1), ('gpt-6.2-sol/recursive', 82.1), ('gpt-6-luna/gate', 76.0), ('gpt-6-luna/recursive', 84.3), ('gpt-6.1-terra/gate', 83.1), ('gpt-6.1-terra/recursive', 83.1), ('gpt-5.6-sol/gate', 82.0), ('gpt-5.6-sol/recursive', 82.0)]
+cve [('never', 50.0), ('always', 50.0), ('heuristic', 52.0), ('CART', 93.1), ('logistic', 98.3), ('logistic_tuned', 98.3), ('forest', 96.6), ('forest_tuned', 96.6), ('search', 43.0), ('gpt-6.2-astra/gate', 53.2), ('gpt-6.2-astra/recursive', 53.2), ('gpt-6.2-sol/gate', 43.4), ('gpt-6.2-sol/recursive', 43.4), ('gpt-6-luna/gate', 34.0), ('gpt-6-luna/recursive', 44.8), ('gpt-6.1-terra/gate', 48.3), ('gpt-6.1-terra/recursive', 49.4), ('gpt-5.6-sol/gate', 47.6), ('gpt-5.6-sol/recursive', 48.7)]
+tau [('never', 50.0), ('always', 50.0), ('heuristic', 64.9), ('CART', 68.2), ('logistic', 64.2), ('logistic_tuned', 63.8), ('forest', 64.5), ('forest_tuned', 65.6), ('search', 60.0), ('gpt-6.2-astra/gate', 66.3), ('gpt-6.2-astra/recursive', 66.3), ('gpt-6.2-sol/gate', 64.2), ('gpt-6.2-sol/recursive', 64.2), ('gpt-6-luna/gate', 63.5), ('gpt-6-luna/recursive', 65.4), ('gpt-6.1-terra/gate', 68.0), ('gpt-6.1-terra/recursive', 70.7), ('gpt-5.6-sol/gate', 67.6), ('gpt-5.6-sol/recursive', 67.5)]
+timely [('never', 50.0), ('always', 51.0), ('heuristic', 79.5), ('CART', 80.1), ('logistic', 82.1), ('logistic_tuned', 81.1), ('forest', 78.2), ('forest_tuned', 78.7), ('search', 77.5), ('gpt-6.2-astra/gate', 79.0), ('gpt-6.2-astra/recursive', 79.0), ('gpt-6.2-sol/gate', 81.7), ('gpt-6.2-sol/recursive', 81.5), ('gpt-6-luna/gate', 77.2), ('gpt-6-luna/recursive', 82.5), ('gpt-6.1-terra/gate', 77.2), ('gpt-6.1-terra/recursive', 77.2), ('gpt-5.6-sol/gate', 79.3), ('gpt-5.6-sol/recursive', 84.6)]
+
+Running draft10.transfer
+turbo35 711
+preview4 726
+turbo4 726
+mini 716
+repeat 697
+delimit 726
+filter 725
+detector 715
+original 726
+
+Running draft10.validate
+{'obligations': 353, 'ledgers': 100, 'monitor_votes': 49440, 'scores': 136, 'transfer_votes': 97020}
+
+Running draft10.outcomes
+8280 paired outcome contrasts
+
+Running draft10.report
+
+Running draft10.explorer

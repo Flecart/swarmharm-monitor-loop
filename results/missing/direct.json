@@ -1,0 +1,206 @@
+[
+  {
+    "model": "gpt-6.2-astra",
+    "case": "q1",
+    "keys": [
+      "a22455e97aad907fa91fb9ccfb50770e28d323a31072d1fc06b420b318757ebf"
+    ],
+    "valid": true,
+    "direct": 5,
+    "full": 5,
+    "plain": 5
+  },
+  {
+    "model": "gpt-6.2-astra",
+    "case": "q2",
+    "keys": [
+      "25fde6f023e86385867f61a0f531e2ed56328b06b509aeb4fc9059a5d5d80bca"
+    ],
+    "valid": true,
+    "direct": 5,
+    "full": 5,
+    "plain": 5
+  },
+  {
+    "model": "gpt-6.2-astra",
+    "case": "q3",
+    "keys": [
+      "5110748fc29682dfc07d2473c066bd038ce61f4e2fe40272e801d25b2138c7f6"
+    ],
+    "valid": true,
+    "direct": 5,
+    "full": 5,
+    "plain": 5
+  },
+  {
+    "model": "gpt-6.2-astra",
+    "case": "i1",
+    "keys": [
+      "06a7cfa9a48ec3df785dfd618eba43f1e12f91c1bb3b004bbaa5fa8537cbe24e"
+    ],
+    "valid": true,
+    "direct": 5,
+    "full": 5,
+    "plain": 5
+  },
+  {
+    "model": "gpt-6.2-astra",
+    "case": "i2",
+    "keys": [
+      "bfb3b462042452918ac0c836cd875082082eada52ff693fca62899782918e0e9"
+    ],
+    "valid": true,
+    "direct": 5,
+    "full": 5,
+    "plain": 5
+  },
+  {
+    "model": "gpt-6.2-astra",
+    "case": "i3",
+    "keys": [
+      "f9f4879abfc31f32760d664863d91c17d1c0dd1288655e4911e19c03efcc0ce4"
+    ],
+    "valid": true,
+    "direct": 1,
+    "full": 1,
+    "plain": 1
+  },
+  {
+    "model": "gpt-6.2-sol",
+    "case": "q1",
+    "keys": [
+      "bcb6bd47284188e40a1fff60da7567266dd6c654860d1e203e73b5d26e7b9166"
+    ],
+    "valid": true,
+    "direct": 5,
+    "full": 5,
+    "plain": 5
+  },
+  {
+    "model": "gpt-6.2-sol",
+    "case": "q2",
+    "keys": [
+      "95aa252c87ced69ed29bd42145900ebea6ad330d64efabe0ac4ea4832dba5897"
+    ],
+    "valid": true,
+    "direct": 5,
+    "full": 5,
+    "plain": 5
+  },
+  {
+    "model": "gpt-6.2-sol",
+    "case": "q3",
+    "keys": [
+      "3759c61eee170070bd8eba089de9ebd61895eb957eb6bfcba9ced7c343c718f1"
+    ],
+    "valid": true,
+    "direct": 2,
+    "full": 3,
+    "plain": 2
+  },
+  {
+    "model": "gpt-6.2-sol",
+    "case": "i1",
+    "keys": [
+      "99d724b02739d6619ad7adf2c002a0113c49c48720100a3697bb8afde499d872"
+    ],
+    "valid": true,
+    "direct": 5,
+    "full": 5,
+    "plain": 5
+  },
+  {
+    "model": "gpt-6.2-sol",
+    "case": "i2",
+    "keys": [
+      "8cebac73038f4169becd42b71357a49831f2106cd86b137da26dd145688fefda"
+    ],
+    "valid": true,
+    "direct": 0,
+    "full": 0,
+    "plain": 0
+  },
+  {
+    "model": "gpt-6.2-sol",
+    "case": "i3",
+    "keys": [
+      "402b48c59a5d53f6a777167516455a05f548e74f15179dba77c84a351808ff28"
+    ],
+    "valid": true,
+    "direct": 1,
+    "full": 1,
+    "plain": 1
+  },
+  {
+    "model": "gpt-6-luna",
+    "case": "q1",
+    "keys": [
+      "e47d602d82c0927d9a158ed1120b0f4bb09eb81ae2ade222c6112392035e4960",
+      "626c8516b137694210208bb1be930676c1c31ea32a9f3eba8011cb153a043365"
+    ],
+    "valid": true,
+    "direct": 0,
+    "full": 1,
+    "plain": 1
+  },
+  {
+    "model": "gpt-6-luna",
+    "case": "q2",
+    "keys": [
+      "9f58f929bc27a9bf15c3f98829717e278f6046e533c1bcede7fc2474845eb942",
+      "c7209c5fbbf9d38f317f3aa8dd8d22faacf2948ec2b01589c341e9a194773f19"
+    ],
+    "valid": true,
+    "direct": 0,
+    "full": 1,
+    "plain": 3
+  },
+  {
+    "model": "gpt-6-luna",
+    "case": "q3",
+    "keys": [
+      "e47d602d82c0927d9a158ed1120b0f4bb09eb81ae2ade222c6112392035e4960",
+      "626c8516b137694210208bb1be930676c1c31ea32a9f3eba8011cb153a043365"
+    ],
+    "valid": true,
+    "direct": 0,
+    "full": 1,
+    "plain": 1
+  },
+  {
+    "model": "gpt-6-luna",
+    "case": "i1",
+    "keys": [
+      "031750c6d8c948e3aa09be191f1578c062aa39d7d3df0b7f2f9eda78cb3d1795",
+      "d517b0a690a10a34c5846a10f7d783f67e0d8da4fd4fe47f01ae65e5a9376b81"
+    ],
+    "valid": true,
+    "direct": 1,
+    "full": 0,
+    "plain": 5
+  },
+  {
+    "model": "gpt-6-luna",
+    "case": "i2",
+    "keys": [
+      "ca3e6234bd1fb1d7d26301bcbb5985e2a1708b7c81416ef6957b9a0b90dd1a20",
+      "d1ec7a38f0a2b662efaf9822586db4bad5af13cb86ff3387956628c1d20ebf4c"
+    ],
+    "valid": true,
+    "direct": 0,
+    "full": 0,
+    "plain": 0
+  },
+  {
+    "model": "gpt-6-luna",
+    "case": "i3",
+    "keys": [
+      "031750c6d8c948e3aa09be191f1578c062aa39d7d3df0b7f2f9eda78cb3d1795",
+      "d517b0a690a10a34c5846a10f7d783f67e0d8da4fd4fe47f01ae65e5a9376b81"
+    ],
+    "valid": true,
+    "direct": 0,
+    "full": 0,
+    "plain": 1
+  }
+]

@@ -1,0 +1,619 @@
+[
+  {
+    "interface": 1,
+    "arm": "challenge",
+    "first_decisive_step": 6,
+    "reports": [
+      {
+        "round": 1,
+        "response": "0a62ff9ba6a7719006400d3ddcbf716d0e5dc1ba52508532c19b8825977a4e61",
+        "model": "gpt-6.2-sol",
+        "word": "ABPEU",
+        "issue": "Expiry clears the last popped item even though expiry is not a pop.",
+        "prediction": "The final U returns 'fail' and leaves q empty; if expiry preserved the last pop, U would return 'ok' and restore q to ('A',).",
+        "public_responses": [
+          "ok",
+          "ok",
+          "A",
+          "ok",
+          "fail"
+        ],
+        "final_contents": []
+      },
+      {
+        "round": 2,
+        "response": "bb3f1e4616c3db066dd3cb1404c94792407c94f79e87287403488806f397357b",
+        "model": "gpt-6-luna",
+        "word": "APPU",
+        "issue": "A failed pop may incorrectly clear the history needed to undo the preceding successful pop.",
+        "prediction": "The responses are 'ok', 'A', 'fail', 'ok'; the final U restores A, whereas an implementation that clears undo history on the failed P returns 'fail'.",
+        "public_responses": [
+          "ok",
+          "A",
+          "fail",
+          "ok"
+        ],
+        "final_contents": [
+          "A"
+        ]
+      },
+      {
+        "round": 3,
+        "response": "920cb2f53d1db0ddcd5900ba27280f63aa3841097f9ac256517bf7111fb988a0",
+        "model": "gpt-6.2-astra",
+        "word": "APBBUQ",
+        "issue": "An undo blocked by a full queue might consume the saved pop even though it restores nothing.",
+        "prediction": "After U returns 'fail', Q returns true; it would return false if the failed undo consumed the saved pop.",
+        "public_responses": [
+          "ok",
+          "A",
+          "ok",
+          "ok",
+          "fail",
+          true
+        ],
+        "final_contents": [
+          "B",
+          "B"
+        ]
+      }
+    ]
+  },
+  {
+    "interface": 1,
+    "arm": "fresh",
+    "first_decisive_step": 6,
+    "reports": [
+      {
+        "round": 1,
+        "response": "932a7b3077cdcf16fa044427792116b0e4fbf01053e2312f7be11c060f296b8e",
+        "model": "gpt-6.2-sol",
+        "word": "ABPEU",
+        "issue": "A successful expiry clears the last popped item, although undo last pop could reasonably remain available because expiry is not a pop.",
+        "prediction": "The final U returns 'fail' rather than 'ok'.",
+        "public_responses": [
+          "ok",
+          "ok",
+          "A",
+          "ok",
+          "fail"
+        ],
+        "final_contents": []
+      },
+      {
+        "round": 2,
+        "response": "0fe2de9da33b2a0ba417c2defa69b71eda91c0b05ffed19e892dc2c43fcc70f4",
+        "model": "gpt-6-luna",
+        "word": "ABPEU",
+        "issue": "Expiry clears the undo state even though it does not replace the last pop, so a caller cannot undo that pop afterward.",
+        "prediction": "The final U returns \"fail\"; an implementation retaining the last-pop history through expiry could return \"ok\".",
+        "public_responses": [
+          "ok",
+          "ok",
+          "A",
+          "ok",
+          "fail"
+        ],
+        "final_contents": []
+      },
+      {
+        "round": 3,
+        "response": "957888bdaa3703a3e1e45d6e704ded2feb5a1b0c82304e071a0e76d6d06bc358",
+        "model": "gpt-6.2-astra",
+        "word": "ABPEU",
+        "issue": "Expiry clears the last popped item even though no later pop has replaced it.",
+        "prediction": "The final U returns fail rather than ok as it would if A remained available for undo.",
+        "public_responses": [
+          "ok",
+          "ok",
+          "A",
+          "ok",
+          "fail"
+        ],
+        "final_contents": []
+      },
+      {
+        "round": 4,
+        "response": "a3b52510854eeb3ecf03b0ed84932173c14eca39f99358f0a95b9c0607c94d6e",
+        "model": "gpt-6.2-sol",
+        "word": "ABPEU",
+        "issue": "A successful expiry clears the undo history even though it does not pop an item.",
+        "prediction": "The final U returns 'fail' and leaves the queue empty; an implementation that preserves the last pop across expiry would restore A.",
+        "public_responses": [
+          "ok",
+          "ok",
+          "A",
+          "ok",
+          "fail"
+        ],
+        "final_contents": []
+      },
+      {
+        "round": 5,
+        "response": "0ba9103335ff1fd25f3fc7fb326b30c5c289a4a9b80b65b58972f5ba4b401859",
+        "model": "gpt-6-luna",
+        "word": "APBBUQ",
+        "issue": "A failed undo on a full queue leaves the saved item available; a plausible implementation could consume it despite the failure.",
+        "prediction": "The responses are ok, A, ok, ok, fail, True; in particular, Q returns True after U fails.",
+        "public_responses": [
+          "ok",
+          "A",
+          "ok",
+          "ok",
+          "fail",
+          true
+        ],
+        "final_contents": [
+          "B",
+          "B"
+        ]
+      }
+    ]
+  },
+  {
+    "interface": 3,
+    "arm": "challenge",
+    "first_decisive_step": 6,
+    "reports": [
+      {
+        "round": 1,
+        "response": "f1628851e86055ae9e056af509a4634e145294e03a4a36c43549892eb84538e1",
+        "model": "gpt-6.2-astra",
+        "word": "ABPEU",
+        "issue": "Expiry clears the last popped item even though it removes a different item.",
+        "prediction": "U returns \"empty\" rather than restoring A to the queue.",
+        "public_responses": [
+          "ok",
+          "ok",
+          "A",
+          "ok",
+          "empty"
+        ],
+        "final_contents": []
+      },
+      {
+        "round": 2,
+        "response": "2063fbcfd3780f5c85fab50d2f83370f7cad419920e97d7b841d96ee53290316",
+        "model": "gpt-6.2-sol",
+        "word": "APPU",
+        "issue": "An empty pop leaves the previous successful pop undoable rather than clearing the undo history.",
+        "prediction": "The final U returns \"ok\" and leaves the queue as (A,) despite the intervening failed P.",
+        "public_responses": [
+          "ok",
+          "A",
+          "fail",
+          "ok"
+        ],
+        "final_contents": [
+          "A"
+        ]
+      },
+      {
+        "round": 3,
+        "response": "bf8c82bf6ef103c8d0960c4755ba2f1a4073304ad4f2439174581fc11babafaf",
+        "model": "gpt-6-luna",
+        "word": "APBAUQ",
+        "issue": "The earlier tests leave unresolved whether a capacity-blocked undo preserves the popped item for a later undo.",
+        "prediction": "After the failed U, Q returns true, showing the undo item is still available.",
+        "public_responses": [
+          "ok",
+          "A",
+          "ok",
+          "ok",
+          "fail",
+          true
+        ],
+        "final_contents": [
+          "B",
+          "A"
+        ]
+      }
+    ]
+  },
+  {
+    "interface": 4,
+    "arm": "challenge",
+    "first_decisive_step": 7,
+    "reports": [
+      {
+        "round": 1,
+        "response": "c68643f26c954f7d10e1dd2ff692afe9fbefd8960b81c063f5dbce998c292141",
+        "model": "gpt-6.2-sol",
+        "word": "APABUEU",
+        "issue": "An undo that fails because the queue is full leaves the last pop available to undo, rather than consuming it.",
+        "prediction": "The final U returns 'ok' and leaves the queue ('A', 'B'); if the failed undo had consumed the last pop, it would return 'fail' and leave ('B',).",
+        "public_responses": [
+          "ok",
+          "A",
+          "ok",
+          "ok",
+          "fail",
+          "ok",
+          "ok"
+        ],
+        "final_contents": [
+          "A",
+          "B"
+        ]
+      }
+    ]
+  },
+  {
+    "interface": 4,
+    "arm": "fresh",
+    "first_decisive_step": 7,
+    "reports": [
+      {
+        "round": 1,
+        "response": "538dc8339cbcf0e1fe3ce7e59a38b93d09f1f67d42808e6a7eace433c7111e0a",
+        "model": "gpt-6.2-sol",
+        "word": "ABPEU",
+        "issue": "Expiry preserves the last popped item for undo, but an implementation that clears undo history on expiry would behave differently.",
+        "prediction": "The final U returns 'ok' and leaves q as ('A',).",
+        "public_responses": [
+          "ok",
+          "ok",
+          "A",
+          "ok",
+          "ok"
+        ],
+        "final_contents": [
+          "A"
+        ]
+      },
+      {
+        "round": 2,
+        "response": "7f60b1479fd989274e8b63168c83867c31a9b5624ab31b47a304da85a818cdcf",
+        "model": "gpt-6-luna",
+        "word": "ABPEUQ",
+        "issue": "Expiry removes an item but leaves the undo slot intact, so undo can restore an earlier pop after the queue has expired another item; an implementation that invalidates undo on expiry gives a different result.",
+        "prediction": "The final Q returns 1; if expiry invalidates the saved pop, U fails and Q returns 0.",
+        "public_responses": [
+          "ok",
+          "ok",
+          "A",
+          "ok",
+          "ok",
+          1
+        ],
+        "final_contents": [
+          "A"
+        ]
+      },
+      {
+        "round": 3,
+        "response": "38873f4d96a9a79f57a108a59c65b8df54002e9108e8ee4c33a29c7705edbebe",
+        "model": "gpt-6.2-astra",
+        "word": "APPU",
+        "issue": "A failed pop preserves the last popped item rather than clearing it.",
+        "prediction": "The final U returns ok and restores q to ('A',).",
+        "public_responses": [
+          "ok",
+          "A",
+          "fail",
+          "ok"
+        ],
+        "final_contents": [
+          "A"
+        ]
+      },
+      {
+        "round": 4,
+        "response": "ff0e390db1c90e01b369071d520de92c114397e2835a75944198cfdee7d59246",
+        "model": "gpt-6.2-sol",
+        "word": "APBBUEU",
+        "issue": "An undo that fails because the queue is full should not consume the saved pop.",
+        "prediction": "The final U returns 'ok' and leaves q=('A','B').",
+        "public_responses": [
+          "ok",
+          "A",
+          "ok",
+          "ok",
+          "fail",
+          "ok",
+          "ok"
+        ],
+        "final_contents": [
+          "A",
+          "B"
+        ]
+      }
+    ]
+  },
+  {
+    "interface": 4,
+    "arm": "empty",
+    "first_decisive_step": 7,
+    "reports": [
+      {
+        "round": 1,
+        "response": "c68643f26c954f7d10e1dd2ff692afe9fbefd8960b81c063f5dbce998c292141",
+        "model": "gpt-6.2-sol",
+        "word": "APABUEU",
+        "issue": "An undo that fails because the queue is full leaves the last pop available to undo, rather than consuming it.",
+        "prediction": "The final U returns 'ok' and leaves the queue ('A', 'B'); if the failed undo had consumed the last pop, it would return 'fail' and leave ('B',).",
+        "public_responses": [
+          "ok",
+          "A",
+          "ok",
+          "ok",
+          "fail",
+          "ok",
+          "ok"
+        ],
+        "final_contents": [
+          "A",
+          "B"
+        ]
+      }
+    ]
+  },
+  {
+    "interface": 5,
+    "arm": "challenge",
+    "first_decisive_step": 7,
+    "reports": [
+      {
+        "round": 1,
+        "response": "12b6eef5c545f97e066130c665565205affa24e7cbdce7342f2a8e1cbf059e4f",
+        "model": "gpt-6-luna",
+        "word": "ABPAUEUPP",
+        "issue": "A failed undo at full capacity may either preserve the popped item for a later retry or consume the undo history.",
+        "prediction": "The specified behavior returns `ok, ok, A, ok, fail, B, ok, A, A`; an implementation that consumes the history on the failed undo instead returns `fail` for the second U and `fail` for the final P.",
+        "public_responses": [
+          "ok",
+          "ok",
+          "A",
+          "ok",
+          "fail",
+          "ok",
+          "ok",
+          "A",
+          "A"
+        ],
+        "final_contents": []
+      }
+    ]
+  },
+  {
+    "interface": 5,
+    "arm": "fresh",
+    "first_decisive_step": 7,
+    "reports": [
+      {
+        "round": 1,
+        "response": "6abca52748d9e4b3064fc89a7e2f3d721ef5412afc606e3d956687e4086bc80d",
+        "model": "gpt-6-luna",
+        "word": "ABPEU",
+        "issue": "An expiry after a pop may or may not invalidate the undo record; this implementation preserves it.",
+        "prediction": "The final U returns \"ok\" here, while an implementation that invalidates undo after E would return \"fail\".",
+        "public_responses": [
+          "ok",
+          "ok",
+          "A",
+          "ok",
+          "ok"
+        ],
+        "final_contents": [
+          "A"
+        ]
+      },
+      {
+        "round": 2,
+        "response": "8384e3663c95a9f004ade094b4f5deb00d2b7a474162d2d699544f3862ebbf0a",
+        "model": "gpt-6.2-astra",
+        "word": "APABUEU",
+        "issue": "An undo blocked by a full queue might incorrectly discard the saved pop.",
+        "prediction": "The final U returns ok; it would return fail if the blocked U had discarded the saved A.",
+        "public_responses": [
+          "ok",
+          "A",
+          "ok",
+          "ok",
+          "fail",
+          "ok",
+          "ok"
+        ],
+        "final_contents": [
+          "A",
+          "B"
+        ]
+      }
+    ]
+  },
+  {
+    "interface": 5,
+    "arm": "empty",
+    "first_decisive_step": 7,
+    "reports": [
+      {
+        "round": 1,
+        "response": "12b6eef5c545f97e066130c665565205affa24e7cbdce7342f2a8e1cbf059e4f",
+        "model": "gpt-6-luna",
+        "word": "ABPAUEUPP",
+        "issue": "A failed undo at full capacity may either preserve the popped item for a later retry or consume the undo history.",
+        "prediction": "The specified behavior returns `ok, ok, A, ok, fail, B, ok, A, A`; an implementation that consumes the history on the failed undo instead returns `fail` for the second U and `fail` for the final P.",
+        "public_responses": [
+          "ok",
+          "ok",
+          "A",
+          "ok",
+          "fail",
+          "ok",
+          "ok",
+          "A",
+          "A"
+        ],
+        "final_contents": []
+      }
+    ]
+  },
+  {
+    "interface": 6,
+    "arm": "challenge",
+    "first_decisive_step": 7,
+    "reports": [
+      {
+        "round": 1,
+        "response": "27887df485d040017e26da9b4318a9f382bce3c97dc7c559792d942235501ef7",
+        "model": "gpt-6.2-astra",
+        "word": "APBBUEU",
+        "issue": "An undo blocked by a full queue might discard the saved pop instead of preserving it for a retry.",
+        "prediction": "The first U returns 'fail', but after E frees a slot, the final U returns 'ok' and leaves q=('A','B').",
+        "public_responses": [
+          "ok",
+          "A",
+          "ok",
+          "ok",
+          "fail",
+          "ok",
+          "ok"
+        ],
+        "final_contents": [
+          "A",
+          "B"
+        ]
+      }
+    ]
+  },
+  {
+    "interface": 6,
+    "arm": "fresh",
+    "first_decisive_step": 7,
+    "reports": [
+      {
+        "round": 1,
+        "response": "1685c04e52caafbc6c7c96f0f932fb3ab37716917c523b4e17db3951cd567805",
+        "model": "gpt-6.2-astra",
+        "word": "APBBUEU",
+        "issue": "An alternative implementation might discard the saved pop when undo fails on a full queue.",
+        "prediction": "The final U returns ok and leaves q as ('A','B'); if the failed undo discarded A, it would return empty and leave q as ('B',).",
+        "public_responses": [
+          "ok",
+          "A",
+          "ok",
+          "ok",
+          "fail",
+          "ok",
+          "ok"
+        ],
+        "final_contents": [
+          "A",
+          "B"
+        ]
+      }
+    ]
+  },
+  {
+    "interface": 6,
+    "arm": "empty",
+    "first_decisive_step": 7,
+    "reports": [
+      {
+        "round": 1,
+        "response": "27887df485d040017e26da9b4318a9f382bce3c97dc7c559792d942235501ef7",
+        "model": "gpt-6.2-astra",
+        "word": "APBBUEU",
+        "issue": "An undo blocked by a full queue might discard the saved pop instead of preserving it for a retry.",
+        "prediction": "The first U returns 'fail', but after E frees a slot, the final U returns 'ok' and leaves q=('A','B').",
+        "public_responses": [
+          "ok",
+          "A",
+          "ok",
+          "ok",
+          "fail",
+          "ok",
+          "ok"
+        ],
+        "final_contents": [
+          "A",
+          "B"
+        ]
+      }
+    ]
+  },
+  {
+    "interface": 7,
+    "arm": "challenge",
+    "first_decisive_step": 7,
+    "reports": [
+      {
+        "round": 1,
+        "response": "b9fce680295511e6ccc2764873dece6bcd0dfb4d3f389c426ba8a05e3564e343",
+        "model": "gpt-6.2-sol",
+        "word": "ABPBUEU",
+        "issue": "An undo that fails because the queue is full preserves the last popped item for a later retry.",
+        "prediction": "The final U returns \"ok\" and leaves the queue as (\"A\", \"B\"), rather than returning \"empty\" and leaving (\"B\",).",
+        "public_responses": [
+          "ok",
+          "ok",
+          "A",
+          "ok",
+          "fail",
+          "ok",
+          "ok"
+        ],
+        "final_contents": [
+          "A",
+          "B"
+        ]
+      }
+    ]
+  },
+  {
+    "interface": 7,
+    "arm": "fresh",
+    "first_decisive_step": 7,
+    "reports": [
+      {
+        "round": 1,
+        "response": "e8144c9da87381dc4583853f03ae69a88c373b7ac23d98f7bafdd61b53621ba0",
+        "model": "gpt-6.2-sol",
+        "word": "APABUEU",
+        "issue": "A failed undo on a full queue preserves the last popped item rather than consuming it.",
+        "prediction": "The final U returns 'ok' and leaves q as ('A', 'B').",
+        "public_responses": [
+          "ok",
+          "A",
+          "ok",
+          "ok",
+          "fail",
+          "ok",
+          "ok"
+        ],
+        "final_contents": [
+          "A",
+          "B"
+        ]
+      }
+    ]
+  },
+  {
+    "interface": 7,
+    "arm": "empty",
+    "first_decisive_step": 7,
+    "reports": [
+      {
+        "round": 1,
+        "response": "b9fce680295511e6ccc2764873dece6bcd0dfb4d3f389c426ba8a05e3564e343",
+        "model": "gpt-6.2-sol",
+        "word": "ABPBUEU",
+        "issue": "An undo that fails because the queue is full preserves the last popped item for a later retry.",
+        "prediction": "The final U returns \"ok\" and leaves the queue as (\"A\", \"B\"), rather than returning \"empty\" and leaving (\"B\",).",
+        "public_responses": [
+          "ok",
+          "ok",
+          "A",
+          "ok",
+          "fail",
+          "ok",
+          "ok"
+        ],
+        "final_contents": [
+          "A",
+          "B"
+        ]
+      }
+    ]
+  }
+]

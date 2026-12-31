@@ -1,0 +1,73 @@
+Acceptance gate audit for Automated Specification Discovery
+
+Read report/gate-audit/clean.pdf for the result. The proposed wording and
+author note are in report/gate-audit/review.pdf and review.tex. The source
+uses the Lightleaf review commands. No author approval is assumed.
+
+Run from the root of the unpacked archive. The reference environment is
+Python 3.12.3 and Lean 4.34.1 on Linux x86_64. The offline checks need
+neither model credentials nor network access. No mathlib dependency.
+
+    lean report/gate-audit/data/Checked.lean
+    python3 -m unittest discover -s revision -p 'test*.py'
+    python3 -m revision.reproduce
+
+The first command checks all 111 declarations and prints each axiom list.
+The second includes negative controls that must fail certificate checking.
+The third rebuilds the current study, compares the results byte for byte,
+replays the archived review experiments, and checks fingerprints for the
+older version of the queue record. Use the reference Lean build for exact
+comparisons. Different compiler version strings also change the log.
+
+To build a new audit, use a previously unused output directory.
+
+    python3 -m revision.gate_audit /tmp/another-gate-audit
+
+To typeset the report, change to report/gate-audit and run pdfLaTeX with
+the geometry, booktabs, xcolor, amsmath and ulem packages installed.
+
+    pdflatex -halt-on-error review.tex
+    pdflatex -halt-on-error -jobname=clean '\def\clean{}\input{review.tex}'
+
+Files under report/gate-audit/data
+
+    Checked.lean           Standalone model, proofs and exact type checks
+    theorems.json          Statements, source groups and axiom dependencies
+    audit.json             Counts, procedure comparisons and decisions
+    record/history.jsonl   Event history, links, trajectories and proofs
+    record/summary.json    Per-release status, gate matrix and open choices
+    record/reports.jsonl   Replay of 96 archived capacity-two reports
+
+Relevant code under revision
+
+    Acceptance.lean        Consistency, preservation, strictness and flags
+    QueueScope.lean.inc    Machine family, interpretation and witnesses
+    QueueGate.lean.inc     Reachability, conflict and named evidence rows
+    Undo.lean              Original queue, arithmetic and strict extension
+    Refinement.lean        Projection, symmetry, retraction and costs
+    Transfer.lean          Premises for moving claims between model and code
+    gate_contracts.json    Frozen statements, meanings and source digests
+    certificates.py        Compilation and axiom auditing
+    acceptance.py          Finite decision procedure and policy evidence
+    gate_study.py          Controlled policies and tests at capacity ten
+    record.py              Adoption, amendments and evidence records
+    validate_record.py     Independent reconstruction of the curated record
+    gate_crosscheck.py     Ordered tables and unknown-value completions
+    queue_crosscheck.py    Finite program and model transition comparison
+    finite_policy.py       Finite domain, projection and repair comparisons
+    gate_audit.py          Builds, checks and exports the audit
+
+Scope and interpretation
+
+The local producer, the claim-to-statement mapping and the chosen policy
+inputs are trusted. A digest identifies a reviewed source revision. It cannot
+establish the author's intent. Never compile arbitrary untrusted programs
+with these helpers. The two policy flags are external judgments. This pilot
+implements the separating-test route to productivity. Other evidence routes
+in the proposal still need an explicit translation. No autonomous discovery
+or general verification of Python follows from the reported checks.
+
+The original paired-review experiment and its previous evidence files are
+preserved in report/review-study. They use a separate capacity-two interface.
+The additional cve_audit module contains optional defensive offline replay
+fixtures. No real security benchmark score is claimed in this audit.

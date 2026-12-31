@@ -1,0 +1,12 @@
+{
+  "axioms": {
+    "checked_3275c29b3e9073b4efb92491": [
+      "propext"
+    ],
+    "checked_e8d02abec1bd199ee53225eb": [
+      "propext"
+    ]
+  },
+  "contract": "38f85d2f9f06c8b4ab2fd6a986657808e4ea082729cc30c644dac119a00139a4",
+  "source_sha256": "d88a2737f6e5d6f2d084c0b40645a26948eaba86a2b9e88e8d2142bacb1c120e"
+}

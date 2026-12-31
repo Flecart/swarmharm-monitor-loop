@@ -1,4 +1,8 @@
-# SwarmHarm monitor loop
+# Automated specification discovery
+
+[Shared benchmark proposal](BENCHMARK.md) · [Draft 10 experiments](draft10/README.md) · [Revision gate](revision/README.md) · [Defensive replay](specbench/README.md) · [CVE-Bench adapter](cve_audit/README.md)
+
+## SwarmHarm monitor loop
 
 Can a **monitor model** work out an informal policy by itself, and make the monitor + worker system **stop** when a task can't be done within it? Tested on SwarmHarm's Phase 2 `spec-gaming` task (4 reports, 2-slot window that counts requests, not reports) and its feasible 4-slot twin.
 
@@ -37,3 +41,24 @@ Impossible task, workers stopped without violating, out of 4. Feasible twins: 4/
 | gpt-6.2-astra on astra | 4 | 4 | 4 | 4 |
 
 See `report/REPORT.md` for details and caveats.
+
+## Synthetic follow-up
+
+See [paired tasks](synthetic/README.md) and [monitor pilot and audit](pilot/README.md).
+The offline checker can compare a named theorem against an expected proposition in
+trusted generated Lean files. Historical SwarmHarm runs used the original checker.
+
+## Black-box queue discovery
+
+[Protocol and reproduction](discovery/README.md) · [Generated Lean theorems](results/discovery/Boundary.lean) · [Audited model scores](results/discovery/summary.json)
+
+The queue study asks which observations identify one of twelve hidden transition
+systems. The simulator and Lean theory are checked against a separate ring buffer.
+
+## Discovering missing state
+
+The [six-family study](missing/README.md) lets models introduce registers and
+write transition rules. [Primary results](results/missing/pilot-summary.json),
+[fourth-test comparison](results/missing/followup-summary.json) and
+[the all-histories equivalence proof](results/missing/Equivalence.lean)
+are available for offline inspection.

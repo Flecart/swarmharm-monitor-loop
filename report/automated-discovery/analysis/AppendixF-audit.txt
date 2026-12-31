@@ -1,0 +1,9 @@
+sha256  722c9fe4d11deb2e998832d0b5fc63b66a4c01d4e2c5cb9625b0b6d13e1372fd
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+'AppendixF.five_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AppendixF.omitBound_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AppendixF.omitInsert_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AppendixF.omitRetain_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AppendixF.omitRestore_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AppendixF.omitKeep_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AppendixF.sameLog_checked' depends on axioms: [propext]

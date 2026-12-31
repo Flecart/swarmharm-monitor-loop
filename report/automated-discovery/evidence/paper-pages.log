@@ -1,0 +1,47 @@
+Reference literature page 2236 letters and digits
+clean 1 3426 Automated Specification Discovery by Comparing Compl ... n π selects the observations 062 1
+clean 2 4670 063 oi(h) we retain, such as the contents and the re ...  public logs agree for every 156 2
+clean 3 5024 157 call sequence. Yet the first always restores an  ... tem, removed it, filled both 254 3
+clean 4 4605 Choices exposed per plan Pursue both goals 1.1 Test  ... inal stopped earning credit. 335 4
+clean 5 5055 336 Every earlier discovery survived by construction ... eld-out decisions (Table 2). 434 5
+clean 6 4750 435 Why so little difference? Almost every proposal  ... ts deadline in each example. 522 6
+clean 7 3503 Four lookups Change Message With deadline In time No ... gement 586 for the operator. 587 7
+clean 8 4051 588 References 589 Zhaorun Chen, Mintong Kang, and B ...  (ICML), volume 267 of PMLR. 663 8
+clean 9 5070 664 A What the gate proves with incomplete 665 evide ...  promises and witnesses come 763 9
+clean 10 5266 764 from that proposal. We added the consequence for ... o independent human labels. 865 10
+clean 11 5134 866 Each of the 11 distinct first reports exposing r ... gurations of 966 one queue. 967 11
+clean 12 5190 968 For a uniform control, let cj of N possible scri ... servations it matches. Two 1066 12
+clean 13 5193 1067 conjunctions with the same mask are interchange ... 1166 haustive enumeration. 1167 13
+clean 14 4565 Table 1: Answers determined by each restriction. Eac ... positive intervals covered 1242 14
+clean 15 4462 Table 2: Held-out balanced accuracy in percent. Scor ... epancies and 26 additional 1313 15
+clean 16 5165 1314 histories with a different sequence of tool err ... eligible rule in the pool. 1413 16
+clean 17 3622 Table 3: Revising for a deadline helped more than re ... 7.2 Sol 5.6 79.3 84.6 84.6 84.6 17
+clean 18 2669 Automated Specification Discovery Methodology 9 Rela ... a poor measure of that outcome. 18
+clean reference page 2236 identical True
+Body through page 7 including limitations
+Checks passed for clean
+review 1 3413 [AI|title] Automated Specification Discovery by Comp ... els write monitors for agent 060 1
+review 2 4756 061 actions and made selected corrections binding un ... he caller wanted to inspect. 156 2
+review 3 4803 157 [AI|trace] We tested this prediction by group15 ...  repairs nor 251 the scores. 252 3
+review 4 4437 253 [AI|tests] We varied three features of the inter ... an ei- 332 ther instruction. 333 4
+review 5 4920 334 5.1 [AI|control] Was there time to ask another 3 ... messages or grading records. 431 5
+review 6 4890 432 [AI|design] For each benchmark we split tasks 43 ... were forced by the examples, 531 6
+review 7 4372 [AI|scope] How many gains could be lost? One conditi ... look like. Alice returned an 604 7
+review 8 1789 605 item and Bob took it. Should Alice now be able t ...  640 judgement for the operator. 8
+review 9 4051 641 References 642 Zhaorun Chen, Mintong Kang, and B ...  (ICML), volume 267 of PMLR. 716 9
+review 10 5067 717 A [AI|gateproof] What the gate proves 718 with i ... ent on supplied 816 inputs. 817 10
+review 11 5322 818 A.2 [AI|proofs] Which promises conflict? 819 [AI ... dit linked the stated issue 919 11
+review 12 5264 920 and forecast to the first step where the program ... ading of the 1021 request. 1022 12
+review 13 5313 1023 [AI|plans] At capacity one without expiry, ex1 ...  the repeated observation. 1123 13
+review 14 5378 1124 [AI|solver] Searching for an opposing rule. 112 ... rlier verdicts, selections 1226 14
+review 15 4333 Table 1: [AI|coverage] Answers determined by each re ... 144 tasks. We compared the 1297 15
+review 16 5190 1298 multiplicity of each proposed operation and pri ... ed at 1398 the fifth call. 1399 16
+review 17 4439 Table 2: [AI|comparison] Held-out balanced accuracy  ...  and gpt-5.6-sol, received 1469 17
+review 18 3728 Table 3: [AI|timing] Revising for a deadline helped  ... he loop’s earlier choices. 1498 18
+review 19 1166 1499 [AI|retention] Outcomes. Score lost 34 of 173 1 ... ed literature and design goals. 19
+review 20 2669 Automated Specification Discovery Methodology 9 Rela ... a poor measure of that outcome. 18
+review reference page 2236 identical True
+Body through page 8 including limitations
+Checks passed for review
+clean 18 pages. Text and rendered content identical to the inspected proof. Citations, references and fit checked.
+review 20 pages. Text and rendered content identical to the inspected proof. Citations, references and fit checked.

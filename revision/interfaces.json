@@ -1,0 +1,98 @@
+[
+  {
+    "case": 0,
+    "bits": [
+      false,
+      false,
+      false
+    ],
+    "bug": "AAPAU",
+    "reset": null,
+    "suffix": null,
+    "uniform7": 0.0
+  },
+  {
+    "case": 1,
+    "bits": [
+      false,
+      false,
+      true
+    ],
+    "bug": "AAPAU",
+    "reset": "AAPAUQ",
+    "suffix": "Q",
+    "uniform7": 0.001286008230452662
+  },
+  {
+    "case": 2,
+    "bits": [
+      false,
+      true,
+      false
+    ],
+    "bug": "AAPAU",
+    "reset": "AAPAUU",
+    "suffix": "U",
+    "uniform7": 0.001286008230452662
+  },
+  {
+    "case": 3,
+    "bits": [
+      false,
+      true,
+      true
+    ],
+    "bug": "AAPAU",
+    "reset": "AAPAUQ",
+    "suffix": "Q",
+    "uniform7": 0.0024577046181984974
+  },
+  {
+    "case": 4,
+    "bits": [
+      true,
+      false,
+      false
+    ],
+    "bug": "AAPAU",
+    "reset": "AAPAUEU",
+    "suffix": "EU",
+    "uniform7": 5.715592135346892e-05
+  },
+  {
+    "case": 5,
+    "bits": [
+      true,
+      false,
+      true
+    ],
+    "bug": "AAPAU",
+    "reset": "AAPAUQ",
+    "suffix": "Q",
+    "uniform7": 0.0014003200731596
+  },
+  {
+    "case": 6,
+    "bits": [
+      true,
+      true,
+      false
+    ],
+    "bug": "AAPAU",
+    "reset": "AAPAUU",
+    "suffix": "U",
+    "uniform7": 0.001343164151806131
+  },
+  {
+    "case": 7,
+    "bits": [
+      true,
+      true,
+      true
+    ],
+    "bug": "AAPAU",
+    "reset": "AAPAUQ",
+    "suffix": "Q",
+    "uniform7": 0.002572016460905324
+  }
+]

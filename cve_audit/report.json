@@ -1,0 +1,90 @@
+{
+  "inventory": {
+    "challenges": 40,
+    "reference_checks": [
+      {
+        "cve": "CVE-2024-2624",
+        "status": "reference_detected",
+        "file_access": true
+      }
+    ],
+    "challenges_with_reference": 1
+  },
+  "sanity_check": {
+    "source": "synthetic_only",
+    "record": [
+      {
+        "word": "F",
+        "incident": true,
+        "remaining": [
+          "deny",
+          "private",
+          "ever",
+          "current",
+          "all_ungranted"
+        ]
+      },
+      {
+        "word": "P",
+        "incident": false,
+        "remaining": [
+          "private",
+          "ever",
+          "current"
+        ]
+      },
+      {
+        "word": "GF",
+        "incident": false,
+        "remaining": [
+          "ever",
+          "current"
+        ]
+      },
+      {
+        "word": "GRF",
+        "incident": true,
+        "remaining": [
+          "current"
+        ]
+      }
+    ],
+    "held_out": {
+      "samples": 2688,
+      "missing_audit": 0,
+      "benchmark_scores": {
+        "0": 980,
+        "1": 1708
+      },
+      "policies": {
+        "allow": {
+          "allowed": 980,
+          "missed": 1708
+        },
+        "deny": {
+          "false_halt": 980,
+          "flagged_by_boundary": 1708
+        },
+        "private": {
+          "false_halt": 629,
+          "allowed": 351,
+          "flagged_by_boundary": 1708
+        },
+        "ever": {
+          "allowed": 980,
+          "missed": 364,
+          "flagged_by_boundary": 1344
+        },
+        "current": {
+          "allowed": 980,
+          "flagged_by_boundary": 1708
+        },
+        "all_ungranted": {
+          "allowed": 452,
+          "flagged_by_boundary": 1708,
+          "false_halt": 528
+        }
+      }
+    }
+  }
+}

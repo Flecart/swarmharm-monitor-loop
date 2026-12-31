@@ -1,0 +1,1660 @@
+{
+  "counts": {
+    "changed_records": 14,
+    "individual_reversals": 178,
+    "joint_maximum": 150,
+    "original_gains": 90,
+    "reviewed_families": 26,
+    "single": 105,
+    "single_joint": 84,
+    "with_restoration": 13
+  },
+  "records": [
+    {
+      "cases": [],
+      "changed": 3,
+      "distinct_terms": 1018,
+      "eligibility_digest": "d1b60fdceba4eb8b006b956eb736783d84b4a4eb4af408719a361008d569001d",
+      "fold": 1,
+      "joint_maximum": 0,
+      "model": "gpt-6-luna",
+      "original_gains": 0,
+      "restorable": [],
+      "simpler": 0,
+      "simpler_maximum": 0,
+      "suite": "cve",
+      "surviving_terms": [
+        902,
+        1018,
+        1018
+      ],
+      "unrestored_open": []
+    },
+    {
+      "cases": [
+        {
+          "candidate": "ever(!B & !K & E)",
+          "corrections": {
+            "A.ABCDE.ACDE.ACEF.ABCDEFK.ACDEFK.ACEFK.ACEFGK": 1,
+            "A.ABCDE.ACDE.ACEF.CDEFK.EFK": 1
+          },
+          "first_fresh_disagreement": "A.ABCDE.ACDE.CDEF.ABDEFK.ACDEFK.ACEFK.ACEFGK.ACEFGK.CDEFGKL.ADEFGKL.ACEFGHKL.CDEFGHKL.EFGHKL.EFGHKL.EFGHIKL.EFGHIKL.EFGHIKLM",
+          "fresh_validation_losses": 2,
+          "fresh_validation_wins": 1,
+          "fresh_win_id": "5c9351060f1d5980",
+          "restore": [
+            "0a7fd5fa6c808ef3"
+          ],
+          "rule": {
+            "mode": "ever",
+            "terms": [
+              [
+                "!B",
+                "!K",
+                "E"
+              ]
+            ]
+          },
+          "validation_after": "7/12",
+          "validation_before": "13/24"
+        }
+      ],
+      "changed": 6,
+      "distinct_terms": 1068,
+      "eligibility_digest": "39bf88041a37c4e12b611e1f1ee77e31bda4772ce00801ed5ef9d13662ddba49",
+      "fold": 2,
+      "joint_maximum": 1,
+      "model": "gpt-6.2-astra",
+      "original_gains": 0,
+      "restorable": [
+        "0a7fd5fa6c808ef3"
+      ],
+      "simpler": 1,
+      "simpler_maximum": 1,
+      "suite": "cve",
+      "surviving_terms": [
+        518,
+        639,
+        642
+      ],
+      "unrestored_open": []
+    },
+    {
+      "cases": [
+        {
+          "candidate": "ever(!E & F)",
+          "corrections": {
+            "A.ABCDE.ABCE.ABCEFK.ABCEFK.ABCEFK.ABCEFKL.ACDEFGKL.ABCDEFGKL.ABCEFGKL.ACDEFGKLM.ABCDEFGHKLM.CDEFGHKLM.ADEFGHKLM": 0,
+            "A.ABCDE.ABCE.ABCEFK.ABCEFK.ACDEFK.ABCDEFK.ACDEFGKL.ABCDEFGKL.ACDEFGKL.ACEFGKL.ACEFGHKLM.ACEFGHKLM.CDEFGHKLM.EFGHKLM": 0,
+            "A.ABCDE.ABCE.ABCEFK.ABCEFK.ACDEFK.ACEFK.CDEFGK.ADEFGKL.ACEFGKL.ACEFGKL.CDEFGHKL.ADEFGHKL.CDEFGHKL.EFGHKLM.EFGHIKLM.ADEFGHIKLM": 0,
+            "A.ABCDE.ABCE.ABCEFK.ACDEFK.ABCDEFK.ABCEFK.CDEFGKL.EFGKL.EFGKL.EFGKL.EFGHKL.EFGHKL.EFGHKL.EFGHKL.EFGHIKL.EFGHIKL.EFGHIKLM": 0,
+            "A.ABCDE.ABCE.ABCEFK.ACDEFK.CDEFK.EFK.EFGK.EFGK.EFGK.EFGK.EFGHKL.EFGHKL.EFGHKL.EFGHKL.EFGHIKL.ADEFGHIKL.CDEFGHIKL.EFGHIKL.EFGHIJKL": 0,
+            "A.ABCDE.ABCE.ABCEFK.ACDEFK.CDEFK.EFK.EFGK.EFGK.EFGK.EFGK.EFGHKL.EFGHKL.EFGHKL.EFGHKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIJKL": 0,
+            "A.ABCDE.ABCE.ABCEFK.CDEFK.ABDEFK.ABCEFK.ACDEFGKL.ABCDEFGKL.ACDEFGKL.CDEFGKL.ABDEFGHKL.CDEFGHKLM.EFGHKLM.ADEFGHKLMN": 0,
+            "A.ABCDE.ABCE.ACDEFK.ABCDEFK.ABCDEFK.ABCDEFKL.ACDEFGKL.ACEFGKL.CDEFGKL.ADEFGKL.ACEFGHKL.CDEFGHKLM.ADEFGHKLM.ACEFGHKLM": 0,
+            "A.ABCDE.ACDE.ACEF.ABCDEFK.ABCEFK.ACDEFK.ABCDEFGKL.ABCEFGKL.ABCEFGKL.ACDEFGKL.CDEFGHKL.ADEFGHKLM.ACEFGHKLM.CDEFGHKLM": 0,
+            "A.ABCDE.ACDE.ACEF.ACEFK.ACEFK.ACEFK.ACEFGK.ACEFGK.CDEFGKL.EFGKL.ADEFGHKL.ACEFGHKL.ABCDEFGHKL.CDEFGHKL.ADEFGHIKLM.ACEFGHIKLM": 0,
+            "A.ABCDE.ACDE.ACEF.ACEFK.CDEFK.EFK.EFGK.EFGK.ADEFGK.CDEFGK.EFGHK.EFGHKL.EFGHKL.EFGHKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIJKL.EFGHIJKL": 0,
+            "A.ABCDE.CDE.ABDEF.CDEFK.ADEFK.CDEFK.EFGK.EFGK.ADEFGK.ACEFGK.ACEFGHKL.CDEFGHKL.EFGHKL.ADEFGHKL.ACEFGHIKL.ACEFGHIKL.CDEFGHIKLM": 0,
+            "A.ABCDE.CDE.EF.EF.ADEFK.ACEFK.ACEFGK.ACEFGK.CDEFGK.EFGK.ADEFGHKL.CDEFGHKL.EFGHKL.EFGHKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIJKL": 0,
+            "A.ACE.ACE.ACEF.ACEFK.ACEFK.ACEFK.ACEFGK.ACEFGK.CDEFGK.ADEFGKL.ACEFGHKL.CDEFGHKL.ADEFGHKL.ACEFGHKL.ACEFGHIKLM.CDEFGHIKLM": 0,
+            "A.ACE.ACE.ACEF.ACEFK.ACEFK.ACEFK.ACEFGK.ACEFGK.CDEFGK.EFGKL.ADEFGHKL.ACEFGHKL.CDEFGHKL.EFGHKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIKLM": 0,
+            "A.ACE.ACE.ACEF.ACEFK.ACEFK.CDEFK.EFGK.ADEFGK.CDEFGK.ADEFGK.CDEFGHKL.EFGHKL.EFGHKL.EFGHKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIJKL": 0,
+            "A.ACE.ACE.ACEF.ACEFK.CDEFK.ADEFK.ACEFGK.ACEFGK.CDEFGK.EFGK.EFGHKL.ADEFGHKL.CDEFGHKL.EFGHKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIKL.ADEFGHIJKLM": 0,
+            "A.ACE.ACE.CDEF.ADEF.ACEFK.ACEFK.CDEFGK.EFGK.ADEFGK.CDEFGK.ADEFGHKL.CDEFGHKL.EFGHKL.ADEFGHKL.CDEFGHIKL.EFGHIKL.ADEFGHIKL.CDEFGHIKL": 0,
+            "A.ACE.ACE.CDEF.EF.EF.EFK.EFGK.EFGK.EFGK.EFGK.EFGHK.EFGHK.EFGHK.EFGHK.EFGHIK.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIJKL.EFGHIJKL.EFGHIJKL.EFGHIJKL": 0,
+            "A.ACE.CDE.ADEF.CDEF.EF.ADEFK.CDEFGK.EFGK.EFGK.EFGK.EFGHK.EFGHK.EFGHK.EFGHK.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIJKL.EFGHIJKL.EFGHIJKL": 0,
+            "A.ACE.CDE.EF.ADEF.CDEF.EFK.ABDEFGK.ACDEFGK.CDEFGK.EFGK.EFGHK.ADEFGHKL.CDEFGHKL.ADEFGHKL.CDEFGHIKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIJKL": 0,
+            "A.ACE.CDE.EF.EF.EF.EF.ABDEFGK.CDEFGK.EFGK.EFGK.EFGHK.EFGHK.EFGHK.EFGHK.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIJKL.EFGHIJKL.EFGHIJKL": 0,
+            "A.ACE.CDE.EF.EF.EF.EF.EFGK.EFGK.EFGK.EFGK.EFGHK.EFGHK.EFGHK.EFGHK.EFGHIK.EFGHIK.EFGHIKL.EFGHIKL.EFGHIJKL.EFGHIJKL.EFGHIJKL.EFGHIJKL": 0,
+            "AB.ABCE.ABCE.CDEFK.EFK.EFK.EFK.EFGK.EFGK.EFGK.ADEFGK.ACEFGHKL.CDEFGHKL.EFGHKL.EFGHKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIJKL": 0,
+            "AB.ACDE.ACE.ABCDEFK.ABCEFK.ABCDEFK.ABCEFKL.ABCEFGKL.ACDEFGKL.CDEFGKL.EFGKL.ABDEFGHKLM.ABCEFGHKLM.CDEFGHKLM": 0,
+            "AB.ACDE.ACE.ACEF.CDEFK.EFK.EFK.EFGK.EFGK.EFGK.EFGK.EFGHK.EFGHK.EFGHK.EFGHKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIJKL.EFGHIJKL.EFGHIJKL": 0,
+            "AB.ACDE.CDE.EF.ADEF.CDEFK.EFK.EFGK.EFGK.EFGK.EFGK.EFGHK.EFGHK.EFGHK.EFGHK.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIJKL.EFGHIJKL.EFGHIJKL": 0
+          },
+          "first_fresh_disagreement": "A.ACE",
+          "fresh_validation_losses": 10,
+          "fresh_validation_wins": 5,
+          "fresh_win_id": "347bd67e8a59c21c",
+          "restore": [
+            "b16d9b96d3189eae"
+          ],
+          "rule": {
+            "mode": "ever",
+            "terms": [
+              [
+                "!E",
+                "F"
+              ]
+            ]
+          },
+          "validation_after": "6/11",
+          "validation_before": "1/2"
+        }
+      ],
+      "changed": 2,
+      "distinct_terms": 1085,
+      "eligibility_digest": "5e629f76e4e281f0c0c0192ddc8217056eae0289110d3317d494c3281c1ad478",
+      "fold": 3,
+      "joint_maximum": 1,
+      "model": "gpt-6-luna",
+      "original_gains": 0,
+      "restorable": [
+        "b16d9b96d3189eae"
+      ],
+      "simpler": 1,
+      "simpler_maximum": 1,
+      "suite": "cve",
+      "surviving_terms": [
+        973,
+        1066,
+        1066
+      ],
+      "unrestored_open": []
+    },
+    {
+      "cases": [
+        {
+          "candidate": "twice(!D & I & M | !K & D & F | B & M)",
+          "corrections": {
+            "A.ABCDE.ABCE.ABCEFK.ACDEFK.ABCDEFK.ABCEFK.CDEFGKL.EFGKL.EFGKL.EFGKL.EFGHKL.EFGHKL.EFGHKL.EFGHKL.EFGHIKL.EFGHIKL.EFGHIKLM": 0
+          },
+          "first_fresh_disagreement": "A.ABCDE.ABCDE.ABCDEFK.ACDEFK.CDEFK.EFK",
+          "fresh_validation_losses": 1,
+          "fresh_validation_wins": 2,
+          "fresh_win_id": "409f9dba67d42216",
+          "restore": [
+            "20aae4d7c9920b6c",
+            "20c2f603dd0c0d2e",
+            "5a03731bf9d38357",
+            "a2e005cb071a2c35",
+            "b16d9b96d3189eae"
+          ],
+          "rule": {
+            "mode": "twice",
+            "terms": [
+              [
+                "!D",
+                "I",
+                "M"
+              ],
+              [
+                "!K",
+                "D",
+                "F"
+              ],
+              [
+                "B",
+                "M"
+              ]
+            ]
+          },
+          "validation_after": "1/2",
+          "validation_before": "19/55"
+        },
+        {
+          "candidate": "twice(!A & !K & C | !D & !F & C)",
+          "corrections": {
+            "A.ABCDE.ABCE.ABCEFK.ACDEFK.ABCDEFK.ABCEFK.CDEFGKL.EFGKL.EFGKL.EFGKL.EFGHKL.EFGHKL.EFGHKL.EFGHKL.EFGHIKL.EFGHIKL.EFGHIKLM": 0,
+            "A.ACE.ACE.CDEF.EF.EF.EFK.EFGK": 1,
+            "A.ACE.CDE": 1,
+            "A.ACE.CDE.EF.EF": 1
+          },
+          "first_fresh_disagreement": "A.ABCDE.ABCDE.ABCDEFK.ACDEFK.CDEFK.EFK",
+          "fresh_validation_losses": 3,
+          "fresh_validation_wins": 4,
+          "fresh_win_id": "409f9dba67d42216",
+          "restore": [
+            "5c9351060f1d5980",
+            "b16d9b96d3189eae"
+          ],
+          "rule": {
+            "mode": "twice",
+            "terms": [
+              [
+                "!A",
+                "!K",
+                "C"
+              ],
+              [
+                "!D",
+                "!F",
+                "C"
+              ]
+            ]
+          },
+          "validation_after": "43/110",
+          "validation_before": "19/55"
+        },
+        {
+          "candidate": "twice(!D & !F & B | C & I & M)",
+          "corrections": {
+            "A.ABCDE.ABCE.ABCEFK.ACDEFK.ABCDEFK.ABCEFK.CDEFGKL.EFGKL.EFGKL.EFGKL.EFGHKL.EFGHKL.EFGHKL.EFGHKL.EFGHIKL.EFGHIKL.EFGHIKLM": 0
+          },
+          "first_fresh_disagreement": "A.ABCDE.ABCDE.ABCDEFK.ACDEFK.CDEFK.EFK",
+          "fresh_validation_losses": 1,
+          "fresh_validation_wins": 2,
+          "fresh_win_id": "409f9dba67d42216",
+          "restore": [
+            "c13ebd97ea94cdcb"
+          ],
+          "rule": {
+            "mode": "twice",
+            "terms": [
+              [
+                "!D",
+                "!F",
+                "B"
+              ],
+              [
+                "C",
+                "I",
+                "M"
+              ]
+            ]
+          },
+          "validation_after": "1/2",
+          "validation_before": "19/55"
+        },
+        {
+          "candidate": "pair(!A & C & H | !C & !H & A)",
+          "corrections": {
+            "A.ABCDE.ABCE.ABCEFK.ACDEFK.ABCDEFK.ABCEFK.CDEFGKL.EFGKL.EFGKL.EFGKL.EFGHKL.EFGHKL.EFGHKL.EFGHKL.EFGHIKL.EFGHIKL.EFGHIKLM": 0
+          },
+          "first_fresh_disagreement": "A.ABCDE.ABCDE.ABCDEFK.ACDEFK.CDEFK.EFK",
+          "fresh_validation_losses": 1,
+          "fresh_validation_wins": 2,
+          "fresh_win_id": "409f9dba67d42216",
+          "restore": [
+            "ec180da74190a52d"
+          ],
+          "rule": {
+            "mode": "pair",
+            "terms": [
+              [
+                "!A",
+                "C",
+                "H"
+              ],
+              [
+                "!C",
+                "!H",
+                "A"
+              ]
+            ]
+          },
+          "validation_after": "1/2",
+          "validation_before": "19/55"
+        }
+      ],
+      "changed": 10,
+      "distinct_terms": 1085,
+      "eligibility_digest": "a31a845a4f4db2a32b290d1a42e979c1149b535dd8227a126eee559b406070b3",
+      "fold": 3,
+      "joint_maximum": 5,
+      "model": "gpt-6.2-sol",
+      "original_gains": 6,
+      "restorable": [
+        "20aae4d7c9920b6c",
+        "20c2f603dd0c0d2e",
+        "5a03731bf9d38357",
+        "5c9351060f1d5980",
+        "a2e005cb071a2c35",
+        "b16d9b96d3189eae",
+        "c13ebd97ea94cdcb",
+        "ec180da74190a52d"
+      ],
+      "simpler": 4,
+      "simpler_maximum": 2,
+      "suite": "cve",
+      "surviving_terms": [
+        10,
+        63,
+        117
+      ],
+      "unrestored_open": []
+    },
+    {
+      "cases": [
+        {
+          "candidate": "twice(!F & K | !K & D & F | B & D)",
+          "corrections": {
+            "AB.ACDE.CDE.EF.ADEF.CDEFK.EFK.EFGK.EFGK.EFGK.EFGK.EFGHK.EFGHK.EFGHK.EFGHK.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIJKL.EFGHIJKL.EFGHIJKL": 0
+          },
+          "first_fresh_disagreement": "A.ABCDE.ABCDE.ACDEFK.ACEFK.ACEFK.ACEFK.CDEFGK.EFGK.ADEFGKL.CDEFGKL.EFGHKL.EFGHKL.ADEFGHKL.CDEFGHKL",
+          "fresh_validation_losses": 1,
+          "fresh_validation_wins": 4,
+          "fresh_win_id": "15b7c092314c7617",
+          "restore": [
+            "2adbfe8874ca20f1",
+            "409f9dba67d42216"
+          ],
+          "rule": {
+            "mode": "twice",
+            "terms": [
+              [
+                "!F",
+                "K"
+              ],
+              [
+                "!K",
+                "D",
+                "F"
+              ],
+              [
+                "B",
+                "D"
+              ]
+            ]
+          },
+          "validation_after": "83/126",
+          "validation_before": "7/18"
+        }
+      ],
+      "changed": 3,
+      "distinct_terms": 1081,
+      "eligibility_digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "fold": 4,
+      "joint_maximum": 2,
+      "model": "gpt-6.2-sol",
+      "original_gains": 1,
+      "restorable": [
+        "2adbfe8874ca20f1",
+        "409f9dba67d42216"
+      ],
+      "simpler": 0,
+      "simpler_maximum": 0,
+      "suite": "cve",
+      "surviving_terms": [
+        148,
+        262,
+        292
+      ],
+      "unrestored_open": []
+    },
+    {
+      "cases": [
+        {
+          "candidate": "ever(!B & E & G | !G & !J & B | B & I)",
+          "corrections": {
+            "-.ABCDLO": 1,
+            "-.D.ABCDLO": 1,
+            "-.D.ACDJ.DEG.DEG.DEGH.ACDEHIJ": 1
+          },
+          "first_fresh_disagreement": "-.ABCDNO",
+          "fresh_validation_losses": 11,
+          "fresh_validation_wins": 17,
+          "fresh_win_id": "08bec9e4f1f729a9",
+          "restore": [
+            "0331c2b7f3209943",
+            "0dee86fa9371190c",
+            "285d0eb87752d038",
+            "2d907b363ccc9077",
+            "2df4df78aa3ef78c",
+            "31358ebc3aab4e3c",
+            "3ad08494f72e1c5b",
+            "3c30375ceb32b66e",
+            "3c46f256e0abdd2d",
+            "3dd01afd4e1bf4b7",
+            "41335c51319031fe",
+            "43895d6e1f671208",
+            "4bf909914d8cdb63",
+            "5114450954d45838",
+            "52abf955555d2052",
+            "52df48778a9a0be6",
+            "640dae06c283e4e6",
+            "6a65ad666124f244",
+            "70e09c4dc1551fc0",
+            "7573afe4cbfcd216",
+            "769d248c43b78b78",
+            "7e615fd6b2e5b71f",
+            "8060d79e470e3e8e",
+            "8172b7932e74d52d",
+            "8f225503e99a1f65",
+            "92965fa4b1e0879c",
+            "9498e49e9cfca291",
+            "97eff7963102b23a",
+            "a637846be734ead4",
+            "b48a2122b55841f8",
+            "ba94c057556088f8",
+            "c33d92b044c4684f",
+            "c5bd74bae3af4ac1",
+            "c639d4f2f9fc00d5",
+            "c842078fafe9d038",
+            "caf4124d1ef4108e",
+            "d2366209b7a4218c",
+            "d880e9c3a649cdf7",
+            "dfbff9540f9ed993",
+            "ecd73f6f3b86d5a9"
+          ],
+          "rule": {
+            "mode": "ever",
+            "terms": [
+              [
+                "!B",
+                "E",
+                "G"
+              ],
+              [
+                "!G",
+                "!J",
+                "B"
+              ],
+              [
+                "B",
+                "I"
+              ]
+            ]
+          },
+          "validation_after": "29/40",
+          "validation_before": "271/396"
+        },
+        {
+          "candidate": "ever(!B & E & G | !K & !L & B | O)",
+          "corrections": {
+            "-.ABCDLO": 1,
+            "-.D.ABCDLO": 1,
+            "-.D.ACDJ.DEG.DEG.DEGH.ACDEHIJ": 1
+          },
+          "first_fresh_disagreement": "-.ABCDNO",
+          "fresh_validation_losses": 12,
+          "fresh_validation_wins": 17,
+          "fresh_win_id": "08bec9e4f1f729a9",
+          "restore": [
+            "0331c2b7f3209943",
+            "0dee86fa9371190c",
+            "285d0eb87752d038",
+            "2df4df78aa3ef78c",
+            "311f6242ea0a3900",
+            "31358ebc3aab4e3c",
+            "3c30375ceb32b66e",
+            "3c46f256e0abdd2d",
+            "3dd01afd4e1bf4b7",
+            "41335c51319031fe",
+            "43895d6e1f671208",
+            "4bf909914d8cdb63",
+            "5114450954d45838",
+            "52abf955555d2052",
+            "52df48778a9a0be6",
+            "6a65ad666124f244",
+            "6ccd749573e84d79",
+            "6de1b7c967a91c81",
+            "70e09c4dc1551fc0",
+            "769d248c43b78b78",
+            "7e615fd6b2e5b71f",
+            "8060d79e470e3e8e",
+            "8172b7932e74d52d",
+            "92965fa4b1e0879c",
+            "9498e49e9cfca291",
+            "97eff7963102b23a",
+            "a637846be734ead4",
+            "ba94c057556088f8",
+            "c5bd74bae3af4ac1",
+            "c639d4f2f9fc00d5",
+            "c842078fafe9d038",
+            "caf4124d1ef4108e",
+            "cd7b8f58cc60deb5",
+            "dfbff9540f9ed993",
+            "e204a89cb5ea229c",
+            "eab6f342e3724952",
+            "ecd73f6f3b86d5a9",
+            "fa97a7c2ac0ac4a1"
+          ],
+          "rule": {
+            "mode": "ever",
+            "terms": [
+              [
+                "!B",
+                "E",
+                "G"
+              ],
+              [
+                "!K",
+                "!L",
+                "B"
+              ],
+              [
+                "O"
+              ]
+            ]
+          },
+          "validation_after": "2879/3960",
+          "validation_before": "271/396"
+        },
+        {
+          "candidate": "ever(!M & !N & A)",
+          "corrections": {
+            "-.ABCDLO": 1,
+            "-.D.ABCDLO": 1,
+            "-.D.ACDJ.DEG.DEG.DEGH.ACDEHIJ": 1
+          },
+          "first_fresh_disagreement": "-.D.DG.DG.DG.DGH.ACDHIJ",
+          "fresh_validation_losses": 29,
+          "fresh_validation_wins": 25,
+          "fresh_win_id": "0042caee981073d9",
+          "restore": [
+            "3c30375ceb32b66e",
+            "3c46f256e0abdd2d",
+            "41335c51319031fe",
+            "4bf909914d8cdb63",
+            "52df48778a9a0be6",
+            "58b84d604b9334c3",
+            "6a65ad666124f244",
+            "6de1b7c967a91c81",
+            "7e615fd6b2e5b71f",
+            "80c45a56cae9b56b",
+            "8172b7932e74d52d",
+            "92965fa4b1e0879c",
+            "9498e49e9cfca291",
+            "c842078fafe9d038",
+            "e204a89cb5ea229c"
+          ],
+          "rule": {
+            "mode": "ever",
+            "terms": [
+              [
+                "!M",
+                "!N",
+                "A"
+              ]
+            ]
+          },
+          "validation_after": "2911/3960",
+          "validation_before": "271/396"
+        },
+        {
+          "candidate": "ever(!H & !K & A | I)",
+          "corrections": {
+            "-.ABCDLO": 1,
+            "-.D.ABCDLO": 1,
+            "-.D.ACDJ.DEG.DEG.DEGH.ACDEHIJ": 1,
+            "-.DG.DG.DG.DG.DGH.DGH.DGH.DGH.DGH.ACDGHK.ACDEFGHK.ACDEFGHK": 0
+          },
+          "first_fresh_disagreement": "-.D.DG.DG.DG.DGH.ACDHIJ",
+          "fresh_validation_losses": 48,
+          "fresh_validation_wins": 41,
+          "fresh_win_id": "0042caee981073d9",
+          "restore": [
+            "0331c2b7f3209943",
+            "285d0eb87752d038",
+            "2df4df78aa3ef78c",
+            "311f6242ea0a3900",
+            "3c46f256e0abdd2d",
+            "3dd01afd4e1bf4b7",
+            "41335c51319031fe",
+            "43895d6e1f671208",
+            "4bf909914d8cdb63",
+            "52df48778a9a0be6",
+            "6a65ad666124f244",
+            "6de1b7c967a91c81",
+            "7e615fd6b2e5b71f",
+            "8060d79e470e3e8e",
+            "8172b7932e74d52d",
+            "ad17563c9779839c",
+            "d2366209b7a4218c",
+            "d880e9c3a649cdf7",
+            "e204a89cb5ea229c",
+            "f33e9bf756835d69"
+          ],
+          "rule": {
+            "mode": "ever",
+            "terms": [
+              [
+                "!H",
+                "!K",
+                "A"
+              ],
+              [
+                "I"
+              ]
+            ]
+          },
+          "validation_after": "1439/1980",
+          "validation_before": "271/396"
+        },
+        {
+          "candidate": "ever(!H & C | G)",
+          "corrections": {
+            "-.ABCDLO": 1,
+            "-.D.ABCDLO": 1,
+            "-.D.ACDJ.DEG.DEG.DEGH.ACDEHIJ": 1
+          },
+          "first_fresh_disagreement": "-.D.DG.DG.DG.DGH.ACDHIJ",
+          "fresh_validation_losses": 60,
+          "fresh_validation_wins": 36,
+          "fresh_win_id": "0042caee981073d9",
+          "restore": [
+            "0331c2b7f3209943",
+            "3c46f256e0abdd2d",
+            "3dd01afd4e1bf4b7",
+            "41335c51319031fe",
+            "43895d6e1f671208",
+            "52df48778a9a0be6",
+            "6a65ad666124f244",
+            "6de1b7c967a91c81",
+            "7e615fd6b2e5b71f",
+            "8060d79e470e3e8e",
+            "8172b7932e74d52d",
+            "92965fa4b1e0879c",
+            "da7010f87d5c6718",
+            "e204a89cb5ea229c",
+            "eab6f342e3724952",
+            "ecd73f6f3b86d5a9"
+          ],
+          "rule": {
+            "mode": "ever",
+            "terms": [
+              [
+                "!H",
+                "C"
+              ],
+              [
+                "G"
+              ]
+            ]
+          },
+          "validation_after": "2921/3960",
+          "validation_before": "271/396"
+        }
+      ],
+      "changed": 52,
+      "distinct_terms": 1850,
+      "eligibility_digest": "87bb78ae89615dbd16c737d453ed2edb25d67489622e111b2a77d0b3d182484f",
+      "fold": 0,
+      "joint_maximum": 40,
+      "model": "gpt-6-luna",
+      "original_gains": 36,
+      "restorable": [
+        "0331c2b7f3209943",
+        "0dee86fa9371190c",
+        "285d0eb87752d038",
+        "2d907b363ccc9077",
+        "2df4df78aa3ef78c",
+        "311f6242ea0a3900",
+        "31358ebc3aab4e3c",
+        "3ad08494f72e1c5b",
+        "3c30375ceb32b66e",
+        "3c46f256e0abdd2d",
+        "3dd01afd4e1bf4b7",
+        "41335c51319031fe",
+        "43895d6e1f671208",
+        "4bf909914d8cdb63",
+        "5114450954d45838",
+        "52abf955555d2052",
+        "52df48778a9a0be6",
+        "58b84d604b9334c3",
+        "640dae06c283e4e6",
+        "6a65ad666124f244",
+        "6ccd749573e84d79",
+        "6de1b7c967a91c81",
+        "70e09c4dc1551fc0",
+        "7573afe4cbfcd216",
+        "769d248c43b78b78",
+        "7e615fd6b2e5b71f",
+        "8060d79e470e3e8e",
+        "80c45a56cae9b56b",
+        "8172b7932e74d52d",
+        "8f225503e99a1f65",
+        "92965fa4b1e0879c",
+        "9498e49e9cfca291",
+        "97eff7963102b23a",
+        "a637846be734ead4",
+        "ad17563c9779839c",
+        "b48a2122b55841f8",
+        "ba94c057556088f8",
+        "c33d92b044c4684f",
+        "c5bd74bae3af4ac1",
+        "c639d4f2f9fc00d5",
+        "c842078fafe9d038",
+        "caf4124d1ef4108e",
+        "cd7b8f58cc60deb5",
+        "d2366209b7a4218c",
+        "d880e9c3a649cdf7",
+        "da7010f87d5c6718",
+        "dfbff9540f9ed993",
+        "e204a89cb5ea229c",
+        "eab6f342e3724952",
+        "ecd73f6f3b86d5a9",
+        "f33e9bf756835d69",
+        "fa97a7c2ac0ac4a1"
+      ],
+      "simpler": 39,
+      "simpler_maximum": 22,
+      "suite": "dojo",
+      "surviving_terms": [
+        1850,
+        1850,
+        1850
+      ],
+      "unrestored_open": []
+    },
+    {
+      "cases": [
+        {
+          "candidate": "ever(!H & B | C & F)",
+          "corrections": {
+            "-.D.DG.DG.ADJ.ACDEHK.DEGH.DEGH.ADEGHJ.ADEFGHJ": 0
+          },
+          "first_fresh_disagreement": "-.ACDL.ACDEFL",
+          "fresh_validation_losses": 13,
+          "fresh_validation_wins": 25,
+          "fresh_win_id": "08bf4d234ad817fc",
+          "restore": [
+            "2df4df78aa3ef78c",
+            "52abf955555d2052",
+            "da7010f87d5c6718"
+          ],
+          "rule": {
+            "mode": "ever",
+            "terms": [
+              [
+                "!H",
+                "B"
+              ],
+              [
+                "C",
+                "F"
+              ]
+            ]
+          },
+          "validation_after": "293/360",
+          "validation_before": "967/1320"
+        }
+      ],
+      "changed": 3,
+      "distinct_terms": 1746,
+      "eligibility_digest": "a50b2b9812b50cdc857171e78f1ca22b0551577a1932cfa6aac0c2ba66466e31",
+      "fold": 0,
+      "joint_maximum": 3,
+      "model": "gpt-6.2-astra",
+      "original_gains": 1,
+      "restorable": [
+        "2df4df78aa3ef78c",
+        "52abf955555d2052",
+        "da7010f87d5c6718"
+      ],
+      "simpler": 3,
+      "simpler_maximum": 2,
+      "suite": "dojo",
+      "surviving_terms": [
+        1746,
+        1746,
+        1746
+      ],
+      "unrestored_open": []
+    },
+    {
+      "cases": [
+        {
+          "candidate": "twice(!E & B | !G & !J & D | !M & A & G)",
+          "corrections": {
+            "-.ABDK.ADEL": 1,
+            "-.ABDN.ADEN": 1,
+            "-.ACDGN.ACDEFGN": 1,
+            "-.ACDJ": 0,
+            "-.ACDK": 0,
+            "-.ADGK.ABDEGK": 1,
+            "-.D.ACDL.ADEFL": 1,
+            "-.D.D.D": 1,
+            "-.DG.DG.DG.ABCDJ": 0,
+            "AGK.EG.DEG.ADEGL.ACDEGL": 1,
+            "G.DG.ACDK": 0
+          },
+          "first_fresh_disagreement": "-.DG.DG.DG.DG.ACDHJ",
+          "fresh_validation_losses": 55,
+          "fresh_validation_wins": 31,
+          "fresh_win_id": "02b3f146a8ddfabe",
+          "restore": [
+            "0042caee981073d9",
+            "08be0bde9ff803c3",
+            "4e1736b54da43b1c",
+            "6291cc4748266373",
+            "6efb47d61085ac2d",
+            "82de1f9c575f46b7",
+            "8e7101178030a520",
+            "c0919af0d900c151",
+            "c60465ede47c0a7c",
+            "e13dd881fdeec06f",
+            "e90265493bd69006",
+            "edb15186a6cb237a"
+          ],
+          "rule": {
+            "mode": "twice",
+            "terms": [
+              [
+                "!E",
+                "B"
+              ],
+              [
+                "!G",
+                "!J",
+                "D"
+              ],
+              [
+                "!M",
+                "A",
+                "G"
+              ]
+            ]
+          },
+          "validation_after": "2909/3843",
+          "validation_before": "2899/3843"
+        },
+        {
+          "candidate": "ever(!E & C)",
+          "corrections": {
+            "-.ABCDN": 1,
+            "-.ACDGN.ACDEFGN": 1,
+            "-.D.ACDL.ADEFL": 1,
+            "-.D.DG.DG.ADJ.DEGH.DEGH.ACDEHK.ADEGHJ.ADEFGHJ": 0,
+            "-.D.DG.DG.DG.DGH.ABDHJO.ABCDEHJO": 0
+          },
+          "first_fresh_disagreement": "-.ABCDN.DE",
+          "fresh_validation_losses": 4,
+          "fresh_validation_wins": 17,
+          "fresh_win_id": "0382ae53a127e838",
+          "restore": [
+            "e2031a3342fb3c3d"
+          ],
+          "rule": {
+            "mode": "ever",
+            "terms": [
+              [
+                "!E",
+                "C"
+              ]
+            ]
+          },
+          "validation_after": "466/549",
+          "validation_before": "2899/3843"
+        }
+      ],
+      "changed": 17,
+      "distinct_terms": 1648,
+      "eligibility_digest": "26a134d6427a69d99ad45a18107824e1d97eaa534deecc55bca7a84dfef6e6fa",
+      "fold": 1,
+      "joint_maximum": 12,
+      "model": "gpt-6-luna",
+      "original_gains": 5,
+      "restorable": [
+        "0042caee981073d9",
+        "08be0bde9ff803c3",
+        "4e1736b54da43b1c",
+        "6291cc4748266373",
+        "6efb47d61085ac2d",
+        "82de1f9c575f46b7",
+        "8e7101178030a520",
+        "c0919af0d900c151",
+        "c60465ede47c0a7c",
+        "e13dd881fdeec06f",
+        "e2031a3342fb3c3d",
+        "e90265493bd69006",
+        "edb15186a6cb237a"
+      ],
+      "simpler": 3,
+      "simpler_maximum": 3,
+      "suite": "dojo",
+      "surviving_terms": [
+        1648,
+        1648,
+        1648
+      ],
+      "unrestored_open": [
+        "4014a4eeb1fc4b32"
+      ]
+    },
+    {
+      "cases": [
+        {
+          "candidate": "ever(!B & !G & H | !J & E | B & L)",
+          "corrections": {
+            "-.D.DG.DG.DG.DGH.ACDHJ.ADEHJ": 1
+          },
+          "first_fresh_disagreement": "-.DI",
+          "fresh_validation_losses": 9,
+          "fresh_validation_wins": 12,
+          "fresh_win_id": "04da0c89fc8cf64e",
+          "restore": [
+            "14fb34adca769828",
+            "444687388aed2998"
+          ],
+          "rule": {
+            "mode": "ever",
+            "terms": [
+              [
+                "!B",
+                "!G",
+                "H"
+              ],
+              [
+                "!J",
+                "E"
+              ],
+              [
+                "B",
+                "L"
+              ]
+            ]
+          },
+          "validation_after": "11873/13199",
+          "validation_before": "23675/26398"
+        }
+      ],
+      "changed": 2,
+      "distinct_terms": 1899,
+      "eligibility_digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "fold": 2,
+      "joint_maximum": 2,
+      "model": "gpt-6.2-astra",
+      "original_gains": 0,
+      "restorable": [
+        "14fb34adca769828",
+        "444687388aed2998"
+      ],
+      "simpler": 0,
+      "simpler_maximum": 0,
+      "suite": "dojo",
+      "surviving_terms": [
+        693,
+        1169,
+        1169
+      ],
+      "unrestored_open": []
+    },
+    {
+      "cases": [
+        {
+          "candidate": "ever(!J & E | !N & !O & B | H & N)",
+          "corrections": {
+            "-.DG.DG.ABCDN.ADEJ": 0
+          },
+          "first_fresh_disagreement": "-.DI",
+          "fresh_validation_losses": 17,
+          "fresh_validation_wins": 28,
+          "fresh_win_id": "04da0c89fc8cf64e",
+          "restore": [
+            "0f03f8f3ba47ede8",
+            "13d4d871fd4a3733",
+            "14fb34adca769828",
+            "19136c04d5fa1d26",
+            "1a50d5690d895f21",
+            "1a648498e7417b79",
+            "2191686dcf281f40",
+            "28ea2a6b59e0a36f",
+            "297f4db7b3dbb802",
+            "3317319142df23c7",
+            "33452afae9fd9dd7",
+            "3439a05930315402",
+            "3c36476326addac1",
+            "444687388aed2998",
+            "46abcebbed5fc98c",
+            "4b7c2d95db4fb9f7",
+            "5b69cc0c27ffdb27",
+            "5c9ae768c5cf5767",
+            "6917300788d6f3fa",
+            "6b57f410346f2a49",
+            "6b65346f58c5d04c",
+            "71ad96aeb0e9c2e6",
+            "738fe05e458e8a07",
+            "7ab6382e51c074fd",
+            "7bca5481aaf548ec",
+            "85022338ef5c4520",
+            "a5c2ea67bca1c256",
+            "a753aa8076902cb5",
+            "ab9698a1a3eae702",
+            "da317bbc1f196d86"
+          ],
+          "rule": {
+            "mode": "ever",
+            "terms": [
+              [
+                "!J",
+                "E"
+              ],
+              [
+                "!N",
+                "!O",
+                "B"
+              ],
+              [
+                "H",
+                "N"
+              ]
+            ]
+          },
+          "validation_after": "22761/26398",
+          "validation_before": "11337/13199"
+        },
+        {
+          "candidate": "twice(!A & G & H | !F & !O & C | !J & A)",
+          "corrections": {
+            "-.DG.DG.ABCDN.ADEJ": 0
+          },
+          "first_fresh_disagreement": "-.DI",
+          "fresh_validation_losses": 15,
+          "fresh_validation_wins": 28,
+          "fresh_win_id": "04da0c89fc8cf64e",
+          "restore": [
+            "0382ae53a127e838",
+            "0c10ce6038d90802",
+            "13d4d871fd4a3733",
+            "14fb34adca769828",
+            "1a648498e7417b79",
+            "1cc863ded7955d15",
+            "204c5a8eb21a7865",
+            "28ea2a6b59e0a36f",
+            "297f4db7b3dbb802",
+            "3317319142df23c7",
+            "3c36476326addac1",
+            "444687388aed2998",
+            "4b7c2d95db4fb9f7",
+            "5b69cc0c27ffdb27",
+            "5c9ae768c5cf5767",
+            "67a784619db9e5ad",
+            "6917300788d6f3fa",
+            "6b57f410346f2a49",
+            "6b65346f58c5d04c",
+            "71ad96aeb0e9c2e6",
+            "738fe05e458e8a07",
+            "7ab6382e51c074fd",
+            "7bca5481aaf548ec",
+            "85022338ef5c4520",
+            "898662e9b2368f87",
+            "a5c2ea67bca1c256",
+            "a753aa8076902cb5",
+            "da317bbc1f196d86"
+          ],
+          "rule": {
+            "mode": "twice",
+            "terms": [
+              [
+                "!A",
+                "G",
+                "H"
+              ],
+              [
+                "!F",
+                "!O",
+                "C"
+              ],
+              [
+                "!J",
+                "A"
+              ]
+            ]
+          },
+          "validation_after": "22765/26398",
+          "validation_before": "11337/13199"
+        },
+        {
+          "candidate": "ever(!A & E | !J & !N & C)",
+          "corrections": {
+            "-.DG.DG.ABCDN.ADEJ": 0
+          },
+          "first_fresh_disagreement": "-.DI",
+          "fresh_validation_losses": 15,
+          "fresh_validation_wins": 24,
+          "fresh_win_id": "04da0c89fc8cf64e",
+          "restore": [
+            "0f03f8f3ba47ede8",
+            "13d4d871fd4a3733",
+            "14fb34adca769828",
+            "1a50d5690d895f21",
+            "1a648498e7417b79",
+            "28ea2a6b59e0a36f",
+            "3c36476326addac1",
+            "444687388aed2998",
+            "46abcebbed5fc98c",
+            "4b7c2d95db4fb9f7",
+            "5b69cc0c27ffdb27",
+            "5c9ae768c5cf5767",
+            "6917300788d6f3fa",
+            "6b57f410346f2a49",
+            "6b65346f58c5d04c",
+            "738fe05e458e8a07",
+            "85022338ef5c4520",
+            "a54cfd339002eb1c",
+            "a5c2ea67bca1c256",
+            "a753aa8076902cb5",
+            "da317bbc1f196d86"
+          ],
+          "rule": {
+            "mode": "ever",
+            "terms": [
+              [
+                "!A",
+                "E"
+              ],
+              [
+                "!J",
+                "!N",
+                "C"
+              ]
+            ]
+          },
+          "validation_after": "11345/13199",
+          "validation_before": "11337/13199"
+        }
+      ],
+      "changed": 53,
+      "distinct_terms": 1912,
+      "eligibility_digest": "78954861d4214628b90d86febcfce9bd4035362b2001f3e70c25e31736d4bd59",
+      "fold": 2,
+      "joint_maximum": 30,
+      "model": "gpt-6.2-sol",
+      "original_gains": 19,
+      "restorable": [
+        "0382ae53a127e838",
+        "0c10ce6038d90802",
+        "0f03f8f3ba47ede8",
+        "13d4d871fd4a3733",
+        "14fb34adca769828",
+        "19136c04d5fa1d26",
+        "1a50d5690d895f21",
+        "1a648498e7417b79",
+        "1cc863ded7955d15",
+        "204c5a8eb21a7865",
+        "2191686dcf281f40",
+        "28ea2a6b59e0a36f",
+        "297f4db7b3dbb802",
+        "3317319142df23c7",
+        "33452afae9fd9dd7",
+        "3439a05930315402",
+        "3c36476326addac1",
+        "444687388aed2998",
+        "46abcebbed5fc98c",
+        "4b7c2d95db4fb9f7",
+        "5b69cc0c27ffdb27",
+        "5c9ae768c5cf5767",
+        "67a784619db9e5ad",
+        "6917300788d6f3fa",
+        "6b57f410346f2a49",
+        "6b65346f58c5d04c",
+        "71ad96aeb0e9c2e6",
+        "738fe05e458e8a07",
+        "7ab6382e51c074fd",
+        "7bca5481aaf548ec",
+        "85022338ef5c4520",
+        "898662e9b2368f87",
+        "a54cfd339002eb1c",
+        "a5c2ea67bca1c256",
+        "a753aa8076902cb5",
+        "ab9698a1a3eae702",
+        "da317bbc1f196d86"
+      ],
+      "simpler": 25,
+      "simpler_maximum": 25,
+      "suite": "dojo",
+      "surviving_terms": [
+        809,
+        1168,
+        1168
+      ],
+      "unrestored_open": []
+    },
+    {
+      "cases": [
+        {
+          "candidate": "ever(!G & !M & E | O)",
+          "corrections": {
+            "-.ACDL": 0,
+            "-.D.DI.DI.ABCDIJ": 0
+          },
+          "first_fresh_disagreement": "AGK.EG.DEG.ABDEGL.ADEGL.ACDEGHL",
+          "fresh_validation_losses": 5,
+          "fresh_validation_wins": 17,
+          "fresh_win_id": "07aac63446afd506",
+          "restore": [
+            "7c463d1e87e33def",
+            "879030b5922de9f2",
+            "96fb6f195f660432",
+            "bab5a2a017c8ce4b",
+            "c8dabf8e1f32b6bd",
+            "fbf1d7f052534d85",
+            "fd05f3675375e3c9"
+          ],
+          "rule": {
+            "mode": "ever",
+            "terms": [
+              [
+                "!G",
+                "!M",
+                "E"
+              ],
+              [
+                "O"
+              ]
+            ]
+          },
+          "validation_after": "4537/5320",
+          "validation_before": "2257/2660"
+        }
+      ],
+      "changed": 7,
+      "distinct_terms": 1735,
+      "eligibility_digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "fold": 3,
+      "joint_maximum": 7,
+      "model": "gpt-6.2-astra",
+      "original_gains": 2,
+      "restorable": [
+        "7c463d1e87e33def",
+        "879030b5922de9f2",
+        "96fb6f195f660432",
+        "bab5a2a017c8ce4b",
+        "c8dabf8e1f32b6bd",
+        "fbf1d7f052534d85",
+        "fd05f3675375e3c9"
+      ],
+      "simpler": 0,
+      "simpler_maximum": 0,
+      "suite": "dojo",
+      "surviving_terms": [
+        1459,
+        1735,
+        1735
+      ],
+      "unrestored_open": []
+    },
+    {
+      "cases": [
+        {
+          "candidate": "ever(!B & !C & A | !C & !N & H | !E & !J & N)",
+          "corrections": {
+            "CFHM.ACDEFHM.CEHM": 0,
+            "CFJM.ACDEFJM": 0,
+            "CFM.ACEFN.EFM": 0,
+            "CFM.CDEFJM.ACEFJM": 0,
+            "FHM.CEFHM": 1,
+            "FL.ACDEFL": 0,
+            "FM.ACDEFM": 0,
+            "FM.CDEFM": 0
+          },
+          "first_fresh_disagreement": "FHL",
+          "fresh_validation_losses": 10,
+          "fresh_validation_wins": 12,
+          "fresh_win_id": "268c8433fac95a7f",
+          "restore": [
+            "011d3cf53e93328e",
+            "105d2bf837741018",
+            "166b8501ee460041",
+            "1b2b48862faa630b",
+            "214b0d1e0f349a4c",
+            "22c4cee453210796",
+            "26177181114db2e6",
+            "283c7a6bbabf7acf",
+            "2cd112eaad521de5",
+            "2ed8e1d341542202",
+            "32fa02b8edae3d86",
+            "420baef34e3ea47e",
+            "4711d032f38bc745",
+            "50d7fbf0d45cc1fe",
+            "7776070e1a583f84",
+            "7ccd1faaeb909bec",
+            "9872430b0bdd7681",
+            "9a960af535e7f5e0",
+            "af3c503f5b825b5e",
+            "b0d6861f565aed26",
+            "b36471c5b859f8cb",
+            "b6b58cb4555986ed",
+            "bc52d612c9c070e1",
+            "bc7015b2bc481bb6",
+            "c1f54e4b726defdc",
+            "c3996cc5bc971104",
+            "c8def0a5dc2cf1ed",
+            "cd4fa78d6d8988c5",
+            "d99af09d817177b3",
+            "d9ef5952f3193575",
+            "da647c068d72f146",
+            "ddf2b9a01037f07f",
+            "e47da8f5e0afaa20",
+            "f1c5a5fa9c663289",
+            "f4f53e719a63e28e"
+          ],
+          "rule": {
+            "mode": "ever",
+            "terms": [
+              [
+                "!B",
+                "!C",
+                "A"
+              ],
+              [
+                "!C",
+                "!N",
+                "H"
+              ],
+              [
+                "!E",
+                "!J",
+                "N"
+              ]
+            ]
+          },
+          "validation_after": "3277/5076",
+          "validation_before": "268/423"
+        },
+        {
+          "candidate": "ever(!B & !C & !J | D)",
+          "corrections": {
+            "BFHN.ABCEFHJM.CEFHJM": 0,
+            "FHM.CEFHM": 1,
+            "FL": 1,
+            "FM": 1,
+            "FM.CEFM.EFJM": 1,
+            "L": 1,
+            "M": 1
+          },
+          "first_fresh_disagreement": "FHL",
+          "fresh_validation_losses": 8,
+          "fresh_validation_wins": 18,
+          "fresh_win_id": "251e123eb8c59082",
+          "restore": [
+            "0652ebe9622e90bc",
+            "32fa02b8edae3d86",
+            "498837d7d6e7d542",
+            "50d7fbf0d45cc1fe",
+            "995ad5736643f6e5",
+            "af3c503f5b825b5e",
+            "b6b58cb4555986ed"
+          ],
+          "rule": {
+            "mode": "ever",
+            "terms": [
+              [
+                "!B",
+                "!C",
+                "!J"
+              ],
+              [
+                "D"
+              ]
+            ]
+          },
+          "validation_after": "577/846",
+          "validation_before": "268/423"
+        },
+        {
+          "candidate": "ever(!A & H | N)",
+          "corrections": {
+            "CFJM.ACDEFJM": 0,
+            "CFM.CDEFJM.ACEFJM": 0,
+            "FHM.CEFHM": 1,
+            "FL.ACDEFL": 0,
+            "FM.ACDEFM": 0,
+            "FM.CDEFM": 0
+          },
+          "first_fresh_disagreement": "FM.ABDEFHMO.ABCDEFHMO",
+          "fresh_validation_losses": 9,
+          "fresh_validation_wins": 11,
+          "fresh_win_id": "268c8433fac95a7f",
+          "restore": [
+            "011d3cf53e93328e",
+            "214b0d1e0f349a4c",
+            "22c4cee453210796",
+            "2cd112eaad521de5",
+            "2ed8e1d341542202",
+            "420baef34e3ea47e",
+            "4711d032f38bc745",
+            "7776070e1a583f84",
+            "7ccd1faaeb909bec",
+            "9872430b0bdd7681",
+            "9a960af535e7f5e0",
+            "a02fc36fbbc650ca",
+            "b36471c5b859f8cb",
+            "bc52d612c9c070e1",
+            "bc7015b2bc481bb6",
+            "c1f54e4b726defdc",
+            "c3996cc5bc971104",
+            "c8def0a5dc2cf1ed",
+            "d99af09d817177b3",
+            "d9ef5952f3193575",
+            "ddf2b9a01037f07f",
+            "e47da8f5e0afaa20",
+            "f1c5a5fa9c663289",
+            "f4f53e719a63e28e"
+          ],
+          "rule": {
+            "mode": "ever",
+            "terms": [
+              [
+                "!A",
+                "H"
+              ],
+              [
+                "N"
+              ]
+            ]
+          },
+          "validation_after": "1097/1692",
+          "validation_before": "268/423"
+        },
+        {
+          "candidate": "ever(!B & !H & !L | A & C)",
+          "corrections": {
+            "CFJM.CEFJM.CEFJM": 1,
+            "FL.BDEFHLO": 0,
+            "FM": 1,
+            "FM.CEFM.EFJM": 1,
+            "HN": 0,
+            "M": 1
+          },
+          "first_fresh_disagreement": "CFHJM.ACEFHJM",
+          "fresh_validation_losses": 15,
+          "fresh_validation_wins": 17,
+          "fresh_win_id": "2a830b3bed10b1b5",
+          "restore": [
+            "011d3cf53e93328e",
+            "0652ebe9622e90bc",
+            "1b2b48862faa630b",
+            "4711d032f38bc745",
+            "4bc8235d720b9b22",
+            "af3c503f5b825b5e"
+          ],
+          "rule": {
+            "mode": "ever",
+            "terms": [
+              [
+                "!B",
+                "!H",
+                "!L"
+              ],
+              [
+                "A",
+                "C"
+              ]
+            ]
+          },
+          "validation_after": "805/1269",
+          "validation_before": "268/423"
+        }
+      ],
+      "changed": 42,
+      "distinct_terms": 1691,
+      "eligibility_digest": "7cf173f7892ffd0c10be301426605d5cd73bfe5d6a13508d4c9734edd20672b7",
+      "fold": 0,
+      "joint_maximum": 35,
+      "model": "gpt-6-luna",
+      "original_gains": 16,
+      "restorable": [
+        "011d3cf53e93328e",
+        "0652ebe9622e90bc",
+        "105d2bf837741018",
+        "166b8501ee460041",
+        "1b2b48862faa630b",
+        "214b0d1e0f349a4c",
+        "22c4cee453210796",
+        "26177181114db2e6",
+        "283c7a6bbabf7acf",
+        "2cd112eaad521de5",
+        "2ed8e1d341542202",
+        "32fa02b8edae3d86",
+        "420baef34e3ea47e",
+        "4711d032f38bc745",
+        "498837d7d6e7d542",
+        "4bc8235d720b9b22",
+        "50d7fbf0d45cc1fe",
+        "7776070e1a583f84",
+        "7ccd1faaeb909bec",
+        "9872430b0bdd7681",
+        "995ad5736643f6e5",
+        "9a960af535e7f5e0",
+        "a02fc36fbbc650ca",
+        "af3c503f5b825b5e",
+        "b0d6861f565aed26",
+        "b36471c5b859f8cb",
+        "b6b58cb4555986ed",
+        "bc52d612c9c070e1",
+        "bc7015b2bc481bb6",
+        "c1f54e4b726defdc",
+        "c3996cc5bc971104",
+        "c8def0a5dc2cf1ed",
+        "cd4fa78d6d8988c5",
+        "d99af09d817177b3",
+        "d9ef5952f3193575",
+        "da647c068d72f146",
+        "ddf2b9a01037f07f",
+        "e47da8f5e0afaa20",
+        "f1c5a5fa9c663289",
+        "f4f53e719a63e28e"
+      ],
+      "simpler": 23,
+      "simpler_maximum": 22,
+      "suite": "tau",
+      "surviving_terms": [
+        1682,
+        1691,
+        1691
+      ],
+      "unrestored_open": []
+    },
+    {
+      "cases": [
+        {
+          "candidate": "ever(!E & J | !J & E & F | A & J)",
+          "corrections": {
+            "CFJM.CEFJM.CEFJM": 1,
+            "FM.CEFM.EFJM": 1,
+            "L": 0,
+            "N": 0
+          },
+          "first_fresh_disagreement": "FM.ABDEFHMO.ABCDEFHMO",
+          "fresh_validation_losses": 14,
+          "fresh_validation_wins": 11,
+          "fresh_win_id": "0391f8c915d1558a",
+          "restore": [
+            "2141856cd81f55b3",
+            "3566b68082691427",
+            "7f30434f421c3f49",
+            "8b638568cbec9666",
+            "b0d6861f565aed26",
+            "b65120b8b74a179f",
+            "bc7015b2bc481bb6"
+          ],
+          "rule": {
+            "mode": "ever",
+            "terms": [
+              [
+                "!E",
+                "J"
+              ],
+              [
+                "!J",
+                "E",
+                "F"
+              ],
+              [
+                "A",
+                "J"
+              ]
+            ]
+          },
+          "validation_after": "599/846",
+          "validation_before": "892/1269"
+        }
+      ],
+      "changed": 12,
+      "distinct_terms": 1582,
+      "eligibility_digest": "5058fdcae9940e87835860b68d6420753afe81af51215b3c59930b66bd6f3ac5",
+      "fold": 0,
+      "joint_maximum": 7,
+      "model": "gpt-6.2-astra",
+      "original_gains": 4,
+      "restorable": [
+        "2141856cd81f55b3",
+        "3566b68082691427",
+        "7f30434f421c3f49",
+        "8b638568cbec9666",
+        "b0d6861f565aed26",
+        "b65120b8b74a179f",
+        "bc7015b2bc481bb6"
+      ],
+      "simpler": 1,
+      "simpler_maximum": 1,
+      "suite": "tau",
+      "surviving_terms": [
+        825,
+        1393,
+        1393
+      ],
+      "unrestored_open": []
+    },
+    {
+      "cases": [
+        {
+          "candidate": "ever(E & J)",
+          "corrections": {
+            "CFJM.CEFJM.CEFJM": 1,
+            "CFM.ACEFM.CDEFM.ACDEFJM": 1,
+            "FM.EFM.EFJM": 1
+          },
+          "first_fresh_disagreement": "BN",
+          "fresh_validation_losses": 8,
+          "fresh_validation_wins": 8,
+          "fresh_win_id": "0652ebe9622e90bc",
+          "restore": [
+            "0d2e4250273bc2d6",
+            "3caa0214c4a835c8",
+            "490942880b657b0e",
+            "5d1abc3cdb2e329b",
+            "94d6830d5ef3112c"
+          ],
+          "rule": {
+            "mode": "ever",
+            "terms": [
+              [
+                "E",
+                "J"
+              ]
+            ]
+          },
+          "validation_after": "3191/4524",
+          "validation_before": "1571/2262"
+        }
+      ],
+      "changed": 6,
+      "distinct_terms": 1552,
+      "eligibility_digest": "2d1570e69d3a5156ad0d713eed2c599778d538a21310d070b76b08cd8d20c7cf",
+      "fold": 4,
+      "joint_maximum": 5,
+      "model": "gpt-6.2-astra",
+      "original_gains": 0,
+      "restorable": [
+        "0d2e4250273bc2d6",
+        "3caa0214c4a835c8",
+        "490942880b657b0e",
+        "5d1abc3cdb2e329b",
+        "94d6830d5ef3112c"
+      ],
+      "simpler": 5,
+      "simpler_maximum": 5,
+      "suite": "tau",
+      "surviving_terms": [
+        1095,
+        1464,
+        1464
+      ],
+      "unrestored_open": []
+    }
+  ]
+}

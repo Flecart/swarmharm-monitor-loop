@@ -1,0 +1,33 @@
+% aimarkup.sty -- markup for AI-proposed edits (same macros as the GovSimElect paper).
+%   \AIadd[tag]{text}               proposed new text      (muted blue, prefixed [AI|tag])
+%   \AIdel[tag]{text}               proposed removal       (muted red strikethrough)
+%   \AIdelmoved[tag]{where}{block}  block moved elsewhere  (only a muted red marker is typeset)
+%   \AInote[tag]{text}              comment to the authors, not meant for the paper
+% The optional tag says what the change answers (a reviewer id, CR, ...).
+% Lightleaf detects these macros and offers Accept / Reject buttons in the editor.
+% \usepackage[final]{sec/aimarkup} typesets the document as if every change were accepted.
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{sec/aimarkup}[2026/11/11 AI edit markup]
+\newif\ifAImarkupfinal
+\DeclareOption{final}{\AImarkupfinaltrue}
+\ProcessOptions\relax
+
+\RequirePackage{xcolor}
+\RequirePackage[normalem]{ulem}
+\definecolor{AIaddcolor}{HTML}{2F6F8F}
+\definecolor{AIdelcolor}{HTML}{A8574F}
+\definecolor{AInotecolor}{HTML}{7B6C96}
+
+\newcommand{\AItag}[1]{\if\relax\detokenize{#1}\relax\else|#1\fi}
+\ifAImarkupfinal
+  \DeclareRobustCommand{\AIadd}[2][]{#2}
+  \DeclareRobustCommand{\AIdel}[2][]{}
+  \DeclareRobustCommand{\AIdelmoved}[3][]{}
+  \DeclareRobustCommand{\AInote}[2][]{}
+\else
+  \DeclareRobustCommand{\AIadd}[2][]{{\color{AIaddcolor}\textbf{[AI\AItag{#1}]}\ #2}}
+  \DeclareRobustCommand{\AIdel}[2][]{{\color{AIdelcolor}\textbf{\if\relax\detokenize{#1}\relax\else[#1]\fi}\sout{#2}}}
+  \DeclareRobustCommand{\AIdelmoved}[3][]{{\color{AIdelcolor}\textbf{[AIdel\AItag{#1}: moved to #2]}}}
+  \DeclareRobustCommand{\AInote}[2][]{{\color{AInotecolor}\footnotesize\textbf{[AI note\AItag{#1}:} #2\textbf{]}}}
+\fi
+\endinput

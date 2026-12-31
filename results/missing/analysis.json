@@ -1,0 +1,213 @@
+{
+  "contrasts": [
+    {
+      "stem": "pilot",
+      "left": "full",
+      "right": "plain",
+      "delta": -58,
+      "wins": 1,
+      "ties": 12,
+      "losses": 5,
+      "bycase": {
+        "i1": -50,
+        "i2": -7,
+        "i3": -6,
+        "q1": 0,
+        "q2": -11,
+        "q3": 16
+      },
+      "leave_one_target_out_pp": [
+        -1.07,
+        -6.8,
+        -6.93,
+        -7.73,
+        -6.27,
+        -9.87
+      ]
+    },
+    {
+      "stem": "pilot",
+      "left": "full",
+      "right": "fixedS",
+      "delta": -117,
+      "wins": 1,
+      "ties": 10,
+      "losses": 7,
+      "bycase": {
+        "i1": -50,
+        "i2": -8,
+        "i3": -6,
+        "q1": -1,
+        "q2": -48,
+        "q3": -4
+      },
+      "leave_one_target_out_pp": [
+        -8.93,
+        -14.53,
+        -14.8,
+        -15.47,
+        -9.2,
+        -15.07
+      ]
+    },
+    {
+      "stem": "followup",
+      "left": "guided",
+      "right": "model",
+      "delta": 81,
+      "wins": 2,
+      "ties": 13,
+      "losses": 3,
+      "bycase": {
+        "i1": 0,
+        "i2": -2,
+        "i3": 42,
+        "q1": -3,
+        "q2": 48,
+        "q3": -4
+      },
+      "leave_one_target_out_pp": [
+        10.8,
+        11.07,
+        5.2,
+        11.2,
+        4.4,
+        11.33
+      ]
+    },
+    {
+      "stem": "followup",
+      "left": "guided",
+      "right": "random",
+      "delta": 94,
+      "wins": 3,
+      "ties": 13,
+      "losses": 2,
+      "bycase": {
+        "i1": 0,
+        "i2": 0,
+        "i3": 33,
+        "q1": -5,
+        "q2": 48,
+        "q3": 18
+      },
+      "leave_one_target_out_pp": [
+        12.53,
+        12.53,
+        8.13,
+        13.2,
+        6.13,
+        10.13
+      ]
+    },
+    {
+      "stem": "repeat",
+      "left": "guided",
+      "right": "model",
+      "delta": 44,
+      "wins": 2,
+      "ties": 16,
+      "losses": 0,
+      "bycase": {
+        "i1": 0,
+        "i2": 0,
+        "i3": 34,
+        "q1": 0,
+        "q2": 10,
+        "q3": 0
+      },
+      "leave_one_target_out_pp": [
+        5.87,
+        5.87,
+        1.33,
+        5.87,
+        4.53,
+        5.87
+      ]
+    },
+    {
+      "stem": "expansion",
+      "left": "full",
+      "right": "plain",
+      "delta": -44,
+      "wins": 1,
+      "ties": 32,
+      "losses": 3,
+      "bycase": {
+        "c1": 0,
+        "c2": 0,
+        "c3": 0,
+        "d1": 0,
+        "d2": 0,
+        "d3": 0,
+        "p1": 0,
+        "p2": -12,
+        "p3": 0,
+        "s1": 0,
+        "s2": 7,
+        "s3": -39
+      },
+      "leave_one_target_out_pp": [
+        -2.67,
+        -2.67,
+        -2.67,
+        -2.67,
+        -2.67,
+        -2.67,
+        -2.67,
+        -1.94,
+        -2.67,
+        -2.67,
+        -3.09,
+        -0.3
+      ]
+    }
+  ],
+  "checks": {
+    "pilot": {
+      "checked": 108,
+      "refuted": 5,
+      "invalid": 0
+    },
+    "followup": {
+      "checked": 54,
+      "refuted": 0,
+      "invalid": 0
+    },
+    "cross": {
+      "checked": 54,
+      "refuted": 1,
+      "invalid": 0
+    },
+    "expansion": {
+      "checked": 36,
+      "refuted": 1,
+      "invalid": 0
+    },
+    "repeat": {
+      "checked": 36,
+      "refuted": 0,
+      "invalid": 0
+    }
+  },
+  "sensitivity": {
+    "guided": {
+      "total": 591,
+      "changed": 5,
+      "predictions": {
+        "gpt-6.2-astra": 292,
+        "gpt-6.2-sol": 213,
+        "gpt-6-luna": 86
+      }
+    },
+    "model": {
+      "total": 547,
+      "changed": 2,
+      "predictions": {
+        "gpt-6.2-astra": 258,
+        "gpt-6.2-sol": 213,
+        "gpt-6-luna": 76
+      }
+    }
+  }
+}

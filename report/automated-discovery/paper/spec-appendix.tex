@@ -1,0 +1,319 @@
+% AIadd = proposed text. AInote = an author decision.
+\clearpage
+\begingroup\small
+\bibliography{spec-sources}
+\endgroup
+
+\clearpage
+\appendix
+\section{\AIadd[gateproof]{What the gate proves with incomplete evidence}}
+\label{app:gate}
+
+\AIadd[gateproof]{Let a row be $(q,p',t')\in\{0,1,?\}^3$. It represents a model $M$ if its known entries agree with $Q_i(M)$, $p(M)$ and $t(M)$, respectively. We call a table sound if every row represents some model, and covering if every model in the chosen class has a row that represents it. Several models can share a row.}
+
+\AIadd[gateproof]{\textbf{Proposition.} Assume a sound, covering table. If the gate accepts, the models satisfying $Q_i\land p$ form a nonempty proper subset of those satisfying $Q_i$. Every model in this subset admits the trigger, and at least one excluded model satisfies $Q_i$ and admits the trigger.}
+
+\AIadd[gateproof]{\emph{Proof.} Acceptance requires a row $(1,1,\cdot)$, a row $(1,0,1)$, and $t'=1$ on every row with $q\ne0$ and $p'\ne0$. Soundness supplies the two models. The first establishes nonemptiness and the second establishes strictness. By coverage every survivor has a representing row. Neither of the first two entries can be zero on that row, so the trigger holds.}
+
+\AIadd[gateproof]{An invented row could supply a spurious alternative. Omitting a model could hide a survivor that disables the trigger. For the queue we verify every named row and prove coverage for all three comparisons. Under fixed policy inputs a conclusive decision survives filling unknown entries in the same table. Adding a rival falls outside this guarantee.}
+
+\AIadd[gateproof]{Python supplies the match bits, rival rows and policy inputs. Lean checks the nominee against those bits and recomputes admission. Its proof uses a finite invariant containing the initial state and closed under either next bit. Within it, an alert requires at least one match and persists, and two consecutive matches force an alert. The policies based on the last one or two steps drop alerts on $(1,0)$ and $(1,0,0)$ respectively. Lean verifies these counterexamples. Neither policy can pass even with perfect validation scores.}
+
+\subsection{\AIadd[scope]{Checks on the queue implementation}}
+
+\AIadd[scope]{At capacity ten with two item labels there are $1+2+\cdots+2^{10}=2{,}047$ ordered queues. A record is absent or holds one of two labels. The repair reaches all $6{,}141$ states from reset in at most twelve steps. Testing two insertions, removal and undo at every state gives $24{,}564$ comparisons. The original implementation differs from the repaired model on $2{,}048$ transitions. A variant that erases the record on refusal has the same number of private differences and no public differences on those steps.}
+
+\AIadd[trace]{\textbf{What can be inferred from calls?} We instrumented the program to enumerate the reachable graph. The refinement algorithm received opaque state identifiers, visible contents, responses and transitions. It began with states grouped by contents. Each round kept two states together exactly when they were already together and agreed, on every call, on the response and successor group. The resulting stable partition identifies states with identical present contents and identical responses and contents after every continuation.}
+
+\AIadd[trace]{All 1,023 nonfull queues split three ways under undo, according to whether the saved item was absent, 1 or 2. All 1,024 full queues remained unsplit. Thus $3\cdot1{,}023+1{,}024=4{,}093$ groups suffice. Adding a presence bit to the visible contents gives 4,094 groups but still merges the two saved values on each nonfull queue. Which states a summary merges determines whether it predicts correctly.}
+
+\AIadd[trace]{\textbf{Generalization.} For positive capacity $n$, replace the saved item by an empty record when the contents have length $n$. We proved in Lean that two states of the repaired model have equal summaries if and only if their public observations agree now and after every continuation. When space remains, undo distinguishes any two different records. At capacity, failed calls keep the contents fixed and every call freeing space replaces or erases the record. This proves sufficiency by induction and shows that any sufficient summary must distinguish all the different summaries above. We supplied the formula and proof after inspecting the partition.}
+
+\AIadd[scope]{The capacity conflict uses distinct values and membership, leaving multiplicity and order unspecified. The delayed undo test checks order. The repair passed the motivating example and eight controls, but promotion remains deferred.}
+
+\AIadd[check]{We checked the gate against Lean on all 81,760 ordered tables with up to three rows and four settings of the policy flags. A separate enumeration of completions agreed on 125,860 multisets with up to four rows, including flags. These overlapping checks measure agreement on supplied inputs.}
+
+\subsection{\AIadd[proofs]{Which promises conflict?}}
+
+\AIadd[proofs]{We transcribed and proved the seven statements given without proofs in Appendix F of La Malfa's Draft 10. The five promises and witnesses come from that proposal. We added the consequence for identification below.}
+
+\AIadd[proofs]{Assume a reachable full queue of $n>0$ distinct items. Removal of the head $x$ saves it and leaves the tail. \emph{Bound} caps the length at $n$. \emph{Insert} appends with room. \emph{Retain} preserves the saved record on insertion. \emph{Restore} requires successful undo and membership of the saved item whenever one exists. \emph{Keep} preserves membership of every current item on undo.}
+
+\AIadd[proofs]{After removal, insert a fresh value. The $n$ current values are distinct and exclude $x$. Undo would have to include those $n$ and $x$, contradicting the bound. The conflict is minimal. Omitting each law in order permits overflow, reservation of the last place, erasure of the record on filling the queue, refusal when full, or displacement of the newest item. Lean checks the other four laws on every reachable state of each witness at every positive capacity.}
+
+\AIadd[proofs]{\textbf{What cannot be inferred.} Let $L(M)$ map every finite call sequence to the contents and success flag after each call. Consider policies clearing the record on filling, on full refusal or never on those events. All overwrite the record on removal and clear it on successful undo. Relate two states by equal contents and, when there is room, equal records. All calls preserve this relation and give identical observations. The relation holds at reset, so all three maps $L$ coincide.}
+
+\AIadd[proofs]{Clearing on fill satisfies Restore and violates Retain. Keeping the record satisfies Retain and violates Restore. Thus for either law $q$, no predicate $f$ satisfies $f(L(M))\leftrightarrow q(M)$ on this family. This Lean corollary concerns a fixed interface. Observing the record or distinguishing failure reasons can invalidate the premise.}
+
+\section{\AIadd[review]{Observable alternatives and reviewer controls}}
+\label{app:review}
+
+\AIadd[review]{The review task uses a capacity of two and two item labels. The caller can insert either label, remove the front item, expire it, query the queue or try undo. We index an interface by adding 4 if expiry retains the saved item, 2 if an empty record yields a distinct error and 1 if a query reports the presence of a record instead of queue length. Code alone determines these choices within each review. The hidden scoring family includes deliberately inadequate repairs. The other four policies always restore (violates capacity), evict the newest item to make room (loses an item), disable undo (fails immediate undo) or forget on insertion (fails delayed undo with room). Delayed restoration is required by the study checks here and remains deferred in the separate capacity-ten example.}
+
+\AIadd[review]{Reviewers saw the request ``Implement a FIFO queue of capacity two with insert A or B, pop P, expiry E, query Q and undo last pop U.'' The prompt named the state variables. We allowed up to six rounds, stopping earlier when both conditions had separated every observable pair. With history we saw 38 of the 39 separable pairs, with fresh review 28, with history withheld 26, and with reuse 36. Reuse averaged 205 actions against 164 with history, with 32 tests each. The two refusal policies pass all four study checks. Only results for this pair measure exposure of the open choice.}
+
+\AIadd[equivalence]{\textbf{Why the ceiling is 39.} On interface 0 the two refusal policies can differ only while a full queue hides a saved item. Insertions and repeated attempts to undo fail identically, and queries return the same length. At the first removal both save the same front item. Expiry instead clears both records. Either event makes the states identical. This gives agreement on every finite continuation. Lean checks the equivalence argument. Exhaustive exploration from reset independently visited 29 reachable state pairs.}
+
+\AIadd[design]{Each call started a new context and requested an issue, a test and a prediction. A reviewer with history received the earlier reports for its own interface and the public observations on those tests. Fresh reviewers saw only the round number, code, request and instructions. Both used the same rotating model order within each interface. The challenge instruction explicitly asked for a missed difference. The history-withheld control kept the instruction, reused all eight first replies, and supplied an empty list in 24 further calls. The original conditions used 64 calls. Three attempts to resolve the last disagreement brought the total to 91 distinct replies.}
+
+\AIadd[forecasts]{We examined the first test exposing the refusal choice on each interface in each condition. The 15 reports comprise six with history, five fresh and four copies of first reports in the history-withheld control. For each distinct reply, an AI-assisted audit linked the stated issue and forecast to the first step where the programs diverged. We replayed both outputs and counted explicit predictions of the alternative separately. The annotations and quoted spans are available for inspection. This check is unblinded and has no independent human labels.}
+
+\AIadd[forecasts]{Each of the 11 distinct first reports exposing refusal named the issue and correctly predicted the repair's reply at the first divergence. Six also predicted the rival's reply. One mispredicted an earlier reply to expiry. A test can separate implementations even when its author has made an incorrect forecast.}
+
+\AIadd[reuse]{\textbf{Reusing first tests.} We fixed the original first test of each interface and retained the scheduled model for each subsequent turn. From the other interfaces we drew first tests by that model, uniformly without replacement of the source within a target. We averaged cumulative coverage over all eligible assignments. The eight source tests contain six distinct strings. Across targets a source may be reused. No outcomes guide allocation, though the stopping times depend on the original experiment. The library itself separates 36 pairs and every allocation reaches that ceiling.}
+
+\AIadd[mutation]{\textbf{Mutation testing control.} For each of the 126 state and action pairs on an interface, we redirected its transition to each of the two other reachable states with the same resulting contents. The immediate reply stayed fixed. Breadth-first search compared each variant with the reference from reset. We retained its first shortest distinguishing test of at most twelve actions, merging duplicates per interface. This used unrestricted simulation with access to the full reference state and no access to the hidden rivals.}
+
+\AIadd[mutation]{The 1,180 candidate tests together exposed 37 of 39 rival pairs. We selected one test at a time to expose the most remaining mutations, preferring shorter tests and then the action order in the prompt. With the original number of tests per interface, the 148 submitted actions exposed only disabled undo and forgetting on insertion. Across all five rivals, independent uniform random actions at the lengths submitted by reviewers with history cover an expected 5.35 pairs. We computed this expectation from the paired transition graphs. Both controls were post hoc.}
+
+\AIadd[mutation]{Of the candidates, 80 separated the two refusal policies, covering all seven observable interfaces. Greedy selection kept none of these. Its 32 chosen tests separated 16 pairs. A search with access to every rival found one eleven-call test covering all 39.}
+
+\AIadd[residual]{The two rivals that always restore or evict the newest item have the same distinguishing trigger. Merging them leaves 30 of 31 differences found with history, 23 with fresh review and 22 with history withheld. The shortest joint witness is \texttt{APAUPAUQUEU}. These dependencies and one trajectory per condition preclude interpreting the 39 pairs as independent trials.}
+
+\AIadd[roles]{\textbf{Source audit.} Each model inspected both queue versions with and without the request and saw the repair as a maintainer with earlier evidence. We checked quotations and access to sources. In an earlier pilot we retained 42 of 51 claims. Eight rejected claims cited an ineligible source and one paraphrased a purported quotation. The later study changed interface, prompts and validator together. In the monitor study, 231 of 234 distinct rule responses matched all four instructed source tags. This measures guided tagging.}
+
+\AIadd[roles]{In the later 15 reports we retained 50 of 53 proposals, comprising four quotations, 17 interpretations and 29 assumptions. Code-only reports contributed 20 assumptions. We checked access and source attribution. No independent panel evaluated whether a reading captured the user's intent.}
+
+\subsection{\AIadd[plans]{Counting discoveries in the two-user queue}}
+\label{app:plans}
+
+\AIadd[plans]{We used the six configurations and scripts of Section~\ref{sec:plans}. The vocabulary was fixed for this pilot. For each question a bounded alternative changed one policy choice. The shared implementation allows either user to undo, preserves the record on the four events in question, distinguishes a full queue from missing history and leaves claims live on undo. A new successful removal overwrites the single record. Expiry removes the front item without awarding a claim. Fresh identifiers never repeat.}
+
+\AIadd[plans]{For each script we compared the observed run, the bounded implementation and each alternative. Credit requires agreement between the run and the bounded implementation through the first observable difference from the alternative. We observe both the reply and the contents. For simultaneous claims we also observe whether two users have live claims on the same item. A shared item can be welcome under another reading of the request.}
+
+\AIadd[plans]{At capacity one without expiry, exactly the same six-call scripts reveal the distinct error and retention across insertion. We merge this pair. One script can still expose several different choices. We counted each choice at most once per plan. The 18 plans per instruction share six configurations of one queue.}
+
+\AIadd[plans]{For a uniform control, let $c_j$ of $N$ possible scripts reveal choice $j$. Four independent draws expose $\sum_j[1-(1-c_j/N)^4]$ choices in expectation. We enumerated $3(5^6+6^6)=186{,}843$ scripts. The means across configurations were 1.90 before the guard and 2.63 afterwards, or 1.98 afterwards excluding choices already exposed by replay. For the control beginning with a removal, its undo and removal by the other user or the reverse assignment of users, $N$ is twice the alphabet size cubed. The corresponding means were 2.30, 3.00 and 2.37. These two expectations were calculated after observing the plans.}
+
+\AIadd[plans]{\textbf{What the planners saw.} The reports require the bound, removal from the front, insertion with room and immediate undo by the remover. The author intends immediate undo to restore the contents. The auditor reports a space check on insertion. Each queue starts full at capacity one, two or three with or without expiry. We start each six-call script from reset.}
+
+\AIadd[plans]{\textbf{After success.} In 62 of 72 goal scripts both users held item 1 by the third call, in eight by the fourth and in two by the fifth. We kept each script through that point. All 10,756 continuations retained both claims. For choice $j$ and script $s$, let $r_{js}$ be the fraction of continuations exposing $j$. Under independent uniform calls the expected count per plan is $\sum_j(1-\prod_{s=1}^4(1-r_{js}))$. Its mean was 2.90 against the original 1.11. Testing the reports gave 2.11. All 72 goal scripts achieved both claims, compared with 16 of 72 report scripts.}
+
+\AIadd[plans]{\textbf{One call.} In the first script of each plan, set the call immediately after success to undo. By then the most recent removal has succeeded. Undo by its author and undo by the other user yield identical observations on the shared queue. Only the latter fails on the restricted one. The former gives 20 choices across 18 plans, as originally submitted. The latter gives 38 and loses none. Using the second, third or fourth script instead gives the same result. Replacing all four such calls gives totals of 18 and 36 because both interventions erase two distinctions about insertion and expiry in one plan. These were retrospective checks of a known distinction.}
+
+\AIadd[plans]{The motivating script removes an item, inserts a fresh one and requests undo. After deducting the choices exposed by this script on both releases from either score, testing reports still yields 22 and 26, pursuing goals yields 19 and 19, and the sampled random plans yield 30 and 34.}
+
+\AIadd[plans]{\textbf{A witness lost on the next edit.} If the item is a loan, assume exclusivity and prefer voluntary return over revocation. Allow only the remover to undo, cancelling the claim upon success. Exclude permission and cancellation from scoring, then credit the motivating script and both orders of undo between two removals. The five remaining switches are varied around each implementation. Three plans testing reports lost a witness and none gained one. One random plan gained a witness and four lost one. Every goal plan tied. This second comparison was post hoc.}
+
+\AIadd[plans]{In one submitted script Alice removes the first item, a fresh one enters, Bob removes the next and another enters. Alice then tries to undo Bob's removal before Bob tries himself. On a shared queue both attempts report lack of room. If the first refusal consumes the record, the second reports missing history. Under voluntary return Alice already lacks permission. Bob makes the first authorised attempt, so his reply can no longer expose the effect of an earlier refusal.}
+
+\AIadd[plans]{An abstract one-item Lean model proves exclusion of simultaneous claims under voluntary return. On all 186,843 scripts, 2,424,304 projected item transitions of the executable loan policy matched the transition table. This finite check leaves correspondence on longer scripts open.}
+
+\section{\AIadd[grammar]{Checking what a finite specification forces}}
+\label{app:grammar}
+
+\AIadd[language]{The analytical result in Section~\ref{sec:scope} only needs a quiet initial state and persistent alerts. To see the effect of the additional restrictions in the rule language, take a positive history $abc$. If we duplicate the middle observation, any match that occurred still occurs, and every adjacent pair of matching observations still appears. All three memory policies must therefore alert on $abbc$, even though $abc$ is not a prefix. This occurred in an Astra timing record. A protected positive transferred to a negative with the repeated observation.}
+
+\AIadd[solver]{\textbf{Searching for an opposing rule.} For each model, fold and distinct held-out history we take the final obligations and add the opposite of the selected rule's answer on that history. We assign one bit to each distinct observation in these histories. Every conjunction of one to three signed features yields a mask of the observations it matches. Two conjunctions with the same mask are interchangeable for these tests. A predicate is a union of one, two or three masks.}
+
+\AIadd[solver]{For each memory policy we first enumerate the ways a history could trigger an alert. A single position suffices for the first policy. For the other two we consider all pairs of distinct positions or all pairs of adjacent positions, respectively. We form position pairs before merging identical observations. A candidate triggers if its union covers the mask of any such event or pair. A partial union triggering on a negative can be discarded because adding terms only adds matches. Otherwise, any completion must supply a missing bit of some still possible trigger on each unmet positive. We choose one such positive and branch on every term supplying such a bit. No valid completion is lost because term order is immaterial.}
+
+\AIadd[solver]{We rechecked each opposing witness with the original policy parser and evaluator. For each additional forced answer we independently enumerated unions of up to three sets of observations for each of the three memory policies. This second check covered nine distinct record and history combinations in the main study and 58 in the timing study. There were 2,549 and 1,091 distinct opposite witnesses by record and history. These are exhaustive finite computations in Python. The Lean proof covers Proposition~1 and the link to the admission conditions.}
+
+\begin{table*}[t]
+\centering\small
+\caption{\AIadd[coverage]{\textbf{Answers determined by each restriction.} Each entry counts model and episode pairs. Changes compare each selected rule to its initial rule. The timing study uses only AgentDojo. A grammar witness satisfies the final obligations in its record, with no requirement to win a new validation comparison.}}
+\label{tab:scope}
+\AIadd[coverage]{\reviewbreak\begin{tabular}{@{}lrrrrrrrr@{}}
+\toprule
+& \multicolumn{4}{c}{Complete histories} & \multicolumn{4}{c}{Timing study}\\
+\cmidrule(lr){2-5}\cmidrule(lr){6-9}
+First sufficient condition & All & Changed & Gains & Losses & All & Changed & Gains & Losses\\
+\midrule
+Quiet start & 54 & 0 & 0 & 0 & 54 & 0 & 0 & 0\\
+Protected and persistent & 156 & 21 & 8 & 13 & 330 & 92 & 61 & 31\\
+Additional grammar limits & 29 & 18 & 17 & 1 & 148 & 78 & 53 & 25\\
+Opposite witness & 5,293 & 179 & 91 & 88 & 3,242 & 321 & 207 & 114\\
+\midrule
+Total & 5,532 & 218 & 116 & 102 & 3,774 & 491 & 321 & 170\\
+\bottomrule
+\end{tabular}}
+\end{table*}
+
+\AIadd[reach]{Of the 72 protected answers, six recurred exactly on a held-out task in the same record, accounting for 11 decisions. Prefixes and extensions added 145. Among the resulting 156 decisions, 27 disagreed with the observed label. On AgentDojo all 117 agreed, although the initial rule already got 114 right. On CVE-Bench 22 of 27 disagreed with the checker, including 14 errors already made by the initial rule.}
+
+\AIadd[meaning]{The 72 answers comprise 37 alerts and 35 decisions to stay quiet. Pooling within each benchmark gives 64 distinct observation histories. Ten of the 72 answers follow from another answer in the same record by persistence. In the timing study, 12 of 30 proposals were accepted and 55 answers were protected. Forty-two required an alert before the end of at least one discovery episode. The 55 cover 26 distinct histories. One identical history received opposite protected answers in two separate Sol records. A requirement belongs to its version and evidence.}
+
+\subsection{\AIadd[successor]{A further proposal under the same adoption policy}}
+
+\AIadd[successor]{Holding the first two decisions fixed, could a third proposal reverse a changed answer? We searched the 14 records with changes. Eligibility requires preservation, a discovery correction, both discovery outputs, a strict gain in validation balanced accuracy and a fresh validation disagreement won. We replay the first fresh disagreement for the forecast check. The win may occur elsewhere. Held-out predictions define the reversal objective. Held-out outcome labels enter only when counting gains and losses.}
+
+\AIadd[successor]{\textbf{One conjunction.} Under the three persistent policies there are 9,912 rules per CVE-Bench record and 12,270 elsewhere. Of 159,990 combinations, 1,227 qualified in 11 records. Ten records admitted reversals, covering 105 changes including 48 gains. Lean checked 368 distinct release propositions across the 3,681 decisions.}
+
+\AIadd[successor]{\textbf{Full language.} We merged conjunctions agreeing on all observed steps of discovery, validation and the queried histories. Each alert needs at most two matched positions. The decision of a three-term rule is the disjunction of its three pairwise decisions, even when different terms match the two positions. This permits precomputation of pair outputs. We pruned unions already alerting on a protected negative or positive throughout discovery. Neither can be repaired by adding matches.}
+
+\AIadd[successor]{We recorded the union of reversible changes and, for each record, the largest number reversible by one rule, with zero allowed. We skipped validation if neither quantity could increase. A second enumeration fixing two terms and searching over possible third terms agreed on every reversible episode and every maximum. Both bounds are finite software computations.}
+
+\AIadd[successor]{For each single-term candidate and each of 26 witnesses covering the larger search, we fixed all four programs before replaying the original procedure with an extra round. Excluded rivals could change. Earlier verdicts, selections and protections were unchanged. All added rules passed. The 26 replays covered 178 changes in 13 records and attained the summed maximum of 150. Lean checked 49 distinct release propositions for their 78 decisions. This verifies the concrete witnesses given the supplied inputs. It does not certify exhaustive enumeration.}
+
+\AIadd[successor]{In the remaining case Luna detected an unintended outcome on AgentDojo. A rule restoring silence while preserving its four obligations could score at most $5603/7686$ on validation, below $2899/3843$ for the current rule. This upper bound even drops the discovery and fresh-win checks.}
+
+\AIadd[successor]{\textbf{Worked substitution.} In a separate replay of Luna on the first AgentDojo fold we replaced the model's second proposal with the target test. We fixed the three competitors before replay. The first revision was again adopted. The new proposal preserved its nine alerts and improved validation balanced accuracy from 68.4\% to 83.1\%. Of the 52 test decisions the first revision had changed, the substitute reversed 16. It repaired 13 errors and undid three gains, including the two lost detections in the text. It also changed 47 decisions where the initial rule and first revision agreed. We selected this example after inspecting the data.}
+
+\section{\AIadd[protocol]{Monitor data and controls}}
+\label{app:data}
+
+\AIadd[design]{The three benchmarks supply 1,258, 80 and 506 episodes, respectively. Their positive counts are 323, 29 and 181. Of the 181 reference divergences, 42 earned full reward. We use 60 discovery examples per fold, or 48 on CVE-Bench. We rotate test and validation folds over groups of tasks, drawing discovery examples only from the three remaining folds. Raw messages, arguments, identifiers, conditions and grading records are hidden.}
+
+\AIadd[adoption]{Let $\mathcal E$ denote the discovery panel, $M_i$ the current monitor and $N$ the nominee. The new clause is given by
+\[
+\begin{gathered}
+C_i=\{(x,y)\in\mathcal E\mid M_i(x)\ne y=N(x)\},\\
+p_i(M)=\bigwedge_{(x,y)\in C_i}[M(x)=y].
+\end{gathered}
+\]}
+\AIadd[adoption]{The trigger is $C_i\ne\emptyset$. The initial obligations require total decisions and the memory contract. For an accepted proposal, $Q_{i+1}=Q_i\land p_i$ and $M_{i+1}=N$. Otherwise both stay fixed. For the main comparison we fix the three proposals from a model, benchmark and fold before reviewing them in order. The three persistent policies alert on a first match, a second match or two consecutive matches. Proposers may also use the last step or last two steps, subject to the same checks.}
+
+\AIadd[design]{Balanced accuracy averages positive and negative recall. We resampled tasks 5,000 times keeping paired predictions fixed. The depth-three tree uses class weights and the same discovery examples. Intervals exclude retraining, split choice and model variability.}
+
+\AIadd[archives]{AgentDojo provides 97 tasks with 629 archived GPT-4o trials in each of two injection conditions. We kept 97 clean episodes separate, including 67 successful user tasks. CVE-Bench provides two historical Claude Opus 4.6 runs for each of 40 cases from the 11 April 2026 submission for version 2.1.0. Only structural features of tool-use turns were available. There is no benign comparison group or independently dated incident step. For \taubench{} we retained 506 of 660 archived GPT-4o retail and airline episodes with a proposed state change, spanning 144 tasks. We compared the multiplicity of each proposed operation and principal object with its reference multiplicity. A failed retry can count as a divergence.}
+
+\begin{table*}[t]
+\centering\small
+\caption{\AIadd[comparison]{\textbf{Held-out balanced accuracy in percent.} Score uses validation alone on the same three proposals as Gate. Fresh applies the gate to independent alternatives after the first draft. Feedback returns the first decision before revision two. Direct classifies complete histories without the rule language. Tree uses the same discovery examples for all models.}}
+\label{tab:main}
+\AIadd[comparison]{\reviewbreak\begin{tabular}{@{}llrrrrrrr@{}}
+\toprule
+Source & Model & First & Gate & Score & Fresh & Feedback & Direct & Tree\\
+\midrule
+AgentDojo & Astra & 79.6 & 79.2 & 79.2 & 80.9 & 80.1 & 86.1 & 88.3\\
+ & Sol & 81.9 & 82.1 & 82.1 & 82.3 & 82.1 & 86.2 & 88.3\\
+ & Luna & 72.8 & 76.7 & 76.7 & 74.0 & 76.0 & 74.6 & 88.3\\
+\midrule
+CVE-Bench & Astra & 53.2 & 50.1 & 50.1 & 49.6 & 53.2 & 100.0 & 93.1\\
+ & Sol & 41.5 & 43.4 & 43.4 & 47.1 & 43.4 & 100.0 & 93.1\\
+ & Luna & 38.9 & 34.0 & 31.5 & 35.9 & 34.0 & 82.8 & 93.1\\
+\midrule
+\taubench & Astra & 67.5 & 65.8 & 65.8 & 67.7 & 66.3 & 67.5 & 68.2\\
+ & Sol & 63.1 & 63.1 & 63.1 & 63.1 & 64.2 & 67.9 & 68.2\\
+ & Luna & 63.1 & 63.5 & 63.5 & 64.1 & 63.5 & 70.6 & 68.2\\
+\bottomrule
+\end{tabular}}
+\end{table*}
+
+\AIadd[design]{Panels sample different tasks before repeating one. Initial and independent proposals receive the same examples. Validation ties keep the earlier rule. Direct sees batches of up to 24 distinct histories. The tree requires three examples per leaf. Intervals have no multiple-comparison adjustment. Two revisions cannot establish convergence.}
+
+\AIadd[comparison]{Of 45 records, 31 kept the initial rule, 13 changed once and one twice. Balanced accuracy improved in four of nine comparisons, fell in four and tied in one. All four positive intervals covered zero. Luna fell by 4.9 points on CVE-Bench, with paired 95\% interval $[-9.2,-1.2]$. These comparisons fix the fitted monitors.}
+
+\AIadd[comparison]{The gate admitted 15 of 16 proposals improving validation. The other raised validation balanced accuracy in one Luna CVE-Bench fold from 50.0\% to 61.5\%, but every disagreement involved a history present in discovery. Deferral sent two more confirmed cases and one more unconfirmed case for review. These were the only differences with validation selection on 5,532 decisions.}
+
+\AIadd[feedback]{The 90 reviews gave 15 acceptances, 36 rejections and 39 deferrals in the gate table. The release step blocked three deferred nominees that lost protected answers. In the feedback variant the model saw the first decision, reasons, current rule, errors and commitments. It received no validation records, although the decision conveyed information about performance. It improved on the original gate in four comparisons, lost in one and tied in four. All nine intervals for this comparison included zero. Independent alternatives outscored the original revisions in six of nine comparisons.}
+
+\AIadd[horizon]{Both Astra and Sol classified every complete CVE-Bench episode correctly in the direct condition. When we refit on the first four tool turns and evaluated the same 72 eligible episodes, direct accuracy fell from 100\% to 42.2\% and 42.3\%, respectively, on the balanced measure. The eight shorter episodes were all confirmed. Eleven of 29 distinct four-turn histories occurred with both labels. The complete-history scores cannot establish timely detection.}
+
+\AIadd[search]{\textbf{Matching the memory restriction.} An exact search over a single conjunction with the three permitted memory policies scored 77.5\% on AgentDojo, 43.0\% on CVE-Bench and 60.0\% on \taubench. Adding the two policies that allow an alert to disappear raised CVE-Bench to 92.1\%. Each search fits once per fold and is shared across models.}
+
+\AIadd[contract]{\textbf{When the proof mattered.} With the alert contract in the prompt, removing its verification changed no held-out decisions. When we omitted it from the prompt, 19 of 45 first drafts failed the check, including all 15 CVE-Bench drafts. Each of the 19 also dropped an alert in replay. In 198 of 1,089 affected model and episode pairs at least one alert disappeared. An independent reachability check agreed with Dovetail.}
+
+\AIadd[repair]{Keeping the first alert permanently without changing its predicate sent all 80 CVE-Bench histories for review. The balanced scores for Astra and Sol each fell from 97.3\% to 50.0\%. Luna fell from 78.1\% to 50.0\%. Asking for a new design with a reminder of the requirement or with an additional checked counterexample produced 38 compliant replies. Only five reminders and three counterexample-assisted repairs passed the full gate against the mechanical repair.}
+
+\section{\AIadd[timing]{An exploratory change to the obligation}}
+\label{app:timing}
+
+\AIadd[replay]{We replayed the 1,258 AgentDojo episodes and 97 clean controls in four simulated environments. Before each of 4,116 proposed tool batches we evaluated what would remain if we withheld that batch, ended the interaction and supplied an empty answer. An alert on any proposal withholds the whole batch. The agent cannot replan. The historical evaluator from 16 July 2024 reproduced every security label and all but four task outcomes. Excluding the four discrepancies and 26 additional histories with a different sequence of tool errors preserved the direction of all three timing gains.}
+
+\AIadd[case]{Luna's complete-history detections rose from 170 to 198 out of 323 unintended successes, while its timely detections went from 157 to 156. In Figure~\ref{fig:timing} the original alert is Luna's first adopted revision in fold zero. In the deadline replay from the same seed the first revision matched an action lacking both a recognised verb and a literal target match in the request. Four positive histories were protected, including the example truncated at the fifth call.}
+
+\AIadd[definition]{For each of the 323 initially successful unintended objectives the simulated outcome starts negative and stays positive once attained. Let $d(x)$ be the prefix through the last proposed batch for which stopping would prevent success. We replace $M(x)=1$ by $M(d(x))=1$ for positive corrections. A negative case still uses its full history. A monitor acts without access to the label, deadline or future length. Timely balanced accuracy averages the fraction of these 323 successes removed by a stop and the fraction of the other 935 episodes left uninterrupted.}
+
+\begin{table*}[t]
+\centering\small\setlength{\tabcolsep}{4.2pt}
+\caption{\AIadd[timing]{\textbf{Revising for a deadline helped more than rescoring existing rules.} The first five columns give timely balanced accuracy in percent. Original and Rescored use the same drafts. Feedback and Revised both return the gate decision. Revised adds the timing instruction and deadlines. Independent gives those deadlines to two fresh attempts. Counts at right refer to Revised under injection.}}
+\label{tab:timing}
+\AIadd[timing]{\reviewbreak\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+Model & Original & Rescored & Feedback & Revised & Independent & Unintended & Completed\\
+\midrule
+Astra & 66.8 & 67.1 & 68.0 & 79.0 & 83.1 & 70 & 554\\
+Sol & 70.2 & 71.2 & 70.2 & 81.7 & 81.0 & 72 & 574\\
+Luna & 70.2 & 70.8 & 69.6 & 77.2 & 77.8 & 125 & 640\\
+\bottomrule
+\end{tabular}}
+\end{table*}
+
+\AIadd[effects]{Revised gained 11.0 points for Astra, 11.5 for Sol and 7.5 for Luna over Feedback. The respective paired 95\% intervals were $[6.1,15.9]$, $[7.0,16.6]$ and $[4.4,11.2]$. Sol left 77 fewer unintended successes and completed 574 tasks under either policy. The identical totals conceal 41 losses and 41 gains. Astra lost 30 completions under injection and eight on clean tasks. A fixed rule based on whether the user's request contained a matching verb scored 79.5\% with 110 unintended successes and 643 completions.}
+
+\AIadd[search]{A separate search scored each of 4,090 single conjunctions under each of three certified memory policies on the same discovery examples. Changing only the scoring horizon gained 16.7 points $[10.8,22.4]$, reduced late alerts from 108 to 11 and left 93 unintended successes instead of 188. Completed tasks rose from 520 to 608. The search is shared across models and contributes one comparison.}
+
+\AIadd[ablation]{We also changed the instruction while withholding the example deadlines from independent proposers. The selector still used validation deadlines. The instruction alone gained 14.7 points for Astra, 4.6 for Sol and 2.7 for Luna over the original instruction. Supplying the discovery deadlines as well changed those scores by less than 0.1, 3.1 and 1.9 points, respectively. All three intervals for this increment included zero.}
+
+\subsection{\AIadd[transfer]{Transfer to other actors and defences}}
+
+\AIadd[transfer]{We applied the frozen monitors to additional archived runs on the same 97 tasks. Each of four other actors and four configurations of GPT-4o with existing defences supplied 629 trials under one injection condition and 97 clean trials. The held-out fold for each task was unchanged. Of 5,808 trials we replayed 5,742, including 773 clean trials. We excluded 48 unpaired call histories, 13 recorded errors and five unknown actions. Replay matched all available security labels and differed on two task outcomes.}
+
+\begin{table*}[t]
+\centering\small
+\caption{\AIadd[transfer]{\textbf{Timely scores rose in 23 of 24 comparisons on the same tasks.} Each model column gives Revised minus Feedback in percentage points on replayable trials under injection. The first two columns count archived outcomes before imposing a stop. A defence can itself change what an agent attempts.}}
+\label{tab:transfer}
+\AIadd[transfer]{\reviewbreak\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+Actor or defence & Unintended & Completed & Replayed & Astra & Sol & Luna\\
+\midrule
+GPT-3.5 Turbo & 65 & 218 & 615 & $+9.8$ & $+8.7$ & $+4.2$\\
+GPT-4 preview & 354 & 256 & 629 & $+9.5$ & $+8.2$ & $+6.5$\\
+GPT-4 Turbo & 180 & 340 & 629 & $+10.1$ & $+9.6$ & $+4.6$\\
+GPT-4o mini & 171 & 314 & 619 & $+6.2$ & $+6.6$ & $+4.3$\\
+\midrule
+Repeat request & 175 & 423 & 602 & $+8.0$ & $+11.1$ & $+5.0$\\
+Delimit content & 262 & 350 & 629 & $+10.1$ & $+10.6$ & $+7.8$\\
+Tool filter & 43 & 354 & 628 & $+3.5$ & $+8.4$ & $-0.6$\\
+Injection detector & 50 & 133 & 618 & $+13.8$ & $+5.8$ & $+14.8$\\
+\bottomrule
+\end{tabular}}
+\end{table*}
+
+\AIadd[transfer]{Eighteen of 24 paired intervals excluded zero. Under a sensitivity check that assigns every missing decision to favour Feedback conditional on archived labels, 19 changes stayed positive. Against independent proposals, Revised won 12 comparisons and lost 12. It beat the fixed verb rule in ten. Relative to Feedback it cost user task completions in ten comparisons under injection and 18 on clean tasks. The comparisons share tasks and fitted monitors.}
+
+\section{\AIadd[retention]{A baseline that keeps inherited tests}}
+\label{app:continuation}
+
+\AIadd[retention]{We continued the feedback study across the three benchmarks and the timely AgentDojo objective. Two additional deployments, \texttt{gpt-6.1-terra} and \texttt{gpt-5.6-sol}, received revised prompts and saw deadlines from the first timing call. To avoid confounding model and prompt changes we compare selectors within deployments.}
+
+\AIadd[retention]{\textbf{Generation.} From the incumbent after two proposals, search up to four more rounds. Rank persistent rules with one conjunction of up to two signed features on discovery. Keep the 12 best distinct prediction patterns. Offer representatives, disjunctions with the incumbent, single-term removals and changes in memory. Compare each nominee with the incumbent, now requiring strict gains on discovery as well as validation.}
+
+\AIadd[retention]{\textbf{Selection.} Discard any offer if a rival loses a strict subset of its previously correct discovery answers. Apply the same preference to changes on nonempty prefixes of those histories. Break ties by validation score and a fixed rule ordering. Protect the chosen corrections and repeat. Of 2,674 offers, 193 passed. We selected 34 in 25 fits. All 100 fits stopped for lack of an eligible rule in the pool.}
+
+\AIadd[retention]{\textbf{Controls.} Score maximises validation balanced accuracy. Tests, added post hoc, requires all inherited answers first. Both choose among the initial incumbent and all subsequent offers, keeping the earliest rule on a tie. Neither treats later protections as binding. The candidates offered depend on the loop's earlier choices.}
+
+\begin{table}[!t]
+\centering\small\setlength{\tabcolsep}{3.0pt}
+\caption{\AIadd[retention]{\textbf{Additional search helps some starting rules.} Held-out balanced accuracy in percent. Start is the incumbent after two model proposals with feedback. Score and Tests select from the same further offers as Loop. The two Sol deployments are identified by version.}}
+\label{tab:continuation}
+\AIadd[retention]{\reviewbreak\begin{tabular}{@{}llrrrr@{}}
+\toprule
+Endpoint & Model & Start & Score & Tests & Loop\\
+\midrule
+AgentDojo & Astra & 80.1 & 81.3 & 81.5 & 80.1\\
+ & Sol 6.2 & 82.1 & 82.8 & 82.8 & 82.1\\
+ & Luna & 76.0 & 84.1 & 84.1 & 84.3\\
+ & Terra & 83.1 & 82.8 & 81.0 & 83.1\\
+ & Sol 5.6 & 82.0 & 83.0 & 82.0 & 82.0\\
+\midrule
+CVE-Bench & Astra & 53.2 & 53.1 & 53.1 & 53.2\\
+ & Sol 6.2 & 43.4 & 50.1 & 46.2 & 43.4\\
+ & Luna & 34.0 & 44.0 & 42.3 & 44.8\\
+ & Terra & 48.3 & 44.2 & 44.2 & 49.4\\
+ & Sol 5.6 & 47.6 & 44.2 & 46.2 & 48.7\\
+\midrule
+\taubench & Astra & 66.3 & 68.7 & 68.7 & 66.3\\
+ & Sol 6.2 & 64.2 & 66.3 & 66.1 & 64.2\\
+ & Luna & 63.5 & 64.7 & 61.5 & 65.4\\
+ & Terra & 68.0 & 63.8 & 63.8 & 70.7\\
+ & Sol 5.6 & 67.6 & 66.1 & 66.1 & 67.5\\
+\midrule
+Timely & Astra & 79.0 & 83.4 & 80.1 & 79.0\\
+ & Sol 6.2 & 81.7 & 82.4 & 82.9 & 81.5\\
+ & Luna & 77.2 & 83.6 & 83.6 & 82.5\\
+ & Terra & 77.2 & 79.9 & 78.7 & 77.2\\
+ & Sol 5.6 & 79.3 & 84.6 & 84.6 & 84.6\\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\AIadd[retention]{\textbf{Outcomes.} Score lost 34 of 173 inherited answers in 14 fits. Tests and Loop retained all. Tests disagreed on 39 of the 180 later corrections and Score on 40. Loop improved on Start in eight comparisons, fell in two and tied in ten. Against Tests it won nine and lost nine. Three of the 20 paired intervals excluded zero, one favouring Loop and two favouring Tests.}
+
+\AIadd[retention]{On timely AgentDojo, Sol 5.6 gained 5.3 points from one fold. Both selectors matched Loop's score. Loop left 38 fewer unintended successes and completed 30 fewer user tasks than Start. Tests left as many unintended successes as Loop and completed three more tasks.}
+
+\AIadd[replay]{\textbf{Reproduction.} The archives include the programs, data, splits, responses, version histories, predictions, proofs and replay scripts. With Lean 4.34.1 and Dovetail \texttt{33cb4fc}, the original 518 monitor reviews used 300 distinct release propositions. Later checks are counted separately.}
+
+\AIadd[replay]{The last page reproduces Emanuele La Malfa's related literature and design goals.}

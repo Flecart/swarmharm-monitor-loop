@@ -1,0 +1,348 @@
+{
+  "versions": [
+    {
+      "version": "S0",
+      "through": 87,
+      "QD": [
+        "bound",
+        "\u00acoverflow"
+      ],
+      "Qi": [
+        "bound",
+        "\u00acoverflow",
+        "retention"
+      ],
+      "judgements": {
+        "bound": {
+          "code": "refuted",
+          "model": "open",
+          "data": "open",
+          "role": "required",
+          "active": true,
+          "recheck": false,
+          "verdict": "violation",
+          "correspondence_review": false,
+          "evidence": {
+            "code": [
+              15,
+              19,
+              22,
+              26,
+              30,
+              33
+            ],
+            "model": [],
+            "data": []
+          }
+        },
+        "overflow": {
+          "code": "established",
+          "model": "open",
+          "data": "open",
+          "role": "forbidden",
+          "active": true,
+          "recheck": false,
+          "verdict": "violation",
+          "correspondence_review": false,
+          "evidence": {
+            "code": [
+              16,
+              20,
+              23,
+              27,
+              31,
+              34
+            ],
+            "model": [],
+            "data": []
+          }
+        },
+        "retention": {
+          "code": "open",
+          "model": "open",
+          "data": "open",
+          "role": "required",
+          "active": true,
+          "recheck": false,
+          "verdict": "open",
+          "correspondence_review": false,
+          "evidence": {
+            "code": [
+              17,
+              24,
+              28
+            ],
+            "model": [],
+            "data": []
+          }
+        },
+        "last11": {
+          "code": "open",
+          "model": "open",
+          "data": "established",
+          "role": "undetermined",
+          "active": false,
+          "recheck": false,
+          "verdict": "open",
+          "correspondence_review": false,
+          "evidence": {
+            "code": [],
+            "model": [],
+            "data": [
+              64
+            ]
+          }
+        },
+        "same_contents": {
+          "code": "open",
+          "model": "open",
+          "data": "open",
+          "role": "undetermined",
+          "active": false,
+          "recheck": false,
+          "verdict": "open",
+          "correspondence_review": false,
+          "evidence": {
+            "code": [],
+            "model": [],
+            "data": []
+          }
+        },
+        "delayed": {
+          "code": "open",
+          "model": "open",
+          "data": "open",
+          "role": "undetermined",
+          "active": false,
+          "recheck": false,
+          "verdict": "open",
+          "correspondence_review": false,
+          "evidence": {
+            "code": [],
+            "model": [],
+            "data": []
+          }
+        },
+        "combined": {
+          "code": "open",
+          "model": "open",
+          "data": "open",
+          "role": "undetermined",
+          "active": false,
+          "recheck": false,
+          "verdict": "open",
+          "correspondence_review": false,
+          "evidence": {
+            "code": [],
+            "model": [],
+            "data": []
+          }
+        },
+        "refusal": {
+          "code": "open",
+          "model": "open",
+          "data": "open",
+          "role": "undetermined",
+          "active": false,
+          "recheck": false,
+          "verdict": "open",
+          "correspondence_review": false,
+          "evidence": {
+            "code": [],
+            "model": [],
+            "data": []
+          }
+        }
+      }
+    },
+    {
+      "version": "S1",
+      "through": 87,
+      "QD": [
+        "bound",
+        "\u00acoverflow"
+      ],
+      "Qi": [
+        "bound",
+        "\u00acoverflow",
+        "retention"
+      ],
+      "judgements": {
+        "bound": {
+          "code": "open",
+          "model": "established",
+          "data": "open",
+          "role": "required",
+          "active": true,
+          "recheck": false,
+          "verdict": "open",
+          "correspondence_review": false,
+          "evidence": {
+            "code": [
+              40,
+              44,
+              47,
+              51,
+              55,
+              58
+            ],
+            "model": [
+              66
+            ],
+            "data": []
+          }
+        },
+        "overflow": {
+          "code": "open",
+          "model": "open",
+          "data": "open",
+          "role": "forbidden",
+          "active": true,
+          "recheck": false,
+          "verdict": "open",
+          "correspondence_review": false,
+          "evidence": {
+            "code": [
+              41,
+              45,
+              48,
+              52,
+              56,
+              59
+            ],
+            "model": [],
+            "data": []
+          }
+        },
+        "retention": {
+          "code": "open",
+          "model": "established",
+          "data": "open",
+          "role": "required",
+          "active": true,
+          "recheck": false,
+          "verdict": "open",
+          "correspondence_review": false,
+          "evidence": {
+            "code": [
+              42,
+              49,
+              53
+            ],
+            "model": [
+              68
+            ],
+            "data": []
+          }
+        },
+        "last11": {
+          "code": "open",
+          "model": "open",
+          "data": "open",
+          "role": "undetermined",
+          "active": false,
+          "recheck": false,
+          "verdict": "open",
+          "correspondence_review": false,
+          "evidence": {
+            "code": [],
+            "model": [],
+            "data": []
+          }
+        },
+        "same_contents": {
+          "code": "open",
+          "model": "established",
+          "data": "open",
+          "role": "undetermined",
+          "active": false,
+          "recheck": false,
+          "verdict": "open",
+          "correspondence_review": false,
+          "evidence": {
+            "code": [],
+            "model": [
+              70
+            ],
+            "data": []
+          }
+        },
+        "delayed": {
+          "code": "open",
+          "model": "open",
+          "data": "open",
+          "role": "undetermined",
+          "active": false,
+          "recheck": false,
+          "verdict": "open",
+          "correspondence_review": false,
+          "evidence": {
+            "code": [],
+            "model": [],
+            "data": []
+          }
+        },
+        "combined": {
+          "code": "open",
+          "model": "open",
+          "data": "open",
+          "role": "undetermined",
+          "active": false,
+          "recheck": false,
+          "verdict": "open",
+          "correspondence_review": false,
+          "evidence": {
+            "code": [],
+            "model": [],
+            "data": []
+          }
+        },
+        "refusal": {
+          "code": "open",
+          "model": "open",
+          "data": "open",
+          "role": "undetermined",
+          "active": false,
+          "recheck": false,
+          "verdict": "open",
+          "correspondence_review": false,
+          "evidence": {
+            "code": [],
+            "model": [],
+            "data": []
+          }
+        }
+      }
+    }
+  ],
+  "reports": 96,
+  "predictions": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "open_choices": [
+    {
+      "id": "refusal",
+      "default": "retain",
+      "alternatives": [
+        "clear",
+        "retain"
+      ],
+      "public_difference": "none under case 0",
+      "reason": "no preference supplied"
+    },
+    {
+      "id": "delayed",
+      "default": "restore with space",
+      "alternatives": [
+        "forget on insertion",
+        "retain"
+      ],
+      "reason": "strict extension in Lean, no stated priority"
+    }
+  ]
+}

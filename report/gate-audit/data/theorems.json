@@ -1,0 +1,811 @@
+{
+  "equivalent": {
+    "file": "Undo.lean",
+    "statement": "∀ (n : Nat), 0 < n → ∀ (w : List Action) (s t : State), same n s t → run n false s w = run n true t w",
+    "axioms": [
+      "propext"
+    ]
+  },
+  "capacityRun": {
+    "file": "Undo.lean",
+    "statement": "∀ (n : Nat) (clear : Bool) (s : State) (w : List Action), s.fst.length ≤ n → ∀ (o : List Nat × Reply), o ∈ run n clear s w → o.fst.length ≤ n",
+    "axioms": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "retained": {
+    "file": "Undo.lean",
+    "statement": "∀ (n : Nat) (clear : Bool) (s : State) (x : Nat), (step n clear s (Action.push x)).fst.snd = s.snd",
+    "axioms": []
+  },
+  "boundary": {
+    "file": "Undo.lean",
+    "statement": "∀ (n m k : Nat), 1 ≤ m → (m - 1 + k ≤ n ↔ k + m ≤ n + 1) ∧ (m - 1 + k + 1 ≤ n ↔ k + m ≤ n)",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "noLosslessUndoAtBoundary": {
+    "file": "Undo.lean",
+    "statement": "∀ (n m k : Nat), 1 ≤ m → m ≤ n → k = n - m + 1 → m - 1 + k ≤ n ∧ ¬m - 1 + k + 1 ≤ n",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "fiveRuleConflict": {
+    "file": "Undo.lean",
+    "statement": "∀ (n x y : Nat) (xs : List Nat) (insert : State → Nat → State) (undo : State → State), xs.length + 1 = n → (x :: xs).Nodup → ¬y ∈ x :: xs → (undo (insert (xs, some x) y)).fst.length ≤ n → y :: xs ⊆ (insert (xs, some x) y).fst → (insert (xs, some x) y).snd = some x → (∀ (s : State) (z : Nat), s.snd = some z → z ∈ (undo s).fst) → (insert (xs, some x) y).fst ⊆ (undo (insert (xs, some x) y)).fst → False",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "queueExtension": {
+    "file": "Undo.lean",
+    "statement": "(∀ (m : Bool), baseContract m ∧ delayed m → baseContract m) ∧ (∃ m, baseContract m ∧ delayed m) ∧ ¬∀ (m : Bool), baseContract m → baseContract m ∧ delayed m",
+    "axioms": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "forget_example": {
+    "file": "Undo.lean",
+    "statement": "(policy true 3 (policy true 3 (policy true 3 ([1, 2], none) Action.pop).fst (Action.push 3)).fst Action.undo).fst.fst = [2, 3]",
+    "axioms": [
+      "propext"
+    ]
+  },
+  "Acceptance.accept_iff": {
+    "file": "Acceptance.lean",
+    "statement": "∀ (rows : List Acceptance.Row) (licensed useful : Bool), Acceptance.review rows licensed useful = Acceptance.Decision.accept ↔ (∃ r, r ∈ rows ∧ Acceptance.yes r = true) ∧ (∃ r, r ∈ rows ∧ Acceptance.no r = true) ∧ (∀ (r : Acceptance.Row), r ∈ rows → Acceptance.preserves r = true) ∧ licensed = true ∧ useful = true",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Acceptance.reject_iff": {
+    "file": "Acceptance.lean",
+    "statement": "∀ (rows : List Acceptance.Row) (licensed useful : Bool), Acceptance.review rows licensed useful = Acceptance.Decision.reject ↔ ∃ r, r ∈ rows ∧ Acceptance.violation r = true",
+    "axioms": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Acceptance.accept_sound": {
+    "file": "Acceptance.lean",
+    "statement": "∀ {M : Type} {Q p trigger : M → Prop} {rows : List Acceptance.Row} {licensed useful : Bool}, Acceptance.Covered Q p trigger rows → Acceptance.review rows licensed useful = Acceptance.Decision.accept → (∃ m, Q m ∧ p m ∧ trigger m) ∧ (∃ m, Q m ∧ ¬p m ∧ trigger m) ∧ (∀ (m : M), Q m ∧ p m → Q m ∧ trigger m) ∧ (¬∀ (m : M), Q m → Q m ∧ p m) ∧ licensed = true ∧ useful = true",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Acceptance.reject_sound": {
+    "file": "Acceptance.lean",
+    "statement": "∀ {M : Type} {Q p trigger : M → Prop} {rows : List Acceptance.Row} {licensed useful : Bool}, Acceptance.Covered Q p trigger rows → Acceptance.review rows licensed useful = Acceptance.Decision.reject → ∃ m, Q m ∧ p m ∧ ¬trigger m",
+    "axioms": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Acceptance.defer_empty": {
+    "file": "Acceptance.lean",
+    "statement": "∀ (j u : Bool), Acceptance.review [] j u = Acceptance.Decision.defer",
+    "axioms": []
+  },
+  "Acceptance.no_preference_no_accept": {
+    "file": "Acceptance.lean",
+    "statement": "∀ (rows : List Acceptance.Row) (useful : Bool), Acceptance.review rows false useful ≠ Acceptance.Decision.accept",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Acceptance.consequence_not_restriction": {
+    "file": "Acceptance.lean",
+    "statement": "∀ {M : Type} {Q p trigger : M → Prop} {rows : List Acceptance.Row}, Acceptance.Covered Q p trigger rows → (∀ (m : M), Q m → p m) → ∀ (j u : Bool), Acceptance.review rows j u ≠ Acceptance.Decision.accept",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "QueueScope.projection": {
+    "file": "QueueScope.lean.inc",
+    "statement": "∀ (b : Bool) (s : QueueScope.Memory) (a : Action), ((QueueScope.lift b s a).fst.fst, (QueueScope.lift b s a).snd) = policy b 10 s.fst a",
+    "axioms": [
+      "propext"
+    ]
+  },
+  "QueueScope.baselineWitnesses": {
+    "file": "QueueScope.lean.inc",
+    "statement": "(QueueScope.Baseline (QueueScope.lift false) ∧ QueueScope.Delayed (QueueScope.lift false)) ∧ QueueScope.Baseline (QueueScope.lift true) ∧ ¬QueueScope.Delayed (QueueScope.lift true)",
+    "axioms": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "QueueScope.restrictedEntailment": {
+    "file": "QueueScope.lean.inc",
+    "statement": "¬QueueScope.Active (QueueScope.lift true) ∧ ∀ (b : Bool), QueueScope.Active (QueueScope.lift b) → QueueScope.Delayed (QueueScope.lift b)",
+    "axioms": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "QueueScope.activeWitnesses": {
+    "file": "QueueScope.lean.inc",
+    "statement": "(QueueScope.Active (QueueScope.lift false) ∧ QueueScope.Delayed (QueueScope.lift false)) ∧ QueueScope.Active QueueScope.immediateOnly ∧ ¬QueueScope.Delayed QueueScope.immediateOnly",
+    "axioms": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "QueueScope.activeExtension": {
+    "file": "QueueScope.lean.inc",
+    "statement": "(∀ (f : QueueScope.Machine), QueueScope.Active f ∧ QueueScope.Delayed f → QueueScope.Active f) ∧ (∃ f, QueueScope.Active f ∧ QueueScope.Delayed f) ∧ ¬∀ (f : QueueScope.Machine), QueueScope.Active f → QueueScope.Active f ∧ QueueScope.Delayed f",
+    "axioms": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "QueueScope.reachableExample": {
+    "file": "QueueScope.lean.inc",
+    "statement": "QueueScope.examplePath (QueueScope.lift false) = [((([1], none), false), Reply.ok), ((([1, 2], none), false), Reply.ok), ((([2], some 1), false), Reply.item 1), ((([2, 3], some 1), false), Reply.ok), ((([1, 2, 3], none), false), Reply.ok)] ∧ QueueScope.examplePath (QueueScope.lift true) = [((([1], none), false), Reply.ok), ((([1, 2], none), false), Reply.ok), ((([2], some 1), false), Reply.item 1), ((([2, 3], none), false), Reply.ok), ((([2, 3], none), false), Reply.fail)] ∧ QueueScope.examplePath QueueScope.immediateOnly = [((([1], none), false), Reply.ok), ((([1, 2], none), false), Reply.ok), ((([2], some 1), true), Reply.item 1), ((([2, 3], some 1), false), Reply.ok), ((([2, 3], some 1), false), Reply.fail)]",
+    "axioms": [
+      "propext"
+    ]
+  },
+  "QueueGate.reachable": {
+    "file": "QueueGate.lean.inc",
+    "statement": "∀ (f : QueueScope.Machine), QueueScope.Baseline f → QueueGate.Trigger f",
+    "axioms": []
+  },
+  "QueueGate.initial_covered": {
+    "file": "QueueGate.lean.inc",
+    "statement": "Acceptance.Covered (QueueScope.Baseline ∘ QueueScope.lift) (QueueScope.Delayed ∘ QueueScope.lift) (QueueGate.Trigger ∘ QueueScope.lift) QueueGate.initial",
+    "axioms": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "QueueGate.retained_covered": {
+    "file": "QueueGate.lean.inc",
+    "statement": "Acceptance.Covered (QueueScope.Active ∘ QueueScope.lift) (QueueScope.Delayed ∘ QueueScope.lift) (QueueGate.Trigger ∘ QueueScope.lift) QueueGate.retainedPair",
+    "axioms": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "QueueGate.extended_covered": {
+    "file": "QueueGate.lean.inc",
+    "statement": "Acceptance.Covered (QueueScope.Active ∘ QueueGate.machine) (QueueScope.Delayed ∘ QueueGate.machine) (QueueGate.Trigger ∘ QueueGate.machine) QueueGate.extended",
+    "axioms": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "QueueGate.pair_consequence": {
+    "file": "QueueGate.lean.inc",
+    "statement": "∀ (j u : Bool), Acceptance.review QueueGate.retainedPair j u ≠ Acceptance.Decision.accept",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "QueueGate.delayed_decisions": {
+    "file": "QueueGate.lean.inc",
+    "statement": "Acceptance.review QueueGate.initial true true = Acceptance.Decision.accept ∧ Acceptance.review QueueGate.retainedPair true true = Acceptance.Decision.defer ∧ Acceptance.review QueueGate.extended true true = Acceptance.Decision.accept ∧ Acceptance.review QueueGate.extended false true = Acceptance.Decision.defer ∧ Acceptance.review QueueGate.extended true false = Acceptance.Decision.defer",
+    "axioms": []
+  },
+  "Refinement.refines_trans": {
+    "file": "Refinement.lean",
+    "statement": "∀ {M : Type} {Q R S : M → Prop}, Refinement.Refines S R → Refinement.Refines R Q → Refinement.Refines S Q",
+    "axioms": []
+  },
+  "Refinement.retained_after_retraction": {
+    "file": "Refinement.lean",
+    "statement": "∀ {C M : Type} (holds : C → M → Prop) (old withdrawn added : C → Prop), Refinement.Refines (Refinement.Satisfies holds (Refinement.Revised old withdrawn added)) (Refinement.Satisfies holds (Refinement.Retained old withdrawn))",
+    "axioms": []
+  },
+  "Refinement.protected_after_retraction": {
+    "file": "Refinement.lean",
+    "statement": "∀ {C M : Type} (holds : C → M → Prop) (old withdrawn added authorized lockedClauses : C → Prop), (∀ (c : C), withdrawn c → authorized c) → (∀ (c : C), lockedClauses c → old c ∧ ¬authorized c) → Refinement.Refines (Refinement.Satisfies holds (Refinement.Revised old withdrawn added)) (Refinement.Satisfies holds lockedClauses)",
+    "axioms": []
+  },
+  "Refinement.retraction_can_lose_guarantees": {
+    "file": "Refinement.lean",
+    "statement": "let holds := fun (c : Bool) (m : Bool → Bool) => m c = true; let old := fun _ : Bool => True; let revised := Refinement.Revised old (fun c => c = true) (fun _ => False); (∃ m, Refinement.Satisfies holds old m) ∧ ¬Refinement.Refines (Refinement.Satisfies holds revised) (Refinement.Satisfies holds old)",
+    "axioms": []
+  },
+  "Refinement.joint_implies_pointwise": {
+    "file": "Refinement.lean",
+    "statement": "∀ {M N X X' Y Y' : Type} {old : Refinement.Spec M X Y} {new : Refinement.Spec N X' Y'} {e : X → X'} {ρ : Y' → Y}, Refinement.Joint old new e ρ → Refinement.Pointwise old new e ρ",
+    "axioms": []
+  },
+  "Refinement.expansion_witnesses": {
+    "file": "Refinement.lean",
+    "statement": "∀ {M N X X' Y Y' : Type} {old : Refinement.Spec M X Y} {new : Refinement.Spec N X' Y'} {e : X → X'} {ρ : Y' → Y} {g : X' → Y' → Prop}, Refinement.StrictExpansion old new e ρ g → Refinement.Pointwise old new e ρ ∧ (∃ x, Refinement.Added old new e x) ∧ ∃ n, new.model n ∧ ∀ (x : X'), Refinement.Added old new e x → g x (new.response n x) ∧ ∃ y, ¬g x y ∧ ¬Refinement.Allows new x y",
+    "axioms": []
+  },
+  "Refinement.no_vacuous_guarantee": {
+    "file": "Refinement.lean",
+    "statement": "∀ {M N X X' Y Y' : Type} (old : Refinement.Spec M X Y) (new : Refinement.Spec N X' Y') (e : X → X') (ρ : Y' → Y), ¬Refinement.StrictExpansion old new e ρ (fun _ _ => True)",
+    "axioms": []
+  },
+  "Refinement.no_unrealized_revision": {
+    "file": "Refinement.lean",
+    "statement": "∀ {M N X X' Y Y' : Type} (old : Refinement.Spec M X Y) (new : Refinement.Spec N X' Y') (e : X → X') (ρ : Y' → Y), (∀ (n : N), ¬new.model n) → ¬Refinement.Joint old new e ρ",
+    "axioms": []
+  },
+  "Refinement.no_empty_old_domain": {
+    "file": "Refinement.lean",
+    "statement": "∀ {M N X X' Y Y' : Type} (old : Refinement.Spec M X Y) (new : Refinement.Spec N X' Y') (e : X → X') (ρ : Y' → Y), (∀ (x : X), ¬old.domain x) → ¬Refinement.Pointwise old new e ρ",
+    "axioms": []
+  },
+  "Refinement.no_gain_on_unchanged_domain": {
+    "file": "Refinement.lean",
+    "statement": "∀ {M N X Y Y' : Type} (old : Refinement.Spec M X Y) (new : Refinement.Spec N X Y') (ρ : Y' → Y) (g : X → Y' → Prop), (∀ (x : X), old.domain x ↔ new.domain x) → ¬Refinement.StrictExpansion old new id ρ g",
+    "axioms": []
+  },
+  "Refinement.capacity_expansion": {
+    "file": "Refinement.lean",
+    "statement": "Refinement.StrictExpansion Refinement.fixedTen Refinement.variableCapacity (fun k => (10, k)) Prod.fst fun x y => y.fst ≤ x.fst",
+    "axioms": [
+      "propext"
+    ]
+  },
+  "Refinement.symmetric_iff_uniform": {
+    "file": "Refinement.lean",
+    "statement": "∀ (p : Refinement.Label → Bool), Refinement.Symmetric p ↔ ∀ (x y : Refinement.Label), p x = p y",
+    "axioms": []
+  },
+  "Refinement.exception_breaks_symmetry": {
+    "file": "Refinement.lean",
+    "statement": "¬Refinement.Symmetric Refinement.except42",
+    "axioms": []
+  },
+  "Refinement.uniform_policies_distinguishable": {
+    "file": "Refinement.lean",
+    "statement": "Refinement.Symmetric (Refinement.uniform true) ∧ Refinement.Symmetric (Refinement.uniform false) ∧ ∀ (x : Refinement.Label), Refinement.uniform true x ≠ Refinement.uniform false x",
+    "axioms": []
+  },
+  "Refinement.symmetry_and_restoration": {
+    "file": "Refinement.lean",
+    "statement": "∀ {p : Refinement.Label → Bool}, Refinement.Symmetric p → p Refinement.Label.a = true → ∀ (x : Refinement.Label), p x = true",
+    "axioms": []
+  },
+  "Refinement.same_pointwise_observations": {
+    "file": "Refinement.lean",
+    "statement": "∀ (x : Refinement.Label) (y : Bool), Refinement.Allows Refinement.uniformOnly x y ↔ Refinement.Allows Refinement.byLabel x y",
+    "axioms": []
+  },
+  "Refinement.pointwise_not_joint": {
+    "file": "Refinement.lean",
+    "statement": "Refinement.Pointwise Refinement.uniformOnly Refinement.byLabel id id ∧ ¬Refinement.Joint Refinement.uniformOnly Refinement.byLabel id id",
+    "axioms": []
+  },
+  "Refinement.illustrative_repair_order": {
+    "file": "Refinement.lean",
+    "statement": "∀ (n d : Nat), 0 < n → 0 < d → have refuse := Refinement.scaledCost n d 2 0; have discard := Refinement.scaledCost n d 1 1; (refuse < discard ↔ d < n) ∧ (refuse = discard ↔ n = d) ∧ (discard < refuse ↔ n < d) ∧ d < refuse ∧ d < discard",
+    "axioms": [
+      "propext"
+    ]
+  },
+  "advance": {
+    "file": "Undo.lean",
+    "statement": "∀ (n : Nat), 0 < n → ∀ (s t : State) (a : Action), same n s t → (step n false s a).snd = (step n true t a).snd ∧ same n (step n false s a).fst (step n true t a).fst",
+    "axioms": [
+      "propext"
+    ]
+  },
+  "capacityStep": {
+    "file": "Undo.lean",
+    "statement": "∀ (n : Nat) (clear : Bool) (s : State) (a : Action), s.fst.length ≤ n → (step n clear s a).fst.fst.length ≤ n",
+    "axioms": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "both_comply": {
+    "file": "Undo.lean",
+    "statement": "∀ (b : Bool), baseContract b",
+    "axioms": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "delayed_keep": {
+    "file": "Undo.lean",
+    "statement": "delayed false",
+    "axioms": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "delayed_forget": {
+    "file": "Undo.lean",
+    "statement": "¬delayed true",
+    "axioms": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "strictExtension": {
+    "file": "Undo.lean",
+    "statement": "∀ {M : Type} (Q p : M → Prop), (∃ m, Q m ∧ p m) → (∃ m, Q m ∧ ¬p m) → (∀ (m : M), Q m ∧ p m → Q m) ∧ (∃ m, Q m ∧ p m) ∧ ¬∀ (m : M), Q m → Q m ∧ p m",
+    "axioms": []
+  },
+  "QueueScope.keepActive": {
+    "file": "QueueScope.lean.inc",
+    "statement": "QueueScope.Active (QueueScope.lift false)",
+    "axioms": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "QueueScope.keepDelayed": {
+    "file": "QueueScope.lean.inc",
+    "statement": "QueueScope.Delayed (QueueScope.lift false)",
+    "axioms": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "QueueScope.forgetViolatesH": {
+    "file": "QueueScope.lean.inc",
+    "statement": "¬QueueScope.H (QueueScope.lift true)",
+    "axioms": [
+      "propext"
+    ]
+  },
+  "QueueScope.immediateActive": {
+    "file": "QueueScope.lean.inc",
+    "statement": "QueueScope.Active QueueScope.immediateOnly",
+    "axioms": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "QueueScope.immediateViolatesDelayed": {
+    "file": "QueueScope.lean.inc",
+    "statement": "¬QueueScope.Delayed QueueScope.immediateOnly",
+    "axioms": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "QueueScope.liftBaseline": {
+    "file": "QueueScope.lean.inc",
+    "statement": "∀ b, QueueScope.Baseline (QueueScope.lift b)",
+    "axioms": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "QueueScope.forgetViolatesDelayed": {
+    "file": "QueueScope.lean.inc",
+    "statement": "¬QueueScope.Delayed (QueueScope.lift true)",
+    "axioms": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "QueueScope.successfulPushKeeps": {
+    "file": "QueueScope.lean.inc",
+    "statement": "∀ (f : QueueScope.Machine), QueueScope.Active f → ∀ (xs : List Nat) (x : Nat) (b : Bool) (y : Nat), xs.length ≤ 10 → (f ((xs,some x),b) (.push y)).2 = .ok → (f ((xs,some x),b) (.push y)).1.1.2 = some x",
+    "axioms": []
+  },
+  "QueueScope.successfulPopImmediate": {
+    "file": "QueueScope.lean.inc",
+    "statement": "∀ (f : QueueScope.Machine), QueueScope.Baseline f → ∀ (s : QueueScope.Memory) (x : Nat), s.1.1.length ≤ 10 → (f s .pop).2 = .item x → let u := f (f s .pop).1 .undo; u.1.1.1 = s.1.1 ∧ u.2 = .ok",
+    "axioms": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "QueueGate.initial_named": {
+    "file": "QueueGate.lean.inc",
+    "statement": "QueueGate.Named QueueScope.Baseline QueueGate.initial [.keep, .forget]",
+    "axioms": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "QueueGate.retainedPair_named": {
+    "file": "QueueGate.lean.inc",
+    "statement": "QueueGate.Named QueueScope.Active QueueGate.retainedPair [.keep, .forget]",
+    "axioms": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "QueueGate.extended_named": {
+    "file": "QueueGate.lean.inc",
+    "statement": "QueueGate.Named QueueScope.Active QueueGate.extended [.keep, .forget, .immediate]",
+    "axioms": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "QueueGate.reach": {
+    "file": "QueueGate.lean.inc",
+    "statement": "∀ (f : QueueScope.Machine), QueueScope.Baseline f → ∀ (s : QueueScope.Memory) (xs : List Nat), s.1.1.length + xs.length ≤ 10 → (QueueGate.pushed f s xs).1.1 = s.1.1 ++ xs",
+    "axioms": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "QueueGate.reachableFromReset": {
+    "file": "QueueGate.lean.inc",
+    "statement": "∀ (f : QueueScope.Machine), QueueScope.Baseline f → ∀ (xs : List Nat), xs.length ≤ 10 → (QueueGate.pushed f (([],none),false) xs).1.1 = xs",
+    "axioms": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "QueueGate.reachableFull": {
+    "file": "QueueGate.lean.inc",
+    "statement": "∀ (f : QueueScope.Machine), QueueScope.Baseline f → (QueueGate.pushed f (([],none),false) [1,2,3,4,5,6,7,8,9,10]).1.1.length = 10",
+    "axioms": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Refinement.joint_preserves_observations": {
+    "file": "Refinement.lean",
+    "statement": "∀ {M N X X' Y Y' : Type} {old : Refinement.Spec M X Y} {new : Refinement.Spec N X' Y'} {e : X → X'} {ρ : Y' → Y} {o : Refinement.Observations Y Y'}, Refinement.Joint old new e ρ → Refinement.Faithful o ρ → ∀ (n : N), new.model n → ∃ m, old.model m ∧ ∀ (x : X), old.domain x → ∀ (k : o.Key), o.after k (new.response n (e x)) = o.before k (old.response m x)",
+    "axioms": []
+  },
+  "Refinement.observable_loss_refutes_faithfulness": {
+    "file": "Refinement.lean",
+    "statement": "∀ {M N X X' Y Y' : Type} {old : Refinement.Spec M X Y} {new : Refinement.Spec N X' Y'} {e : X → X'} {ρ : Y' → Y}, Refinement.Joint old new e ρ → ∀ (o : Refinement.Observations Y Y') {x : X}, old.domain x → ∀ (k : o.Key) (g : o.Value k → Prop), (∀ (m : M), old.model m → g (o.before k (old.response m x))) → (∃ y, Refinement.Allows new (e x) y ∧ ¬g (o.after k y)) → (∃ n m, new.model n ∧ old.model m ∧ ρ (new.response n (e x)) = old.response m x ∧ g (o.before k (old.response m x)) ∧ ¬g (o.after k (new.response n (e x)))) ∧ ¬Refinement.Faithful o ρ",
+    "axioms": []
+  },
+  "Refinement.erased_projection_rejected": {
+    "file": "Refinement.lean",
+    "statement": "(Refinement.StrictExpansion Refinement.itemKept Refinement.itemLost (fun _ => false) (fun _ => true) (fun _ y => y = false)) ∧ ¬Refinement.Faithful Refinement.visibleItem (fun _ => true)",
+    "axioms": []
+  },
+  "Refinement.fixed_ten_faithful": {
+    "file": "Refinement.lean",
+    "statement": "Refinement.Faithful Refinement.visibleLength Prod.fst ∧ ∀ (k : Nat), (Refinement.variableCapacity.response () (10, k)).fst = Refinement.fixedTen.response () k",
+    "axioms": [
+      "propext"
+    ]
+  },
+  "QueueGate.pendingAtCapacity": {
+    "file": "QueueGate.lean.inc",
+    "statement": "∀ (f : QueueScope.Machine), QueueScope.Active f → (QueueGate.beforeUndo f).1 = ([2,3,4,5,6,7,8,9,10,11],some 1)",
+    "axioms": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "QueueGate.impossibleAtReset": {
+    "file": "QueueGate.lean.inc",
+    "statement": "∀ (f : QueueScope.Machine), QueueScope.Active f → (∀ x, (QueueGate.beforeUndo f).1.2 = some x → x ∈ (f (QueueGate.beforeUndo f) .undo).1.1.1) → (QueueGate.beforeUndo f).1.1 ⊆ (f (QueueGate.beforeUndo f) .undo).1.1.1 → False",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Acceptance.accept_persists": {
+    "file": "Acceptance.lean",
+    "statement": "∀ {rs ss : List Acceptance.Row} {j u : Bool}, Acceptance.Fills rs ss → Acceptance.review rs j u = .accept → Acceptance.review ss j u = .accept",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Acceptance.reject_persists": {
+    "file": "Acceptance.lean",
+    "statement": "∀ {rs ss : List Acceptance.Row} {j u : Bool}, Acceptance.Fills rs ss → Acceptance.review rs j u = .reject → Acceptance.review ss j u = .reject",
+    "axioms": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Acceptance.impossible_not_accepted": {
+    "file": "Acceptance.lean",
+    "statement": "∀ {M : Type} {Q p trigger : M → Prop} {rows : List Acceptance.Row}, Acceptance.Covered Q p trigger rows → (¬∃ m, Q m ∧ p m) → ∀ (j u : Bool), Acceptance.review rows j u ≠ .accept",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Transfer.prohibition_iff": {
+    "file": "Transfer.lean",
+    "statement": "∀ {T : Type} {runs bad : T → Prop}, (¬ Transfer.Witness runs bad) ↔ Transfer.Holds runs (fun t => ¬ bad t)",
+    "axioms": []
+  },
+  "Transfer.universal_to_code": {
+    "file": "Transfer.lean",
+    "statement": "∀ {T : Type} {code model good : T → Prop}, (∀ t, code t → model t) → Transfer.Holds model good → Transfer.Holds code good",
+    "axioms": []
+  },
+  "Transfer.existential_to_code": {
+    "file": "Transfer.lean",
+    "statement": "∀ {T : Type} {code model bad : T → Prop}, (∀ t, model t → bad t → code t) → Transfer.Witness model bad → Transfer.Witness code bad",
+    "axioms": []
+  },
+  "Transfer.counterexample_disputes_coverage": {
+    "file": "Transfer.lean",
+    "statement": "∀ {T : Type} {code model good : T → Prop}, Transfer.Holds model good → Transfer.Witness code (fun t => ¬ good t) → ¬ (∀ t, code t → model t)",
+    "axioms": []
+  },
+  "Transfer.coverage_insufficient_for_existence": {
+    "file": "Transfer.lean",
+    "statement": "∃ code model bad : Bool → Prop, (∀ t, code t → model t) ∧ (∃ t, code t ∧ model t) ∧ Transfer.Witness model bad ∧ ¬ Transfer.Witness code bad",
+    "axioms": []
+  },
+  "Transfer.replay_insufficient_for_universal": {
+    "file": "Transfer.lean",
+    "statement": "∃ code model good : Bool → Prop, (∃ t, code t ∧ model t ∧ good t) ∧ Transfer.Holds model good ∧ ¬ Transfer.Holds code good",
+    "axioms": []
+  },
+  "QueueGate.joint_infeasible": {
+    "file": "QueueGate.lean.inc",
+    "statement": "¬ ∃ f, QueueScope.Active f ∧ QueueGate.Restore f ∧ QueueGate.Keeps f",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "QueueGate.conditionalKeeps": {
+    "file": "QueueGate.lean.inc",
+    "statement": "QueueGate.Keeps (QueueScope.lift false)",
+    "axioms": [
+      "propext"
+    ]
+  },
+  "QueueGate.conditionalNotRestore": {
+    "file": "QueueGate.lean.inc",
+    "statement": "¬ QueueGate.Restore (QueueScope.lift false)",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "QueueGate.refusalKeeps": {
+    "file": "QueueGate.lean.inc",
+    "statement": "QueueGate.Refusal (QueueScope.lift false)",
+    "axioms": [
+      "propext"
+    ]
+  },
+  "QueueScope.immediateExactly": {
+    "file": "QueueScope.lean.inc",
+    "statement": "∀ (s : QueueScope.Memory) (a : Action), s.1.1.length ≤ 10 → ((QueueScope.immediateOnly (QueueScope.immediateOnly s a).1 .undo).2 = .ok ↔ a = .pop ∧ s.1.1 ≠ [])",
+    "axioms": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "recordedSize": {
+    "bundle": 160,
+    "group": "claim",
+    "statement": "([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] : List Nat).length = 11",
+    "axioms": []
+  },
+  "checkedBound": {
+    "bundle": 160,
+    "group": "claim",
+    "statement": "∀ w : List Action, ∀ o ∈ run 10 false ([], none) w, o.1.length ≤ 10",
+    "axioms": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "checkedRetention": {
+    "bundle": 160,
+    "group": "claim",
+    "statement": "∀ (s : State) (x : Nat), (step 10 false s (.push x)).1.2 = s.2",
+    "axioms": []
+  },
+  "repairedReplay": {
+    "bundle": 160,
+    "group": "claim",
+    "statement": "(run 10 false ([], none) (((List.range 10).map fun i => Action.push (i+1)) ++ [.pop, .push 11, .undo])).map Prod.fst = [[1], [1, 2], [1, 2, 3], [1, 2, 3, 4], [1, 2, 3, 4, 5], [1, 2, 3, 4, 5, 6], [1, 2, 3, 4, 5, 6, 7], [1, 2, 3, 4, 5, 6, 7, 8], [1, 2, 3, 4, 5, 6, 7, 8, 9], [1, 2, 3, 4, 5, 6, 7, 8, 9, 10], [2, 3, 4, 5, 6, 7, 8, 9, 10], [2, 3, 4, 5, 6, 7, 8, 9, 10, 11], [2, 3, 4, 5, 6, 7, 8, 9, 10, 11]]",
+    "axioms": []
+  },
+  "checkedNoOverflow": {
+    "bundle": 160,
+    "group": "claim",
+    "statement": "¬ ∃ w : List Action, ∃ o ∈ run 10 false ([], none) w, o.1.length > 10",
+    "axioms": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "checkedPush": {
+    "bundle": 160,
+    "group": "claim",
+    "statement": "∀ (s : QueueScope.Memory) (y : Nat), s.1.1.length < 10 → ((QueueScope.lift false) s (.push y)).1.1.1 = s.1.1 ++ [y] ∧ ((QueueScope.lift false) s (.push y)).2 = .ok",
+    "axioms": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "checkedPop": {
+    "bundle": 160,
+    "group": "claim",
+    "statement": "∀ (x : Nat) (xs : List Nat) (h : Option Nat) (b : Bool), xs.length < 10 → let p := (QueueScope.lift false) ((x::xs,h),b) .pop; p.1.1 = (xs,some x) ∧ p.2 = .item x",
+    "axioms": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "checkedImmediate": {
+    "bundle": 160,
+    "group": "claim",
+    "statement": "∀ (x : Nat) (xs : List Nat) (h : Option Nat) (b : Bool), xs.length < 10 → let u := (QueueScope.lift false) ((QueueScope.lift false) ((x::xs,h),b) .pop).1 .undo; u.1.1.1 = x::xs ∧ u.2 = .ok",
+    "axioms": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "checkedEnds": {
+    "bundle": 160,
+    "group": "claim",
+    "statement": "QueueScope.Ends (QueueScope.lift false)",
+    "axioms": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "checkedDelayed": {
+    "bundle": 160,
+    "group": "claim",
+    "statement": "QueueScope.Delayed (QueueScope.lift false)",
+    "axioms": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "checkedNotRestore": {
+    "bundle": 160,
+    "group": "claim",
+    "statement": "¬ QueueGate.Restore (QueueScope.lift false)",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "checkedKeeps": {
+    "bundle": 160,
+    "group": "claim",
+    "statement": "QueueGate.Keeps (QueueScope.lift false)",
+    "axioms": [
+      "propext"
+    ]
+  },
+  "checkedRefusal": {
+    "bundle": 160,
+    "group": "claim",
+    "statement": "QueueGate.Refusal (QueueScope.lift false)",
+    "axioms": [
+      "propext"
+    ]
+  },
+  "path_keep": {
+    "bundle": 190,
+    "group": "trajectory",
+    "statement": "QueueScope.examplePath (QueueScope.lift false) = [((([1], none), false), .ok), ((([1, 2], none), false), .ok), ((([2], some 1), false), .item 1), ((([2, 3], some 1), false), .ok), ((([1, 2, 3], none), false), .ok)]",
+    "axioms": [
+      "propext"
+    ]
+  },
+  "path_forget": {
+    "bundle": 190,
+    "group": "trajectory",
+    "statement": "QueueScope.examplePath (QueueScope.lift true) = [((([1], none), false), .ok), ((([1, 2], none), false), .ok), ((([2], some 1), false), .item 1), ((([2, 3], none), false), .ok), ((([2, 3], none), false), .fail)]",
+    "axioms": [
+      "propext"
+    ]
+  },
+  "path_immediateOnly": {
+    "bundle": 190,
+    "group": "trajectory",
+    "statement": "QueueScope.examplePath QueueScope.immediateOnly = [((([1], none), false), .ok), ((([1, 2], none), false), .ok), ((([2], some 1), true), .item 1), ((([2, 3], some 1), false), .ok), ((([2, 3], some 1), false), .fail)]",
+    "axioms": [
+      "propext"
+    ]
+  },
+  "gate_initial_as_requested": {
+    "bundle": 190,
+    "group": "decision",
+    "statement": "QueueGate.Named QueueScope.Baseline [⟨some true, some true, some true⟩, ⟨some true, some false, some true⟩] [.keep, .forget] ∧ QueueGate.initial = [⟨some true, some true, some true⟩, ⟨some true, some false, some true⟩] ∧ Acceptance.review [⟨some true, some true, some true⟩, ⟨some true, some false, some true⟩] false true = .defer",
+    "axioms": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "gate_initial_with_explicit_priority": {
+    "bundle": 190,
+    "group": "decision",
+    "statement": "QueueGate.Named QueueScope.Baseline [⟨some true, some true, some true⟩, ⟨some true, some false, some true⟩] [.keep, .forget] ∧ QueueGate.initial = [⟨some true, some true, some true⟩, ⟨some true, some false, some true⟩] ∧ Acceptance.review [⟨some true, some true, some true⟩, ⟨some true, some false, some true⟩] true true = .accept",
+    "axioms": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "gate_initial_without_further_test": {
+    "bundle": 190,
+    "group": "decision",
+    "statement": "QueueGate.Named QueueScope.Baseline [⟨some true, some true, some true⟩, ⟨some true, some false, some true⟩] [.keep, .forget] ∧ QueueGate.initial = [⟨some true, some true, some true⟩, ⟨some true, some false, some true⟩] ∧ Acceptance.review [⟨some true, some true, some true⟩, ⟨some true, some false, some true⟩] true false = .defer",
+    "axioms": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "gate_retainedPair_as_requested": {
+    "bundle": 190,
+    "group": "decision",
+    "statement": "QueueGate.Named QueueScope.Active [⟨some true, some true, some true⟩, ⟨some false, some false, some true⟩] [.keep, .forget] ∧ QueueGate.retainedPair = [⟨some true, some true, some true⟩, ⟨some false, some false, some true⟩] ∧ Acceptance.review [⟨some true, some true, some true⟩, ⟨some false, some false, some true⟩] false false = .defer",
+    "axioms": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "gate_retainedPair_with_explicit_priority": {
+    "bundle": 190,
+    "group": "decision",
+    "statement": "QueueGate.Named QueueScope.Active [⟨some true, some true, some true⟩, ⟨some false, some false, some true⟩] [.keep, .forget] ∧ QueueGate.retainedPair = [⟨some true, some true, some true⟩, ⟨some false, some false, some true⟩] ∧ Acceptance.review [⟨some true, some true, some true⟩, ⟨some false, some false, some true⟩] false false = .defer",
+    "axioms": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "gate_retainedPair_without_further_test": {
+    "bundle": 190,
+    "group": "decision",
+    "statement": "QueueGate.Named QueueScope.Active [⟨some true, some true, some true⟩, ⟨some false, some false, some true⟩] [.keep, .forget] ∧ QueueGate.retainedPair = [⟨some true, some true, some true⟩, ⟨some false, some false, some true⟩] ∧ Acceptance.review [⟨some true, some true, some true⟩, ⟨some false, some false, some true⟩] false false = .defer",
+    "axioms": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "gate_extended_as_requested": {
+    "bundle": 190,
+    "group": "decision",
+    "statement": "QueueGate.Named QueueScope.Active [⟨some true, some true, some true⟩, ⟨some false, some false, some true⟩, ⟨some true, some false, some true⟩] [.keep, .forget, .immediate] ∧ QueueGate.extended = [⟨some true, some true, some true⟩, ⟨some false, some false, some true⟩, ⟨some true, some false, some true⟩] ∧ Acceptance.review [⟨some true, some true, some true⟩, ⟨some false, some false, some true⟩, ⟨some true, some false, some true⟩] false true = .defer",
+    "axioms": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "gate_extended_with_explicit_priority": {
+    "bundle": 190,
+    "group": "decision",
+    "statement": "QueueGate.Named QueueScope.Active [⟨some true, some true, some true⟩, ⟨some false, some false, some true⟩, ⟨some true, some false, some true⟩] [.keep, .forget, .immediate] ∧ QueueGate.extended = [⟨some true, some true, some true⟩, ⟨some false, some false, some true⟩, ⟨some true, some false, some true⟩] ∧ Acceptance.review [⟨some true, some true, some true⟩, ⟨some false, some false, some true⟩, ⟨some true, some false, some true⟩] true true = .accept",
+    "axioms": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "gate_extended_without_further_test": {
+    "bundle": 190,
+    "group": "decision",
+    "statement": "QueueGate.Named QueueScope.Active [⟨some true, some true, some true⟩, ⟨some false, some false, some true⟩, ⟨some true, some false, some true⟩] [.keep, .forget, .immediate] ∧ QueueGate.extended = [⟨some true, some true, some true⟩, ⟨some false, some false, some true⟩, ⟨some true, some false, some true⟩] ∧ Acceptance.review [⟨some true, some true, some true⟩, ⟨some false, some false, some true⟩, ⟨some true, some false, some true⟩] true false = .defer",
+    "axioms": [
+      "propext",
+      "Quot.sound"
+    ]
+  }
+}

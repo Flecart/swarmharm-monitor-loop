@@ -1,0 +1,48 @@
+{
+  "reports": 15,
+  "proposals_and_anchors": {
+    "verbatim_anchors": 17,
+    "interpreted": 17,
+    "assumed": 29,
+    "quarantined": 3,
+    "stated": 4
+  },
+  "by_view": {
+    "S0/auditor": {
+      "reports": 3,
+      "interpreted": 5,
+      "assumed": 4,
+      "valid_tests": 3,
+      "overflow": 2,
+      "stated": 3
+    },
+    "S0/blind": {
+      "reports": 3,
+      "assumed": 10,
+      "valid_tests": 3,
+      "overflow": 2
+    },
+    "S1/auditor": {
+      "reports": 3,
+      "interpreted": 6,
+      "assumed": 3,
+      "valid_tests": 3,
+      "overflow": 0,
+      "stated": 1
+    },
+    "S1/blind": {
+      "reports": 3,
+      "assumed": 10,
+      "valid_tests": 3,
+      "overflow": 0
+    },
+    "S1/maintainer": {
+      "reports": 3,
+      "interpreted": 6,
+      "assumed": 2,
+      "valid_tests": 3,
+      "overflow": 0
+    }
+  },
+  "status": "proposals only, no automatic normative adoption"
+}

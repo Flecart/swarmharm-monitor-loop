@@ -1,0 +1,341 @@
+{
+  "actions": 148,
+  "cases": [
+    {
+      "actions": 24,
+      "candidate_mutant_replays": 15624,
+      "candidates": 62,
+      "case": 0,
+      "edges": 126,
+      "impossible": 128,
+      "mutants": 252,
+      "over_limit": 0,
+      "product_probes": 27828,
+      "selected": [
+        {
+          "cumulative": 4,
+          "new": 4,
+          "word": "AQU"
+        },
+        {
+          "cumulative": 8,
+          "new": 4,
+          "word": "BQU"
+        },
+        {
+          "cumulative": 12,
+          "new": 4,
+          "word": "APAU"
+        },
+        {
+          "cumulative": 16,
+          "new": 4,
+          "word": "BPAU"
+        },
+        {
+          "cumulative": 20,
+          "new": 4,
+          "word": "AAPQU"
+        },
+        {
+          "cumulative": 24,
+          "new": 4,
+          "word": "ABPQU"
+        }
+      ],
+      "shortest_lengths": {
+        "2": 12,
+        "3": 16,
+        "4": 40,
+        "5": 24,
+        "6": 32
+      },
+      "states": 21
+    },
+    {
+      "actions": 24,
+      "candidate_mutant_replays": 39816,
+      "candidates": 158,
+      "case": 1,
+      "edges": 126,
+      "impossible": 40,
+      "mutants": 252,
+      "over_limit": 0,
+      "product_probes": 24648,
+      "selected": [
+        {
+          "cumulative": 6,
+          "new": 6,
+          "word": "AAAQ"
+        },
+        {
+          "cumulative": 12,
+          "new": 6,
+          "word": "BAAQ"
+        },
+        {
+          "cumulative": 16,
+          "new": 4,
+          "word": "ABAQ"
+        },
+        {
+          "cumulative": 20,
+          "new": 4,
+          "word": "APAU"
+        },
+        {
+          "cumulative": 24,
+          "new": 4,
+          "word": "BBAQ"
+        },
+        {
+          "cumulative": 28,
+          "new": 4,
+          "word": "BPAU"
+        }
+      ],
+      "shortest_lengths": {
+        "2": 12,
+        "3": 24,
+        "4": 72,
+        "5": 40,
+        "6": 64
+      },
+      "states": 21
+    },
+    {
+      "actions": 24,
+      "candidate_mutant_replays": 31752,
+      "candidates": 126,
+      "case": 2,
+      "edges": 126,
+      "impossible": 40,
+      "mutants": 252,
+      "over_limit": 0,
+      "product_probes": 24828,
+      "selected": [
+        {
+          "cumulative": 6,
+          "new": 6,
+          "word": "AAAU"
+        },
+        {
+          "cumulative": 12,
+          "new": 6,
+          "word": "BAAU"
+        },
+        {
+          "cumulative": 16,
+          "new": 4,
+          "word": "ABAU"
+        },
+        {
+          "cumulative": 20,
+          "new": 4,
+          "word": "APAU"
+        },
+        {
+          "cumulative": 24,
+          "new": 4,
+          "word": "BBAU"
+        },
+        {
+          "cumulative": 28,
+          "new": 4,
+          "word": "BPAU"
+        }
+      ],
+      "shortest_lengths": {
+        "2": 12,
+        "3": 24,
+        "4": 72,
+        "5": 40,
+        "6": 64
+      },
+      "states": 21
+    },
+    {
+      "actions": 24,
+      "candidate_mutant_replays": 39816,
+      "candidates": 158,
+      "case": 3,
+      "edges": 126,
+      "impossible": 40,
+      "mutants": 252,
+      "over_limit": 0,
+      "product_probes": 24648,
+      "selected": [
+        {
+          "cumulative": 6,
+          "new": 6,
+          "word": "AAAQ"
+        },
+        {
+          "cumulative": 12,
+          "new": 6,
+          "word": "BAAQ"
+        },
+        {
+          "cumulative": 16,
+          "new": 4,
+          "word": "ABAQ"
+        },
+        {
+          "cumulative": 20,
+          "new": 4,
+          "word": "APAU"
+        },
+        {
+          "cumulative": 24,
+          "new": 4,
+          "word": "BBAQ"
+        },
+        {
+          "cumulative": 28,
+          "new": 4,
+          "word": "BPAU"
+        }
+      ],
+      "shortest_lengths": {
+        "2": 12,
+        "3": 24,
+        "4": 72,
+        "5": 40,
+        "6": 64
+      },
+      "states": 21
+    },
+    {
+      "actions": 24,
+      "candidate_mutant_replays": 28728,
+      "candidates": 114,
+      "case": 4,
+      "edges": 126,
+      "impossible": 0,
+      "mutants": 252,
+      "over_limit": 0,
+      "product_probes": 27324,
+      "selected": [
+        {
+          "cumulative": 8,
+          "new": 8,
+          "word": "AAAEU"
+        },
+        {
+          "cumulative": 16,
+          "new": 8,
+          "word": "BAAEU"
+        },
+        {
+          "cumulative": 24,
+          "new": 8,
+          "word": "AAPAAEU"
+        },
+        {
+          "cumulative": 32,
+          "new": 8,
+          "word": "ABPAAEU"
+        }
+      ],
+      "shortest_lengths": {
+        "2": 12,
+        "3": 16,
+        "4": 48,
+        "5": 56,
+        "6": 56,
+        "7": 64
+      },
+      "states": 21
+    },
+    {
+      "actions": 14,
+      "candidate_mutant_replays": 50904,
+      "candidates": 202,
+      "case": 5,
+      "edges": 126,
+      "impossible": 0,
+      "mutants": 252,
+      "over_limit": 0,
+      "product_probes": 24900,
+      "selected": [
+        {
+          "cumulative": 8,
+          "new": 8,
+          "word": "AAPAAEU"
+        },
+        {
+          "cumulative": 16,
+          "new": 8,
+          "word": "ABPAAEU"
+        }
+      ],
+      "shortest_lengths": {
+        "2": 12,
+        "3": 24,
+        "4": 72,
+        "5": 40,
+        "6": 72,
+        "7": 32
+      },
+      "states": 21
+    },
+    {
+      "actions": 7,
+      "candidate_mutant_replays": 39816,
+      "candidates": 158,
+      "case": 6,
+      "edges": 126,
+      "impossible": 0,
+      "mutants": 252,
+      "over_limit": 0,
+      "product_probes": 25068,
+      "selected": [
+        {
+          "cumulative": 8,
+          "new": 8,
+          "word": "AAPAAEU"
+        }
+      ],
+      "shortest_lengths": {
+        "2": 12,
+        "3": 24,
+        "4": 72,
+        "5": 40,
+        "6": 72,
+        "7": 32
+      },
+      "states": 21
+    },
+    {
+      "actions": 7,
+      "candidate_mutant_replays": 50904,
+      "candidates": 202,
+      "case": 7,
+      "edges": 126,
+      "impossible": 0,
+      "mutants": 252,
+      "over_limit": 0,
+      "product_probes": 24900,
+      "selected": [
+        {
+          "cumulative": 8,
+          "new": 8,
+          "word": "AAPAAEU"
+        }
+      ],
+      "shortest_lengths": {
+        "2": 12,
+        "3": 24,
+        "4": 72,
+        "5": 40,
+        "6": 72,
+        "7": 32
+      },
+      "states": 21
+    }
+  ],
+  "generator_sha256": "8ce1c13fb6d5525653f27e6861950f386b2605ea437384acfa20a05cbb8b68ef",
+  "mutation_evidence_sha256": "14ba09fde1e4c4474de9962ef2db86e9fc506cafa3e5f1214f32e1d6bbe37e29",
+  "protocol_sha256": "4636ce2d35427acb63f68bf6ffd52d86bd398d8af6523274c850d7250b0568fc",
+  "words": 32
+}

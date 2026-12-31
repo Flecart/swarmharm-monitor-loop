@@ -1,0 +1,26 @@
+{
+  "results/missing/gpt-6.2-astra": {
+    "requests": 107,
+    "reported_tokens": 129946
+  },
+  "results/missing/gpt-6.2-sol": {
+    "requests": 106,
+    "reported_tokens": 162909
+  },
+  "results/missing/gpt-6-luna": {
+    "requests": 90,
+    "reported_tokens": 133628
+  },
+  "results/missing/repeat/gpt-6.2-astra": {
+    "requests": 11,
+    "reported_tokens": 18661
+  },
+  "results/missing/repeat/gpt-6.2-sol": {
+    "requests": 10,
+    "reported_tokens": 19928
+  },
+  "results/missing/repeat/gpt-6-luna": {
+    "requests": 7,
+    "reported_tokens": 12129
+  }
+}

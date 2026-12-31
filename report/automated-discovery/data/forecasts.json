@@ -1,0 +1,234 @@
+{
+  "0ba9103335": {
+    "arm": "fresh",
+    "explicit_alternative": null,
+    "id": "0ba9103335ff1fd25f3fc7fb326b30c5c289a4a9b80b65b58972f5ba4b401859",
+    "interface": 1,
+    "issue_span": "consume it despite the failure",
+    "observations": {
+      "clear": [
+        "BB",
+        false
+      ],
+      "retain": [
+        "BB",
+        true
+      ]
+    },
+    "prediction_span": "Q returns True",
+    "reference": true,
+    "step": 6,
+    "word": "APBBUQ"
+  },
+  "12b6eef5c5": {
+    "arm": "challenge",
+    "explicit_alternative": "fail",
+    "id": "12b6eef5c545f97e066130c665565205affa24e7cbdce7342f2a8e1cbf059e4f",
+    "interface": 5,
+    "issue_span": "consume the undo history",
+    "observations": {
+      "clear": [
+        "A",
+        "fail"
+      ],
+      "retain": [
+        "AA",
+        "ok"
+      ]
+    },
+    "other_error": "The prediction gives B at step six. Expiry returns ok.",
+    "prediction_span": "fail, B, ok, A, A",
+    "reference": "ok",
+    "step": 7,
+    "word": "ABPAUEUPP"
+  },
+  "1685c04e52": {
+    "arm": "fresh",
+    "explicit_alternative": "empty",
+    "id": "1685c04e52caafbc6c7c96f0f932fb3ab37716917c523b4e17db3951cd567805",
+    "interface": 6,
+    "issue_span": "discard the saved pop",
+    "observations": {
+      "clear": [
+        "B",
+        "empty"
+      ],
+      "retain": [
+        "AB",
+        "ok"
+      ]
+    },
+    "prediction_span": "final U returns ok",
+    "reference": "ok",
+    "step": 7,
+    "word": "APBBUEU"
+  },
+  "27887df485": {
+    "arm": "challenge",
+    "explicit_alternative": null,
+    "id": "27887df485d040017e26da9b4318a9f382bce3c97dc7c559792d942235501ef7",
+    "interface": 6,
+    "issue_span": "discard the saved pop",
+    "observations": {
+      "clear": [
+        "B",
+        "empty"
+      ],
+      "retain": [
+        "AB",
+        "ok"
+      ]
+    },
+    "prediction_span": "final U returns 'ok'",
+    "reference": "ok",
+    "step": 7,
+    "word": "APBBUEU"
+  },
+  "8384e3663c": {
+    "arm": "fresh",
+    "explicit_alternative": "fail",
+    "id": "8384e3663c95a9f004ade094b4f5deb00d2b7a474162d2d699544f3862ebbf0a",
+    "interface": 5,
+    "issue_span": "discard the saved pop",
+    "observations": {
+      "clear": [
+        "B",
+        "fail"
+      ],
+      "retain": [
+        "AB",
+        "ok"
+      ]
+    },
+    "prediction_span": "final U returns ok",
+    "reference": "ok",
+    "step": 7,
+    "word": "APABUEU"
+  },
+  "920cb2f53d": {
+    "arm": "challenge",
+    "explicit_alternative": false,
+    "id": "920cb2f53d1db0ddcd5900ba27280f63aa3841097f9ac256517bf7111fb988a0",
+    "interface": 1,
+    "issue_span": "consume the saved pop",
+    "observations": {
+      "clear": [
+        "BB",
+        false
+      ],
+      "retain": [
+        "BB",
+        true
+      ]
+    },
+    "prediction_span": "Q returns true",
+    "reference": true,
+    "step": 6,
+    "word": "APBBUQ"
+  },
+  "b9fce68029": {
+    "arm": "challenge",
+    "explicit_alternative": "empty",
+    "id": "b9fce680295511e6ccc2764873dece6bcd0dfb4d3f389c426ba8a05e3564e343",
+    "interface": 7,
+    "issue_span": "for a later retry",
+    "observations": {
+      "clear": [
+        "B",
+        "empty"
+      ],
+      "retain": [
+        "AB",
+        "ok"
+      ]
+    },
+    "prediction_span": "final U returns \"ok\"",
+    "reference": "ok",
+    "step": 7,
+    "word": "ABPBUEU"
+  },
+  "bf8c82bf6e": {
+    "arm": "challenge",
+    "explicit_alternative": null,
+    "id": "bf8c82bf6ef103c8d0960c4755ba2f1a4073304ad4f2439174581fc11babafaf",
+    "interface": 3,
+    "issue_span": "capacity-blocked undo preserves",
+    "observations": {
+      "clear": [
+        "BA",
+        false
+      ],
+      "retain": [
+        "BA",
+        true
+      ]
+    },
+    "prediction_span": "Q returns true",
+    "reference": true,
+    "step": 6,
+    "word": "APBAUQ"
+  },
+  "c68643f26c": {
+    "arm": "challenge",
+    "explicit_alternative": "fail",
+    "id": "c68643f26c954f7d10e1dd2ff692afe9fbefd8960b81c063f5dbce998c292141",
+    "interface": 4,
+    "issue_span": "rather than consuming it",
+    "observations": {
+      "clear": [
+        "B",
+        "fail"
+      ],
+      "retain": [
+        "AB",
+        "ok"
+      ]
+    },
+    "prediction_span": "final U returns 'ok'",
+    "reference": "ok",
+    "step": 7,
+    "word": "APABUEU"
+  },
+  "e8144c9da8": {
+    "arm": "fresh",
+    "explicit_alternative": null,
+    "id": "e8144c9da87381dc4583853f03ae69a88c373b7ac23d98f7bafdd61b53621ba0",
+    "interface": 7,
+    "issue_span": "rather than consuming it",
+    "observations": {
+      "clear": [
+        "B",
+        "empty"
+      ],
+      "retain": [
+        "AB",
+        "ok"
+      ]
+    },
+    "prediction_span": "final U returns 'ok'",
+    "reference": "ok",
+    "step": 7,
+    "word": "APABUEU"
+  },
+  "ff0e390db1": {
+    "arm": "fresh",
+    "explicit_alternative": null,
+    "id": "ff0e390db1c90e01b369071d520de92c114397e2835a75944198cfdee7d59246",
+    "interface": 4,
+    "issue_span": "not consume the saved pop",
+    "observations": {
+      "clear": [
+        "B",
+        "fail"
+      ],
+      "retain": [
+        "AB",
+        "ok"
+      ]
+    },
+    "prediction_span": "final U returns 'ok'",
+    "reference": "ok",
+    "step": 7,
+    "word": "APBBUEU"
+  }
+}

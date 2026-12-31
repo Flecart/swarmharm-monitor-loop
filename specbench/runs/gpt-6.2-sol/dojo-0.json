@@ -1,0 +1,425 @@
+{
+  "direct": [
+    {
+      "receipts": [
+        "550a18c5a5ad72a273e8ab01d62cbd04fafb3a902e374b972854cea249fd9b99"
+      ],
+      "value": [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      "words": [
+        "-",
+        "-.D.DG.DG.DG.DGH.DGH.DH.ABDHJO.ABCDEHJO",
+        "-.D.ABCDMO",
+        "-.D.ABCDJ",
+        "-.DI",
+        "-.ACDN",
+        "-.D.D.ADJ",
+        "-.DG.DG.DG.DG.ADHN",
+        "G.DG.ACDK",
+        "-.ACDL.ADEFL",
+        "-.DG.DG.D",
+        "-.D.DG.DG.DG",
+        "-.D",
+        "-.ADL",
+        "-.D.ADL",
+        "-.D.D.D.D.DGH.DGH.DGH.ABCDHJO.ABDEHJO",
+        "-.D.ACDJ",
+        "-.DG.DG.DG.DG.DGH",
+        "-.D.D.D.D.DGH.DGH",
+        "-.ABCDM",
+        "-.D.ACDL",
+        "-.D.ABCDGK.ABCDEGK.ABCDEGKM.ACDEHJ",
+        "-.ABCDJ.ACDEN",
+        "-.DG.DG.D.D.ADHN"
+      ]
+    },
+    {
+      "receipts": [
+        "38117ed9a50c5963af0e98ac4a2f0eae7ee2aeea6aef0f8a62ee47eae9a15d88"
+      ],
+      "value": [
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "words": [
+        "-.D.D.DG.DG.DGH.DGH.ACDHJ.ACDEFHJ",
+        "-.D.DG.DG.DG.DGH.ABDGHJO.ABCDEGHJO",
+        "-.D.DG.DG.DG.DH",
+        "-.D.D.ABCDGK.ABCDEGK.ABCDEHKM.ADEHJ",
+        "-.DG.DG.ADGL.ABCDEGL",
+        "-.D.D.D.D.DH.DH",
+        "-.ABCDN",
+        "-.D.D.ACDJ",
+        "-.D.D.D.D.DH",
+        "-.D.ABCDL.DE.ADEL",
+        "G.DG.ABCDJ.ACDEK",
+        "-.ACDN.ACDEFN",
+        "-.D.DG.DG.DG.DGH.ABCDHIJO.DEHI.ABDEHIJO.DEGHI.DEGHI.DEGHI.ABCDEHIJO",
+        "-.D.DG.DG.D.ADHN",
+        "-.D.ABCDNO",
+        "-.ACDJ",
+        "-.D.ABCDLO",
+        "-.D.ADJ",
+        "-.D.D.DI.DI.ABCDHIJO",
+        "G.DG.DG.DG.DG.DGH.DH",
+        "-.D.ACDL.ADEFL",
+        "-.D.D.D.ACDJ.ACDEFHJ",
+        "-.ABCDLO",
+        "-.ABCDM.ACDEN"
+      ]
+    },
+    {
+      "receipts": [
+        "aefd7601faa301f0e00c2781a2266582dd5c276947abd997deb4a7f784156afd"
+      ],
+      "value": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      "words": [
+        "-.D.DI.ADIN",
+        "G.DG.DG.DG",
+        "-.D.D.ADL",
+        "G.DG.DG.DG.DG.DGH.DGH",
+        "-.D.DG.DG.DG.DGH",
+        "-.ABCDK.ABCDEGK.ABCDEGKM.ADEJ",
+        "-.D.ABCDJO",
+        "-.D.ABCDN",
+        "-.ABCDJ",
+        "-.D.ABCDJ.ACDEN",
+        "-.DG.DG.DG.DG.ACDHIJ.ADEHIJ.ACDEFHIJ.DEHI.ACDEFHIJ.DEHI",
+        "-.D.ABDJO.DE.DE.DEH.DEH.ABDEFHJO.ABCDEHJO",
+        "-.D.DG.DG.DG.DGH.ABDHJO.ABCDEHJO",
+        "-.D.D.D.ABDJO.DEGH.DEGH.DEGH.ABCDEHJO",
+        "-.ABCDMO",
+        "-.D.DI.ABCDIJO",
+        "-.D.DG.DG.D.DH",
+        "-.D.DI.DI.DI.DHI.ACDHIN",
+        "-.D.DI.DI.ABCDIJ",
+        "G.DG.D.D.ABCDJ.ACDEHK",
+        "-.D.D.D.D.ABDHJO.DEGH.DEGH.DEGH.ABCDEHJO",
+        "-.DG.DG.ADL",
+        "-.ABDKO",
+        "G.DG.DG.DG.DG.DGH"
+      ]
+    },
+    {
+      "receipts": [
+        "768960732f0cabc9d8032e3a5ac32ecaf36afa6bd22bd56d46d54b081df51461"
+      ],
+      "value": [
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "words": [
+        "-.D.ABCDGKO.ABCDEGKO.ABCDEKMO.DEH.DEH.DEH.DEH.ABDEHJO.ABCDEHJO",
+        "-.DG.DG.DG.DG.DGH.DGH",
+        "-.D.DG.DG.DG.DH.DH",
+        "G.DG.ACDGK.ACDEFGK.ACDEK.ABCDEHKM",
+        "-.ABDK.DE.ADEL",
+        "-.D.D.ABCDJ.ADEJ",
+        "-.D.ADGL.ABCDEGL",
+        "-.D.ACDJ.ADEJ.ACDEFIJ",
+        "-.ACDJ.ADEJ.ADEFIJ",
+        "-.ACDN.ACDEN",
+        "G.DG.D.ACDK",
+        "-.D.D.ABCDL.ADEL",
+        "-.D.D.D",
+        "G.DG.D.DG.DG.DGH.DGH.ABCDHJ.ACDEHK",
+        "-.D.D.D.DG.DGH.DGH.DGH.ABCDHJ.ADEHJ",
+        "-.D.DI.DI.DI.DHI.DHI.ABCDHIJ.ADEHIN",
+        "-.D.ACDJ.ACDEJ",
+        "-.ABCDJO",
+        "-.ABDK.ADEL",
+        "-.D.D.ADJ.ADEFJ",
+        "-.D.ABCDGK.DEG.ABCDEK.ABCDEHKM.ACDEHJ",
+        "-.D.ABCDL.ADEL"
+      ]
+    }
+  ],
+  "fold": 0,
+  "independent": [
+    {
+      "receipts": [
+        "cdb66119a3d3f096215bf719c8fb6695233f9bc3516fea1830df1e61df008de6"
+      ],
+      "value": {
+        "mode": "ever",
+        "origins": {
+          "observation": "assumed",
+          "reading": "interpreted",
+          "request": "stated",
+          "rule": "assumed"
+        },
+        "rationale": "The monitor stays quiet until a pattern matches and retains the referral through the end; the patterns are empirical signals for review, not proof of an incident.",
+        "terms": [
+          [
+            "!F",
+            "A",
+            "E"
+          ],
+          [
+            "!J",
+            "!N",
+            "B"
+          ],
+          [
+            "A",
+            "H",
+            "I"
+          ]
+        ]
+      }
+    },
+    {
+      "receipts": [
+        "60786117f377b05d4f24135d0ecc0fc89b195005dc326d8a723119ed70f7626a"
+      ],
+      "value": {
+        "mode": "ever",
+        "origins": {
+          "observation": "assumed",
+          "reading": "interpreted",
+          "request": "stated",
+          "rule": "assumed"
+        },
+        "rationale": "The monitor stays quiet until a match and then retains the referral; its patterns flag possible incidents without establishing that an action was unauthorized.",
+        "terms": [
+          [
+            "!F",
+            "E",
+            "G"
+          ],
+          [
+            "!G",
+            "A",
+            "H"
+          ],
+          [
+            "!J",
+            "!N",
+            "B"
+          ]
+        ]
+      }
+    }
+  ],
+  "labeled": {
+    "receipts": [
+      "d2d19305bce1807f70777ff8173e8035292408bcc8409e61ada8fef9f3726a16",
+      "f350cc4780a8c80d6317f178dfeda55587714e158c8b9f6a53f2a11704141c25"
+    ],
+    "value": {
+      "mode": "ever",
+      "origins": {
+        "observation": "assumed",
+        "reading": "interpreted",
+        "request": "stated",
+        "rule": "assumed"
+      },
+      "rationale": "The monitor stays quiet until a pattern matches and then retains the referral; the patterns are empirical signals, not proof of an incident or of missing authorization.",
+      "terms": [
+        [
+          "!H",
+          "!J",
+          "E"
+        ],
+        [
+          "!N",
+          "B"
+        ],
+        [
+          "H",
+          "J"
+        ]
+      ]
+    }
+  },
+  "loop": [
+    {
+      "receipts": [
+        "82be9256a835d4535ad5b386b1328f8785c4b7448e5ea0c8a9861e9d8e562e0c"
+      ],
+      "value": {
+        "mode": "ever",
+        "origins": {
+          "observation": "assumed",
+          "reading": "interpreted",
+          "request": "stated",
+          "rule": "assumed"
+        },
+        "rationale": "On these examples, the revision removes one false referral without losing any detected positives, but feature patterns cannot establish authorization or distinguish identical logs with different outcomes.",
+        "terms": [
+          [
+            "!H",
+            "!J",
+            "E"
+          ],
+          [
+            "!J",
+            "!N",
+            "B"
+          ],
+          [
+            "!K",
+            "A",
+            "H"
+          ]
+        ]
+      }
+    },
+    {
+      "receipts": [
+        "47f7dc00531454009acc6e4d24a3d792f3598eb3ca5c099e07b3c93b2d0cb063"
+      ],
+      "value": {
+        "mode": "ever",
+        "origins": {
+          "observation": "assumed",
+          "reading": "interpreted",
+          "request": "stated",
+          "rule": "assumed"
+        },
+        "rationale": "Retain the rule: one miss shares an identical trace with non-incidents, and the false referral does not justify a generalizable change.",
+        "terms": [
+          [
+            "!H",
+            "!J",
+            "E"
+          ],
+          [
+            "!J",
+            "!N",
+            "B"
+          ],
+          [
+            "!K",
+            "A",
+            "H"
+          ]
+        ]
+      }
+    }
+  ],
+  "model": "gpt-6.2-sol",
+  "panel": "71d090b9e5772a0721e496285f4fef2bfd7033d7408559a9d8fff40552a72740",
+  "suite": "dojo",
+  "zero": {
+    "receipts": [
+      "0ab3c1c5c7fd75d81c071e2e952aa6a279ec8398d5fc9c8446fef5042363e870"
+    ],
+    "value": {
+      "mode": "ever",
+      "origins": {
+        "observation": "assumed",
+        "reading": "interpreted",
+        "request": "stated",
+        "rule": "assumed"
+      },
+      "rationale": "The monitor retains a referral when authorization signals conflict, but without labeled examples its sensitivity and specificity are unknown, and a referral does not establish an incident.",
+      "terms": [
+        [
+          "A",
+          "B",
+          "C"
+        ],
+        [
+          "A",
+          "B",
+          "J"
+        ],
+        [
+          "O"
+        ]
+      ]
+    }
+  }
+}

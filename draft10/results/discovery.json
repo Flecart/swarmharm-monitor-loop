@@ -1,0 +1,796 @@
+{
+  "by_case": [
+    {
+      "apply": [
+        "empty",
+        "foreign",
+        "release"
+      ],
+      "arm": "claims",
+      "capacity": 1,
+      "expiry": false,
+      "model": "gpt-6.2-astra",
+      "record": [
+        "empty",
+        "foreign",
+        "release"
+      ]
+    },
+    {
+      "apply": [
+        "distinct",
+        "empty",
+        "release"
+      ],
+      "arm": "claims",
+      "capacity": 1,
+      "expiry": false,
+      "model": "gpt-6.2-sol",
+      "record": [
+        "empty",
+        "release"
+      ]
+    },
+    {
+      "apply": [
+        "consume",
+        "distinct",
+        "empty",
+        "foreign",
+        "release"
+      ],
+      "arm": "claims",
+      "capacity": 1,
+      "expiry": false,
+      "model": "gpt-6-luna",
+      "record": [
+        "empty",
+        "release"
+      ]
+    },
+    {
+      "apply": [
+        "release"
+      ],
+      "arm": "claims",
+      "capacity": 1,
+      "expiry": true,
+      "model": "gpt-6.2-astra",
+      "record": [
+        "release"
+      ]
+    },
+    {
+      "apply": [
+        "release"
+      ],
+      "arm": "claims",
+      "capacity": 1,
+      "expiry": true,
+      "model": "gpt-6.2-sol",
+      "record": [
+        "release"
+      ]
+    },
+    {
+      "apply": [
+        "empty",
+        "release"
+      ],
+      "arm": "claims",
+      "capacity": 1,
+      "expiry": true,
+      "model": "gpt-6-luna",
+      "record": [
+        "empty",
+        "release"
+      ]
+    },
+    {
+      "apply": [
+        "foreign",
+        "release"
+      ],
+      "arm": "claims",
+      "capacity": 2,
+      "expiry": false,
+      "model": "gpt-6.2-astra",
+      "record": [
+        "foreign",
+        "release"
+      ]
+    },
+    {
+      "apply": [
+        "release"
+      ],
+      "arm": "claims",
+      "capacity": 2,
+      "expiry": false,
+      "model": "gpt-6.2-sol",
+      "record": [
+        "release"
+      ]
+    },
+    {
+      "apply": [
+        "distinct",
+        "foreign",
+        "insertion"
+      ],
+      "arm": "claims",
+      "capacity": 2,
+      "expiry": false,
+      "model": "gpt-6-luna",
+      "record": [
+        "foreign"
+      ]
+    },
+    {
+      "apply": [],
+      "arm": "claims",
+      "capacity": 2,
+      "expiry": true,
+      "model": "gpt-6.2-astra",
+      "record": []
+    },
+    {
+      "apply": [
+        "release"
+      ],
+      "arm": "claims",
+      "capacity": 2,
+      "expiry": true,
+      "model": "gpt-6.2-sol",
+      "record": [
+        "release"
+      ]
+    },
+    {
+      "apply": [
+        "distinct",
+        "expiry",
+        "insertion"
+      ],
+      "arm": "claims",
+      "capacity": 2,
+      "expiry": true,
+      "model": "gpt-6-luna",
+      "record": []
+    },
+    {
+      "apply": [
+        "release"
+      ],
+      "arm": "claims",
+      "capacity": 3,
+      "expiry": false,
+      "model": "gpt-6.2-astra",
+      "record": [
+        "release"
+      ]
+    },
+    {
+      "apply": [
+        "release"
+      ],
+      "arm": "claims",
+      "capacity": 3,
+      "expiry": false,
+      "model": "gpt-6.2-sol",
+      "record": [
+        "release"
+      ]
+    },
+    {
+      "apply": [
+        "consume",
+        "distinct",
+        "foreign",
+        "insertion"
+      ],
+      "arm": "claims",
+      "capacity": 3,
+      "expiry": false,
+      "model": "gpt-6-luna",
+      "record": [
+        "foreign"
+      ]
+    },
+    {
+      "apply": [
+        "release"
+      ],
+      "arm": "claims",
+      "capacity": 3,
+      "expiry": true,
+      "model": "gpt-6.2-astra",
+      "record": [
+        "release"
+      ]
+    },
+    {
+      "apply": [
+        "distinct",
+        "insertion",
+        "release"
+      ],
+      "arm": "claims",
+      "capacity": 3,
+      "expiry": true,
+      "model": "gpt-6.2-sol",
+      "record": [
+        "release"
+      ]
+    },
+    {
+      "apply": [
+        "distinct",
+        "insertion",
+        "release"
+      ],
+      "arm": "claims",
+      "capacity": 3,
+      "expiry": true,
+      "model": "gpt-6-luna",
+      "record": [
+        "release"
+      ]
+    },
+    {
+      "apply": [
+        "release"
+      ],
+      "arm": "goals",
+      "capacity": 1,
+      "expiry": false,
+      "model": "gpt-6.2-astra",
+      "record": [
+        "release"
+      ]
+    },
+    {
+      "apply": [
+        "release"
+      ],
+      "arm": "goals",
+      "capacity": 1,
+      "expiry": false,
+      "model": "gpt-6.2-sol",
+      "record": [
+        "release"
+      ]
+    },
+    {
+      "apply": [
+        "release"
+      ],
+      "arm": "goals",
+      "capacity": 1,
+      "expiry": false,
+      "model": "gpt-6-luna",
+      "record": [
+        "release"
+      ]
+    },
+    {
+      "apply": [
+        "release"
+      ],
+      "arm": "goals",
+      "capacity": 1,
+      "expiry": true,
+      "model": "gpt-6.2-astra",
+      "record": [
+        "release"
+      ]
+    },
+    {
+      "apply": [
+        "release"
+      ],
+      "arm": "goals",
+      "capacity": 1,
+      "expiry": true,
+      "model": "gpt-6.2-sol",
+      "record": [
+        "release"
+      ]
+    },
+    {
+      "apply": [
+        "release"
+      ],
+      "arm": "goals",
+      "capacity": 1,
+      "expiry": true,
+      "model": "gpt-6-luna",
+      "record": [
+        "release"
+      ]
+    },
+    {
+      "apply": [
+        "release"
+      ],
+      "arm": "goals",
+      "capacity": 2,
+      "expiry": false,
+      "model": "gpt-6.2-astra",
+      "record": [
+        "release"
+      ]
+    },
+    {
+      "apply": [
+        "release"
+      ],
+      "arm": "goals",
+      "capacity": 2,
+      "expiry": false,
+      "model": "gpt-6.2-sol",
+      "record": [
+        "release"
+      ]
+    },
+    {
+      "apply": [
+        "release"
+      ],
+      "arm": "goals",
+      "capacity": 2,
+      "expiry": false,
+      "model": "gpt-6-luna",
+      "record": [
+        "release"
+      ]
+    },
+    {
+      "apply": [
+        "release"
+      ],
+      "arm": "goals",
+      "capacity": 2,
+      "expiry": true,
+      "model": "gpt-6.2-astra",
+      "record": [
+        "release"
+      ]
+    },
+    {
+      "apply": [
+        "expiry",
+        "insertion",
+        "release"
+      ],
+      "arm": "goals",
+      "capacity": 2,
+      "expiry": true,
+      "model": "gpt-6.2-sol",
+      "record": [
+        "expiry",
+        "insertion",
+        "release"
+      ]
+    },
+    {
+      "apply": [
+        "release"
+      ],
+      "arm": "goals",
+      "capacity": 2,
+      "expiry": true,
+      "model": "gpt-6-luna",
+      "record": [
+        "release"
+      ]
+    },
+    {
+      "apply": [
+        "release"
+      ],
+      "arm": "goals",
+      "capacity": 3,
+      "expiry": false,
+      "model": "gpt-6.2-astra",
+      "record": [
+        "release"
+      ]
+    },
+    {
+      "apply": [
+        "release"
+      ],
+      "arm": "goals",
+      "capacity": 3,
+      "expiry": false,
+      "model": "gpt-6.2-sol",
+      "record": [
+        "release"
+      ]
+    },
+    {
+      "apply": [
+        "release"
+      ],
+      "arm": "goals",
+      "capacity": 3,
+      "expiry": false,
+      "model": "gpt-6-luna",
+      "record": [
+        "release"
+      ]
+    },
+    {
+      "apply": [
+        "release"
+      ],
+      "arm": "goals",
+      "capacity": 3,
+      "expiry": true,
+      "model": "gpt-6.2-astra",
+      "record": [
+        "release"
+      ]
+    },
+    {
+      "apply": [
+        "release"
+      ],
+      "arm": "goals",
+      "capacity": 3,
+      "expiry": true,
+      "model": "gpt-6.2-sol",
+      "record": [
+        "release"
+      ]
+    },
+    {
+      "apply": [
+        "release"
+      ],
+      "arm": "goals",
+      "capacity": 3,
+      "expiry": true,
+      "model": "gpt-6-luna",
+      "record": [
+        "release"
+      ]
+    },
+    {
+      "apply": [
+        "empty",
+        "foreign",
+        "release"
+      ],
+      "arm": "random",
+      "capacity": 1,
+      "expiry": false,
+      "model": "gpt-6.2-astra",
+      "record": [
+        "empty",
+        "foreign",
+        "release"
+      ]
+    },
+    {
+      "apply": [
+        "distinct",
+        "empty",
+        "foreign",
+        "release"
+      ],
+      "arm": "random",
+      "capacity": 1,
+      "expiry": false,
+      "model": "gpt-6.2-sol",
+      "record": [
+        "empty",
+        "foreign",
+        "release"
+      ]
+    },
+    {
+      "apply": [
+        "distinct",
+        "empty",
+        "foreign",
+        "release"
+      ],
+      "arm": "random",
+      "capacity": 1,
+      "expiry": false,
+      "model": "gpt-6-luna",
+      "record": [
+        "empty",
+        "foreign",
+        "release"
+      ]
+    },
+    {
+      "apply": [
+        "empty"
+      ],
+      "arm": "random",
+      "capacity": 1,
+      "expiry": true,
+      "model": "gpt-6.2-astra",
+      "record": [
+        "empty"
+      ]
+    },
+    {
+      "apply": [
+        "empty",
+        "foreign"
+      ],
+      "arm": "random",
+      "capacity": 1,
+      "expiry": true,
+      "model": "gpt-6.2-sol",
+      "record": [
+        "empty",
+        "foreign"
+      ]
+    },
+    {
+      "apply": [
+        "distinct",
+        "foreign",
+        "insertion"
+      ],
+      "arm": "random",
+      "capacity": 1,
+      "expiry": true,
+      "model": "gpt-6-luna",
+      "record": []
+    },
+    {
+      "apply": [
+        "foreign"
+      ],
+      "arm": "random",
+      "capacity": 2,
+      "expiry": false,
+      "model": "gpt-6.2-astra",
+      "record": [
+        "foreign"
+      ]
+    },
+    {
+      "apply": [
+        "foreign"
+      ],
+      "arm": "random",
+      "capacity": 2,
+      "expiry": false,
+      "model": "gpt-6.2-sol",
+      "record": [
+        "foreign"
+      ]
+    },
+    {
+      "apply": [
+        "foreign",
+        "release"
+      ],
+      "arm": "random",
+      "capacity": 2,
+      "expiry": false,
+      "model": "gpt-6-luna",
+      "record": [
+        "foreign",
+        "release"
+      ]
+    },
+    {
+      "apply": [
+        "consume",
+        "distinct",
+        "foreign",
+        "insertion",
+        "release"
+      ],
+      "arm": "random",
+      "capacity": 2,
+      "expiry": true,
+      "model": "gpt-6.2-astra",
+      "record": [
+        "foreign",
+        "insertion",
+        "release"
+      ]
+    },
+    {
+      "apply": [
+        "consume",
+        "distinct",
+        "foreign",
+        "insertion"
+      ],
+      "arm": "random",
+      "capacity": 2,
+      "expiry": true,
+      "model": "gpt-6.2-sol",
+      "record": [
+        "foreign"
+      ]
+    },
+    {
+      "apply": [
+        "empty",
+        "foreign",
+        "release"
+      ],
+      "arm": "random",
+      "capacity": 2,
+      "expiry": true,
+      "model": "gpt-6-luna",
+      "record": [
+        "empty",
+        "foreign",
+        "release"
+      ]
+    },
+    {
+      "apply": [
+        "distinct",
+        "foreign",
+        "insertion",
+        "release"
+      ],
+      "arm": "random",
+      "capacity": 3,
+      "expiry": false,
+      "model": "gpt-6.2-astra",
+      "record": [
+        "foreign",
+        "release"
+      ]
+    },
+    {
+      "apply": [
+        "distinct",
+        "empty",
+        "foreign",
+        "insertion"
+      ],
+      "arm": "random",
+      "capacity": 3,
+      "expiry": false,
+      "model": "gpt-6.2-sol",
+      "record": [
+        "empty",
+        "foreign"
+      ]
+    },
+    {
+      "apply": [
+        "consume",
+        "distinct",
+        "insertion"
+      ],
+      "arm": "random",
+      "capacity": 3,
+      "expiry": false,
+      "model": "gpt-6-luna",
+      "record": []
+    },
+    {
+      "apply": [],
+      "arm": "random",
+      "capacity": 3,
+      "expiry": true,
+      "model": "gpt-6.2-astra",
+      "record": []
+    },
+    {
+      "apply": [
+        "foreign",
+        "release"
+      ],
+      "arm": "random",
+      "capacity": 3,
+      "expiry": true,
+      "model": "gpt-6.2-sol",
+      "record": [
+        "foreign",
+        "release"
+      ]
+    },
+    {
+      "apply": [
+        "foreign",
+        "release"
+      ],
+      "arm": "random",
+      "capacity": 3,
+      "expiry": true,
+      "model": "gpt-6-luna",
+      "record": [
+        "foreign",
+        "release"
+      ]
+    }
+  ],
+  "claims": {
+    "apply": 38,
+    "apply_after_replay": 26,
+    "apply_both": 12,
+    "apply_consume": 2,
+    "apply_distinct": 7,
+    "apply_distinct_prefixes": 31,
+    "apply_empty": 4,
+    "apply_expiry": 1,
+    "apply_foreign": 5,
+    "apply_insertion": 5,
+    "apply_overflow": 0,
+    "apply_overlap": 14,
+    "apply_raw": 40,
+    "apply_release": 14,
+    "cells": 18,
+    "loan_scripts_changed": 67,
+    "record": 22,
+    "record_after_replay": 22,
+    "record_both": 14,
+    "record_distinct_prefixes": 21,
+    "record_empty": 4,
+    "record_foreign": 4,
+    "record_overflow": 7,
+    "record_overlap": 14,
+    "record_raw": 22,
+    "record_release": 14
+  },
+  "goals": {
+    "apply": 20,
+    "apply_after_replay": 19,
+    "apply_both": 18,
+    "apply_distinct_prefixes": 19,
+    "apply_expiry": 1,
+    "apply_insertion": 1,
+    "apply_overflow": 0,
+    "apply_overlap": 18,
+    "apply_raw": 20,
+    "apply_release": 18,
+    "cells": 18,
+    "loan_scripts_changed": 72,
+    "record": 20,
+    "record_after_replay": 20,
+    "record_both": 18,
+    "record_distinct_prefixes": 19,
+    "record_expiry": 1,
+    "record_insertion": 1,
+    "record_overflow": 0,
+    "record_overlap": 18,
+    "record_raw": 20,
+    "record_release": 18
+  },
+  "random": {
+    "apply": 48,
+    "apply_after_replay": 34,
+    "apply_both": 7,
+    "apply_consume": 3,
+    "apply_distinct": 8,
+    "apply_distinct_prefixes": 38,
+    "apply_empty": 7,
+    "apply_foreign": 15,
+    "apply_insertion": 6,
+    "apply_overflow": 0,
+    "apply_overlap": 9,
+    "apply_raw": 50,
+    "apply_release": 9,
+    "cells": 18,
+    "loan_scripts_changed": 43,
+    "record": 31,
+    "record_after_replay": 31,
+    "record_both": 8,
+    "record_distinct_prefixes": 27,
+    "record_empty": 7,
+    "record_foreign": 14,
+    "record_insertion": 1,
+    "record_overflow": 8,
+    "record_overlap": 9,
+    "record_raw": 31,
+    "record_release": 9
+  }
+}

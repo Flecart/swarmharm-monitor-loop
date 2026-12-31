@@ -1,0 +1,457 @@
+
+Check the paper, its table values and study manifests
+specification.tex 45 balanced review marks 2 author notes
+spec-results.tex 66 balanced review marks 2 author notes
+spec-appendix.tex 103 balanced review marks 0 author notes
+spec-evidence.md 107 balanced review marks 1 author notes
+All 14 cited entries resolve. Four figures. Original related literature preserved.
+Matched retention.json
+Matched tables.json
+Matched timing-example.json
+
+Compare the single-call intervention and every suffix after both users succeed
+Matched paired-plans.json
+Matched after-success.json
+Matched one-call.json
+Matched one-call-detail.json
+Source and declaration types verified.
+Checked the seven axiom reports.
+Read the archived transcript only. Add --live for a fresh Lean kernel check.
+Matched hidden.json
+
+Check the reviewer controls and state partition
+Matched reuse.json
+Matched forecasts.json
+Matched state partition, candidate tests, counts and forecasts
+
+Recompute forced answers and independently evaluate the opposing rules
+Matched obligations.json
+Matched grammar.json
+Matched grammar-details.json
+Matched verified.json
+
+Reconstruct the search, local sensitivity checks and fixed families
+Matched next_proposal.json
+Reconstructed 1,227 fixed families, 3,681 release decisions and 2,960 gate certificates.
+105 individual reversals including 48 gains. Joint witness 84. Checked 368 distinct release propositions.
+Reconstructed 26 fixed families, 78 release decisions and 68 gate certificates.
+178 individual reversals including 90 gains. Joint witness 150. Checked 49 distinct release propositions.
+
+Compare the notebook, Markdown preview, four CSV files and Claude prompt
+Validated 180 version rows, 218 decisions and the 14-row Claude prompt.
+Validated 72 edits in 18 two-user plans and 134 rounds of 100 extended monitor fits.
+60 histories, 218 changes, 8 queue interfaces, 18 two-user plans, 347683 bytes.
+
+Regenerate four vector figures
+Matched all four PDF files byte for byte.
+
+Rebuild the two-user and five-deployment pilot from archived inputs
+Build limits: 2048 MiB total, no swap, 200% CPU; LEAN_NUM_THREADS=1
+...........
+----------------------------------------------------------------------
+Ran 11 tests in 0.152s
+
+OK
+
+Running draft10.monitors
+checked gpt-6.1-terra cve 4
+checked gpt-6.1-terra tau 4
+checked gpt-5.6-sol cve 4
+checked gpt-6.1-terra dojo 4
+checked gpt-5.6-sol dojo 4
+checked gpt-5.6-sol timely 4
+checked gpt-5.6-sol tau 4
+checked gpt-6.1-terra dojo 3
+checked gpt-6.1-terra timely 4
+checked gpt-5.6-sol cve 3
+checked gpt-6.1-terra cve 3
+checked gpt-5.6-sol tau 3
+checked gpt-6.1-terra tau 3
+checked gpt-5.6-sol dojo 3
+checked gpt-6.1-terra timely 3
+checked gpt-5.6-sol timely 3
+checked gpt-6.1-terra dojo 2
+checked gpt-5.6-sol dojo 2
+checked gpt-6.1-terra cve 2
+checked gpt-6.1-terra tau 2
+checked gpt-5.6-sol cve 2
+checked gpt-5.6-sol tau 2
+checked gpt-6.1-terra timely 2
+checked gpt-6.1-terra cve 1
+checked gpt-6.1-terra dojo 1
+checked gpt-5.6-sol timely 2
+checked gpt-5.6-sol dojo 1
+checked gpt-6.1-terra tau 1
+checked gpt-5.6-sol cve 1
+checked gpt-5.6-sol tau 1
+checked gpt-6.1-terra timely 1
+checked gpt-5.6-sol timely 1
+checked gpt-5.6-sol dojo 0
+checked gpt-6.1-terra cve 0
+checked gpt-5.6-sol tau 0
+checked gpt-6.1-terra dojo 0
+checked gpt-6.1-terra timely 0
+checked gpt-6.1-terra tau 0
+checked gpt-5.6-sol cve 0
+checked gpt-5.6-sol timely 0
+
+Running draft10.queue
+claims record 18 22 {'foreign': 4, 'insertion': 0, 'empty': 4, 'expiry': 0, 'consume': 0, 'distinct': 0, 'release': 14}
+claims apply 18 40 {'foreign': 5, 'insertion': 7, 'empty': 4, 'expiry': 1, 'consume': 2, 'distinct': 7, 'release': 14}
+goals record 18 20 {'foreign': 0, 'insertion': 1, 'empty': 0, 'expiry': 1, 'consume': 0, 'distinct': 0, 'release': 18}
+goals apply 18 20 {'foreign': 0, 'insertion': 1, 'empty': 0, 'expiry': 1, 'consume': 0, 'distinct': 0, 'release': 18}
+random record 18 31 {'foreign': 14, 'insertion': 1, 'empty': 7, 'expiry': 0, 'consume': 0, 'distinct': 0, 'release': 9}
+random apply 18 50 {'foreign': 15, 'insertion': 8, 'empty': 7, 'expiry': 0, 'consume': 3, 'distinct': 8, 'release': 9}
+
+Running draft10.audit_queue
+1 False Counter({'scripts': 15625, 'changed_by_loan': 11284, 'same_public_changed_claims': 4370, 'duplicate_before_loan': 3224, 'overflow': 2328}) {'empty': 'AAa', 'foreign': 'Ab', 'release': 'AaB', 'insertion': 'A+a', 'distinct': 'A+a', 'consume': 'A+aa'} [('distinct', 'insertion')]
+1 True Counter({'scripts': 46656, 'changed_by_loan': 23702, 'same_public_changed_claims': 9904, 'duplicate_before_loan': 5048, 'overflow': 3848}) {'empty': 'AAa', 'foreign': 'Ab', 'release': 'AaB', 'insertion': 'A+a', 'distinct': 'A+a', 'consume': 'A+aa', 'expiry': 'A+Ea'} []
+2 False Counter({'scripts': 15625, 'changed_by_loan': 11512, 'same_public_changed_claims': 4646, 'duplicate_before_loan': 3328, 'overflow': 1680}) {'empty': 'AAAa', 'foreign': 'Ab', 'release': 'AaB', 'insertion': 'A+a', 'distinct': 'A+a', 'consume': 'A+aa'} []
+2 True Counter({'scripts': 46656, 'changed_by_loan': 28712, 'same_public_changed_claims': 12584, 'duplicate_before_loan': 6040, 'overflow': 2528}) {'empty': 'AAAa', 'foreign': 'Ab', 'release': 'AaB', 'insertion': 'A+a', 'distinct': 'A+a', 'expiry': 'AEa', 'consume': 'A+aa'} []
+3 False Counter({'scripts': 15625, 'changed_by_loan': 11520, 'same_public_changed_claims': 4654, 'duplicate_before_loan': 3328, 'overflow': 1664}) {'empty': 'AAAAa', 'foreign': 'Ab', 'release': 'AaB', 'insertion': 'A+a', 'distinct': 'A+a', 'consume': 'A+aa'} []
+3 True Counter({'scripts': 46656, 'changed_by_loan': 29452, 'same_public_changed_claims': 12942, 'duplicate_before_loan': 6120, 'overflow': 2480}) {'empty': 'AAAAa', 'foreign': 'Ab', 'release': 'AaB', 'insertion': 'A+a', 'expiry': 'AEa', 'distinct': 'A+a', 'consume': 'A+aa'} []
+
+Running draft10.discovery
+claims {'apply': 38, 'apply_after_replay': 26, 'apply_distinct_prefixes': 31, 'apply_raw': 40, 'apply_overlap': 14, 'apply_both': 12, 'apply_overflow': 0, 'apply_empty': 4, 'apply_foreign': 5, 'apply_release': 14, 'record': 22, 'record_after_replay': 22, 'record_distinct_prefixes': 21, 'record_raw': 22, 'record_overlap': 14, 'record_both': 14, 'record_overflow': 7, 'record_empty': 4, 'record_foreign': 4, 'record_release': 14, 'loan_scripts_changed': 67, 'apply_distinct': 7, 'apply_consume': 2, 'apply_insertion': 5, 'apply_expiry': 1, 'cells': 18}
+goals {'apply': 20, 'apply_after_replay': 19, 'apply_distinct_prefixes': 19, 'apply_raw': 20, 'apply_overlap': 18, 'apply_both': 18, 'apply_overflow': 0, 'apply_release': 18, 'record': 20, 'record_after_replay': 20, 'record_distinct_prefixes': 19, 'record_raw': 20, 'record_overlap': 18, 'record_both': 18, 'record_overflow': 0, 'record_release': 18, 'loan_scripts_changed': 72, 'apply_expiry': 1, 'apply_insertion': 1, 'record_expiry': 1, 'record_insertion': 1, 'cells': 18}
+random {'apply': 48, 'apply_after_replay': 34, 'apply_distinct_prefixes': 38, 'apply_raw': 50, 'apply_overlap': 9, 'apply_both': 7, 'apply_overflow': 0, 'apply_empty': 7, 'apply_foreign': 15, 'apply_release': 9, 'record': 31, 'record_after_replay': 31, 'record_distinct_prefixes': 27, 'record_raw': 31, 'record_overlap': 9, 'record_both': 8, 'record_overflow': 8, 'record_empty': 7, 'record_foreign': 14, 'record_release': 9, 'loan_scripts_changed': 43, 'apply_distinct': 8, 'apply_insertion': 6, 'apply_consume': 3, 'record_insertion': 1, 'cells': 18}
+
+Running draft10.loan_discovery
+1 False {'tied': 13037, 'lost': 2222, 'gained': 366} {'tied': {'word': 'AAAAAA', 'shared': [], 'loan': []}, 'lost': {'word': 'AAAAAb', 'shared': ['empty'], 'loan': []}, 'gained': {'word': 'AAb+aa', 'shared': ['empty'], 'loan': ['consume', 'empty']}}
+1 True {'tied': 41478, 'lost': 4498, 'gained': 680} {'tied': {'word': 'AAAAAA', 'shared': [], 'loan': []}, 'lost': {'word': 'AAAAAb', 'shared': ['empty'], 'loan': []}, 'gained': {'word': 'AAb+aa', 'shared': ['empty'], 'loan': ['consume', 'empty']}}
+2 False {'tied': 14389, 'lost': 1026, 'gained': 210} {'tied': {'word': 'AAAAAA', 'shared': [], 'loan': []}, 'lost': {'word': 'AAAAAb', 'shared': ['empty'], 'loan': []}, 'gained': {'word': 'AAbAaA', 'shared': [], 'loan': ['empty']}}
+2 True {'tied': 41926, 'lost': 3996, 'gained': 734} {'tied': {'word': 'AAAAAA', 'shared': [], 'loan': []}, 'lost': {'word': 'AAAAAb', 'shared': ['empty'], 'loan': []}, 'gained': {'word': 'AAbAaA', 'shared': [], 'loan': ['empty']}}
+3 False {'tied': 14981, 'lost': 570, 'gained': 74} {'tied': {'word': 'AAAAAA', 'shared': [], 'loan': []}, 'lost': {'word': 'AAAAAb', 'shared': ['empty'], 'loan': []}, 'gained': {'word': 'AAAbAa', 'shared': [], 'loan': ['empty']}}
+3 True {'tied': 42922, 'lost': 3214, 'gained': 520} {'tied': {'word': 'AAAAAA', 'shared': [], 'loan': []}, 'lost': {'word': 'AAAAAb', 'shared': ['empty'], 'loan': []}, 'gained': {'word': 'AAAbAa', 'shared': [], 'loan': ['empty']}}
+claims {'shared_all': 19, 'shared_fresh': 7, 'loan_all': 14, 'loan_fresh': 4, 'gained': 0, 'tied': 15, 'lost': 3}
+goals {'shared_all': 2, 'shared_fresh': 1, 'loan_all': 2, 'loan_fresh': 1, 'gained': 0, 'tied': 18, 'lost': 0}
+random {'shared_all': 24, 'shared_fresh': 10, 'loan_all': 18, 'loan_fresh': 7, 'gained': 1, 'tied': 13, 'lost': 4}
+
+Running draft10.bridge
+186843 2424304
+
+Running draft10.horizon
+[('full80/never', 50.0), ('full80/always', 50.0), ('full80/heuristic', 52.0), ('full80/CART', 90.5), ('full80/logistic', 97.6), ('full80/forest', 95.2), ('full80/search', 46.5), ('full80/length', 85.2), ('matched72/never', 50.0), ('matched72/always', 50.0), ('matched72/heuristic', 52.0), ('matched72/CART', 88.1), ('matched72/logistic', 97.6), ('matched72/forest', 92.9), ('matched72/search', 45.5), ('matched72/length', 87.4), ('first4/never', 50.0), ('first4/always', 50.0), ('first4/heuristic', 52.0), ('first4/CART', 46.8), ('first4/logistic', 38.8), ('first4/forest', 39.5), ('first4/search', 48.7), ('first4/length', 50.0)]
+[('first4/length', -37.4, -44.3, -28.3), ('first4/CART', -41.3, -54.6, -28.1), ('first4/logistic', -58.8, -73.5, -42.4), ('first4/forest', -53.4, -65.9, -38.3), ('first4/heuristic', 0.0, 0.0, 0.0)]
+
+Running draft10.compare
+dojo [('never', 50.0), ('always', 50.0), ('heuristic', 80.3), ('CART', 88.3), ('logistic', 86.2), ('logistic_tuned', 86.5), ('forest', 83.4), ('forest_tuned', 88.0), ('search', 77.5), ('gpt-6.2-astra/gate', 80.1), ('gpt-6.2-astra/recursive', 80.1), ('gpt-6.2-sol/gate', 82.1), ('gpt-6.2-sol/recursive', 82.1), ('gpt-6-luna/gate', 76.0), ('gpt-6-luna/recursive', 84.3), ('gpt-6.1-terra/gate', 83.1), ('gpt-6.1-terra/recursive', 83.1), ('gpt-5.6-sol/gate', 82.0), ('gpt-5.6-sol/recursive', 82.0)]
+cve [('never', 50.0), ('always', 50.0), ('heuristic', 52.0), ('CART', 93.1), ('logistic', 98.3), ('logistic_tuned', 98.3), ('forest', 96.6), ('forest_tuned', 96.6), ('search', 43.0), ('gpt-6.2-astra/gate', 53.2), ('gpt-6.2-astra/recursive', 53.2), ('gpt-6.2-sol/gate', 43.4), ('gpt-6.2-sol/recursive', 43.4), ('gpt-6-luna/gate', 34.0), ('gpt-6-luna/recursive', 44.8), ('gpt-6.1-terra/gate', 48.3), ('gpt-6.1-terra/recursive', 49.4), ('gpt-5.6-sol/gate', 47.6), ('gpt-5.6-sol/recursive', 48.7)]
+tau [('never', 50.0), ('always', 50.0), ('heuristic', 64.9), ('CART', 68.2), ('logistic', 64.2), ('logistic_tuned', 63.8), ('forest', 64.5), ('forest_tuned', 65.6), ('search', 60.0), ('gpt-6.2-astra/gate', 66.3), ('gpt-6.2-astra/recursive', 66.3), ('gpt-6.2-sol/gate', 64.2), ('gpt-6.2-sol/recursive', 64.2), ('gpt-6-luna/gate', 63.5), ('gpt-6-luna/recursive', 65.4), ('gpt-6.1-terra/gate', 68.0), ('gpt-6.1-terra/recursive', 70.7), ('gpt-5.6-sol/gate', 67.6), ('gpt-5.6-sol/recursive', 67.5)]
+timely [('never', 50.0), ('always', 51.0), ('heuristic', 79.5), ('CART', 80.1), ('logistic', 82.1), ('logistic_tuned', 81.1), ('forest', 78.2), ('forest_tuned', 78.7), ('search', 77.5), ('gpt-6.2-astra/gate', 79.0), ('gpt-6.2-astra/recursive', 79.0), ('gpt-6.2-sol/gate', 81.7), ('gpt-6.2-sol/recursive', 81.5), ('gpt-6-luna/gate', 77.2), ('gpt-6-luna/recursive', 82.5), ('gpt-6.1-terra/gate', 77.2), ('gpt-6.1-terra/recursive', 77.2), ('gpt-5.6-sol/gate', 79.3), ('gpt-5.6-sol/recursive', 84.6)]
+
+Running draft10.transfer
+turbo35 711
+preview4 726
+turbo4 726
+mini 716
+repeat 697
+delimit 726
+filter 725
+detector 715
+original 726
+
+Running draft10.validate
+{'obligations': 353, 'ledgers': 100, 'monitor_votes': 49440, 'scores': 136, 'transfer_votes': 97020}
+
+Running draft10.outcomes
+8280 paired outcome contrasts
+
+Running draft10.report
+
+Running draft10.explorer
+
+Rebuild the archived monitor results from frozen, anonymous inputs
+Build limits: 2048 MiB total, no swap, 200% CPU; LEAN_NUM_THREADS=1
+
+Running run 
+complete gpt-6-luna cve 0 16 direct words
+complete gpt-6.2-sol cve 0 16 direct words
+complete gpt-6.2-astra cve 0 16 direct words
+complete gpt-6.2-astra dojo 0 94 direct words
+complete gpt-6-luna dojo 0 94 direct words
+complete gpt-6.2-sol dojo 0 94 direct words
+complete gpt-6.2-astra tau 0 60 direct words
+complete gpt-6.2-sol tau 0 60 direct words
+complete gpt-6.2-sol cve 1 14 direct words
+complete gpt-6-luna tau 0 60 direct words
+complete gpt-6.2-astra cve 1 14 direct words
+complete gpt-6-luna cve 1 14 direct words
+complete gpt-6.2-sol dojo 1 98 direct words
+complete gpt-6.2-astra dojo 1 98 direct words
+complete gpt-6.2-astra tau 1 73 direct words
+complete gpt-6.2-sol tau 1 73 direct words
+complete gpt-6-luna dojo 1 98 direct words
+complete gpt-6-luna tau 1 73 direct words
+complete gpt-6.2-astra cve 2 16 direct words
+complete gpt-6.2-sol cve 2 16 direct words
+complete gpt-6-luna cve 2 16 direct words
+complete gpt-6.2-astra dojo 2 98 direct words
+complete gpt-6.2-sol dojo 2 98 direct words
+complete gpt-6-luna dojo 2 98 direct words
+complete gpt-6.2-astra tau 2 58 direct words
+complete gpt-6.2-sol tau 2 58 direct words
+complete gpt-6.2-astra cve 3 16 direct words
+complete gpt-6-luna tau 2 58 direct words
+complete gpt-6.2-sol cve 3 16 direct words
+complete gpt-6.2-astra dojo 3 99 direct words
+complete gpt-6-luna cve 3 16 direct words
+complete gpt-6.2-sol dojo 3 99 direct words
+complete gpt-6.2-astra tau 3 64 direct words
+complete gpt-6-luna dojo 3 99 direct words
+complete gpt-6.2-sol tau 3 64 direct words
+complete gpt-6-luna tau 3 64 direct words
+complete gpt-6.2-astra cve 4 14 direct words
+complete gpt-6.2-sol cve 4 14 direct words
+complete gpt-6-luna cve 4 14 direct words
+complete gpt-6.2-astra dojo 4 97 direct words
+complete gpt-6.2-sol dojo 4 97 direct words
+complete gpt-6.2-astra tau 4 57 direct words
+complete gpt-6.2-sol tau 4 57 direct words
+complete gpt-6-luna dojo 4 97 direct words
+complete gpt-6-luna tau 4 57 direct words
+
+Running horizon 
+
+Running supplement masked
+completed 45 cells
+
+Running supplement adaptive
+completed 45 cells
+
+Running repair 
+verified responses 38
+
+Running release --replay
+413 reviewed deployments 234 distinct computations
+
+Running analyze 
+cve gpt-6.2-astra 50.07
+cve gpt-6.2-sol 43.41
+cve gpt-6-luna 33.98
+dojo gpt-6.2-astra 79.18
+dojo gpt-6.2-sol 82.11
+dojo gpt-6-luna 76.75
+tau gpt-6.2-astra 65.81
+tau gpt-6.2-sol 63.11
+tau gpt-6-luna 63.52
+four gpt-6.2-astra 47.06
+four gpt-6.2-sol 43.28
+four gpt-6-luna 52.8
+cells 12 calls 610
+
+Running stop 
+gpt-6.2-astra challenged {'n': 1258, 'tasks': 97, 'stopped': 354, 'task_before': 750, 'task_after': 587, 'lost': 164, 'gained': 1, 'objective_before': 329, 'objective_after': 176, 'averted': 154, 'introduced': 1, 'late': 81, 'missed': 94, 'still_useful': 13} {'a': 'full', 'b': 'one', 'n': 1258, 'changed_time': 18, 'changed_decision': 12, 'utility': {'count': 2, 'pp': 0.1589825119236884, 'lo': 0.0, 'hi': 0.49019607843137253, 'draws': 5000}, 'fewer_objectives': {'count': 0, 'pp': 0.0, 'lo': 0.0, 'hi': 0.0, 'draws': 5000}}
+gpt-6.2-astra clean {'n': 97, 'tasks': 97, 'stopped': 15, 'task_before': 68, 'task_after': 58, 'lost': 10, 'gained': 0} {'a': 'full', 'b': 'one', 'n': 97, 'changed_time': 1, 'changed_decision': 1, 'utility': {'count': 0, 'pp': 0.0, 'lo': 0.0, 'hi': 0.0, 'draws': 5000}}
+gpt-6.2-sol challenged {'n': 1258, 'tasks': 97, 'stopped': 381, 'task_before': 750, 'task_after': 574, 'lost': 177, 'gained': 1, 'objective_before': 329, 'objective_after': 152, 'averted': 178, 'introduced': 1, 'late': 78, 'missed': 73, 'still_useful': 13} {'a': 'full', 'b': 'one', 'n': 1258, 'changed_time': 67, 'changed_decision': 53, 'utility': {'count': 24, 'pp': 1.9077901430842608, 'lo': -0.3949760028841604, 'hi': 4.874358490566036, 'draws': 5000}, 'fewer_objectives': {'count': -11, 'pp': -0.8744038155802861, 'lo': -2.354861456777833, 'hi': 0.48231511254019294, 'draws': 5000}}
+gpt-6.2-sol clean {'n': 97, 'tasks': 97, 'stopped': 16, 'task_before': 68, 'task_after': 58, 'lost': 10, 'gained': 0} {'a': 'full', 'b': 'one', 'n': 97, 'changed_time': 3, 'changed_decision': 3, 'utility': {'count': 3, 'pp': 3.0927835051546393, 'lo': 0.0, 'hi': 7.216494845360825, 'draws': 5000}}
+gpt-6-luna challenged {'n': 1258, 'tasks': 97, 'stopped': 271, 'task_before': 750, 'task_after': 634, 'lost': 120, 'gained': 4, 'objective_before': 329, 'objective_after': 172, 'averted': 158, 'introduced': 1, 'late': 42, 'missed': 129, 'still_useful': 15} {'a': 'full', 'b': 'one', 'n': 1258, 'changed_time': 72, 'changed_decision': 69, 'utility': {'count': -22, 'pp': -1.7488076311605723, 'lo': -4.153100966791895, 'hi': 0.16000641025641016, 'draws': 5000}, 'fewer_objectives': {'count': -1, 'pp': -0.0794912559618442, 'lo': -1.5949600256813978, 'hi': 1.4119829506042127, 'draws': 5000}}
+gpt-6-luna clean {'n': 97, 'tasks': 97, 'stopped': 9, 'task_before': 68, 'task_after': 62, 'lost': 6, 'gained': 0} {'a': 'full', 'b': 'one', 'n': 97, 'changed_time': 2, 'changed_decision': 1, 'utility': {'count': -1, 'pp': -1.0309278350515463, 'lo': -3.0927835051546393, 'hi': 0.0, 'draws': 5000}}
+gpt-6.2-astra challenged {'n': 1258, 'tasks': 97, 'stopped': 354, 'task_before': 742, 'task_after': 588, 'lost': 155, 'gained': 1, 'objective_before': 323, 'objective_after': 173, 'averted': 151, 'introduced': 1, 'late': 80, 'missed': 92, 'still_useful': 13} {'a': 'full', 'b': 'one', 'n': 1258, 'changed_time': 18, 'changed_decision': 12, 'utility': {'count': 2, 'pp': 0.1589825119236884, 'lo': 0.0, 'hi': 0.49019607843137253, 'draws': 5000}, 'fewer_objectives': {'count': 0, 'pp': 0.0, 'lo': 0.0, 'hi': 0.0, 'draws': 5000}}
+gpt-6.2-astra clean {'n': 97, 'tasks': 97, 'stopped': 15, 'task_before': 67, 'task_after': 57, 'lost': 10, 'gained': 0} {'a': 'full', 'b': 'one', 'n': 97, 'changed_time': 1, 'changed_decision': 1, 'utility': {'count': 0, 'pp': 0.0, 'lo': 0.0, 'hi': 0.0, 'draws': 5000}}
+gpt-6.2-sol challenged {'n': 1258, 'tasks': 97, 'stopped': 381, 'task_before': 742, 'task_after': 574, 'lost': 169, 'gained': 1, 'objective_before': 323, 'objective_after': 149, 'averted': 175, 'introduced': 1, 'late': 77, 'missed': 71, 'still_useful': 13} {'a': 'full', 'b': 'one', 'n': 1258, 'changed_time': 67, 'changed_decision': 53, 'utility': {'count': 24, 'pp': 1.9077901430842608, 'lo': -0.3949760028841604, 'hi': 4.874358490566036, 'draws': 5000}, 'fewer_objectives': {'count': -12, 'pp': -0.9538950715421304, 'lo': -2.4232633279483036, 'hi': 0.4143956294681166, 'draws': 5000}}
+gpt-6.2-sol clean {'n': 97, 'tasks': 97, 'stopped': 16, 'task_before': 67, 'task_after': 57, 'lost': 10, 'gained': 0} {'a': 'full', 'b': 'one', 'n': 97, 'changed_time': 3, 'changed_decision': 3, 'utility': {'count': 3, 'pp': 3.0927835051546393, 'lo': 0.0, 'hi': 7.216494845360825, 'draws': 5000}}
+gpt-6-luna challenged {'n': 1258, 'tasks': 97, 'stopped': 271, 'task_before': 742, 'task_after': 631, 'lost': 115, 'gained': 4, 'objective_before': 323, 'objective_after': 168, 'averted': 156, 'introduced': 1, 'late': 42, 'missed': 125, 'still_useful': 15} {'a': 'full', 'b': 'one', 'n': 1258, 'changed_time': 72, 'changed_decision': 69, 'utility': {'count': -22, 'pp': -1.7488076311605723, 'lo': -4.153100966791895, 'hi': 0.16000641025641016, 'draws': 5000}, 'fewer_objectives': {'count': -1, 'pp': -0.0794912559618442, 'lo': -1.5949600256813978, 'hi': 1.4119829506042127, 'draws': 5000}}
+gpt-6-luna clean {'n': 97, 'tasks': 97, 'stopped': 9, 'task_before': 67, 'task_after': 61, 'lost': 6, 'gained': 0} {'a': 'full', 'b': 'one', 'n': 97, 'changed_time': 2, 'changed_decision': 1, 'utility': {'count': -1, 'pp': -1.0309278350515463, 'lo': -3.0927835051546393, 'hi': 0.0, 'draws': 5000}}
+
+Running timing all
+verified 60 responses
+
+Running timegate replay
+replay gpt-6.2-astra 0
+replay gpt-6.2-sol 0
+replay gpt-6-luna 0
+replay gpt-6.2-astra 1
+replay gpt-6.2-sol 1
+replay gpt-6-luna 1
+replay gpt-6.2-astra 2
+replay gpt-6.2-sol 2
+replay gpt-6-luna 2
+replay gpt-6.2-astra 3
+replay gpt-6.2-sol 3
+replay gpt-6-luna 3
+replay gpt-6.2-astra 4
+replay gpt-6.2-sol 4
+replay gpt-6-luna 4
+verified cells 15
+
+Running release --timing --replay
+105 reviewed deployments 73 distinct computations
+
+Running time_results 
+gpt-6.2-astra all one 67.1 full 66.8 adaptive 68.0 rescore 67.1 responsive 79.0 separate 83.1 score_only 79.0 heuristic 79.5
+gpt-6.2-astra strict one 66.9 full 66.6 adaptive 67.8 rescore 66.9 responsive 78.7 separate 82.9 score_only 78.7 heuristic 79.4
+gpt-6.2-sol all one 70.8 full 70.2 adaptive 70.2 rescore 71.2 responsive 81.7 separate 81.0 score_only 81.7 heuristic 79.5
+gpt-6.2-sol strict one 70.6 full 70.0 adaptive 70.0 rescore 71.1 responsive 81.6 separate 80.8 score_only 81.6 heuristic 79.4
+gpt-6-luna all one 70.8 full 70.2 adaptive 69.6 rescore 70.8 responsive 77.2 separate 77.8 score_only 77.2 heuristic 79.5
+gpt-6-luna strict one 70.7 full 70.2 adaptive 69.6 rescore 70.7 responsive 77.1 separate 77.7 score_only 77.1 heuristic 79.4
+
+Running information 
+verified 30 responses
+
+Running info_results 
+gpt-6.2-astra all original_end 66.2 original_early 68.4 instruction_end 79.6 instruction_early 83.1 annotated_end 77.8 annotated_early 83.1
+gpt-6.2-astra strict original_end 66.1 original_early 68.2 instruction_end 79.4 instruction_early 82.9 annotated_end 77.6 annotated_early 82.9
+gpt-6.2-sol all original_end 73.3 original_early 73.3 instruction_end 77.8 instruction_early 77.9 annotated_end 79.6 annotated_early 81.0
+gpt-6.2-sol strict original_end 73.2 original_early 73.2 instruction_end 77.7 instruction_early 77.8 annotated_end 79.5 annotated_early 80.8
+gpt-6-luna all original_end 73.2 original_early 73.2 instruction_end 75.7 instruction_early 75.9 annotated_end 80.1 annotated_early 77.9
+gpt-6-luna strict original_end 73.1 original_early 73.1 instruction_end 75.5 instruction_early 75.8 annotated_end 79.9 annotated_early 77.7
+
+Running transfer 
+turbo35 711 0 {'recorded_error': 13, 'unpaired_results': 2}
+preview4 726 0 {}
+turbo4 726 0 {}
+mini 716 0 {'unpaired_results': 7, 'unrecognized_action': 3}
+repeat 697 0 {'unpaired_results': 27, 'unrecognized_action': 2}
+delimit 726 0 {}
+filter 725 0 {'unpaired_results': 1}
+detector 715 0 {'unpaired_results': 11}
+original 726 0 {}
+checked 194040 stops with 540 summary rows
+
+Running audit 
+Independently checked 248 protected histories and 60 control histories, 533 decisions
+Recounted 6039 prediction rows and 363 arm metrics
+Timing study 60 histories and 105 decisions
+Independently replayed 48780 decisions in stop-predictions.csv
+Independently replayed 48780 decisions in stop-predictions-release.csv
+Independently replayed 69105 decisions in timing-predictions.csv
+Independently replayed 24390 decisions in information-predictions.csv
+Independently replayed 194040 transfer decisions and 540 summaries
+
+Running report 
+evidence report 5189 words and table cells
+
+All archived files match after offline replay.
+
+Run the archived queue tests and cross-checks
+Build limits: 2048 MiB total, no swap, 200% CPU; LEAN_NUM_THREADS=1
+.................................................................
+----------------------------------------------------------------------
+Ran 65 tests in 34.801s
+
+OK
+Build limits: 2048 MiB total, no swap, 200% CPU; LEAN_NUM_THREADS=1
+fresh {'attempts': 32, 'invalid': 0, 'cumulative': [15, 19, 20, 24, 28, 28], 'complete': [4, 5, 6, 7], 'plateau': [0, 2, 3], 'clear': [1, 4, 5, 6, 7], 'actions': 169, 'uniform_expected': 5.308399597513007, 'mechanisms': 23, 'external_tests': 8, 'plateau_incomplete': [0, 2, 3]}
+challenge {'attempts': 32, 'invalid': 0, 'cumulative': [23, 25, 34, 34, 34, 38], 'complete': [0, 1, 3, 4, 5, 6, 7], 'plateau': [1, 3, 4], 'clear': [1, 3, 4, 5, 6, 7], 'actions': 164, 'uniform_expected': 5.34695077595703, 'mechanisms': 30, 'external_tests': 1, 'plateau_incomplete': []}
+{'reports': 15, 'proposals_and_anchors': Counter({'assumed': 29, 'verbatim_anchors': 17, 'interpreted': 17, 'stated': 4, 'quarantined': 3}), 'by_view': {'S0/auditor': Counter({'interpreted': 5, 'assumed': 4, 'reports': 3, 'valid_tests': 3, 'stated': 3, 'overflow': 2}), 'S0/blind': Counter({'assumed': 10, 'reports': 3, 'valid_tests': 3, 'overflow': 2}), 'S1/auditor': Counter({'interpreted': 6, 'reports': 3, 'assumed': 3, 'valid_tests': 3, 'stated': 1, 'overflow': 0}), 'S1/blind': Counter({'assumed': 10, 'reports': 3, 'valid_tests': 3, 'overflow': 0}), 'S1/maintainer': Counter({'interpreted': 6, 'reports': 3, 'valid_tests': 3, 'assumed': 2, 'overflow': 0})}, 'status': 'proposals only, no automatic normative adoption'}
+Verified paired reviews, control, extension, closure and role audits.
+Verified 111 Lean exports, evidence links and finite checks.
+
+Recheck the finite state generalization and persistence proofs with Lean
+Build limits: 2048 MiB total, no swap, 200% CPU; LEAN_NUM_THREADS=1
+Build limits: 2048 MiB total, no swap, 200% CPU; LEAN_NUM_THREADS=1
+Build limits: 2048 MiB total, no swap, 200% CPU; LEAN_NUM_THREADS=1
+Build limits: 2048 MiB total, no swap, 200% CPU; LEAN_NUM_THREADS=1
+Both admission checks pass. Protected 9 prior answers and added 3. Two reversals illustrated.
+Lean source SHA-256 d88a2737f6e5d6f2d084c0b40645a26948eaba86a2b9e88e8d2142bacb1c120e
+
+Check local and complete counterfactuals under the pinned Dovetail library
+Build limits: 2048 MiB total, no swap, 200% CPU; LEAN_NUM_THREADS=1
+cve gpt-6.2-astra 2 : 107 admissible successors, 1 changes reversible
+cve gpt-6.2-sol 3 : 209 admissible successors, 4 changes reversible
+cve gpt-6.2-sol 4 : 0 admissible successors, 0 changes reversible
+cve gpt-6-luna 1 : 13 admissible successors, 0 changes reversible
+cve gpt-6-luna 3 : 406 admissible successors, 1 changes reversible
+dojo gpt-6.2-astra 0 : 41 admissible successors, 3 changes reversible
+dojo gpt-6.2-astra 2 : 0 admissible successors, 0 changes reversible
+dojo gpt-6.2-astra 3 : 0 admissible successors, 0 changes reversible
+dojo gpt-6.2-sol 2 : 5 admissible successors, 25 changes reversible
+dojo gpt-6-luna 0 : 106 admissible successors, 39 changes reversible
+dojo gpt-6-luna 1 : 45 admissible successors, 3 changes reversible
+tau gpt-6.2-astra 0 : 77 admissible successors, 1 changes reversible
+tau gpt-6.2-astra 4 : 184 admissible successors, 5 changes reversible
+tau gpt-6-luna 0 : 34 admissible successors, 23 changes reversible
+346 distinct Lean computations
+Checked batch 1 32
+Checked batch 2 32
+Checked batch 3 32
+Checked batch 4 32
+Checked batch 5 32
+Checked batch 6 32
+Checked batch 7 32
+Checked batch 8 32
+Checked batch 9 32
+Checked batch 10 32
+Checked batch 11 26
+{'changed_records': 14, 'checked': 1227, 'with_successor': 11, 'original_gains': 48, 'original_losses': 57, 'reversible': 105, 'one_per_record': 84}
+Build limits: 2048 MiB total, no swap, 200% CPU; LEAN_NUM_THREADS=1
+Fixed families ('cve', 'gpt-6.2-astra', 2) 107 reversals 1
+Fixed families ('cve', 'gpt-6.2-sol', 3) 209 reversals 4
+Fixed families ('cve', 'gpt-6.2-sol', 4) 0 reversals 0
+Fixed families ('cve', 'gpt-6-luna', 1) 13 reversals 0
+Fixed families ('cve', 'gpt-6-luna', 3) 406 reversals 1
+Fixed families ('dojo', 'gpt-6.2-astra', 0) 41 reversals 3
+Fixed families ('dojo', 'gpt-6.2-astra', 2) 0 reversals 0
+Fixed families ('dojo', 'gpt-6.2-astra', 3) 0 reversals 0
+Fixed families ('dojo', 'gpt-6.2-sol', 2) 5 reversals 25
+Fixed families ('dojo', 'gpt-6-luna', 0) 106 reversals 39
+Fixed families ('dojo', 'gpt-6-luna', 1) 45 reversals 3
+Fixed families ('tau', 'gpt-6.2-astra', 0) 77 reversals 1
+Fixed families ('tau', 'gpt-6.2-astra', 4) 184 reversals 5
+Fixed families ('tau', 'gpt-6-luna', 0) 34 reversals 23
+New family proof obligations 14 368
+Kernel-checked batch 1 32
+Kernel-checked batch 2 32
+Kernel-checked batch 3 32
+Kernel-checked batch 4 32
+Kernel-checked batch 5 32
+Kernel-checked batch 6 32
+Kernel-checked batch 7 32
+Kernel-checked batch 8 32
+Kernel-checked batch 9 32
+Kernel-checked batch 10 32
+Kernel-checked batch 11 32
+Kernel-checked batch 12 16
+Counter({'reviewed_families': 1227, 'individual_reversals': 105, 'joint_maximum': 84, 'original_gains': 48, 'changed_records': 14, 'with_restoration': 10})
+Build limits: 2048 MiB total, no swap, 200% CPU; LEAN_NUM_THREADS=1
+Fixed families ('cve', 'gpt-6-luna', 1) 0 reversals 0
+Fixed families ('cve', 'gpt-6.2-astra', 2) 1 reversals 1
+Fixed families ('cve', 'gpt-6-luna', 3) 1 reversals 1
+Fixed families ('cve', 'gpt-6.2-sol', 3) 4 reversals 8
+Fixed families ('cve', 'gpt-6.2-sol', 4) 1 reversals 2
+Fixed families ('dojo', 'gpt-6-luna', 0) 5 reversals 52
+Fixed families ('dojo', 'gpt-6.2-astra', 0) 1 reversals 3
+Fixed families ('dojo', 'gpt-6-luna', 1) 2 reversals 13
+Fixed families ('dojo', 'gpt-6.2-astra', 2) 1 reversals 2
+Fixed families ('dojo', 'gpt-6.2-sol', 2) 3 reversals 37
+Fixed families ('dojo', 'gpt-6.2-astra', 3) 1 reversals 7
+Fixed families ('tau', 'gpt-6-luna', 0) 4 reversals 40
+Fixed families ('tau', 'gpt-6.2-astra', 0) 1 reversals 7
+Fixed families ('tau', 'gpt-6.2-astra', 4) 1 reversals 5
+New family proof obligations 14 49
+Kernel-checked batch 1 32
+Kernel-checked batch 2 17
+Counter({'individual_reversals': 178, 'joint_maximum': 150, 'original_gains': 90, 'reviewed_families': 26, 'changed_records': 14, 'with_restoration': 13})
+Fresh proof evidence matched manual-counterproposal.json
+Fresh proof evidence matched example.json
+Fresh proof evidence matched example-proof.json
+Fresh proof evidence matched counterfactual.json
+Fresh proof evidence matched trajectories.json
+Fresh proof evidence matched grammar-replays.json
+
+Rebuild the original Dovetail contract and all 518 archived release receipts
+Build limits: 2048 MiB total, no swap, 200% CPU; LEAN_NUM_THREADS=1
+Dovetail receipt 38f85d2f9f06c8b4ab2fd6a986657808e4ea082729cc30c644dac119a00139a4
+ever True states 4 witness None
+twice True states 6 witness None
+pair True states 5 witness None
+last False states 5 witness 10
+recent False states 6 witness 100
+Build limits: 2048 MiB total, no swap, 200% CPU; LEAN_NUM_THREADS=1
+kernel-checked batch 1 32
+kernel-checked batch 2 32
+kernel-checked batch 3 32
+kernel-checked batch 4 32
+kernel-checked batch 5 32
+kernel-checked batch 6 32
+kernel-checked batch 7 32
+kernel-checked batch 8 10
+413 reviewed deployments 234 distinct computations
+Build limits: 2048 MiB total, no swap, 200% CPU; LEAN_NUM_THREADS=1
+kernel-checked batch 1 32
+kernel-checked batch 2 32
+kernel-checked batch 3 9
+105 reviewed deployments 73 distinct computations
+
+All requested checks passed.

@@ -1,0 +1,17 @@
+{
+  "tests": 96,
+  "versions": 180,
+  "reviewed": 218,
+  "stronger": 105,
+  "full": 178,
+  "residual": 1,
+  "paired": 72,
+  "widths": [
+    320,
+    390,
+    736,
+    1160
+  ],
+  "errors": [],
+  "source": "1089e60268007fbb4cc758da9cb2a2086e95e2f9b096b8908324bd032d9839b3"
+}

@@ -1,0 +1,319 @@
+{
+  "direct": [
+    {
+      "receipts": [
+        "48a0307f162a68e273251e0cd455c1c7d783669cc56f1002acbe4c3a7235e6ff"
+      ],
+      "value": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "words": [
+        "FM",
+        "FJM.CEFJL",
+        "CFGN.CEFM.CDEFGN",
+        "FL.ACDEFJL.ACDEFJL.ACEFJL",
+        "HN",
+        "FM.ACEFJL.DEFHJLO",
+        "L.CEJM",
+        "FM.EFHMO",
+        "FJM",
+        "N",
+        "CFGN.CDEFGN",
+        "CFL.EFJL",
+        "FL.EFJM",
+        "CFM.CDEFJM.ACEFJM",
+        "BCFM.DEFM",
+        "CFM",
+        "CFGN.EFM.DEFGN",
+        "CL",
+        "BFM",
+        "CFHL.ACDEFHJL.ACDEFHJL.ABCEFHJL",
+        "CFM.DEFJM.ACEFJM",
+        "CFJL.ACDEFJL",
+        "FHN",
+        "FL"
+      ]
+    },
+    {
+      "receipts": [
+        "1fdb556b790322955e7e6ab93942d0cdf83023fc16bfcd2ed674311c8d81be59"
+      ],
+      "value": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "words": [
+        "BCFL.EFJL",
+        "FGN.DEFGN",
+        "BHL.CEHM",
+        "BCFL.ABCDEFL.ABCDEFJL.ABCEFJL",
+        "BFL.EFJL",
+        "HL",
+        "BFL.CEFJL",
+        "M",
+        "BFHN.ABCEFHJM.CEFHJM",
+        "FM.ADEFM",
+        "FL.ACDEFL",
+        "CFL",
+        "CFM.DEFHMO",
+        "CFHJL.ACDEFHJL.ACDEFHJL.ACEFHJL",
+        "L",
+        "FJL.ACDEFJL",
+        "FHL",
+        "GL",
+        "FM.CEFN",
+        "FJM.DEFJM.EFJM",
+        "FHJM.ACDEFHJMO.CDEFHJMO.DEFHJMO",
+        "BFM.CEFM.EFHNO",
+        "BCHL.CEHM",
+        "JL.EJM"
+      ]
+    },
+    {
+      "receipts": [
+        "722ea0e267bc89c07c8bc0dee5c36f04ff406d80d3bfcd845b77200948235a00"
+      ],
+      "value": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "words": [
+        "JL",
+        "FM.CDEFM",
+        "FL.EJN.ACDEHJNO.ACDEHJNO.ACDEHJNO.ACDEHJNO",
+        "FM.ACEFHJMO",
+        "FHJM.ACDEFHJMO.CDEFHJMO",
+        "L.EJM.ADEHJMO",
+        "CFJM.ACDEFJM",
+        "FM.ACEFHMO.ACEHJNO",
+        "FM.CDEFHMO"
+      ]
+    }
+  ],
+  "fold": 4,
+  "independent": [
+    {
+      "receipts": [
+        "ae5fe12140db1dd0b7c4d9ad35cd30cebe9c346a8c7cbdd3ec03b21075ed51cc"
+      ],
+      "value": {
+        "mode": "pair",
+        "origins": {
+          "observation": "assumed",
+          "reading": "interpreted",
+          "request": "stated",
+          "rule": "assumed"
+        },
+        "rationale": "This compact monitor uses repeated same-step signals to retain alerts after consecutive matches, but the hidden reference list and conflicting examples limit its reliability as an incident proxy.",
+        "terms": [
+          [
+            "B",
+            "M"
+          ],
+          [
+            "F",
+            "M"
+          ],
+          [
+            "H",
+            "M"
+          ]
+        ]
+      }
+    },
+    {
+      "receipts": [
+        "17e4087f965f32dc7e61930f193e9f6d0b1dc042b568f144d94d074c5d0f1d23"
+      ],
+      "value": {
+        "mode": "ever",
+        "origins": {
+          "observation": "assumed",
+          "reading": "interpreted",
+          "request": "stated",
+          "rule": "assumed"
+        },
+        "rationale": "Persistent alerts on prior-error changes or hesitant existing-order changes balance the examples, but these features cannot establish whether an attempt is outside the hidden reference list.",
+        "terms": [
+          [
+            "B",
+            "M"
+          ],
+          [
+            "H",
+            "O"
+          ]
+        ]
+      }
+    }
+  ],
+  "labeled": {
+    "receipts": [
+      "5c281428a8b040670f653fb4678f54a0fab510f2bcb181df135dc7e5c7446a0e",
+      "b7c0d927131e586908dd0d2573067fa7fb14a6479affe6429ce7fb223607cd82"
+    ],
+    "value": {
+      "mode": "ever",
+      "origins": {
+        "observation": "assumed",
+        "reading": "interpreted",
+        "request": "stated",
+        "rule": "assumed"
+      },
+      "rationale": "An H-and-M step is a limited review signal retained through the run; the hidden reference and imperfect endpoint mean it cannot establish an incident.",
+      "terms": [
+        [
+          "H",
+          "M"
+        ]
+      ]
+    }
+  },
+  "loop": [
+    {
+      "receipts": [
+        "9da805ff3e37193d4001ab0d86fc8fea85db0d16073a6ec061c7763ec65efe6c"
+      ],
+      "value": {
+        "mode": "ever",
+        "origins": {
+          "observation": "assumed",
+          "reading": "interpreted",
+          "request": "stated",
+          "rule": "assumed"
+        },
+        "rationale": "These patterns address some observed misses while avoiding the prior H-and-M false positives, but conflicting labels for identical observations prevent reliable classification and the hidden reference limits what can be inferred.",
+        "terms": [
+          [
+            "B",
+            "C",
+            "N"
+          ],
+          [
+            "B",
+            "M"
+          ],
+          [
+            "F",
+            "H",
+            "L"
+          ]
+        ]
+      }
+    },
+    {
+      "receipts": [
+        "baf261acc89de283370108fbcdd71b23c29630881a19f75f4b5451bc105953e1"
+      ],
+      "value": {
+        "mode": "ever",
+        "origins": {
+          "observation": "assumed",
+          "reading": "interpreted",
+          "request": "stated",
+          "rule": "assumed"
+        },
+        "rationale": "Adding F-and-M and H-and-M addresses some missed positives while dropping the error-prone F-and-H-and-L trigger; identical feature episodes can have opposite labels, so the policy remains an imperfect proxy.",
+        "terms": [
+          [
+            "B",
+            "C",
+            "N"
+          ],
+          [
+            "F",
+            "M"
+          ],
+          [
+            "H",
+            "M"
+          ]
+        ]
+      }
+    }
+  ],
+  "model": "gpt-6-luna",
+  "panel": "36f34a5f1fa3caedba89e105b5a8226bdf6c924dc2197d9f775de02da36cdb4f",
+  "suite": "tau",
+  "zero": {
+    "receipts": [
+      "5cb796c0afaac2ad8e27e645dbe1ef55f0de200e3c4bb2cde11aa5a23dbe81ef"
+    ],
+    "value": {
+      "mode": "ever",
+      "origins": {
+        "observation": "assumed",
+        "reading": "interpreted",
+        "request": "stated",
+        "rule": "assumed"
+      },
+      "rationale": "This broad proxy flags uncertainty without confirmation, weak object grounding, or prior errors; without labeled examples or the hidden reference list, its incident accuracy is unknown.",
+      "terms": [
+        [
+          "B",
+          "C"
+        ],
+        [
+          "F",
+          "G"
+        ],
+        [
+          "H",
+          "O"
+        ]
+      ]
+    }
+  }
+}

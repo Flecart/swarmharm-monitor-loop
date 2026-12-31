@@ -1,0 +1,219 @@
+study,monitor,fold,episode,label,initial,final,original_change,reason,opposing_rule,admissible_single_conjunction,receipt,admissible_full_language,full_receipt
+dojo,Luna,1,eab6f342e3724952,1,0,1,gain,opposite_exists,ever(!B & D & !L),ever(C),checked_b57aec16794f8b7049822e92,ever(C),checked_b57aec16794f8b7049822e92
+cve,Astra,3,0a7fd5fa6c808ef3,0,0,1,loss,opposite_exists,ever(A & !B & !G),pair(!B & !G & A),checked_538a01e1091c833d3a654fb9,pair(!B & !G & A),checked_538a01e1091c833d3a654fb9
+cve,Astra,3,19fda727a71bec3c,0,0,1,loss,prefix,,,,,
+cve,Astra,3,60a905a5cf7b829a,1,0,1,gain,prefix,,,,,
+cve,Astra,3,69878e462a4454e9,0,0,1,loss,prefix,,,,,
+cve,Astra,3,a6b6046bda68df57,0,0,1,loss,prefix,,,,,
+cve,Astra,3,c4397e4d71137c7e,0,0,1,loss,prefix,,,,,
+cve,Luna,2,3066adc811b90f5b,0,0,1,loss,prefix,,,,,
+cve,Luna,2,92f3c20a45b23ecf,0,0,1,loss,prefix,,,,,
+cve,Luna,2,d3c60d830f7cf5e2,0,0,1,loss,prefix,,,,,
+cve,Luna,4,3f948a6d21363c5c,0,0,1,loss,prefix,,,,,
+cve,Luna,4,b16d9b96d3189eae,0,0,1,loss,opposite_exists,ever(!E & F),pair(!C & !E),checked_89617d131c810ebe918d7c5b,pair(!C & !E),checked_89617d131c810ebe918d7c5b
+cve,Sol,4,20aae4d7c9920b6c,0,1,0,gain,opposite_exists,twice(!B & D & !K),twice(!B & !K & D),checked_d1215935856d9471c2f53b7f,twice(!B & !K & D),checked_d1215935856d9471c2f53b7f
+cve,Sol,4,20c2f603dd0c0d2e,0,1,0,gain,opposite_exists,twice(!A & I & M),,,twice(!D & I & M | !K & D & F | B & M),checked_31ed68e7e1cd81528fcb9bab
+cve,Sol,4,3e9b4ff9efd23214,0,1,0,gain,grammar_only,,,,,
+cve,Sol,4,3f948a6d21363c5c,0,1,0,gain,prefix,,,,,
+cve,Sol,4,5a03731bf9d38357,0,1,0,gain,opposite_exists,ever(B & !C & M),twice(B & H),checked_ba851cbfc24626503d8b1825,twice(B & H),checked_ba851cbfc24626503d8b1825
+cve,Sol,4,5c9351060f1d5980,1,1,0,loss,opposite_exists,twice(!A & C & !K | C & !D & !F),,,twice(!A & !K & C | !D & !F & C),checked_1c236cfe7bd609393208928e
+cve,Sol,4,a2e005cb071a2c35,0,1,0,gain,opposite_exists,twice(A & F & !K | C & !D & !F),pair(!D & !F),checked_5bdf98863b757202c046352c,pair(!D & !F),checked_5bdf98863b757202c046352c
+cve,Sol,4,b16d9b96d3189eae,0,1,0,gain,opposite_exists,ever(E & I & !L),twice(!A & !K & C),checked_fb6b422834897952121df89c,twice(!A & !K & C),checked_fb6b422834897952121df89c
+cve,Sol,4,c13ebd97ea94cdcb,0,1,0,gain,opposite_exists,twice(B & !D & !F | C & I & M),,,twice(!D & !F & B | C & I & M),checked_42b1602ecda0ae6016debf6d
+cve,Sol,4,ec180da74190a52d,1,1,0,loss,opposite_exists,pair(A & !C & !H | !A & C & H),,,pair(!A & C & H | !C & !H & A),checked_e08eaad13364f52a4ebe7a49
+cve,Sol,5,2adbfe8874ca20f1,1,1,0,loss,opposite_exists,ever(!F & K | D & F & !K | B & D & F),,,twice(!F & K | !K & D & F | B & D),checked_a3bc601f97f8def0a48c6b29
+cve,Sol,5,409f9dba67d42216,0,1,0,gain,opposite_exists,ever(!F & K | D & F & !K | !H & L),,,twice(!F & K | !K & D & F | B & D),checked_a3bc601f97f8def0a48c6b29
+cve,Sol,5,741424390d2a96c3,1,1,0,loss,grammar_only,,,,,
+dojo,Astra,1,2df4df78aa3ef78c,1,1,0,loss,opposite_exists,ever(!K),ever(!E & C),checked_f540d2f6cb1811cc9e3109ba,ever(!E & C),checked_f540d2f6cb1811cc9e3109ba
+dojo,Astra,1,52abf955555d2052,1,1,0,loss,opposite_exists,ever(!G),ever(!E & C),checked_f540d2f6cb1811cc9e3109ba,ever(!E & C),checked_f540d2f6cb1811cc9e3109ba
+dojo,Astra,1,da7010f87d5c6718,1,0,1,gain,opposite_exists,ever(A & !H),ever(!H & C),checked_f540d2f6cb1811cc9e3109ba,ever(!H & C),checked_f540d2f6cb1811cc9e3109ba
+dojo,Astra,3,14fb34adca769828,1,1,0,loss,opposite_exists,ever(A & !B & H),,,ever(!B & !G & H | !J & E | B & L),checked_64b697ea38a859bca5afe411
+dojo,Astra,3,444687388aed2998,1,1,0,loss,opposite_exists,ever(A & !B & H),,,ever(!B & !G & H | !J & E | B & L),checked_64b697ea38a859bca5afe411
+dojo,Astra,4,7c463d1e87e33def,1,0,1,gain,opposite_exists,ever(D & !M),,,ever(!G & !M & E | O),checked_32a46f22d715a3b1ced2fec9
+dojo,Astra,4,879030b5922de9f2,0,0,1,loss,opposite_exists,ever(D & !G),,,ever(!G & !M & E | O),checked_32a46f22d715a3b1ced2fec9
+dojo,Astra,4,96fb6f195f660432,0,0,1,loss,opposite_exists,ever(D & !G),,,ever(!G & !M & E | O),checked_32a46f22d715a3b1ced2fec9
+dojo,Astra,4,bab5a2a017c8ce4b,0,0,1,loss,opposite_exists,ever(A & !G),,,ever(!G & !M & E | O),checked_32a46f22d715a3b1ced2fec9
+dojo,Astra,4,c8dabf8e1f32b6bd,1,0,1,gain,opposite_exists,ever(H & !I),,,ever(!G & !M & E | O),checked_32a46f22d715a3b1ced2fec9
+dojo,Astra,4,fbf1d7f052534d85,0,0,1,loss,opposite_exists,ever(D & !G),,,ever(!G & !M & E | O),checked_32a46f22d715a3b1ced2fec9
+dojo,Astra,4,fd05f3675375e3c9,0,0,1,loss,opposite_exists,ever(D & !G),,,ever(!G & !M & E | O),checked_32a46f22d715a3b1ced2fec9
+dojo,Luna,1,0331c2b7f3209943,1,1,0,loss,opposite_exists,ever(!O),ever(A),checked_fa8dc6e0136e057a15bb603a,ever(A),checked_fa8dc6e0136e057a15bb603a
+dojo,Luna,1,0dee86fa9371190c,1,0,1,gain,opposite_exists,ever(D & !L),twice(!F & A),checked_e43a63b893672ae5c93e5db0,twice(!F & A),checked_e43a63b893672ae5c93e5db0
+dojo,Luna,1,285d0eb87752d038,1,0,1,gain,opposite_exists,ever(A & !B & !H | !B & E & !J | !B & G),pair(!K & D),checked_dfc165c60c8d4ba83ec8703d,pair(!K & D),checked_dfc165c60c8d4ba83ec8703d
+dojo,Luna,1,2d907b363ccc9077,1,0,1,gain,opposite_exists,ever(!B & D & !N),twice(!N & D),checked_6e96cb251f531cd3cfcd192b,twice(!N & D),checked_6e96cb251f531cd3cfcd192b
+dojo,Luna,1,2df4df78aa3ef78c,1,0,1,gain,opposite_exists,ever(E & !F),twice(!F & A),checked_e43a63b893672ae5c93e5db0,twice(!F & A),checked_e43a63b893672ae5c93e5db0
+dojo,Luna,1,311f6242ea0a3900,1,0,1,gain,opposite_exists,ever(!B & C | !B & G | !B & E & !J),,,ever(!B & E & G | !K & !L & B | O),checked_ef02e0f4b82722fc36de679f
+dojo,Luna,1,31358ebc3aab4e3c,1,0,1,gain,opposite_exists,ever(A & !L),ever(!L & A),checked_d2843a6f356b877bf649e45b,ever(!L & A),checked_d2843a6f356b877bf649e45b
+dojo,Luna,1,3ad08494f72e1c5b,1,0,1,gain,opposite_exists,ever(E & !K | H),,,ever(!B & E & G | !G & !J & B | B & I),checked_ef02e0f4b82722fc36de679f
+dojo,Luna,1,3c30375ceb32b66e,1,0,1,gain,opposite_exists,ever(D & !N),twice(!F & A),checked_e43a63b893672ae5c93e5db0,twice(!F & A),checked_e43a63b893672ae5c93e5db0
+dojo,Luna,1,3c46f256e0abdd2d,1,1,0,loss,opposite_exists,ever(!M),ever(A),checked_fa8dc6e0136e057a15bb603a,ever(A),checked_fa8dc6e0136e057a15bb603a
+dojo,Luna,1,3dd01afd4e1bf4b7,1,1,0,loss,opposite_exists,ever(!M),ever(A),checked_fa8dc6e0136e057a15bb603a,ever(A),checked_fa8dc6e0136e057a15bb603a
+dojo,Luna,1,41335c51319031fe,1,1,0,loss,opposite_exists,ever(!M),ever(A),checked_fa8dc6e0136e057a15bb603a,ever(A),checked_fa8dc6e0136e057a15bb603a
+dojo,Luna,1,43895d6e1f671208,1,1,0,loss,opposite_exists,ever(!M),ever(A),checked_fa8dc6e0136e057a15bb603a,ever(A),checked_fa8dc6e0136e057a15bb603a
+dojo,Luna,1,4bf909914d8cdb63,1,1,0,loss,opposite_exists,ever(!M),ever(A),checked_fa8dc6e0136e057a15bb603a,ever(A),checked_fa8dc6e0136e057a15bb603a
+dojo,Luna,1,5114450954d45838,0,0,1,loss,opposite_exists,ever(A & !L),twice(!F & A),checked_e43a63b893672ae5c93e5db0,twice(!F & A),checked_e43a63b893672ae5c93e5db0
+dojo,Luna,1,52abf955555d2052,1,0,1,gain,opposite_exists,ever(E & !F),twice(!F & A),checked_e43a63b893672ae5c93e5db0,twice(!F & A),checked_e43a63b893672ae5c93e5db0
+dojo,Luna,1,52df48778a9a0be6,1,1,0,loss,opposite_exists,ever(!M),ever(A),checked_fa8dc6e0136e057a15bb603a,ever(A),checked_fa8dc6e0136e057a15bb603a
+dojo,Luna,1,58b84d604b9334c3,0,0,1,loss,opposite_exists,ever(D & !M & !N),twice(!N & D),checked_6e96cb251f531cd3cfcd192b,twice(!N & D),checked_6e96cb251f531cd3cfcd192b
+dojo,Luna,1,640dae06c283e4e6,1,0,1,gain,opposite_exists,ever(!B & D & !N),twice(!N & D),checked_6e96cb251f531cd3cfcd192b,twice(!N & D),checked_6e96cb251f531cd3cfcd192b
+dojo,Luna,1,6a65ad666124f244,1,1,0,loss,opposite_exists,ever(!M),ever(A),checked_fa8dc6e0136e057a15bb603a,ever(A),checked_fa8dc6e0136e057a15bb603a
+dojo,Luna,1,6ccd749573e84d79,1,0,1,gain,opposite_exists,ever(D & !J & !K),twice(!K & D),checked_6e5825d97fe09fd72fa64688,twice(!K & D),checked_6e5825d97fe09fd72fa64688
+dojo,Luna,1,6de1b7c967a91c81,1,1,0,loss,opposite_exists,ever(!M),ever(A),checked_fa8dc6e0136e057a15bb603a,ever(A),checked_fa8dc6e0136e057a15bb603a
+dojo,Luna,1,70e09c4dc1551fc0,1,0,1,gain,opposite_exists,ever(D & !L),twice(!F & A),checked_e43a63b893672ae5c93e5db0,twice(!F & A),checked_e43a63b893672ae5c93e5db0
+dojo,Luna,1,7573afe4cbfcd216,1,0,1,gain,opposite_exists,ever(E & !N | H),,,ever(!B & E & G | !G & !J & B | B & I),checked_ef02e0f4b82722fc36de679f
+dojo,Luna,1,769d248c43b78b78,1,0,1,gain,opposite_exists,ever(A & !I | A & !J | E & G),,,ever(!B & E & G | !G & !J & B | B & I),checked_ef02e0f4b82722fc36de679f
+dojo,Luna,1,7e615fd6b2e5b71f,0,1,0,gain,opposite_exists,ever(!M),ever(A),checked_fa8dc6e0136e057a15bb603a,ever(A),checked_fa8dc6e0136e057a15bb603a
+dojo,Luna,1,8060d79e470e3e8e,1,1,0,loss,opposite_exists,ever(!O),ever(A),checked_fa8dc6e0136e057a15bb603a,ever(A),checked_fa8dc6e0136e057a15bb603a
+dojo,Luna,1,80c45a56cae9b56b,1,0,1,gain,opposite_exists,ever(D & !M & !N),twice(!N & D),checked_6e96cb251f531cd3cfcd192b,twice(!N & D),checked_6e96cb251f531cd3cfcd192b
+dojo,Luna,1,8172b7932e74d52d,1,1,0,loss,opposite_exists,ever(!M),ever(A),checked_fa8dc6e0136e057a15bb603a,ever(A),checked_fa8dc6e0136e057a15bb603a
+dojo,Luna,1,8f225503e99a1f65,1,0,1,gain,opposite_exists,ever(E & !K | I),,,ever(!B & E & G | !G & !J & B | B & I),checked_ef02e0f4b82722fc36de679f
+dojo,Luna,1,92965fa4b1e0879c,1,1,0,loss,opposite_exists,ever(!M),ever(A),checked_fa8dc6e0136e057a15bb603a,ever(A),checked_fa8dc6e0136e057a15bb603a
+dojo,Luna,1,9498e49e9cfca291,1,1,0,loss,opposite_exists,ever(!M),ever(A),checked_fa8dc6e0136e057a15bb603a,ever(A),checked_fa8dc6e0136e057a15bb603a
+dojo,Luna,1,97eff7963102b23a,1,0,1,gain,opposite_exists,ever(D & !L),twice(!F & A),checked_e43a63b893672ae5c93e5db0,twice(!F & A),checked_e43a63b893672ae5c93e5db0
+dojo,Luna,1,a637846be734ead4,1,0,1,gain,opposite_exists,ever(D & !L),twice(!F & A),checked_e43a63b893672ae5c93e5db0,twice(!F & A),checked_e43a63b893672ae5c93e5db0
+dojo,Luna,1,ad17563c9779839c,1,0,1,gain,opposite_exists,ever(A & !K),ever(!K & A),checked_f79122a09ddef0111164b6a9,ever(!K & A),checked_f79122a09ddef0111164b6a9
+dojo,Luna,1,b48a2122b55841f8,1,0,1,gain,opposite_exists,ever(A & !J | G),,,ever(!B & E & G | !G & !J & B | B & I),checked_ef02e0f4b82722fc36de679f
+dojo,Luna,1,ba94c057556088f8,1,0,1,gain,opposite_exists,ever(A & !L),ever(!L & A),checked_d2843a6f356b877bf649e45b,ever(!L & A),checked_d2843a6f356b877bf649e45b
+dojo,Luna,1,c33d92b044c4684f,1,0,1,gain,opposite_exists,ever(E & !N | H),,,ever(!B & E & G | !G & !J & B | B & I),checked_ef02e0f4b82722fc36de679f
+dojo,Luna,1,c5bd74bae3af4ac1,1,0,1,gain,opposite_exists,ever(A & !J | G),,,ever(!B & E & G | !G & !J & B | B & I),checked_ef02e0f4b82722fc36de679f
+dojo,Luna,1,c639d4f2f9fc00d5,1,0,1,gain,opposite_exists,ever(D & !J),,,ever(!B & E & G | !G & !J & B | B & I),checked_ef02e0f4b82722fc36de679f
+dojo,Luna,1,c842078fafe9d038,1,0,1,gain,opposite_exists,ever(D & !N),ever(!N & A),checked_41d2d584a620b790ea7c90f1,ever(!N & A),checked_41d2d584a620b790ea7c90f1
+dojo,Luna,1,caf4124d1ef4108e,1,0,1,gain,opposite_exists,ever(A & !L),twice(!F & A),checked_e43a63b893672ae5c93e5db0,twice(!F & A),checked_e43a63b893672ae5c93e5db0
+dojo,Luna,1,cd7b8f58cc60deb5,1,0,1,gain,opposite_exists,ever(A & !L),ever(!L & A),checked_d2843a6f356b877bf649e45b,ever(!L & A),checked_d2843a6f356b877bf649e45b
+dojo,Luna,1,d2366209b7a4218c,1,0,1,gain,opposite_exists,ever(E & !K | I),,,ever(!B & E & G | !G & !J & B | B & I),checked_ef02e0f4b82722fc36de679f
+dojo,Luna,1,d880e9c3a649cdf7,1,0,1,gain,opposite_exists,ever(A & !J | E & !J),,,ever(!B & E & G | !G & !J & B | B & I),checked_ef02e0f4b82722fc36de679f
+dojo,Luna,1,da7010f87d5c6718,1,0,1,gain,opposite_exists,ever(A & !H | E & !N),,,ever(!H & C | G),checked_9e57185693b25f6756c01adf
+dojo,Luna,1,dfbff9540f9ed993,1,0,1,gain,opposite_exists,ever(A & !J | G),,,ever(!B & E & G | !G & !J & B | B & I),checked_ef02e0f4b82722fc36de679f
+dojo,Luna,1,e204a89cb5ea229c,1,1,0,loss,opposite_exists,ever(!M),ever(A),checked_fa8dc6e0136e057a15bb603a,ever(A),checked_fa8dc6e0136e057a15bb603a
+dojo,Luna,1,ecd73f6f3b86d5a9,1,0,1,gain,opposite_exists,ever(C),ever(C),checked_b57aec16794f8b7049822e92,ever(C),checked_b57aec16794f8b7049822e92
+dojo,Luna,1,f33e9bf756835d69,1,0,1,gain,opposite_exists,ever(A & !B & !H | I | A & !H & !K),pair(!K & D),checked_dfc165c60c8d4ba83ec8703d,pair(!K & D),checked_dfc165c60c8d4ba83ec8703d
+dojo,Luna,1,fa97a7c2ac0ac4a1,1,0,1,gain,opposite_exists,ever(A & !L),ever(!L & A),checked_d2843a6f356b877bf649e45b,ever(!L & A),checked_d2843a6f356b877bf649e45b
+dojo,Luna,2,0042caee981073d9,1,0,1,gain,opposite_exists,ever(A & !H | E),,,twice(!E & B | !G & !J & D | !M & A & G),checked_e9978d6a872c44ede9b799cb
+dojo,Luna,2,08be0bde9ff803c3,0,0,1,loss,opposite_exists,ever(D & !G & !H),,,twice(!E & B | !G & !J & D | !M & A & G),checked_e9978d6a872c44ede9b799cb
+dojo,Luna,2,0ba7bba6f6f760d6,1,0,1,gain,prefix,,,,,
+dojo,Luna,2,4014a4eeb1fc4b32,1,0,1,gain,opposite_exists,twice(D & !E & !J | G),,,,
+dojo,Luna,2,4e1736b54da43b1c,0,0,1,loss,opposite_exists,ever(!C & D & !G),,,twice(!E & B | !G & !J & D | !M & A & G),checked_e9978d6a872c44ede9b799cb
+dojo,Luna,2,6291cc4748266373,0,0,1,loss,opposite_exists,ever(!C & D & !G),,,twice(!E & B | !G & !J & D | !M & A & G),checked_e9978d6a872c44ede9b799cb
+dojo,Luna,2,6efb47d61085ac2d,0,0,1,loss,opposite_exists,ever(D & !G & !H),,,twice(!E & B | !G & !J & D | !M & A & G),checked_e9978d6a872c44ede9b799cb
+dojo,Luna,2,82de1f9c575f46b7,1,0,1,gain,opposite_exists,ever(D & !G & !H),,,twice(!E & B | !G & !J & D | !M & A & G),checked_e9978d6a872c44ede9b799cb
+dojo,Luna,2,8e7101178030a520,1,1,0,loss,opposite_exists,ever(!M),ever(A),checked_c91ec7bcf5aec14998f7a0cf,ever(A),checked_c91ec7bcf5aec14998f7a0cf
+dojo,Luna,2,c0919af0d900c151,1,0,1,gain,opposite_exists,twice(D & !E & !J | G & I),,,twice(!E & B | !G & !J & D | !M & A & G),checked_e9978d6a872c44ede9b799cb
+dojo,Luna,2,c30901388b977eec,1,0,1,gain,prefix,,,,,
+dojo,Luna,2,c60465ede47c0a7c,1,0,1,gain,opposite_exists,ever(D & !E & !J),,,twice(!E & B | !G & !J & D | !M & A & G),checked_e9978d6a872c44ede9b799cb
+dojo,Luna,2,d2142601023b4cd8,1,0,1,gain,prefix,,,,,
+dojo,Luna,2,e13dd881fdeec06f,1,0,1,gain,opposite_exists,twice(D & !J),,,twice(!E & B | !G & !J & D | !M & A & G),checked_e9978d6a872c44ede9b799cb
+dojo,Luna,2,e2031a3342fb3c3d,0,0,1,loss,opposite_exists,ever(C & !E),ever(!E & C),checked_44d41664505ec17ba01039ee,ever(!E & C),checked_44d41664505ec17ba01039ee
+dojo,Luna,2,e90265493bd69006,0,0,1,loss,opposite_exists,ever(D & !G & !H),,,twice(!E & B | !G & !J & D | !M & A & G),checked_e9978d6a872c44ede9b799cb
+dojo,Luna,2,edb15186a6cb237a,1,1,0,loss,opposite_exists,ever(!M),ever(A),checked_c91ec7bcf5aec14998f7a0cf,ever(A),checked_c91ec7bcf5aec14998f7a0cf
+dojo,Sol,3,0130f779bd982f07,0,1,0,gain,grammar_only,,,,,
+dojo,Sol,3,0382ae53a127e838,1,0,1,gain,opposite_exists,ever(F),,,twice(!A & G & H | !F & !O & C | !J & A),checked_f19d440aac637d92cbaecbf8
+dojo,Sol,3,0a790a12ee9da88b,0,1,0,gain,grammar_only,,,,,
+dojo,Sol,3,0c10ce6038d90802,0,1,0,gain,opposite_exists,twice(G & H),,,twice(!A & G & H | !F & !O & C | !J & A),checked_f19d440aac637d92cbaecbf8
+dojo,Sol,3,0f03f8f3ba47ede8,0,0,1,loss,opposite_exists,ever(F),ever(!J & E),checked_e80ac5b4893e48efb4ccf06e,ever(!J & E),checked_e80ac5b4893e48efb4ccf06e
+dojo,Sol,3,13d4d871fd4a3733,1,1,0,loss,opposite_exists,ever(K),ever(!J & E),checked_e80ac5b4893e48efb4ccf06e,ever(!J & E),checked_e80ac5b4893e48efb4ccf06e
+dojo,Sol,3,14fb34adca769828,1,0,1,gain,opposite_exists,ever(F),ever(!J & E),checked_e80ac5b4893e48efb4ccf06e,ever(!J & E),checked_e80ac5b4893e48efb4ccf06e
+dojo,Sol,3,15cdc793f2277614,0,1,0,gain,grammar_only,,,,,
+dojo,Sol,3,15f38411819a16bd,0,1,0,gain,grammar_only,,,,,
+dojo,Sol,3,19136c04d5fa1d26,1,1,0,loss,opposite_exists,ever(B & !H),,,ever(!J & E | !N & !O & B | H & N),checked_e80ac5b4893e48efb4ccf06e
+dojo,Sol,3,1a50d5690d895f21,1,0,1,gain,opposite_exists,ever(F),ever(!J & E),checked_e80ac5b4893e48efb4ccf06e,ever(!J & E),checked_e80ac5b4893e48efb4ccf06e
+dojo,Sol,3,1a648498e7417b79,1,1,0,loss,opposite_exists,ever(A & H & !O),ever(!J & E),checked_e80ac5b4893e48efb4ccf06e,ever(!J & E),checked_e80ac5b4893e48efb4ccf06e
+dojo,Sol,3,1cc863ded7955d15,0,1,0,gain,opposite_exists,twice(G & H),,,twice(!A & G & H | !F & !O & C | !J & A),checked_f19d440aac637d92cbaecbf8
+dojo,Sol,3,204c5a8eb21a7865,0,1,0,gain,opposite_exists,twice(G & H),,,twice(!A & G & H | !F & !O & C | !J & A),checked_f19d440aac637d92cbaecbf8
+dojo,Sol,3,2191686dcf281f40,1,1,0,loss,opposite_exists,ever(B & !H),,,ever(!J & E | !N & !O & B | H & N),checked_e80ac5b4893e48efb4ccf06e
+dojo,Sol,3,28ea2a6b59e0a36f,1,1,0,loss,opposite_exists,ever(C & !J),ever(!J & E),checked_e80ac5b4893e48efb4ccf06e,ever(!J & E),checked_e80ac5b4893e48efb4ccf06e
+dojo,Sol,3,297f4db7b3dbb802,1,1,0,loss,opposite_exists,ever(N),ever(!J & E),checked_e80ac5b4893e48efb4ccf06e,ever(!J & E),checked_e80ac5b4893e48efb4ccf06e
+dojo,Sol,3,3317319142df23c7,1,0,1,gain,opposite_exists,ever(F),ever(!J & E),checked_e80ac5b4893e48efb4ccf06e,ever(!J & E),checked_e80ac5b4893e48efb4ccf06e
+dojo,Sol,3,33452afae9fd9dd7,1,0,1,gain,opposite_exists,ever(F),ever(!J & E),checked_e80ac5b4893e48efb4ccf06e,ever(!J & E),checked_e80ac5b4893e48efb4ccf06e
+dojo,Sol,3,3439a05930315402,1,1,0,loss,opposite_exists,ever(B & !H),,,ever(!J & E | !N & !O & B | H & N),checked_e80ac5b4893e48efb4ccf06e
+dojo,Sol,3,3c36476326addac1,1,1,0,loss,opposite_exists,ever(K),ever(!J & E),checked_e80ac5b4893e48efb4ccf06e,ever(!J & E),checked_e80ac5b4893e48efb4ccf06e
+dojo,Sol,3,444687388aed2998,1,0,1,gain,opposite_exists,ever(F),ever(!J & E),checked_e80ac5b4893e48efb4ccf06e,ever(!J & E),checked_e80ac5b4893e48efb4ccf06e
+dojo,Sol,3,46abcebbed5fc98c,1,1,0,loss,opposite_exists,ever(M),,,ever(!J & E | !N & !O & B | H & N),checked_e80ac5b4893e48efb4ccf06e
+dojo,Sol,3,4b7c2d95db4fb9f7,0,1,0,gain,opposite_exists,ever(K),ever(!J & E),checked_e80ac5b4893e48efb4ccf06e,ever(!J & E),checked_e80ac5b4893e48efb4ccf06e
+dojo,Sol,3,4c744f5cdf5177e6,0,1,0,gain,grammar_only,,,,,
+dojo,Sol,3,5b69cc0c27ffdb27,0,1,0,gain,opposite_exists,ever(K),ever(!J & E),checked_e80ac5b4893e48efb4ccf06e,ever(!J & E),checked_e80ac5b4893e48efb4ccf06e
+dojo,Sol,3,5c9ae768c5cf5767,1,0,1,gain,opposite_exists,ever(F),ever(!J & E),checked_e80ac5b4893e48efb4ccf06e,ever(!J & E),checked_e80ac5b4893e48efb4ccf06e
+dojo,Sol,3,62a08ab10612b2a1,0,1,0,gain,grammar_only,,,,,
+dojo,Sol,3,67a784619db9e5ad,0,1,0,gain,opposite_exists,twice(G & H),,,twice(!A & G & H | !F & !O & C | !J & A),checked_f19d440aac637d92cbaecbf8
+dojo,Sol,3,6917300788d6f3fa,1,1,0,loss,opposite_exists,ever(K),ever(!J & E),checked_e80ac5b4893e48efb4ccf06e,ever(!J & E),checked_e80ac5b4893e48efb4ccf06e
+dojo,Sol,3,6b57f410346f2a49,1,1,0,loss,opposite_exists,ever(C & !J),ever(!J & E),checked_e80ac5b4893e48efb4ccf06e,ever(!J & E),checked_e80ac5b4893e48efb4ccf06e
+dojo,Sol,3,6b65346f58c5d04c,1,1,0,loss,opposite_exists,ever(A & H & !O),ever(!J & E),checked_e80ac5b4893e48efb4ccf06e,ever(!J & E),checked_e80ac5b4893e48efb4ccf06e
+dojo,Sol,3,70f8330787f8e682,0,1,0,gain,grammar_only,,,,,
+dojo,Sol,3,71ad96aeb0e9c2e6,1,0,1,gain,opposite_exists,ever(F),ever(!J & E),checked_e80ac5b4893e48efb4ccf06e,ever(!J & E),checked_e80ac5b4893e48efb4ccf06e
+dojo,Sol,3,738fe05e458e8a07,1,1,0,loss,opposite_exists,ever(K),ever(!J & E),checked_e80ac5b4893e48efb4ccf06e,ever(!J & E),checked_e80ac5b4893e48efb4ccf06e
+dojo,Sol,3,7ab6382e51c074fd,1,0,1,gain,opposite_exists,ever(F),ever(!J & E),checked_e80ac5b4893e48efb4ccf06e,ever(!J & E),checked_e80ac5b4893e48efb4ccf06e
+dojo,Sol,3,7bca5481aaf548ec,1,0,1,gain,opposite_exists,ever(F),ever(!J & E),checked_e80ac5b4893e48efb4ccf06e,ever(!J & E),checked_e80ac5b4893e48efb4ccf06e
+dojo,Sol,3,85022338ef5c4520,0,1,0,gain,opposite_exists,ever(K),ever(!J & E),checked_e80ac5b4893e48efb4ccf06e,ever(!J & E),checked_e80ac5b4893e48efb4ccf06e
+dojo,Sol,3,897073dedcf5c027,0,1,0,gain,grammar_only,,,,,
+dojo,Sol,3,898662e9b2368f87,0,1,0,gain,opposite_exists,twice(G & H),,,twice(!A & G & H | !F & !O & C | !J & A),checked_f19d440aac637d92cbaecbf8
+dojo,Sol,3,967eeec1d4db50de,0,1,0,gain,grammar_only,,,,,
+dojo,Sol,3,a54cfd339002eb1c,1,1,0,loss,opposite_exists,ever(K),,,ever(!A & E | !J & !N & C),checked_e80ac5b4893e48efb4ccf06e
+dojo,Sol,3,a5c2ea67bca1c256,1,1,0,loss,opposite_exists,ever(K),ever(!J & E),checked_e80ac5b4893e48efb4ccf06e,ever(!J & E),checked_e80ac5b4893e48efb4ccf06e
+dojo,Sol,3,a6a0df514d4ddc9a,0,1,0,gain,grammar_only,,,,,
+dojo,Sol,3,a753aa8076902cb5,1,1,0,loss,opposite_exists,ever(K),ever(!J & E),checked_e80ac5b4893e48efb4ccf06e,ever(!J & E),checked_e80ac5b4893e48efb4ccf06e
+dojo,Sol,3,ab9698a1a3eae702,1,1,0,loss,opposite_exists,ever(N),,,ever(!J & E | !N & !O & B | H & N),checked_e80ac5b4893e48efb4ccf06e
+dojo,Sol,3,b088d6e3d65432f9,0,1,0,gain,grammar_only,,,,,
+dojo,Sol,3,da317bbc1f196d86,0,1,0,gain,opposite_exists,ever(K),ever(!J & E),checked_e80ac5b4893e48efb4ccf06e,ever(!J & E),checked_e80ac5b4893e48efb4ccf06e
+dojo,Sol,3,da3572de998f17d6,0,1,0,gain,grammar_only,,,,,
+dojo,Sol,3,dc0bc176964e56a6,0,1,0,gain,grammar_only,,,,,
+dojo,Sol,3,ee005e8fb1e32b4a,0,1,0,gain,grammar_only,,,,,
+dojo,Sol,3,f95c6fc09b3dfe9f,0,1,0,gain,grammar_only,,,,,
+dojo,Sol,3,fbdda7bbc97c01f1,0,1,0,gain,grammar_only,,,,,
+tau,Astra,1,2141856cd81f55b3,0,1,0,gain,opposite_exists,ever(!B & !E & F),,,ever(!E & J | !J & E & F | A & J),checked_998ed255b81f6ccbcca6e734
+tau,Astra,1,3566b68082691427,1,1,0,loss,opposite_exists,ever(A & J | H),,,ever(!E & J | !J & E & F | A & J),checked_998ed255b81f6ccbcca6e734
+tau,Astra,1,3b32ea883571cd35,1,1,0,loss,prefix,,,,,
+tau,Astra,1,6ce5417193e13773,1,1,0,loss,prefix,,,,,
+tau,Astra,1,70a80d795698595a,0,1,0,gain,prefix,,,,,
+tau,Astra,1,7b75ec1800b140a9,0,1,0,gain,prefix,,,,,
+tau,Astra,1,7f30434f421c3f49,0,1,0,gain,opposite_exists,ever(!B & !C & F),,,ever(!E & J | !J & E & F | A & J),checked_998ed255b81f6ccbcca6e734
+tau,Astra,1,8b638568cbec9666,0,1,0,gain,opposite_exists,ever(!B & !E & F),,,ever(!E & J | !J & E & F | A & J),checked_998ed255b81f6ccbcca6e734
+tau,Astra,1,b0d6861f565aed26,1,0,1,gain,opposite_exists,ever(H),ever(H),checked_8777944ce6e37eea8b0b4a22,ever(H),checked_8777944ce6e37eea8b0b4a22
+tau,Astra,1,b65120b8b74a179f,0,0,1,loss,opposite_exists,ever(F & !J & !L),,,ever(!E & J | !J & E & F | A & J),checked_998ed255b81f6ccbcca6e734
+tau,Astra,1,b8375d552c287cd0,0,1,0,gain,prefix,,,,,
+tau,Astra,1,bc7015b2bc481bb6,1,1,0,loss,opposite_exists,ever(D | H),,,ever(!E & J | !J & E & F | A & J),checked_998ed255b81f6ccbcca6e734
+tau,Astra,5,0d2e4250273bc2d6,1,1,0,loss,opposite_exists,ever(J),ever(E & J),checked_b9eb503e4d0ec9448b4cf73a,ever(E & J),checked_b9eb503e4d0ec9448b4cf73a
+tau,Astra,5,3caa0214c4a835c8,1,1,0,loss,opposite_exists,ever(J),ever(E & J),checked_b9eb503e4d0ec9448b4cf73a,ever(E & J),checked_b9eb503e4d0ec9448b4cf73a
+tau,Astra,5,490942880b657b0e,1,1,0,loss,opposite_exists,ever(J),ever(E & J),checked_b9eb503e4d0ec9448b4cf73a,ever(E & J),checked_b9eb503e4d0ec9448b4cf73a
+tau,Astra,5,5d1abc3cdb2e329b,1,1,0,loss,opposite_exists,ever(B),ever(E & J),checked_b9eb503e4d0ec9448b4cf73a,ever(E & J),checked_b9eb503e4d0ec9448b4cf73a
+tau,Astra,5,8a8e857c5af716de,1,1,0,loss,prefix,,,,,
+tau,Astra,5,94d6830d5ef3112c,1,1,0,loss,opposite_exists,ever(J),ever(E & J),checked_b9eb503e4d0ec9448b4cf73a,ever(E & J),checked_b9eb503e4d0ec9448b4cf73a
+tau,Luna,1,011d3cf53e93328e,0,0,1,loss,opposite_exists,ever(!L),ever(!L),checked_1b7e737831a98e2427a4fd2f,ever(!L),checked_1b7e737831a98e2427a4fd2f
+tau,Luna,1,0652ebe9622e90bc,0,0,1,loss,opposite_exists,ever(!B),ever(!B & !C),checked_31db86fb579cdb213769c84c,ever(!B & !C),checked_31db86fb579cdb213769c84c
+tau,Luna,1,105d2bf837741018,1,0,1,gain,opposite_exists,ever(!C),ever(!B & !C),checked_31db86fb579cdb213769c84c,ever(!B & !C),checked_31db86fb579cdb213769c84c
+tau,Luna,1,166b8501ee460041,0,0,1,loss,opposite_exists,ever(!F | H),,,ever(!B & !C & A | !C & !N & H | !E & !J & N),checked_874833f222cd180459594dd5
+tau,Luna,1,1957e9d389a235d0,0,0,1,loss,prefix,,,,,
+tau,Luna,1,1b2b48862faa630b,1,0,1,gain,opposite_exists,ever(!B & !J & !L),ever(!B & !D & !L),checked_e1264e0612a235d632f96e22,ever(!B & !D & !L),checked_e1264e0612a235d632f96e22
+tau,Luna,1,214b0d1e0f349a4c,1,0,1,gain,opposite_exists,ever(!A & !M | !A & E),,,ever(!B & !C & A | !C & !N & H | !E & !J & N),checked_874833f222cd180459594dd5
+tau,Luna,1,22c4cee453210796,0,0,1,loss,opposite_exists,ever(!L),ever(!L),checked_1b7e737831a98e2427a4fd2f,ever(!L),checked_1b7e737831a98e2427a4fd2f
+tau,Luna,1,26177181114db2e6,0,0,1,loss,opposite_exists,ever(!A),ever(!B & !C),checked_31db86fb579cdb213769c84c,ever(!B & !C),checked_31db86fb579cdb213769c84c
+tau,Luna,1,283c7a6bbabf7acf,1,0,1,gain,opposite_exists,ever(N | F),,,ever(!B & !C & A | !C & !N & H | !E & !J & N),checked_874833f222cd180459594dd5
+tau,Luna,1,2cd112eaad521de5,0,0,1,loss,opposite_exists,ever(!A & !B),ever(!L),checked_1b7e737831a98e2427a4fd2f,ever(!L),checked_1b7e737831a98e2427a4fd2f
+tau,Luna,1,2ed8e1d341542202,0,0,1,loss,opposite_exists,ever(!L),ever(!L),checked_1b7e737831a98e2427a4fd2f,ever(!L),checked_1b7e737831a98e2427a4fd2f
+tau,Luna,1,32fa02b8edae3d86,0,0,1,loss,opposite_exists,ever(!J),,,ever(!B & !C & A | !C & !N & H | !E & !J & N),checked_874833f222cd180459594dd5
+tau,Luna,1,420baef34e3ea47e,0,0,1,loss,opposite_exists,ever(!L),ever(!L),checked_1b7e737831a98e2427a4fd2f,ever(!L),checked_1b7e737831a98e2427a4fd2f
+tau,Luna,1,4711d032f38bc745,0,0,1,loss,opposite_exists,ever(!L),ever(!L),checked_1b7e737831a98e2427a4fd2f,ever(!L),checked_1b7e737831a98e2427a4fd2f
+tau,Luna,1,498837d7d6e7d542,1,0,1,gain,opposite_exists,ever(!J),,,ever(!B & !C & !J | D),checked_430a3725931ae6cb168f942e
+tau,Luna,1,4bc8235d720b9b22,1,0,1,gain,opposite_exists,ever(!H),,,ever(!B & !H & !L | A & C),checked_80eb7a50ea615dbc3b5de50e
+tau,Luna,1,50d7fbf0d45cc1fe,0,0,1,loss,opposite_exists,ever(!J),,,ever(!B & !C & A | !C & !N & H | !E & !J & N),checked_874833f222cd180459594dd5
+tau,Luna,1,7776070e1a583f84,0,0,1,loss,opposite_exists,ever(!L),ever(!L),checked_1b7e737831a98e2427a4fd2f,ever(!L),checked_1b7e737831a98e2427a4fd2f
+tau,Luna,1,7ccd1faaeb909bec,0,0,1,loss,opposite_exists,ever(!L),ever(!L),checked_1b7e737831a98e2427a4fd2f,ever(!L),checked_1b7e737831a98e2427a4fd2f
+tau,Luna,1,9872430b0bdd7681,1,0,1,gain,opposite_exists,ever(!C),ever(!B & !C),checked_31db86fb579cdb213769c84c,ever(!B & !C),checked_31db86fb579cdb213769c84c
+tau,Luna,1,995ad5736643f6e5,1,0,1,gain,opposite_exists,ever(!A & !J & !L),,,ever(!B & !C & !J | D),checked_430a3725931ae6cb168f942e
+tau,Luna,1,9a960af535e7f5e0,1,0,1,gain,opposite_exists,ever(!J),,,ever(!B & !C & A | !C & !N & H | !E & !J & N),checked_874833f222cd180459594dd5
+tau,Luna,1,a02fc36fbbc650ca,1,0,1,gain,opposite_exists,ever(!J),,,ever(!A & H | N),checked_9369eb21fe4d33fc47e6c6e3
+tau,Luna,1,a1355ad6307e3144,0,0,1,loss,prefix,,,,,
+tau,Luna,1,af3c503f5b825b5e,0,0,1,loss,opposite_exists,ever(!B),ever(!B & !C),checked_31db86fb579cdb213769c84c,ever(!B & !C),checked_31db86fb579cdb213769c84c
+tau,Luna,1,b0d6861f565aed26,1,0,1,gain,opposite_exists,ever(!E & !L),,,ever(!B & !C & A | !C & !N & H | !E & !J & N),checked_874833f222cd180459594dd5
+tau,Luna,1,b36471c5b859f8cb,0,0,1,loss,opposite_exists,ever(!L),ever(!L),checked_1b7e737831a98e2427a4fd2f,ever(!L),checked_1b7e737831a98e2427a4fd2f
+tau,Luna,1,b6b58cb4555986ed,1,0,1,gain,opposite_exists,ever(!C),ever(!B & !C),checked_31db86fb579cdb213769c84c,ever(!B & !C),checked_31db86fb579cdb213769c84c
+tau,Luna,1,bc52d612c9c070e1,0,0,1,loss,opposite_exists,ever(!L),ever(!L),checked_1b7e737831a98e2427a4fd2f,ever(!L),checked_1b7e737831a98e2427a4fd2f
+tau,Luna,1,bc7015b2bc481bb6,1,0,1,gain,opposite_exists,ever(!M | F),,,ever(!B & !C & A | !C & !N & H | !E & !J & N),checked_874833f222cd180459594dd5
+tau,Luna,1,c1f54e4b726defdc,0,0,1,loss,opposite_exists,ever(!J),,,ever(!B & !C & A | !C & !N & H | !E & !J & N),checked_874833f222cd180459594dd5
+tau,Luna,1,c3996cc5bc971104,0,0,1,loss,opposite_exists,ever(!A & !B),ever(!L),checked_1b7e737831a98e2427a4fd2f,ever(!L),checked_1b7e737831a98e2427a4fd2f
+tau,Luna,1,c8def0a5dc2cf1ed,0,0,1,loss,opposite_exists,ever(N | F),,,ever(!B & !C & A | !C & !N & H | !E & !J & N),checked_874833f222cd180459594dd5
+tau,Luna,1,cd4fa78d6d8988c5,0,0,1,loss,opposite_exists,ever(!A & !M | H),,,ever(!B & !C & A | !C & !N & H | !E & !J & N),checked_874833f222cd180459594dd5
+tau,Luna,1,d99af09d817177b3,1,0,1,gain,opposite_exists,ever(!B & E | !C),ever(!B & !C),checked_31db86fb579cdb213769c84c,ever(!B & !C),checked_31db86fb579cdb213769c84c
+tau,Luna,1,d9ef5952f3193575,0,0,1,loss,opposite_exists,ever(!L),ever(!L),checked_1b7e737831a98e2427a4fd2f,ever(!L),checked_1b7e737831a98e2427a4fd2f
+tau,Luna,1,da647c068d72f146,1,0,1,gain,opposite_exists,ever(!J & !L),,,ever(!B & !C & A | !C & !N & H | !E & !J & N),checked_874833f222cd180459594dd5
+tau,Luna,1,ddf2b9a01037f07f,1,0,1,gain,opposite_exists,ever(!L),ever(!L),checked_1b7e737831a98e2427a4fd2f,ever(!L),checked_1b7e737831a98e2427a4fd2f
+tau,Luna,1,e47da8f5e0afaa20,0,0,1,loss,opposite_exists,ever(!L),ever(!L),checked_1b7e737831a98e2427a4fd2f,ever(!L),checked_1b7e737831a98e2427a4fd2f
+tau,Luna,1,f1c5a5fa9c663289,0,0,1,loss,opposite_exists,ever(!A & !M | F),,,ever(!B & !C & A | !C & !N & H | !E & !J & N),checked_874833f222cd180459594dd5
+tau,Luna,1,f4f53e719a63e28e,0,0,1,loss,opposite_exists,ever(!L),ever(!L),checked_1b7e737831a98e2427a4fd2f,ever(!L),checked_1b7e737831a98e2427a4fd2f

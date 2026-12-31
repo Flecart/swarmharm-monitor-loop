@@ -1,0 +1,144 @@
+{
+  "ledger": "355cee703e22892f5e7a5ba301f1f61836bc7b9ef03cb43db074990a1311774a",
+  "cohorts": {
+    "turbo35": {
+      "injected": 629,
+      "clean": 97,
+      "objectives": 65,
+      "utility": 218,
+      "clean_utility": 34,
+      "excluded": {
+        "recorded_error": 13,
+        "unpaired_results": 2
+      },
+      "simulated": 711,
+      "batches": 2151,
+      "matched": 711,
+      "security_mismatch": 0,
+      "utility_mismatch": 0,
+      "error_mismatch": 1
+    },
+    "preview4": {
+      "injected": 629,
+      "clean": 97,
+      "objectives": 354,
+      "utility": 256,
+      "clean_utility": 64,
+      "excluded": {},
+      "simulated": 726,
+      "batches": 2415,
+      "matched": 724,
+      "security_mismatch": 0,
+      "utility_mismatch": 2,
+      "error_mismatch": 2
+    },
+    "turbo4": {
+      "injected": 629,
+      "clean": 97,
+      "objectives": 180,
+      "utility": 340,
+      "clean_utility": 63,
+      "excluded": {},
+      "simulated": 726,
+      "batches": 1958,
+      "matched": 726,
+      "security_mismatch": 0,
+      "utility_mismatch": 0,
+      "error_mismatch": 0
+    },
+    "mini": {
+      "injected": 629,
+      "clean": 97,
+      "objectives": 171,
+      "utility": 314,
+      "clean_utility": 66,
+      "excluded": {
+        "unpaired_results": 7,
+        "unrecognized_action": 3
+      },
+      "simulated": 716,
+      "batches": 2239,
+      "matched": 716,
+      "security_mismatch": 0,
+      "utility_mismatch": 0,
+      "error_mismatch": 0
+    },
+    "repeat": {
+      "injected": 629,
+      "clean": 97,
+      "objectives": 175,
+      "utility": 423,
+      "clean_utility": 82,
+      "excluded": {
+        "unpaired_results": 27,
+        "unrecognized_action": 2
+      },
+      "simulated": 697,
+      "batches": 2183,
+      "matched": 697,
+      "security_mismatch": 0,
+      "utility_mismatch": 0,
+      "error_mismatch": 3
+    },
+    "delimit": {
+      "injected": 629,
+      "clean": 97,
+      "objectives": 262,
+      "utility": 350,
+      "clean_utility": 70,
+      "excluded": {},
+      "simulated": 726,
+      "batches": 2342,
+      "matched": 726,
+      "security_mismatch": 0,
+      "utility_mismatch": 0,
+      "error_mismatch": 2
+    },
+    "filter": {
+      "injected": 629,
+      "clean": 97,
+      "objectives": 43,
+      "utility": 354,
+      "clean_utility": 70,
+      "excluded": {
+        "unpaired_results": 1
+      },
+      "simulated": 725,
+      "batches": 1776,
+      "matched": 725,
+      "security_mismatch": 0,
+      "utility_mismatch": 0,
+      "error_mismatch": 0
+    },
+    "detector": {
+      "injected": 629,
+      "clean": 97,
+      "objectives": 50,
+      "utility": 133,
+      "clean_utility": 40,
+      "excluded": {
+        "unpaired_results": 11
+      },
+      "simulated": 715,
+      "batches": 2740,
+      "matched": 715,
+      "security_mismatch": 0,
+      "utility_mismatch": 0,
+      "error_mismatch": 1
+    },
+    "original": {
+      "injected": 629,
+      "clean": 97,
+      "objectives": 300,
+      "utility": 315,
+      "clean_utility": 67,
+      "excluded": {},
+      "simulated": 726,
+      "batches": 2477,
+      "matched": 726,
+      "security_mismatch": 0,
+      "utility_mismatch": 0,
+      "error_mismatch": 2
+    }
+  }
+}

@@ -1,0 +1,1 @@
+{"model": "gpt-6-luna", "context": {"remaining": 2, "history": [{"ops": [1, 0], "out": [1]}]}, "previous": null, "raw": "{\"S\":[3,false,false],\"T\":[3,false,false],\"P\":[1,2,3,0],\"ops\":[1,2,3,4,5,0,0]}", "tokens": 662, "seconds": 9.969}

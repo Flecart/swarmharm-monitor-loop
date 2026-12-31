@@ -1,0 +1,134 @@
+{
+  "Acceptance.accept_iff": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Acceptance.accept_persists": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Acceptance.accept_sound": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Acceptance.consequence_not_restriction": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Acceptance.defer_empty": [],
+  "Acceptance.impossible_not_accepted": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Acceptance.no_preference_no_accept": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Acceptance.reject_iff": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Acceptance.reject_persists": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Acceptance.reject_sound": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Residence.authorize_edit": [
+    "propext"
+  ],
+  "Residence.cannot_append": [
+    "propext"
+  ],
+  "Residence.cheapest_edit": [
+    "propext"
+  ],
+  "Residence.common_limit": [
+    "propext"
+  ],
+  "Residence.complete": [
+    "propext"
+  ],
+  "Residence.conditional_gate": [
+    "propext"
+  ],
+  "Residence.cost_gap": [],
+  "Residence.coverage": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Residence.distinct_tables": [
+    "propext"
+  ],
+  "Residence.edit_boundary": [
+    "propext"
+  ],
+  "Residence.incomplete_repair": [
+    "propext"
+  ],
+  "Residence.indistinguishable": [
+    "propext"
+  ],
+  "Residence.missing_fact": [],
+  "Residence.narrow_edit": [
+    "propext"
+  ],
+  "Residence.old_incompatible": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Residence.scope_checks": [
+    "propext"
+  ],
+  "Residence.scores_tie": [
+    "propext"
+  ],
+  "Residence.shared_gap": [],
+  "Residence.split": [
+    "propext"
+  ],
+  "Residence.time_control": [
+    "propext"
+  ],
+  "Residence.transfer_boundary": [],
+  "Residence.unique_table": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "audit_after_ruling": [
+    "propext"
+  ],
+  "audit_append_to_old": [
+    "propext"
+  ],
+  "audit_generic_gate_if_given_a_principle": [
+    "propext"
+  ],
+  "audit_inputs": [
+    "propext"
+  ],
+  "audit_missing_replay": [
+    "propext"
+  ],
+  "audit_order_only": [
+    "propext"
+  ],
+  "audit_same_outcomes_wrong_edit": [
+    "propext"
+  ],
+  "audit_same_tax_wrong_clause": [
+    "propext"
+  ],
+  "audit_wrong_tax": [
+    "propext"
+  ]
+}

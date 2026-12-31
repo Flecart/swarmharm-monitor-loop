@@ -1,0 +1,63 @@
+\AIadd[cost]{How much search did the old failure save? We repeated the search from the states reached after \texttt{APABU}, counting a paired transition for each action tried in the order \texttt{ABPEQU}. Including replay, the seven separable interfaces took 85 transitions in total, against 968 from reset. On interface 0 the count rose from 174 to 179. Equivalence from a chosen state alone would leave other paths unchecked, so we kept the search from reset as the reference.}
+
+\section{\AIadd[audit]{Do models propose the revealing test?}}
+\subsection{\AIadd[audit]{One test from a fresh review}}
+\AIadd[audit]{We collected one response from each of the same three models on each of eight interfaces under four prompts, for 96 answers. Two prompts asked for the most important defect or unresolved requirement and a test. Each reviewer saw one program. We checked whether tests of the original program produced an overflow and whether tests of the repair retaining history distinguished it from the repair clearing history. A reviewer could raise a legitimate issue and score zero on this measure.}
+
+\AIadd[audit]{In the other two conditions we showed both repairs and asked for a shortest distinguishing string or a verdict of equivalence. The caller started at reset or immediately after \texttt{APABU}. The models received the code and actions without a transcript of the outputs. We executed the strings and checked lengths and equivalence answers against exhaustive search. We left the accompanying explanations ungraded.}
+
+\AIadd[extension]{In a post hoc analysis we truncated each original audit test at its first overflow, replayed it on the two surviving repairs and searched for a distinguishing continuation. If the test missed overflow, the procedure returned no result. This used no further model calls.}
+
+\begin{center}
+\AIadd[table]{\begin{tabular}{lrrrrr}
+\toprule
+Model&Overflow&Fresh&Extended&Reset&Prefix\\
+\midrule
+GPT-6.2 Astra&6/8&0/7&6/7&7/7&6/7\\
+GPT-6.2 Sol&8/8&0/7&7/7&7/7&7/7\\
+GPT-6 Luna&7/8&0/7&6/7&6/7&6/7\\
+\midrule
+Total&21/24&0/21&19/21&20/21&19/21\\
+\bottomrule
+\end{tabular}}
+\end{center}
+\AIadd[data]{Overflow counts original audits that triggered the defect. Fresh and Extended count any distinguishing test from a fresh audit of the repair and from extending an original failure, respectively. Reset and Prefix count shortest distinguishing tests when given both programs. The last four columns exclude interface 0, where all three models correctly answered that no test exists in response to each explicit prompt.}
+
+\AIadd[errors]{Given both programs, the models produced valid tests in 21 of 21 cases from reset and 20 of 21 after replay. Luna proposed \texttt{PU} after refusal in interface 4. P frees a slot but overwrites the saved item on both sides. E frees the slot without erasing the difference, so \texttt{EU} works. In another interface Astra proposed \texttt{EU} when a distinct error already made U sufficient. A valid test can take an unnecessary step.}
+
+\AIadd[limits]{Search turned 19 original examples into distinguishing tests. The other two failed to reach overflow. Starting from the recorded failure saved search effort, but we saw no corresponding improvement in model accuracy from supplying the prefix. Showing both programs also changed the question. A fresh reviewer might reasonably have asked whether expiry cancels undo.}
+
+\subsection{\AIadd[repeat]{What do reviewers find on a second look?}}
+\AIadd[repeat]{In a separate experiment we showed reviewers only the repair retaining history. This time we explicitly asked for a test on which a plausible alternative would give a different public result. We ran each proposed test on that repair and on each of the five rivals for the same interface. Of these 40 pairs, one was equivalent. We counted how many of the remaining 39 pairs the submitted tests distinguished. A single test could distinguish several rivals, even for reasons its author overlooked.}
+
+\AIadd[repeat]{Each call saw the request, code and round number and proposed one test of at most twelve actions from reset. Independent reviewers worked afresh. Challenge reviewers saw earlier reports and their public execution results for that interface and were asked to challenge them. Neither group saw the rivals, scores or remaining differences. We rotated the three models in the same order in both groups for up to six rounds. We stopped early on an interface only when both groups had distinguished every observable rival.}
+
+\AIadd[control]{The challenge reviewers led by 23 pairs to 15 before anyone had seen a previous test. The prompts already differed. In an exploratory control we therefore reused the first eight challenge answers and made 24 more calls with an empty history. We kept the challenge instructions, model order and observed stopping times. The prompt still referred to earlier turns.}
+\begin{center}
+\small
+\AIadd[rounds]{\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+&\multicolumn{6}{c}{Pairs distinguished by round} & Test\\
+\cmidrule(lr){2-7}
+Review & 1 & 2 & 3 & 4 & 5 & 6 & actions\\
+\midrule
+Challenge with history & 23 & 25 & 34 & 34 & 34 & 38 & 164\\
+Independent & 15 & 19 & 20 & 24 & 28 & 28 & 169\\
+Challenge with history withheld & 23 & 23 & 25 & 25 & 26 & 26 & 175\\
+\bottomrule
+\end{tabular}}
+\end{center}
+\AIadd[rounds]{Each row covers 32 tests. We carried the last score forward for interfaces that stopped early. Beyond the shared 23 pairs, challenge reviewers added 15 with history and three without it. The difference was concentrated in the four interfaces where expiry clears the record. On the other four, all three conditions found every observable difference. The cases share code, and we observed a single sequence of reviews per condition on each interface. These dependent observations, unequal contexts and a post hoc control preclude a general causal claim about access to earlier results.}
+
+\AIadd[units]{Two rivals, unconditional restoration and eviction, diverge from the reference on exactly the same trigger. Counting that trigger once per interface gives 30/31, 23/31 and 22/31 in table order. Restricting the comparison to the two repairs that passed all four checks gives 6/7, 5/7 and 4/7.}
+
+\section{\AIadd[limits]{When can we stop looking?}}
+\AIadd[case]{The challenge reviewers missed just one observable pair. On interface 2 their sixth test, \texttt{ABPBU}, ended with the first refusal. The queue held two copies of B. Both repairs returned \texttt{fail}. What would happen if the caller asked again?}
+
+\AIadd[case]{Three further calls saw the earlier reports and outcomes. They proposed \texttt{APQU}, \texttt{APPU} and \texttt{ABE}. None distinguished another pair. Including these attempts, the experiment used $64+24+3=91$ distinct responses. Breadth-first search found \texttt{AAPAUU}. The second undo returns \texttt{fail} if the record remains and \texttt{empty} if it was cleared. Appending U to the sixth test would have done equally well. Only with external search did coverage reach 39/39.}
+
+\AIadd[limits]{An independently written simulator checked the public observations, scores and stopping decisions. With all rivals available, it also found a shortest single test covering all 39 pairs, \texttt{APAUPAUQUEU}. The same short test works across this family, so coverage here gives little evidence about unfamiliar programs. Stopping after three rounds without a gain would have missed a distinction one action away.}
+
+\AIadd[limits]{Our reviewers never saw the rivals, yet their scores depended on which rivals we had written. A stronger test would ask each reviewer to propose two repairs, state which guarantees each protects and predict a difference before running either. A user could then judge whether that difference mattered.}
+
+\AIadd[limits]{We can now ask the user a precise question. After removing 1 from $[1,2]$ and inserting 3, should undo succeed and leave $[1,2,3]$, or may it refuse and leave $[2,3]$? Either answer is compatible with the bound and immediate undo. We kept restoration with room as a reversible default. The separate choice to retain a record after refusal has no public consequence on interface 0. Give the caller a distinct error for missing history and the very next undo can expose it.}

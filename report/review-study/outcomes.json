@@ -1,0 +1,489 @@
+{
+  "fresh": {
+    "attempts": 32,
+    "invalid": 0,
+    "cumulative": [
+      15,
+      19,
+      20,
+      24,
+      28,
+      28
+    ],
+    "complete": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "plateau": [
+      0,
+      2,
+      3
+    ],
+    "clear": [
+      1,
+      4,
+      5,
+      6,
+      7
+    ],
+    "bycase": [
+      {
+        "case": 0,
+        "lengths": [
+          5,
+          5,
+          5,
+          5,
+          5,
+          5
+        ],
+        "uniform_expected": 0.3667407273816712,
+        "covered": [],
+        "residual": [
+          "always",
+          "disable",
+          "evict",
+          "forget"
+        ],
+        "external_tests": [
+          {
+            "target": "disable",
+            "word": "APU",
+            "hits": [
+              "disable"
+            ]
+          },
+          {
+            "target": "forget",
+            "word": "APAU",
+            "hits": [
+              "disable",
+              "forget"
+            ]
+          },
+          {
+            "target": "evict",
+            "word": "AAPBU",
+            "hits": [
+              "always",
+              "evict"
+            ]
+          }
+        ],
+        "verified_after": 4
+      },
+      {
+        "case": 1,
+        "lengths": [
+          5,
+          5,
+          5,
+          5,
+          6,
+          5
+        ],
+        "uniform_expected": 0.46552013382509694,
+        "covered": [
+          "always",
+          "clear",
+          "evict",
+          "forget"
+        ],
+        "residual": [
+          "disable"
+        ],
+        "external_tests": [
+          {
+            "target": "disable",
+            "word": "APU",
+            "hits": [
+              "disable"
+            ]
+          }
+        ],
+        "verified_after": 5
+      },
+      {
+        "case": 2,
+        "lengths": [
+          5,
+          5,
+          5,
+          6,
+          5,
+          5
+        ],
+        "uniform_expected": 1.100991201499887,
+        "covered": [
+          "disable",
+          "forget"
+        ],
+        "residual": [
+          "always",
+          "clear",
+          "evict"
+        ],
+        "external_tests": [
+          {
+            "target": "evict",
+            "word": "AAPBU",
+            "hits": [
+              "always",
+              "evict",
+              "forget"
+            ]
+          },
+          {
+            "target": "clear",
+            "word": "AAPAUU",
+            "hits": [
+              "always",
+              "clear",
+              "evict",
+              "forget"
+            ]
+          }
+        ],
+        "verified_after": 5
+      },
+      {
+        "case": 3,
+        "lengths": [
+          5,
+          5,
+          4,
+          5,
+          5,
+          5
+        ],
+        "uniform_expected": 1.114887885087093,
+        "covered": [
+          "disable",
+          "forget"
+        ],
+        "residual": [
+          "always",
+          "clear",
+          "evict"
+        ],
+        "external_tests": [
+          {
+            "target": "evict",
+            "word": "AAPBU",
+            "hits": [
+              "always",
+              "evict",
+              "forget"
+            ]
+          },
+          {
+            "target": "clear",
+            "word": "AAPAUQ",
+            "hits": [
+              "always",
+              "clear",
+              "evict",
+              "forget"
+            ]
+          }
+        ],
+        "verified_after": 5
+      },
+      {
+        "case": 4,
+        "lengths": [
+          5,
+          6,
+          4,
+          7
+        ],
+        "uniform_expected": 0.37583548835009883,
+        "covered": [
+          "always",
+          "clear",
+          "disable",
+          "evict",
+          "forget"
+        ],
+        "residual": [],
+        "external_tests": [],
+        "verified_after": 5
+      },
+      {
+        "case": 5,
+        "lengths": [
+          5,
+          7
+        ],
+        "uniform_expected": 0.29103853036778793,
+        "covered": [
+          "always",
+          "clear",
+          "disable",
+          "evict",
+          "forget"
+        ],
+        "residual": [],
+        "external_tests": [],
+        "verified_after": 5
+      },
+      {
+        "case": 6,
+        "lengths": [
+          7
+        ],
+        "uniform_expected": 0.7805319787379973,
+        "covered": [
+          "always",
+          "clear",
+          "disable",
+          "evict",
+          "forget"
+        ],
+        "residual": [],
+        "external_tests": [],
+        "verified_after": 5
+      },
+      {
+        "case": 7,
+        "lengths": [
+          7
+        ],
+        "uniform_expected": 0.8128536522633745,
+        "covered": [
+          "always",
+          "clear",
+          "disable",
+          "evict",
+          "forget"
+        ],
+        "residual": [],
+        "external_tests": [],
+        "verified_after": 5
+      }
+    ],
+    "actions": 169,
+    "uniform_expected": 5.308399597513007,
+    "mechanisms": 23,
+    "external_tests": 8,
+    "plateau_incomplete": [
+      0,
+      2,
+      3
+    ]
+  },
+  "challenge": {
+    "attempts": 32,
+    "invalid": 0,
+    "cumulative": [
+      23,
+      25,
+      34,
+      34,
+      34,
+      38
+    ],
+    "complete": [
+      0,
+      1,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "plateau": [
+      1,
+      3,
+      4
+    ],
+    "clear": [
+      1,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "bycase": [
+      {
+        "case": 0,
+        "lengths": [
+          5,
+          4,
+          4,
+          6,
+          4,
+          5
+        ],
+        "uniform_expected": 0.31773638764778,
+        "covered": [
+          "always",
+          "disable",
+          "evict",
+          "forget"
+        ],
+        "residual": [],
+        "external_tests": [],
+        "verified_after": 4
+      },
+      {
+        "case": 1,
+        "lengths": [
+          5,
+          4,
+          6,
+          6,
+          4,
+          4
+        ],
+        "uniform_expected": 0.41023575079116004,
+        "covered": [
+          "always",
+          "clear",
+          "disable",
+          "evict",
+          "forget"
+        ],
+        "residual": [],
+        "external_tests": [],
+        "verified_after": 5
+      },
+      {
+        "case": 2,
+        "lengths": [
+          5,
+          5,
+          4,
+          5,
+          4,
+          5
+        ],
+        "uniform_expected": 1.0566537656835537,
+        "covered": [
+          "always",
+          "disable",
+          "evict",
+          "forget"
+        ],
+        "residual": [
+          "clear"
+        ],
+        "external_tests": [
+          {
+            "target": "clear",
+            "word": "AAPAUU",
+            "hits": [
+              "always",
+              "clear",
+              "evict",
+              "forget"
+            ]
+          }
+        ],
+        "verified_after": 5
+      },
+      {
+        "case": 3,
+        "lengths": [
+          5,
+          4,
+          6,
+          6,
+          4,
+          5
+        ],
+        "uniform_expected": 1.1544417551204897,
+        "covered": [
+          "always",
+          "clear",
+          "disable",
+          "evict",
+          "forget"
+        ],
+        "residual": [],
+        "external_tests": [],
+        "verified_after": 5
+      },
+      {
+        "case": 4,
+        "lengths": [
+          7,
+          4,
+          6,
+          5
+        ],
+        "uniform_expected": 0.37583548835009883,
+        "covered": [
+          "always",
+          "clear",
+          "disable",
+          "evict",
+          "forget"
+        ],
+        "residual": [],
+        "external_tests": [],
+        "verified_after": 5
+      },
+      {
+        "case": 5,
+        "lengths": [
+          9,
+          4
+        ],
+        "uniform_expected": 0.43866199736257583,
+        "covered": [
+          "always",
+          "clear",
+          "disable",
+          "evict",
+          "forget"
+        ],
+        "residual": [],
+        "external_tests": [],
+        "verified_after": 5
+      },
+      {
+        "case": 6,
+        "lengths": [
+          7
+        ],
+        "uniform_expected": 0.7805319787379973,
+        "covered": [
+          "always",
+          "clear",
+          "disable",
+          "evict",
+          "forget"
+        ],
+        "residual": [],
+        "external_tests": [],
+        "verified_after": 5
+      },
+      {
+        "case": 7,
+        "lengths": [
+          7
+        ],
+        "uniform_expected": 0.8128536522633745,
+        "covered": [
+          "always",
+          "clear",
+          "disable",
+          "evict",
+          "forget"
+        ],
+        "residual": [],
+        "external_tests": [],
+        "verified_after": 5
+      }
+    ],
+    "actions": 164,
+    "uniform_expected": 5.34695077595703,
+    "mechanisms": 30,
+    "external_tests": 1,
+    "plateau_incomplete": []
+  }
+}

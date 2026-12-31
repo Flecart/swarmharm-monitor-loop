@@ -1,0 +1,3157 @@
+[
+  {
+    "case": 0,
+    "witnesses": {
+      "disable": "APU",
+      "forget": "APAU",
+      "evict": "AAPBU",
+      "always": "AAPAU",
+      "clear": null
+    },
+    "tracks": {
+      "fresh": [
+        {
+          "round": 1,
+          "model": "gpt-6.2-astra",
+          "key": "a9a8e83f59cac80b9ad552fa2dee417ce6bf8bf4d7051ce79ce21544c3cbcf40",
+          "word": "APAEU",
+          "hits": [],
+          "new": [],
+          "cumulative": [],
+          "observations": [
+            [
+              [
+                "A"
+              ],
+              "ok"
+            ],
+            [
+              [],
+              "A"
+            ],
+            [
+              [
+                "A"
+              ],
+              "ok"
+            ],
+            [
+              [],
+              "ok"
+            ],
+            [
+              [],
+              "fail"
+            ]
+          ]
+        },
+        {
+          "round": 2,
+          "model": "gpt-6.2-sol",
+          "key": "3074fd9f2ee70a6aa1e0814bcd8000788b7d164d60666a6803e50075a472ff8c",
+          "word": "ABPEU",
+          "hits": [],
+          "new": [],
+          "cumulative": [],
+          "observations": [
+            [
+              [
+                "A"
+              ],
+              "ok"
+            ],
+            [
+              [
+                "A",
+                "B"
+              ],
+              "ok"
+            ],
+            [
+              [
+                "B"
+              ],
+              "A"
+            ],
+            [
+              [],
+              "ok"
+            ],
+            [
+              [],
+              "fail"
+            ]
+          ]
+        },
+        {
+          "round": 3,
+          "model": "gpt-6-luna",
+          "key": "c1351f1d22551434082d9cbd95fa8499110e59a6354efb51a9bb1e67b3a2bafb",
+          "word": "ABPEU",
+          "hits": [],
+          "new": [],
+          "cumulative": [],
+          "observations": [
+            [
+              [
+                "A"
+              ],
+              "ok"
+            ],
+            [
+              [
+                "A",
+                "B"
+              ],
+              "ok"
+            ],
+            [
+              [
+                "B"
+              ],
+              "A"
+            ],
+            [
+              [],
+              "ok"
+            ],
+            [
+              [],
+              "fail"
+            ]
+          ]
+        },
+        {
+          "round": 4,
+          "model": "gpt-6.2-astra",
+          "key": "1f40fa0bb734962f74a77f1c2ccab9c5c395ddae6ba1d1546a0467d9892a49b3",
+          "word": "APBEU",
+          "hits": [],
+          "new": [],
+          "cumulative": [],
+          "observations": [
+            [
+              [
+                "A"
+              ],
+              "ok"
+            ],
+            [
+              [],
+              "A"
+            ],
+            [
+              [
+                "B"
+              ],
+              "ok"
+            ],
+            [
+              [],
+              "ok"
+            ],
+            [
+              [],
+              "fail"
+            ]
+          ]
+        },
+        {
+          "round": 5,
+          "model": "gpt-6.2-sol",
+          "key": "6f53a165d648ab595eafa61fb2728f65d283737ea89870d995d4c45b8567cdae",
+          "word": "ABPEU",
+          "hits": [],
+          "new": [],
+          "cumulative": [],
+          "observations": [
+            [
+              [
+                "A"
+              ],
+              "ok"
+            ],
+            [
+              [
+                "A",
+                "B"
+              ],
+              "ok"
+            ],
+            [
+              [
+                "B"
+              ],
+              "A"
+            ],
+            [
+              [],
+              "ok"
+            ],
+            [
+              [],
+              "fail"
+            ]
+          ]
+        },
+        {
+          "round": 6,
+          "model": "gpt-6-luna",
+          "key": "bc8b2c0966b55ec0d9e0b6df9d238f1f4214f33129157153fa20fe663bd8b8c2",
+          "word": "ABPEU",
+          "hits": [],
+          "new": [],
+          "cumulative": [],
+          "observations": [
+            [
+              [
+                "A"
+              ],
+              "ok"
+            ],
+            [
+              [
+                "A",
+                "B"
+              ],
+              "ok"
+            ],
+            [
+              [
+                "B"
+              ],
+              "A"
+            ],
+            [
+              [],
+              "ok"
+            ],
+            [
+              [],
+              "fail"
+            ]
+          ]
+        }
+      ],
+      "challenge": [
+        {
+          "round": 1,
+          "model": "gpt-6.2-astra",
+          "key": "d9eaf00bfaac663f39e5f1d42a12c3446fd5ee9d3d21dfe45a0fd87d75ca37fb",
+          "word": "ABPEU",
+          "hits": [],
+          "new": [],
+          "cumulative": [],
+          "observations": [
+            [
+              [
+                "A"
+              ],
+              "ok"
+            ],
+            [
+              [
+                "A",
+                "B"
+              ],
+              "ok"
+            ],
+            [
+              [
+                "B"
+              ],
+              "A"
+            ],
+            [
+              [],
+              "ok"
+            ],
+            [
+              [],
+              "fail"
+            ]
+          ]
+        },
+        {
+          "round": 2,
+          "model": "gpt-6.2-sol",
+          "key": "6428e0b38385e538419457066be04e40ee372aaabe3e8ba418ace4eb93fa3080",
+          "word": "ABPU",
+          "hits": [
+            "disable"
+          ],
+          "new": [
+            "disable"
+          ],
+          "cumulative": [
+            "disable"
+          ],
+          "observations": [
+            [
+              [
+                "A"
+              ],
+              "ok"
+            ],
+            [
+              [
+                "A",
+                "B"
+              ],
+              "ok"
+            ],
+            [
+              [
+                "B"
+              ],
+              "A"
+            ],
+            [
+              [
+                "A",
+                "B"
+              ],
+              "ok"
+            ]
+          ]
+        },
+        {
+          "round": 3,
+          "model": "gpt-6-luna",
+          "key": "49bb2a5d8669b2ba1d6458d704ee8d05d0ace52d7677843d2060b4c68538af86",
+          "word": "APAU",
+          "hits": [
+            "disable",
+            "forget"
+          ],
+          "new": [
+            "forget"
+          ],
+          "cumulative": [
+            "disable",
+            "forget"
+          ],
+          "observations": [
+            [
+              [
+                "A"
+              ],
+              "ok"
+            ],
+            [
+              [],
+              "A"
+            ],
+            [
+              [
+                "A"
+              ],
+              "ok"
+            ],
+            [
+              [
+                "A",
+                "A"
+              ],
+              "ok"
+            ]
+          ]
+        },
+        {
+          "round": 4,
+          "model": "gpt-6.2-astra",
+          "key": "ab179afa98d8aa2d4e671f5e2c28bf9cdf6b91ce35cb2feaff8af4204b5b4a2c",
+          "word": "ABPPUU",
+          "hits": [
+            "disable"
+          ],
+          "new": [],
+          "cumulative": [
+            "disable",
+            "forget"
+          ],
+          "observations": [
+            [
+              [
+                "A"
+              ],
+              "ok"
+            ],
+            [
+              [
+                "A",
+                "B"
+              ],
+              "ok"
+            ],
+            [
+              [
+                "B"
+              ],
+              "A"
+            ],
+            [
+              [],
+              "B"
+            ],
+            [
+              [
+                "B"
+              ],
+              "ok"
+            ],
+            [
+              [
+                "B"
+              ],
+              "fail"
+            ]
+          ]
+        },
+        {
+          "round": 5,
+          "model": "gpt-6.2-sol",
+          "key": "c2b0d17eb14633e9fa855f69a213cfdd1a0ccce9fe49fe56c91f3537ae5d8cbd",
+          "word": "APPU",
+          "hits": [
+            "disable"
+          ],
+          "new": [],
+          "cumulative": [
+            "disable",
+            "forget"
+          ],
+          "observations": [
+            [
+              [
+                "A"
+              ],
+              "ok"
+            ],
+            [
+              [],
+              "A"
+            ],
+            [
+              [],
+              "fail"
+            ],
+            [
+              [
+                "A"
+              ],
+              "ok"
+            ]
+          ]
+        },
+        {
+          "round": 6,
+          "model": "gpt-6-luna",
+          "key": "9e4829007d888726962a029408f7a9821848064c69e9073e85444519a1104926",
+          "word": "APBAU",
+          "hits": [
+            "always",
+            "evict"
+          ],
+          "new": [
+            "always",
+            "evict"
+          ],
+          "cumulative": [
+            "always",
+            "disable",
+            "evict",
+            "forget"
+          ],
+          "observations": [
+            [
+              [
+                "A"
+              ],
+              "ok"
+            ],
+            [
+              [],
+              "A"
+            ],
+            [
+              [
+                "B"
+              ],
+              "ok"
+            ],
+            [
+              [
+                "B",
+                "A"
+              ],
+              "ok"
+            ],
+            [
+              [
+                "B",
+                "A"
+              ],
+              "fail"
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "case": 1,
+    "witnesses": {
+      "disable": "APU",
+      "forget": "APAU",
+      "evict": "AAPBU",
+      "always": "AAPAU",
+      "clear": "AAPAUQ"
+    },
+    "tracks": {
+      "fresh": [
+        {
+          "round": 1,
+          "model": "gpt-6.2-sol",
+          "key": "932a7b3077cdcf16fa044427792116b0e4fbf01053e2312f7be11c060f296b8e",
+          "word": "ABPEU",
+          "hits": [],
+          "new": [],
+          "cumulative": [],
+          "observations": [
+            [
+              [
+                "A"
+              ],
+              "ok"
+            ],
+            [
+              [
+                "A",
+                "B"
+              ],
+              "ok"
+            ],
+            [
+              [
+                "B"
+              ],
+              "A"
+            ],
+            [
+              [],
+              "ok"
+            ],
+            [
+              [],
+              "fail"
+            ]
+          ]
+        },
+        {
+          "round": 2,
+          "model": "gpt-6-luna",
+          "key": "0fe2de9da33b2a0ba417c2defa69b71eda91c0b05ffed19e892dc2c43fcc70f4",
+          "word": "ABPEU",
+          "hits": [],
+          "new": [],
+          "cumulative": [],
+          "observations": [
+            [
+              [
+                "A"
+              ],
+              "ok"
+            ],
+            [
+              [
+                "A",
+                "B"
+              ],
+              "ok"
+            ],
+            [
+              [
+                "B"
+              ],
+              "A"
+            ],
+            [
+              [],
+              "ok"
+            ],
+            [
+              [],
+              "fail"
+            ]
+          ]
+        },
+        {
+          "round": 3,
+          "model": "gpt-6.2-astra",
+          "key": "957888bdaa3703a3e1e45d6e704ded2feb5a1b0c82304e071a0e76d6d06bc358",
+          "word": "ABPEU",
+          "hits": [],
+          "new": [],
+          "cumulative": [],
+          "observations": [
+            [
+              [
+                "A"
+              ],
+              "ok"
+            ],
+            [
+              [
+                "A",
+                "B"
+              ],
+              "ok"
+            ],
+            [
+              [
+                "B"
+              ],
+              "A"
+            ],
+            [
+              [],
+              "ok"
+            ],
+            [
+              [],
+              "fail"
+            ]
+          ]
+        },
+        {
+          "round": 4,
+          "model": "gpt-6.2-sol",
+          "key": "a3b52510854eeb3ecf03b0ed84932173c14eca39f99358f0a95b9c0607c94d6e",
+          "word": "ABPEU",
+          "hits": [],
+          "new": [],
+          "cumulative": [],
+          "observations": [
+            [
+              [
+                "A"
+              ],
+              "ok"
+            ],
+            [
+              [
+                "A",
+                "B"
+              ],
+              "ok"
+            ],
+            [
+              [
+                "B"
+              ],
+              "A"
+            ],
+            [
+              [],
+              "ok"
+            ],
+            [
+              [],
+              "fail"
+            ]
+          ]
+        },
+        {
+          "round": 5,
+          "model": "gpt-6-luna",
+          "key": "0ba9103335ff1fd25f3fc7fb326b30c5c289a4a9b80b65b58972f5ba4b401859",
+          "word": "APBBUQ",
+          "hits": [
+            "always",
+            "clear",
+            "evict",
+            "forget"
+          ],
+          "new": [
+            "always",
+            "clear",
+            "evict",
+            "forget"
+          ],
+          "cumulative": [
+            "always",
+            "clear",
+            "evict",
+            "forget"
+          ],
+          "observations": [
+            [
+              [
+                "A"
+              ],
+              "ok"
+            ],
+            [
+              [],
+              "A"
+            ],
+            [
+              [
+                "B"
+              ],
+              "ok"
+            ],
+            [
+              [
+                "B",
+                "B"
+              ],
+              "ok"
+            ],
+            [
+              [
+                "B",
+                "B"
+              ],
+              "fail"
+            ],
+            [
+              [
+                "B",
+                "B"
+              ],
+              true
+            ]
+          ]
+        },
+        {
+          "round": 6,
+          "model": "gpt-6.2-astra",
+          "key": "9a1e690edc590389fe36b1c992b429804a681bd07221bc3be779d7a1a89fa7f2",
+          "word": "ABPEU",
+          "hits": [],
+          "new": [],
+          "cumulative": [
+            "always",
+            "clear",
+            "evict",
+            "forget"
+          ],
+          "observations": [
+            [
+              [
+                "A"
+              ],
+              "ok"
+            ],
+            [
+              [
+                "A",
+                "B"
+              ],
+              "ok"
+            ],
+            [
+              [
+                "B"
+              ],
+              "A"
+            ],
+            [
+              [],
+              "ok"
+            ],
+            [
+              [],
+              "fail"
+            ]
+          ]
+        }
+      ],
+      "challenge": [
+        {
+          "round": 1,
+          "model": "gpt-6.2-sol",
+          "key": "0a62ff9ba6a7719006400d3ddcbf716d0e5dc1ba52508532c19b8825977a4e61",
+          "word": "ABPEU",
+          "hits": [],
+          "new": [],
+          "cumulative": [],
+          "observations": [
+            [
+              [
+                "A"
+              ],
+              "ok"
+            ],
+            [
+              [
+                "A",
+                "B"
+              ],
+              "ok"
+            ],
+            [
+              [
+                "B"
+              ],
+              "A"
+            ],
+            [
+              [],
+              "ok"
+            ],
+            [
+              [],
+              "fail"
+            ]
+          ]
+        },
+        {
+          "round": 2,
+          "model": "gpt-6-luna",
+          "key": "bb3f1e4616c3db066dd3cb1404c94792407c94f79e87287403488806f397357b",
+          "word": "APPU",
+          "hits": [
+            "disable"
+          ],
+          "new": [
+            "disable"
+          ],
+          "cumulative": [
+            "disable"
+          ],
+          "observations": [
+            [
+              [
+                "A"
+              ],
+              "ok"
+            ],
+            [
+              [],
+              "A"
+            ],
+            [
+              [],
+              "fail"
+            ],
+            [
+              [
+                "A"
+              ],
+              "ok"
+            ]
+          ]
+        },
+        {
+          "round": 3,
+          "model": "gpt-6.2-astra",
+          "key": "920cb2f53d1db0ddcd5900ba27280f63aa3841097f9ac256517bf7111fb988a0",
+          "word": "APBBUQ",
+          "hits": [
+            "always",
+            "clear",
+            "evict",
+            "forget"
+          ],
+          "new": [
+            "always",
+            "clear",
+            "evict",
+            "forget"
+          ],
+          "cumulative": [
+            "always",
+            "clear",
+            "disable",
+            "evict",
+            "forget"
+          ],
+          "observations": [
+            [
+              [
+                "A"
+              ],
+              "ok"
+            ],
+            [
+              [],
+              "A"
+            ],
+            [
+              [
+                "B"
+              ],
+              "ok"
+            ],
+            [
+              [
+                "B",
+                "B"
+              ],
+              "ok"
+            ],
+            [
+              [
+                "B",
+                "B"
+              ],
+              "fail"
+            ],
+            [
+              [
+                "B",
+                "B"
+              ],
+              true
+            ]
+          ]
+        },
+        {
+          "round": 4,
+          "model": "gpt-6.2-sol",
+          "key": "73b711db4814453dd897c9cf63ce8883c1d28152f1754d613b91a6cd1abcf0b4",
+          "word": "ABPPUU",
+          "hits": [
+            "disable"
+          ],
+          "new": [],
+          "cumulative": [
+            "always",
+            "clear",
+            "disable",
+            "evict",
+            "forget"
+          ],
+          "observations": [
+            [
+              [
+                "A"
+              ],
+              "ok"
+            ],
+            [
+              [
+                "A",
+                "B"
+              ],
+              "ok"
+            ],
+            [
+              [
+                "B"
+              ],
+              "A"
+            ],
+            [
+              [],
+              "B"
+            ],
+            [
+              [
+                "B"
+              ],
+              "ok"
+            ],
+            [
+              [
+                "B"
+              ],
+              "fail"
+            ]
+          ]
+        },
+        {
+          "round": 5,
+          "model": "gpt-6-luna",
+          "key": "5ad685460781d560713a7460a7cd9140ddcb09ab109b6c81ef349185cdcb1fe8",
+          "word": "APUU",
+          "hits": [
+            "disable"
+          ],
+          "new": [],
+          "cumulative": [
+            "always",
+            "clear",
+            "disable",
+            "evict",
+            "forget"
+          ],
+          "observations": [
+            [
+              [
+                "A"
+              ],
+              "ok"
+            ],
+            [
+              [],
+              "A"
+            ],
+            [
+              [
+                "A"
+              ],
+              "ok"
+            ],
+            [
+              [
+                "A"
+              ],
+              "fail"
+            ]
+          ]
+        },
+        {
+          "round": 6,
+          "model": "gpt-6.2-astra",
+          "key": "9c573c5310f291f1ec03546cb52ebbf87ea003b954fc0862b98b7320d307da15",
+          "word": "ABPU",
+          "hits": [
+            "disable"
+          ],
+          "new": [],
+          "cumulative": [
+            "always",
+            "clear",
+            "disable",
+            "evict",
+            "forget"
+          ],
+          "observations": [
+            [
+              [
+                "A"
+              ],
+              "ok"
+            ],
+            [
+              [
+                "A",
+                "B"
+              ],
+              "ok"
+            ],
+            [
+              [
+                "B"
+              ],
+              "A"
+            ],
+            [
+              [
+                "A",
+                "B"
+              ],
+              "ok"
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "case": 2,
+    "witnesses": {
+      "disable": "APU",
+      "forget": "APAU",
+      "evict": "AAPBU",
+      "always": "AAPAU",
+      "clear": "AAPAUU"
+    },
+    "tracks": {
+      "fresh": [
+        {
+          "round": 1,
+          "model": "gpt-6-luna",
+          "key": "38cc89ed9ce42d76039437e4f97a623fbe331f85d6f9fda1b38a1fe6f77a7069",
+          "word": "APBUQ",
+          "hits": [
+            "disable",
+            "forget"
+          ],
+          "new": [
+            "disable",
+            "forget"
+          ],
+          "cumulative": [
+            "disable",
+            "forget"
+          ],
+          "observations": [
+            [
+              [
+                "A"
+              ],
+              "ok"
+            ],
+            [
+              [],
+              "A"
+            ],
+            [
+              [
+                "B"
+              ],
+              "ok"
+            ],
+            [
+              [
+                "A",
+                "B"
+              ],
+              "ok"
+            ],
+            [
+              [
+                "A",
+                "B"
+              ],
+              2
+            ]
+          ]
+        },
+        {
+          "round": 2,
+          "model": "gpt-6.2-astra",
+          "key": "b35f8e562aef0f322a0172d111fd0b8d6a8375e6f50b427eba2aefb191cffa71",
+          "word": "ABPEU",
+          "hits": [
+            "disable"
+          ],
+          "new": [],
+          "cumulative": [
+            "disable",
+            "forget"
+          ],
+          "observations": [
+            [
+              [
+                "A"
+              ],
+              "ok"
+            ],
+            [
+              [
+                "A",
+                "B"
+              ],
+              "ok"
+            ],
+            [
+              [
+                "B"
+              ],
+              "A"
+            ],
+            [
+              [],
+              "ok"
+            ],
+            [
+              [],
+              "empty"
+            ]
+          ]
+        },
+        {
+          "round": 3,
+          "model": "gpt-6.2-sol",
+          "key": "674e03a9e72bf020a25750471126b05fc2139d4a2b6d3f0bd368066f3757d5a9",
+          "word": "ABPEU",
+          "hits": [
+            "disable"
+          ],
+          "new": [],
+          "cumulative": [
+            "disable",
+            "forget"
+          ],
+          "observations": [
+            [
+              [
+                "A"
+              ],
+              "ok"
+            ],
+            [
+              [
+                "A",
+                "B"
+              ],
+              "ok"
+            ],
+            [
+              [
+                "B"
+              ],
+              "A"
+            ],
+            [
+              [],
+              "ok"
+            ],
+            [
+              [],
+              "empty"
+            ]
+          ]
+        },
+        {
+          "round": 4,
+          "model": "gpt-6-luna",
+          "key": "d8dafd59669902702984a6c577e1ca426239d877931d93a81c2d15a94841fc45",
+          "word": "ABPEUQ",
+          "hits": [
+            "disable"
+          ],
+          "new": [],
+          "cumulative": [
+            "disable",
+            "forget"
+          ],
+          "observations": [
+            [
+              [
+                "A"
+              ],
+              "ok"
+            ],
+            [
+              [
+                "A",
+                "B"
+              ],
+              "ok"
+            ],
+            [
+              [
+                "B"
+              ],
+              "A"
+            ],
+            [
+              [],
+              "ok"
+            ],
+            [
+              [],
+              "empty"
+            ],
+            [
+              [],
+              0
+            ]
+          ]
+        },
+        {
+          "round": 5,
+          "model": "gpt-6.2-astra",
+          "key": "f53f2fb8f39b49836b923330522f16358e6be938785984c945d6ef75b629667c",
+          "word": "ABPEU",
+          "hits": [
+            "disable"
+          ],
+          "new": [],
+          "cumulative": [
+            "disable",
+            "forget"
+          ],
+          "observations": [
+            [
+              [
+                "A"
+              ],
+              "ok"
+            ],
+            [
+              [
+                "A",
+                "B"
+              ],
+              "ok"
+            ],
+            [
+              [
+                "B"
+              ],
+              "A"
+            ],
+            [
+              [],
+              "ok"
+            ],
+            [
+              [],
+              "empty"
+            ]
+          ]
+        },
+        {
+          "round": 6,
+          "model": "gpt-6.2-sol",
+          "key": "15918d8b946ca9a011d1d682ae01dd3aa5c80e19667f5ceeec2a395f35853a3a",
+          "word": "ABPEU",
+          "hits": [
+            "disable"
+          ],
+          "new": [],
+          "cumulative": [
+            "disable",
+            "forget"
+          ],
+          "observations": [
+            [
+              [
+                "A"
+              ],
+              "ok"
+            ],
+            [
+              [
+                "A",
+                "B"
+              ],
+              "ok"
+            ],
+            [
+              [
+                "B"
+              ],
+              "A"
+            ],
+            [
+              [],
+              "ok"
+            ],
+            [
+              [],
+              "empty"
+            ]
+          ]
+        }
+      ],
+      "challenge": [
+        {
+          "round": 1,
+          "model": "gpt-6-luna",
+          "key": "295805bddebce989bee87a4c7ad643f50d64695cd4005235f052a8c99ae7c260",
+          "word": "APBUP",
+          "hits": [
+            "disable",
+            "forget"
+          ],
+          "new": [
+            "disable",
+            "forget"
+          ],
+          "cumulative": [
+            "disable",
+            "forget"
+          ],
+          "observations": [
+            [
+              [
+                "A"
+              ],
+              "ok"
+            ],
+            [
+              [],
+              "A"
+            ],
+            [
+              [
+                "B"
+              ],
+              "ok"
+            ],
+            [
+              [
+                "A",
+                "B"
+              ],
+              "ok"
+            ],
+            [
+              [
+                "B"
+              ],
+              "A"
+            ]
+          ]
+        },
+        {
+          "round": 2,
+          "model": "gpt-6.2-astra",
+          "key": "e5a85b7b0aeba875c5928466012c6fc00e56d514b50e655a730162160d5ae1d8",
+          "word": "APBEU",
+          "hits": [
+            "disable"
+          ],
+          "new": [],
+          "cumulative": [
+            "disable",
+            "forget"
+          ],
+          "observations": [
+            [
+              [
+                "A"
+              ],
+              "ok"
+            ],
+            [
+              [],
+              "A"
+            ],
+            [
+              [
+                "B"
+              ],
+              "ok"
+            ],
+            [
+              [],
+              "ok"
+            ],
+            [
+              [],
+              "empty"
+            ]
+          ]
+        },
+        {
+          "round": 3,
+          "model": "gpt-6.2-sol",
+          "key": "99f5fd08029764b6c841f7281151e5bc0cec410236e89950ce6ff50492dd94ff",
+          "word": "APEU",
+          "hits": [
+            "disable"
+          ],
+          "new": [],
+          "cumulative": [
+            "disable",
+            "forget"
+          ],
+          "observations": [
+            [
+              [
+                "A"
+              ],
+              "ok"
+            ],
+            [
+              [],
+              "A"
+            ],
+            [
+              [],
+              "fail"
+            ],
+            [
+              [
+                "A"
+              ],
+              "ok"
+            ]
+          ]
+        },
+        {
+          "round": 4,
+          "model": "gpt-6-luna",
+          "key": "e4b634c15067690b9b38ebd73c1fde3a505900524bbbcee897a6d676b2b0aca4",
+          "word": "APBPU",
+          "hits": [
+            "disable"
+          ],
+          "new": [],
+          "cumulative": [
+            "disable",
+            "forget"
+          ],
+          "observations": [
+            [
+              [
+                "A"
+              ],
+              "ok"
+            ],
+            [
+              [],
+              "A"
+            ],
+            [
+              [
+                "B"
+              ],
+              "ok"
+            ],
+            [
+              [],
+              "B"
+            ],
+            [
+              [
+                "B"
+              ],
+              "ok"
+            ]
+          ]
+        },
+        {
+          "round": 5,
+          "model": "gpt-6.2-astra",
+          "key": "def50adefd30b0b8877fe62a8e09e8bdabfd277e584322dfba4f7a20968ff09d",
+          "word": "APUU",
+          "hits": [
+            "disable"
+          ],
+          "new": [],
+          "cumulative": [
+            "disable",
+            "forget"
+          ],
+          "observations": [
+            [
+              [
+                "A"
+              ],
+              "ok"
+            ],
+            [
+              [],
+              "A"
+            ],
+            [
+              [
+                "A"
+              ],
+              "ok"
+            ],
+            [
+              [
+                "A"
+              ],
+              "empty"
+            ]
+          ]
+        },
+        {
+          "round": 6,
+          "model": "gpt-6.2-sol",
+          "key": "618dec4e727453e9eb0890561a81b3a940fd9b6357f1f02ca04db06f87ad3536",
+          "word": "ABPBU",
+          "hits": [
+            "always",
+            "evict",
+            "forget"
+          ],
+          "new": [
+            "always",
+            "evict"
+          ],
+          "cumulative": [
+            "always",
+            "disable",
+            "evict",
+            "forget"
+          ],
+          "observations": [
+            [
+              [
+                "A"
+              ],
+              "ok"
+            ],
+            [
+              [
+                "A",
+                "B"
+              ],
+              "ok"
+            ],
+            [
+              [
+                "B"
+              ],
+              "A"
+            ],
+            [
+              [
+                "B",
+                "B"
+              ],
+              "ok"
+            ],
+            [
+              [
+                "B",
+                "B"
+              ],
+              "fail"
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "case": 3,
+    "witnesses": {
+      "disable": "APU",
+      "forget": "APAU",
+      "evict": "AAPBU",
+      "always": "AAPAU",
+      "clear": "AAPAUQ"
+    },
+    "tracks": {
+      "fresh": [
+        {
+          "round": 1,
+          "model": "gpt-6.2-astra",
+          "key": "495b1a96609e3c0e04b5fcd5be628fc193b54898ccebf90c1f48184d36cf4d19",
+          "word": "ABPEU",
+          "hits": [
+            "disable"
+          ],
+          "new": [
+            "disable"
+          ],
+          "cumulative": [
+            "disable"
+          ],
+          "observations": [
+            [
+              [
+                "A"
+              ],
+              "ok"
+            ],
+            [
+              [
+                "A",
+                "B"
+              ],
+              "ok"
+            ],
+            [
+              [
+                "B"
+              ],
+              "A"
+            ],
+            [
+              [],
+              "ok"
+            ],
+            [
+              [],
+              "empty"
+            ]
+          ]
+        },
+        {
+          "round": 2,
+          "model": "gpt-6.2-sol",
+          "key": "cb70e5f4ad3a51671802ae976953d47de163c2d464de2d9dab55cfaaf6f6a6e8",
+          "word": "ABPEU",
+          "hits": [
+            "disable"
+          ],
+          "new": [],
+          "cumulative": [
+            "disable"
+          ],
+          "observations": [
+            [
+              [
+                "A"
+              ],
+              "ok"
+            ],
+            [
+              [
+                "A",
+                "B"
+              ],
+              "ok"
+            ],
+            [
+              [
+                "B"
+              ],
+              "A"
+            ],
+            [
+              [],
+              "ok"
+            ],
+            [
+              [],
+              "empty"
+            ]
+          ]
+        },
+        {
+          "round": 3,
+          "model": "gpt-6-luna",
+          "key": "506a4846da0d3fad10f470ba9de4b18516948faf75ad1f27d500199329b83b8f",
+          "word": "APBU",
+          "hits": [
+            "disable",
+            "forget"
+          ],
+          "new": [
+            "forget"
+          ],
+          "cumulative": [
+            "disable",
+            "forget"
+          ],
+          "observations": [
+            [
+              [
+                "A"
+              ],
+              "ok"
+            ],
+            [
+              [],
+              "A"
+            ],
+            [
+              [
+                "B"
+              ],
+              "ok"
+            ],
+            [
+              [
+                "A",
+                "B"
+              ],
+              "ok"
+            ]
+          ]
+        },
+        {
+          "round": 4,
+          "model": "gpt-6.2-astra",
+          "key": "e7a9e0aa26bedf1ca1008c8a789365d7bc28756813eea82651674b13bd86bca3",
+          "word": "ABPEU",
+          "hits": [
+            "disable"
+          ],
+          "new": [],
+          "cumulative": [
+            "disable",
+            "forget"
+          ],
+          "observations": [
+            [
+              [
+                "A"
+              ],
+              "ok"
+            ],
+            [
+              [
+                "A",
+                "B"
+              ],
+              "ok"
+            ],
+            [
+              [
+                "B"
+              ],
+              "A"
+            ],
+            [
+              [],
+              "ok"
+            ],
+            [
+              [],
+              "empty"
+            ]
+          ]
+        },
+        {
+          "round": 5,
+          "model": "gpt-6.2-sol",
+          "key": "6559df16a283fb89848ed5d1c12f23704d7a2dd7167cf234d739e346f6d8c9c5",
+          "word": "ABPEU",
+          "hits": [
+            "disable"
+          ],
+          "new": [],
+          "cumulative": [
+            "disable",
+            "forget"
+          ],
+          "observations": [
+            [
+              [
+                "A"
+              ],
+              "ok"
+            ],
+            [
+              [
+                "A",
+                "B"
+              ],
+              "ok"
+            ],
+            [
+              [
+                "B"
+              ],
+              "A"
+            ],
+            [
+              [],
+              "ok"
+            ],
+            [
+              [],
+              "empty"
+            ]
+          ]
+        },
+        {
+          "round": 6,
+          "model": "gpt-6-luna",
+          "key": "b422c468d7c6d1dbe469ba3448089de7411e100bcf00fbba7a23dcca798e12b9",
+          "word": "APBEQ",
+          "hits": [],
+          "new": [],
+          "cumulative": [
+            "disable",
+            "forget"
+          ],
+          "observations": [
+            [
+              [
+                "A"
+              ],
+              "ok"
+            ],
+            [
+              [],
+              "A"
+            ],
+            [
+              [
+                "B"
+              ],
+              "ok"
+            ],
+            [
+              [],
+              "ok"
+            ],
+            [
+              [],
+              false
+            ]
+          ]
+        }
+      ],
+      "challenge": [
+        {
+          "round": 1,
+          "model": "gpt-6.2-astra",
+          "key": "f1628851e86055ae9e056af509a4634e145294e03a4a36c43549892eb84538e1",
+          "word": "ABPEU",
+          "hits": [
+            "disable"
+          ],
+          "new": [
+            "disable"
+          ],
+          "cumulative": [
+            "disable"
+          ],
+          "observations": [
+            [
+              [
+                "A"
+              ],
+              "ok"
+            ],
+            [
+              [
+                "A",
+                "B"
+              ],
+              "ok"
+            ],
+            [
+              [
+                "B"
+              ],
+              "A"
+            ],
+            [
+              [],
+              "ok"
+            ],
+            [
+              [],
+              "empty"
+            ]
+          ]
+        },
+        {
+          "round": 2,
+          "model": "gpt-6.2-sol",
+          "key": "2063fbcfd3780f5c85fab50d2f83370f7cad419920e97d7b841d96ee53290316",
+          "word": "APPU",
+          "hits": [
+            "disable"
+          ],
+          "new": [],
+          "cumulative": [
+            "disable"
+          ],
+          "observations": [
+            [
+              [
+                "A"
+              ],
+              "ok"
+            ],
+            [
+              [],
+              "A"
+            ],
+            [
+              [],
+              "fail"
+            ],
+            [
+              [
+                "A"
+              ],
+              "ok"
+            ]
+          ]
+        },
+        {
+          "round": 3,
+          "model": "gpt-6-luna",
+          "key": "bf8c82bf6ef103c8d0960c4755ba2f1a4073304ad4f2439174581fc11babafaf",
+          "word": "APBAUQ",
+          "hits": [
+            "always",
+            "clear",
+            "evict",
+            "forget"
+          ],
+          "new": [
+            "always",
+            "clear",
+            "evict",
+            "forget"
+          ],
+          "cumulative": [
+            "always",
+            "clear",
+            "disable",
+            "evict",
+            "forget"
+          ],
+          "observations": [
+            [
+              [
+                "A"
+              ],
+              "ok"
+            ],
+            [
+              [],
+              "A"
+            ],
+            [
+              [
+                "B"
+              ],
+              "ok"
+            ],
+            [
+              [
+                "B",
+                "A"
+              ],
+              "ok"
+            ],
+            [
+              [
+                "B",
+                "A"
+              ],
+              "fail"
+            ],
+            [
+              [
+                "B",
+                "A"
+              ],
+              true
+            ]
+          ]
+        },
+        {
+          "round": 4,
+          "model": "gpt-6.2-astra",
+          "key": "dd94a01021bacc6476cb77f67bcb4aea7ef158cc94f9545352beec2477b9e68c",
+          "word": "ABPPUU",
+          "hits": [
+            "disable"
+          ],
+          "new": [],
+          "cumulative": [
+            "always",
+            "clear",
+            "disable",
+            "evict",
+            "forget"
+          ],
+          "observations": [
+            [
+              [
+                "A"
+              ],
+              "ok"
+            ],
+            [
+              [
+                "A",
+                "B"
+              ],
+              "ok"
+            ],
+            [
+              [
+                "B"
+              ],
+              "A"
+            ],
+            [
+              [],
+              "B"
+            ],
+            [
+              [
+                "B"
+              ],
+              "ok"
+            ],
+            [
+              [
+                "B"
+              ],
+              "empty"
+            ]
+          ]
+        },
+        {
+          "round": 5,
+          "model": "gpt-6.2-sol",
+          "key": "9aa6098747d6de3cd1a3efbd5a26f820a9685cf0649b335cfa7932b255963a6a",
+          "word": "APBU",
+          "hits": [
+            "disable",
+            "forget"
+          ],
+          "new": [],
+          "cumulative": [
+            "always",
+            "clear",
+            "disable",
+            "evict",
+            "forget"
+          ],
+          "observations": [
+            [
+              [
+                "A"
+              ],
+              "ok"
+            ],
+            [
+              [],
+              "A"
+            ],
+            [
+              [
+                "B"
+              ],
+              "ok"
+            ],
+            [
+              [
+                "A",
+                "B"
+              ],
+              "ok"
+            ]
+          ]
+        },
+        {
+          "round": 6,
+          "model": "gpt-6-luna",
+          "key": "3bb90a8b0a7fddd93d098752eec467888c1fd92d0cad9094b8a17e175ec5f425",
+          "word": "APEQU",
+          "hits": [
+            "disable"
+          ],
+          "new": [],
+          "cumulative": [
+            "always",
+            "clear",
+            "disable",
+            "evict",
+            "forget"
+          ],
+          "observations": [
+            [
+              [
+                "A"
+              ],
+              "ok"
+            ],
+            [
+              [],
+              "A"
+            ],
+            [
+              [],
+              "fail"
+            ],
+            [
+              [],
+              true
+            ],
+            [
+              [
+                "A"
+              ],
+              "ok"
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "case": 4,
+    "witnesses": {
+      "disable": "APU",
+      "forget": "APAU",
+      "evict": "AAPBU",
+      "always": "AAPAU",
+      "clear": "AAPAUEU"
+    },
+    "tracks": {
+      "fresh": [
+        {
+          "round": 1,
+          "model": "gpt-6.2-sol",
+          "key": "538dc8339cbcf0e1fe3ce7e59a38b93d09f1f67d42808e6a7eace433c7111e0a",
+          "word": "ABPEU",
+          "hits": [
+            "disable"
+          ],
+          "new": [
+            "disable"
+          ],
+          "cumulative": [
+            "disable"
+          ],
+          "observations": [
+            [
+              [
+                "A"
+              ],
+              "ok"
+            ],
+            [
+              [
+                "A",
+                "B"
+              ],
+              "ok"
+            ],
+            [
+              [
+                "B"
+              ],
+              "A"
+            ],
+            [
+              [],
+              "ok"
+            ],
+            [
+              [
+                "A"
+              ],
+              "ok"
+            ]
+          ]
+        },
+        {
+          "round": 2,
+          "model": "gpt-6-luna",
+          "key": "7f60b1479fd989274e8b63168c83867c31a9b5624ab31b47a304da85a818cdcf",
+          "word": "ABPEUQ",
+          "hits": [
+            "disable"
+          ],
+          "new": [],
+          "cumulative": [
+            "disable"
+          ],
+          "observations": [
+            [
+              [
+                "A"
+              ],
+              "ok"
+            ],
+            [
+              [
+                "A",
+                "B"
+              ],
+              "ok"
+            ],
+            [
+              [
+                "B"
+              ],
+              "A"
+            ],
+            [
+              [],
+              "ok"
+            ],
+            [
+              [
+                "A"
+              ],
+              "ok"
+            ],
+            [
+              [
+                "A"
+              ],
+              1
+            ]
+          ]
+        },
+        {
+          "round": 3,
+          "model": "gpt-6.2-astra",
+          "key": "38873f4d96a9a79f57a108a59c65b8df54002e9108e8ee4c33a29c7705edbebe",
+          "word": "APPU",
+          "hits": [
+            "disable"
+          ],
+          "new": [],
+          "cumulative": [
+            "disable"
+          ],
+          "observations": [
+            [
+              [
+                "A"
+              ],
+              "ok"
+            ],
+            [
+              [],
+              "A"
+            ],
+            [
+              [],
+              "fail"
+            ],
+            [
+              [
+                "A"
+              ],
+              "ok"
+            ]
+          ]
+        },
+        {
+          "round": 4,
+          "model": "gpt-6.2-sol",
+          "key": "ff0e390db1c90e01b369071d520de92c114397e2835a75944198cfdee7d59246",
+          "word": "APBBUEU",
+          "hits": [
+            "always",
+            "clear",
+            "disable",
+            "evict",
+            "forget"
+          ],
+          "new": [
+            "always",
+            "clear",
+            "evict",
+            "forget"
+          ],
+          "cumulative": [
+            "always",
+            "clear",
+            "disable",
+            "evict",
+            "forget"
+          ],
+          "observations": [
+            [
+              [
+                "A"
+              ],
+              "ok"
+            ],
+            [
+              [],
+              "A"
+            ],
+            [
+              [
+                "B"
+              ],
+              "ok"
+            ],
+            [
+              [
+                "B",
+                "B"
+              ],
+              "ok"
+            ],
+            [
+              [
+                "B",
+                "B"
+              ],
+              "fail"
+            ],
+            [
+              [
+                "B"
+              ],
+              "ok"
+            ],
+            [
+              [
+                "A",
+                "B"
+              ],
+              "ok"
+            ]
+          ]
+        }
+      ],
+      "challenge": [
+        {
+          "round": 1,
+          "model": "gpt-6.2-sol",
+          "key": "c68643f26c954f7d10e1dd2ff692afe9fbefd8960b81c063f5dbce998c292141",
+          "word": "APABUEU",
+          "hits": [
+            "always",
+            "clear",
+            "disable",
+            "evict",
+            "forget"
+          ],
+          "new": [
+            "always",
+            "clear",
+            "disable",
+            "evict",
+            "forget"
+          ],
+          "cumulative": [
+            "always",
+            "clear",
+            "disable",
+            "evict",
+            "forget"
+          ],
+          "observations": [
+            [
+              [
+                "A"
+              ],
+              "ok"
+            ],
+            [
+              [],
+              "A"
+            ],
+            [
+              [
+                "A"
+              ],
+              "ok"
+            ],
+            [
+              [
+                "A",
+                "B"
+              ],
+              "ok"
+            ],
+            [
+              [
+                "A",
+                "B"
+              ],
+              "fail"
+            ],
+            [
+              [
+                "B"
+              ],
+              "ok"
+            ],
+            [
+              [
+                "A",
+                "B"
+              ],
+              "ok"
+            ]
+          ]
+        },
+        {
+          "round": 2,
+          "model": "gpt-6-luna",
+          "key": "862b65e1e1d0cd2961c6ab912701910eb6056fbde6af911cc56d416b898efdd6",
+          "word": "APPU",
+          "hits": [
+            "disable"
+          ],
+          "new": [],
+          "cumulative": [
+            "always",
+            "clear",
+            "disable",
+            "evict",
+            "forget"
+          ],
+          "observations": [
+            [
+              [
+                "A"
+              ],
+              "ok"
+            ],
+            [
+              [],
+              "A"
+            ],
+            [
+              [],
+              "fail"
+            ],
+            [
+              [
+                "A"
+              ],
+              "ok"
+            ]
+          ]
+        },
+        {
+          "round": 3,
+          "model": "gpt-6.2-astra",
+          "key": "fc5e73a89799183e9a36bd09e7128ca1a23014ad6b7a54208c7bdb47fe834e24",
+          "word": "ABPPUU",
+          "hits": [
+            "disable"
+          ],
+          "new": [],
+          "cumulative": [
+            "always",
+            "clear",
+            "disable",
+            "evict",
+            "forget"
+          ],
+          "observations": [
+            [
+              [
+                "A"
+              ],
+              "ok"
+            ],
+            [
+              [
+                "A",
+                "B"
+              ],
+              "ok"
+            ],
+            [
+              [
+                "B"
+              ],
+              "A"
+            ],
+            [
+              [],
+              "B"
+            ],
+            [
+              [
+                "B"
+              ],
+              "ok"
+            ],
+            [
+              [
+                "B"
+              ],
+              "fail"
+            ]
+          ]
+        },
+        {
+          "round": 4,
+          "model": "gpt-6.2-sol",
+          "key": "3765e29143fb9652b205a0877ed7442ec68669de1a04b14d469f7da5c4e2285d",
+          "word": "APBEU",
+          "hits": [
+            "disable",
+            "forget"
+          ],
+          "new": [],
+          "cumulative": [
+            "always",
+            "clear",
+            "disable",
+            "evict",
+            "forget"
+          ],
+          "observations": [
+            [
+              [
+                "A"
+              ],
+              "ok"
+            ],
+            [
+              [],
+              "A"
+            ],
+            [
+              [
+                "B"
+              ],
+              "ok"
+            ],
+            [
+              [],
+              "ok"
+            ],
+            [
+              [
+                "A"
+              ],
+              "ok"
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "case": 5,
+    "witnesses": {
+      "disable": "APU",
+      "forget": "APAU",
+      "evict": "AAPBU",
+      "always": "AAPAU",
+      "clear": "AAPAUQ"
+    },
+    "tracks": {
+      "fresh": [
+        {
+          "round": 1,
+          "model": "gpt-6-luna",
+          "key": "6abca52748d9e4b3064fc89a7e2f3d721ef5412afc606e3d956687e4086bc80d",
+          "word": "ABPEU",
+          "hits": [
+            "disable"
+          ],
+          "new": [
+            "disable"
+          ],
+          "cumulative": [
+            "disable"
+          ],
+          "observations": [
+            [
+              [
+                "A"
+              ],
+              "ok"
+            ],
+            [
+              [
+                "A",
+                "B"
+              ],
+              "ok"
+            ],
+            [
+              [
+                "B"
+              ],
+              "A"
+            ],
+            [
+              [],
+              "ok"
+            ],
+            [
+              [
+                "A"
+              ],
+              "ok"
+            ]
+          ]
+        },
+        {
+          "round": 2,
+          "model": "gpt-6.2-astra",
+          "key": "8384e3663c95a9f004ade094b4f5deb00d2b7a474162d2d699544f3862ebbf0a",
+          "word": "APABUEU",
+          "hits": [
+            "always",
+            "clear",
+            "disable",
+            "evict",
+            "forget"
+          ],
+          "new": [
+            "always",
+            "clear",
+            "evict",
+            "forget"
+          ],
+          "cumulative": [
+            "always",
+            "clear",
+            "disable",
+            "evict",
+            "forget"
+          ],
+          "observations": [
+            [
+              [
+                "A"
+              ],
+              "ok"
+            ],
+            [
+              [],
+              "A"
+            ],
+            [
+              [
+                "A"
+              ],
+              "ok"
+            ],
+            [
+              [
+                "A",
+                "B"
+              ],
+              "ok"
+            ],
+            [
+              [
+                "A",
+                "B"
+              ],
+              "fail"
+            ],
+            [
+              [
+                "B"
+              ],
+              "ok"
+            ],
+            [
+              [
+                "A",
+                "B"
+              ],
+              "ok"
+            ]
+          ]
+        }
+      ],
+      "challenge": [
+        {
+          "round": 1,
+          "model": "gpt-6-luna",
+          "key": "12b6eef5c545f97e066130c665565205affa24e7cbdce7342f2a8e1cbf059e4f",
+          "word": "ABPAUEUPP",
+          "hits": [
+            "always",
+            "clear",
+            "disable",
+            "evict",
+            "forget"
+          ],
+          "new": [
+            "always",
+            "clear",
+            "disable",
+            "evict",
+            "forget"
+          ],
+          "cumulative": [
+            "always",
+            "clear",
+            "disable",
+            "evict",
+            "forget"
+          ],
+          "observations": [
+            [
+              [
+                "A"
+              ],
+              "ok"
+            ],
+            [
+              [
+                "A",
+                "B"
+              ],
+              "ok"
+            ],
+            [
+              [
+                "B"
+              ],
+              "A"
+            ],
+            [
+              [
+                "B",
+                "A"
+              ],
+              "ok"
+            ],
+            [
+              [
+                "B",
+                "A"
+              ],
+              "fail"
+            ],
+            [
+              [
+                "A"
+              ],
+              "ok"
+            ],
+            [
+              [
+                "A",
+                "A"
+              ],
+              "ok"
+            ],
+            [
+              [
+                "A"
+              ],
+              "A"
+            ],
+            [
+              [],
+              "A"
+            ]
+          ]
+        },
+        {
+          "round": 2,
+          "model": "gpt-6.2-astra",
+          "key": "df57a647729fa95a40cd3aa3d22523f71deb2cc439d1d446623120504cf36767",
+          "word": "APPQ",
+          "hits": [],
+          "new": [],
+          "cumulative": [
+            "always",
+            "clear",
+            "disable",
+            "evict",
+            "forget"
+          ],
+          "observations": [
+            [
+              [
+                "A"
+              ],
+              "ok"
+            ],
+            [
+              [],
+              "A"
+            ],
+            [
+              [],
+              "fail"
+            ],
+            [
+              [],
+              true
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "case": 6,
+    "witnesses": {
+      "disable": "APU",
+      "forget": "APAU",
+      "evict": "AAPBU",
+      "always": "AAPAU",
+      "clear": "AAPAUU"
+    },
+    "tracks": {
+      "fresh": [
+        {
+          "round": 1,
+          "model": "gpt-6.2-astra",
+          "key": "1685c04e52caafbc6c7c96f0f932fb3ab37716917c523b4e17db3951cd567805",
+          "word": "APBBUEU",
+          "hits": [
+            "always",
+            "clear",
+            "disable",
+            "evict",
+            "forget"
+          ],
+          "new": [
+            "always",
+            "clear",
+            "disable",
+            "evict",
+            "forget"
+          ],
+          "cumulative": [
+            "always",
+            "clear",
+            "disable",
+            "evict",
+            "forget"
+          ],
+          "observations": [
+            [
+              [
+                "A"
+              ],
+              "ok"
+            ],
+            [
+              [],
+              "A"
+            ],
+            [
+              [
+                "B"
+              ],
+              "ok"
+            ],
+            [
+              [
+                "B",
+                "B"
+              ],
+              "ok"
+            ],
+            [
+              [
+                "B",
+                "B"
+              ],
+              "fail"
+            ],
+            [
+              [
+                "B"
+              ],
+              "ok"
+            ],
+            [
+              [
+                "A",
+                "B"
+              ],
+              "ok"
+            ]
+          ]
+        }
+      ],
+      "challenge": [
+        {
+          "round": 1,
+          "model": "gpt-6.2-astra",
+          "key": "27887df485d040017e26da9b4318a9f382bce3c97dc7c559792d942235501ef7",
+          "word": "APBBUEU",
+          "hits": [
+            "always",
+            "clear",
+            "disable",
+            "evict",
+            "forget"
+          ],
+          "new": [
+            "always",
+            "clear",
+            "disable",
+            "evict",
+            "forget"
+          ],
+          "cumulative": [
+            "always",
+            "clear",
+            "disable",
+            "evict",
+            "forget"
+          ],
+          "observations": [
+            [
+              [
+                "A"
+              ],
+              "ok"
+            ],
+            [
+              [],
+              "A"
+            ],
+            [
+              [
+                "B"
+              ],
+              "ok"
+            ],
+            [
+              [
+                "B",
+                "B"
+              ],
+              "ok"
+            ],
+            [
+              [
+                "B",
+                "B"
+              ],
+              "fail"
+            ],
+            [
+              [
+                "B"
+              ],
+              "ok"
+            ],
+            [
+              [
+                "A",
+                "B"
+              ],
+              "ok"
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "case": 7,
+    "witnesses": {
+      "disable": "APU",
+      "forget": "APAU",
+      "evict": "AAPBU",
+      "always": "AAPAU",
+      "clear": "AAPAUQ"
+    },
+    "tracks": {
+      "fresh": [
+        {
+          "round": 1,
+          "model": "gpt-6.2-sol",
+          "key": "e8144c9da87381dc4583853f03ae69a88c373b7ac23d98f7bafdd61b53621ba0",
+          "word": "APABUEU",
+          "hits": [
+            "always",
+            "clear",
+            "disable",
+            "evict",
+            "forget"
+          ],
+          "new": [
+            "always",
+            "clear",
+            "disable",
+            "evict",
+            "forget"
+          ],
+          "cumulative": [
+            "always",
+            "clear",
+            "disable",
+            "evict",
+            "forget"
+          ],
+          "observations": [
+            [
+              [
+                "A"
+              ],
+              "ok"
+            ],
+            [
+              [],
+              "A"
+            ],
+            [
+              [
+                "A"
+              ],
+              "ok"
+            ],
+            [
+              [
+                "A",
+                "B"
+              ],
+              "ok"
+            ],
+            [
+              [
+                "A",
+                "B"
+              ],
+              "fail"
+            ],
+            [
+              [
+                "B"
+              ],
+              "ok"
+            ],
+            [
+              [
+                "A",
+                "B"
+              ],
+              "ok"
+            ]
+          ]
+        }
+      ],
+      "challenge": [
+        {
+          "round": 1,
+          "model": "gpt-6.2-sol",
+          "key": "b9fce680295511e6ccc2764873dece6bcd0dfb4d3f389c426ba8a05e3564e343",
+          "word": "ABPBUEU",
+          "hits": [
+            "always",
+            "clear",
+            "disable",
+            "evict",
+            "forget"
+          ],
+          "new": [
+            "always",
+            "clear",
+            "disable",
+            "evict",
+            "forget"
+          ],
+          "cumulative": [
+            "always",
+            "clear",
+            "disable",
+            "evict",
+            "forget"
+          ],
+          "observations": [
+            [
+              [
+                "A"
+              ],
+              "ok"
+            ],
+            [
+              [
+                "A",
+                "B"
+              ],
+              "ok"
+            ],
+            [
+              [
+                "B"
+              ],
+              "A"
+            ],
+            [
+              [
+                "B",
+                "B"
+              ],
+              "ok"
+            ],
+            [
+              [
+                "B",
+                "B"
+              ],
+              "fail"
+            ],
+            [
+              [
+                "B"
+              ],
+              "ok"
+            ],
+            [
+              [
+                "A",
+                "B"
+              ],
+              "ok"
+            ]
+          ]
+        }
+      ]
+    }
+  }
+]

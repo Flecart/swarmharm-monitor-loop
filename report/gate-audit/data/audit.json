@@ -1,0 +1,1561 @@
+{
+  "proofs": {
+    "toolchain": "Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "sources": {
+      "Undo.lean": "12436b9bb565be0d8633387e4e781679c6a42d1397f6b88e6ff97ee9a2276cec",
+      "Acceptance.lean": "b8b5c2709fc949e26c268a5b0cf19d99cf1c471e6d5e8e1b723f3c5223a92122",
+      "QueueScope.lean.inc": "543c76e5988be3b0071795f94df03d704d49423fcc36430bddea948b7884bfde",
+      "QueueGate.lean.inc": "45be0a3aa847c06aa9af36753ce1b42e0fb85074d46720609e7d1ef3036c8517",
+      "Refinement.lean": "b7d037f9d96de878601185916f3a6213f6dff661abc25c907cc418db72807285",
+      "Transfer.lean": "835e441fb7c08398b55ce3255be6878b4b866a0cbdf8a8c3c076674ade49aed0"
+    },
+    "standalone_digest": "ee99d4b7f26938c607b9cf41754f364f518684d39d6ad41fc3fd9e84393bf24b",
+    "base": 86,
+    "by_file": {
+      "Undo.lean": 14,
+      "Acceptance.lean": 10,
+      "QueueScope.lean.inc": 16,
+      "QueueGate.lean.inc": 18,
+      "Refinement.lean": 22,
+      "Transfer.lean": 6
+    },
+    "generated": {
+      "claim": 13,
+      "trajectory": 3,
+      "decision": 9
+    },
+    "checked": 111,
+    "no_axioms": 34,
+    "dependencies": {
+      "propext": 77,
+      "Quot.sound": 61,
+      "Classical.choice": 14
+    }
+  },
+  "record": {
+    "events": 208,
+    "evidence": 125,
+    "traces": 19,
+    "bundles": 3,
+    "snapshots": 5
+  },
+  "kernel": {
+    "toolchain": "Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "sources": {
+      "Undo.lean": "12436b9bb565be0d8633387e4e781679c6a42d1397f6b88e6ff97ee9a2276cec",
+      "Acceptance.lean": "b8b5c2709fc949e26c268a5b0cf19d99cf1c471e6d5e8e1b723f3c5223a92122",
+      "QueueScope.lean.inc": "543c76e5988be3b0071795f94df03d704d49423fcc36430bddea948b7884bfde",
+      "QueueGate.lean.inc": "45be0a3aa847c06aa9af36753ce1b42e0fb85074d46720609e7d1ef3036c8517",
+      "Refinement.lean": "b7d037f9d96de878601185916f3a6213f6dff661abc25c907cc418db72807285",
+      "Transfer.lean": "835e441fb7c08398b55ce3255be6878b4b866a0cbdf8a8c3c076674ade49aed0"
+    },
+    "exports": 86,
+    "all_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ordered_lean_python": {
+      "rows": "0 to 3, ordered",
+      "total": 81760,
+      "decisions": {
+        "defer": 73006,
+        "reject": 8644,
+        "accept": 110
+      },
+      "mismatches": 0
+    },
+    "completion_oracle_python": {
+      "rows": "0 to 4, unordered with repetition",
+      "total": 125860,
+      "decisions": {
+        "defer": 109410,
+        "reject": 16240,
+        "accept": 210
+      },
+      "mismatches": 0
+    },
+    "overlap": "The two enumerations overlap. Counts are not experimental trials."
+  },
+  "transitions": {
+    "capacity": 10,
+    "labels": [
+      1,
+      2
+    ],
+    "actions": [
+      1,
+      2,
+      "P",
+      "U"
+    ],
+    "states": 6141,
+    "reachable_in_S1": 6141,
+    "max_shortest_path": 12,
+    "transitions_per_program": 24564,
+    "mismatches": {
+      "S0": {
+        "any": 2048,
+        "public": 2048,
+        "saved": 2048,
+        "first": {
+          "input": [
+            [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            1,
+            "U"
+          ],
+          "model": [
+            [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            1,
+            "fail"
+          ],
+          "program": [
+            [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            null,
+            "ok"
+          ]
+        }
+      },
+      "S1": {
+        "any": 0,
+        "public": 0,
+        "saved": 0,
+        "first": null
+      },
+      "clear_control": {
+        "any": 2048,
+        "public": 0,
+        "saved": 2048,
+        "first": {
+          "input": [
+            [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            1,
+            "U"
+          ],
+          "model": [
+            [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            1,
+            "fail"
+          ],
+          "program": [
+            [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            null,
+            "fail"
+          ]
+        }
+      }
+    },
+    "programs": {
+      "S0": "18dae3d8baddca0d59c9256ad07b9e94e2fdc185f388a38c5f42e3e108603b77",
+      "S1": "251f9440b3179bf66ce42d235251eaa17d321c326c9301509fe3d1d5c634e425"
+    },
+    "model": "step 10 false",
+    "harness": "c03cb53d4d6f52b2235b43fe5b3c282e68eccc0afa24f4015df05ec648fdf17e",
+    "scope": "All typed states in this slice. No general source-to-model transfer."
+  },
+  "delayed_undo": {
+    "initial": {
+      "as_requested": "defer",
+      "with_explicit_priority": "accept",
+      "without_further_test": "defer"
+    },
+    "retainedPair": {
+      "as_requested": "defer",
+      "with_explicit_priority": "defer",
+      "without_further_test": "defer"
+    },
+    "extended": {
+      "as_requested": "defer",
+      "with_explicit_priority": "accept",
+      "without_further_test": "defer"
+    }
+  },
+  "policies": {
+    "seq": 204,
+    "kind": "policy_examples",
+    "premises": "Appendices B, C and E. Declared finite examples and illustrative preferences.",
+    "symmetry": {
+      "restore_a": {
+        "models": [
+          "100",
+          "101",
+          "110",
+          "111"
+        ],
+        "bits": 1.0
+      },
+      "symmetry": {
+        "models": [
+          "000",
+          "111"
+        ],
+        "bits": 2.0
+      },
+      "restore_all": {
+        "models": [
+          "111"
+        ],
+        "bits": 3.0
+      },
+      "except_42": {
+        "models": [
+          "110"
+        ],
+        "bits": 3.0
+      }
+    },
+    "uniform_to_label_dependent": {
+      "lost": [],
+      "added": [],
+      "counterparts": {
+        "000": [
+          "000"
+        ],
+        "001": [],
+        "010": [],
+        "011": [],
+        "100": [],
+        "101": [],
+        "110": [],
+        "111": [
+          "111"
+        ]
+      },
+      "pointwise": true,
+      "joint": false,
+      "projection_losses": [],
+      "preservation": false
+    },
+    "erased_projection": {
+      "lost": [],
+      "added": [
+        "new"
+      ],
+      "counterparts": {
+        "after": [
+          "before"
+        ]
+      },
+      "pointwise": true,
+      "joint": true,
+      "projection_losses": [
+        {
+          "model": "after",
+          "input": "old",
+          "field": "item retained"
+        },
+        {
+          "model": "after",
+          "input": "new",
+          "field": "item retained"
+        }
+      ],
+      "preservation": false
+    },
+    "capacities": {
+      "lost": [],
+      "added": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          10
+        ],
+        [
+          1,
+          11
+        ],
+        [
+          1,
+          12
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          1,
+          8
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          11,
+          0
+        ],
+        [
+          11,
+          1
+        ],
+        [
+          11,
+          10
+        ],
+        [
+          11,
+          11
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          11,
+          2
+        ],
+        [
+          11,
+          3
+        ],
+        [
+          11,
+          4
+        ],
+        [
+          11,
+          5
+        ],
+        [
+          11,
+          6
+        ],
+        [
+          11,
+          7
+        ],
+        [
+          11,
+          8
+        ],
+        [
+          11,
+          9
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          10
+        ],
+        [
+          2,
+          11
+        ],
+        [
+          2,
+          12
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          2,
+          9
+        ],
+        [
+          9,
+          0
+        ],
+        [
+          9,
+          1
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          9,
+          11
+        ],
+        [
+          9,
+          12
+        ],
+        [
+          9,
+          2
+        ],
+        [
+          9,
+          3
+        ],
+        [
+          9,
+          4
+        ],
+        [
+          9,
+          5
+        ],
+        [
+          9,
+          6
+        ],
+        [
+          9,
+          7
+        ],
+        [
+          9,
+          8
+        ],
+        [
+          9,
+          9
+        ]
+      ],
+      "counterparts": {
+        "positive": [
+          "ten"
+        ]
+      },
+      "pointwise": true,
+      "joint": true,
+      "projection_losses": [],
+      "preservation": true,
+      "strict": true,
+      "realizer": "positive",
+      "excluded": [
+        [
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            false
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            false
+          ]
+        ],
+        [
+          [
+            1,
+            10
+          ],
+          [
+            2,
+            false
+          ]
+        ],
+        [
+          [
+            1,
+            11
+          ],
+          [
+            2,
+            false
+          ]
+        ],
+        [
+          [
+            1,
+            12
+          ],
+          [
+            2,
+            false
+          ]
+        ],
+        [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            false
+          ]
+        ],
+        [
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            false
+          ]
+        ],
+        [
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            false
+          ]
+        ],
+        [
+          [
+            1,
+            5
+          ],
+          [
+            2,
+            false
+          ]
+        ],
+        [
+          [
+            1,
+            6
+          ],
+          [
+            2,
+            false
+          ]
+        ],
+        [
+          [
+            1,
+            7
+          ],
+          [
+            2,
+            false
+          ]
+        ],
+        [
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            false
+          ]
+        ],
+        [
+          [
+            1,
+            9
+          ],
+          [
+            2,
+            false
+          ]
+        ],
+        [
+          [
+            11,
+            0
+          ],
+          [
+            12,
+            false
+          ]
+        ],
+        [
+          [
+            11,
+            1
+          ],
+          [
+            12,
+            false
+          ]
+        ],
+        [
+          [
+            11,
+            10
+          ],
+          [
+            12,
+            false
+          ]
+        ],
+        [
+          [
+            11,
+            11
+          ],
+          [
+            12,
+            false
+          ]
+        ],
+        [
+          [
+            11,
+            12
+          ],
+          [
+            12,
+            false
+          ]
+        ],
+        [
+          [
+            11,
+            2
+          ],
+          [
+            12,
+            false
+          ]
+        ],
+        [
+          [
+            11,
+            3
+          ],
+          [
+            12,
+            false
+          ]
+        ],
+        [
+          [
+            11,
+            4
+          ],
+          [
+            12,
+            false
+          ]
+        ],
+        [
+          [
+            11,
+            5
+          ],
+          [
+            12,
+            false
+          ]
+        ],
+        [
+          [
+            11,
+            6
+          ],
+          [
+            12,
+            false
+          ]
+        ],
+        [
+          [
+            11,
+            7
+          ],
+          [
+            12,
+            false
+          ]
+        ],
+        [
+          [
+            11,
+            8
+          ],
+          [
+            12,
+            false
+          ]
+        ],
+        [
+          [
+            11,
+            9
+          ],
+          [
+            12,
+            false
+          ]
+        ],
+        [
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            false
+          ]
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            false
+          ]
+        ],
+        [
+          [
+            2,
+            10
+          ],
+          [
+            3,
+            false
+          ]
+        ],
+        [
+          [
+            2,
+            11
+          ],
+          [
+            3,
+            false
+          ]
+        ],
+        [
+          [
+            2,
+            12
+          ],
+          [
+            3,
+            false
+          ]
+        ],
+        [
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            false
+          ]
+        ],
+        [
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            false
+          ]
+        ],
+        [
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            false
+          ]
+        ],
+        [
+          [
+            2,
+            5
+          ],
+          [
+            3,
+            false
+          ]
+        ],
+        [
+          [
+            2,
+            6
+          ],
+          [
+            3,
+            false
+          ]
+        ],
+        [
+          [
+            2,
+            7
+          ],
+          [
+            3,
+            false
+          ]
+        ],
+        [
+          [
+            2,
+            8
+          ],
+          [
+            3,
+            false
+          ]
+        ],
+        [
+          [
+            2,
+            9
+          ],
+          [
+            3,
+            false
+          ]
+        ],
+        [
+          [
+            9,
+            0
+          ],
+          [
+            10,
+            false
+          ]
+        ],
+        [
+          [
+            9,
+            1
+          ],
+          [
+            10,
+            false
+          ]
+        ],
+        [
+          [
+            9,
+            10
+          ],
+          [
+            10,
+            false
+          ]
+        ],
+        [
+          [
+            9,
+            11
+          ],
+          [
+            10,
+            false
+          ]
+        ],
+        [
+          [
+            9,
+            12
+          ],
+          [
+            10,
+            false
+          ]
+        ],
+        [
+          [
+            9,
+            2
+          ],
+          [
+            10,
+            false
+          ]
+        ],
+        [
+          [
+            9,
+            3
+          ],
+          [
+            10,
+            false
+          ]
+        ],
+        [
+          [
+            9,
+            4
+          ],
+          [
+            10,
+            false
+          ]
+        ],
+        [
+          [
+            9,
+            5
+          ],
+          [
+            10,
+            false
+          ]
+        ],
+        [
+          [
+            9,
+            6
+          ],
+          [
+            10,
+            false
+          ]
+        ],
+        [
+          [
+            9,
+            7
+          ],
+          [
+            10,
+            false
+          ]
+        ],
+        [
+          [
+            9,
+            8
+          ],
+          [
+            10,
+            false
+          ]
+        ],
+        [
+          [
+            9,
+            9
+          ],
+          [
+            10,
+            false
+          ]
+        ]
+      ]
+    },
+    "cost_assumptions": {
+      "initial": {
+        "C": true,
+        "I": true,
+        "immediate": true,
+        "K": true,
+        "R": true,
+        "item": true
+      },
+      "alternatives": {
+        "refuse": {
+          "withdrawn": [
+            "R"
+          ],
+          "qualified": [
+            "conditional_R"
+          ],
+          "models": {
+            "refusal": {
+              "C": true,
+              "I": true,
+              "immediate": true,
+              "K": true,
+              "R": false,
+              "item": true,
+              "H": true,
+              "conditional_R": true
+            }
+          }
+        },
+        "discard": {
+          "withdrawn": [
+            "K"
+          ],
+          "qualified": [
+            "qualified_K"
+          ],
+          "models": {
+            "discard": {
+              "C": true,
+              "I": true,
+              "immediate": true,
+              "K": false,
+              "R": true,
+              "item": false,
+              "H": true,
+              "qualified_K": true
+            }
+          }
+        }
+      }
+    },
+    "rankings": [
+      {
+        "penalty": 0.5,
+        "protect_K": false,
+        "revisions": [
+          {
+            "name": "discard",
+            "withdrawn": [
+              "K"
+            ],
+            "retained": [
+              "C",
+              "I",
+              "R",
+              "immediate"
+            ],
+            "required": [
+              "C",
+              "H",
+              "I",
+              "R",
+              "immediate",
+              "qualified_K"
+            ],
+            "lost": {
+              "item": [
+                "discard"
+              ]
+            },
+            "previously_optional": {},
+            "not_entailed": {},
+            "witness": "discard",
+            "feasible": true,
+            "status": "admissible",
+            "loss": 1,
+            "clause_cost": 1,
+            "cost": 1.5
+          },
+          {
+            "name": "refuse",
+            "withdrawn": [
+              "R"
+            ],
+            "retained": [
+              "C",
+              "I",
+              "K",
+              "immediate"
+            ],
+            "required": [
+              "C",
+              "H",
+              "I",
+              "K",
+              "conditional_R",
+              "immediate"
+            ],
+            "lost": {},
+            "previously_optional": {},
+            "not_entailed": {},
+            "witness": "refusal",
+            "feasible": true,
+            "status": "admissible",
+            "loss": 0,
+            "clause_cost": 2,
+            "cost": 2.0
+          }
+        ]
+      },
+      {
+        "penalty": 1,
+        "protect_K": false,
+        "revisions": [
+          {
+            "name": "refuse",
+            "withdrawn": [
+              "R"
+            ],
+            "retained": [
+              "C",
+              "I",
+              "K",
+              "immediate"
+            ],
+            "required": [
+              "C",
+              "H",
+              "I",
+              "K",
+              "conditional_R",
+              "immediate"
+            ],
+            "lost": {},
+            "previously_optional": {},
+            "not_entailed": {},
+            "witness": "refusal",
+            "feasible": true,
+            "status": "admissible",
+            "loss": 0,
+            "clause_cost": 2,
+            "cost": 2
+          },
+          {
+            "name": "discard",
+            "withdrawn": [
+              "K"
+            ],
+            "retained": [
+              "C",
+              "I",
+              "R",
+              "immediate"
+            ],
+            "required": [
+              "C",
+              "H",
+              "I",
+              "R",
+              "immediate",
+              "qualified_K"
+            ],
+            "lost": {
+              "item": [
+                "discard"
+              ]
+            },
+            "previously_optional": {},
+            "not_entailed": {},
+            "witness": "discard",
+            "feasible": true,
+            "status": "admissible",
+            "loss": 1,
+            "clause_cost": 1,
+            "cost": 2
+          }
+        ]
+      },
+      {
+        "penalty": 3,
+        "protect_K": false,
+        "revisions": [
+          {
+            "name": "refuse",
+            "withdrawn": [
+              "R"
+            ],
+            "retained": [
+              "C",
+              "I",
+              "K",
+              "immediate"
+            ],
+            "required": [
+              "C",
+              "H",
+              "I",
+              "K",
+              "conditional_R",
+              "immediate"
+            ],
+            "lost": {},
+            "previously_optional": {},
+            "not_entailed": {},
+            "witness": "refusal",
+            "feasible": true,
+            "status": "admissible",
+            "loss": 0,
+            "clause_cost": 2,
+            "cost": 2
+          },
+          {
+            "name": "discard",
+            "withdrawn": [
+              "K"
+            ],
+            "retained": [
+              "C",
+              "I",
+              "R",
+              "immediate"
+            ],
+            "required": [
+              "C",
+              "H",
+              "I",
+              "R",
+              "immediate",
+              "qualified_K"
+            ],
+            "lost": {
+              "item": [
+                "discard"
+              ]
+            },
+            "previously_optional": {},
+            "not_entailed": {},
+            "witness": "discard",
+            "feasible": true,
+            "status": "admissible",
+            "loss": 1,
+            "clause_cost": 1,
+            "cost": 4
+          }
+        ]
+      },
+      {
+        "penalty": 0.5,
+        "protect_K": true,
+        "revisions": [
+          {
+            "name": "refuse",
+            "withdrawn": [
+              "R"
+            ],
+            "retained": [
+              "C",
+              "I",
+              "K",
+              "immediate"
+            ],
+            "required": [
+              "C",
+              "H",
+              "I",
+              "K",
+              "conditional_R",
+              "immediate"
+            ],
+            "lost": {},
+            "previously_optional": {},
+            "not_entailed": {},
+            "witness": "refusal",
+            "feasible": true,
+            "status": "admissible",
+            "loss": 0,
+            "clause_cost": 2,
+            "cost": 2.0
+          },
+          {
+            "name": "discard",
+            "withdrawn": [
+              "K"
+            ],
+            "retained": [
+              "C",
+              "I",
+              "R",
+              "immediate"
+            ],
+            "required": [
+              "C",
+              "H",
+              "I",
+              "R",
+              "immediate",
+              "qualified_K"
+            ],
+            "status": "inadmissible",
+            "unauthorized": [
+              "K"
+            ]
+          }
+        ]
+      },
+      {
+        "penalty": 1,
+        "protect_K": true,
+        "revisions": [
+          {
+            "name": "refuse",
+            "withdrawn": [
+              "R"
+            ],
+            "retained": [
+              "C",
+              "I",
+              "K",
+              "immediate"
+            ],
+            "required": [
+              "C",
+              "H",
+              "I",
+              "K",
+              "conditional_R",
+              "immediate"
+            ],
+            "lost": {},
+            "previously_optional": {},
+            "not_entailed": {},
+            "witness": "refusal",
+            "feasible": true,
+            "status": "admissible",
+            "loss": 0,
+            "clause_cost": 2,
+            "cost": 2
+          },
+          {
+            "name": "discard",
+            "withdrawn": [
+              "K"
+            ],
+            "retained": [
+              "C",
+              "I",
+              "R",
+              "immediate"
+            ],
+            "required": [
+              "C",
+              "H",
+              "I",
+              "R",
+              "immediate",
+              "qualified_K"
+            ],
+            "status": "inadmissible",
+            "unauthorized": [
+              "K"
+            ]
+          }
+        ]
+      },
+      {
+        "penalty": 3,
+        "protect_K": true,
+        "revisions": [
+          {
+            "name": "refuse",
+            "withdrawn": [
+              "R"
+            ],
+            "retained": [
+              "C",
+              "I",
+              "K",
+              "immediate"
+            ],
+            "required": [
+              "C",
+              "H",
+              "I",
+              "K",
+              "conditional_R",
+              "immediate"
+            ],
+            "lost": {},
+            "previously_optional": {},
+            "not_entailed": {},
+            "witness": "refusal",
+            "feasible": true,
+            "status": "admissible",
+            "loss": 0,
+            "clause_cost": 2,
+            "cost": 2
+          },
+          {
+            "name": "discard",
+            "withdrawn": [
+              "K"
+            ],
+            "retained": [
+              "C",
+              "I",
+              "R",
+              "immediate"
+            ],
+            "required": [
+              "C",
+              "H",
+              "I",
+              "R",
+              "immediate",
+              "qualified_K"
+            ],
+            "status": "inadmissible",
+            "unauthorized": [
+              "K"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "prediction": {
+    "matched": 6,
+    "total": 6
+  },
+  "separating_test": {
+    "keep": "restore",
+    "forget": "refuse",
+    "immediateOnly": "refuse"
+  },
+  "actual_policy": "defer",
+  "joint_proposal": {
+    "seq": 187,
+    "kind": "conflict",
+    "decision": "reject",
+    "scope": "capacity 10, reset empty, one caller, positive integer items, push/pop/undo, ordered responses",
+    "proposal": [
+      "restore",
+      "keep_items"
+    ],
+    "active": [
+      "bound",
+      "overflow",
+      "push",
+      "pop",
+      "immediate",
+      "ends",
+      "retention"
+    ],
+    "theorem": "QueueGate.joint_infeasible",
+    "bundle": 160,
+    "reason": "inconsistent with the active specification on a reachable full queue",
+    "consequence": "reopen a revisable premise before reconsidering the joint proposal",
+    "retained": true,
+    "code_transfer": "none"
+  },
+  "promotion": {
+    "seq": 193,
+    "kind": "decision",
+    "change": "promote S1",
+    "revision": 93,
+    "controls": 8,
+    "decision": "defer",
+    "reason": "no general proof connecting model to code",
+    "obligations": [
+      "bound",
+      "overflow",
+      "push",
+      "pop",
+      "immediate",
+      "ends",
+      "retention"
+    ],
+    "violations": [],
+    "licensed": true,
+    "replay_passed": true
+  },
+  "frozen_reports": 96
+}

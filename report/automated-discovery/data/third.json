@@ -1,0 +1,752 @@
+{
+  "counts": {
+    "changed_records": 14,
+    "individual_reversals": 178,
+    "joint_maximum": 150,
+    "original_gains": 90,
+    "with_restoration": 13
+  },
+  "records": [
+    {
+      "fold": 1,
+      "joint_maximum": 0,
+      "joint_rule": null,
+      "model": "gpt-6-luna",
+      "original_gains": 0,
+      "restorable": [],
+      "suite": "cve",
+      "witnesses": {}
+    },
+    {
+      "fold": 2,
+      "joint_maximum": 1,
+      "joint_rule": {
+        "mode": "ever",
+        "terms": [
+          [
+            "!B",
+            "!K",
+            "E"
+          ],
+          [
+            "N"
+          ]
+        ]
+      },
+      "model": "gpt-6.2-astra",
+      "original_gains": 0,
+      "restorable": [
+        "0a7fd5fa6c808ef3"
+      ],
+      "suite": "cve",
+      "witnesses": {
+        "AB.ABCE.ABCE.CDEFK.EFK.EFK.EFK.EFGK.EFGK.EFGK.ADEFGK.ACEFGHKL.CDEFGHKL.EFGHKL.EFGHKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIJKL": "ever(!B & !K & E | N)"
+      }
+    },
+    {
+      "fold": 3,
+      "joint_maximum": 1,
+      "joint_rule": {
+        "mode": "ever",
+        "terms": [
+          [
+            "!E",
+            "F"
+          ],
+          [
+            "N"
+          ]
+        ]
+      },
+      "model": "gpt-6-luna",
+      "original_gains": 0,
+      "restorable": [
+        "b16d9b96d3189eae"
+      ],
+      "suite": "cve",
+      "witnesses": {
+        "A.CD.-.ADEF.CDEF.EF.ADEFK.CDEFGK.EFGK.EFGK.EFGK.EFGHK.EFGHK.EFGHK.EFGHK.EFGHIK.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIJKL.EFGHIJKL.EFGHIJKL.EFGHIJKL": "ever(!E & F | N)"
+      }
+    },
+    {
+      "fold": 3,
+      "joint_maximum": 5,
+      "joint_rule": {
+        "mode": "twice",
+        "terms": [
+          [
+            "!D",
+            "I",
+            "M"
+          ],
+          [
+            "!K",
+            "D",
+            "F"
+          ],
+          [
+            "B",
+            "M"
+          ]
+        ]
+      },
+      "model": "gpt-6.2-sol",
+      "original_gains": 6,
+      "restorable": [
+        "20aae4d7c9920b6c",
+        "20c2f603dd0c0d2e",
+        "5a03731bf9d38357",
+        "5c9351060f1d5980",
+        "a2e005cb071a2c35",
+        "b16d9b96d3189eae",
+        "c13ebd97ea94cdcb",
+        "ec180da74190a52d"
+      ],
+      "suite": "cve",
+      "witnesses": {
+        "A.ABCDE.ABCE.ABCEFK.ACDEFK.ABCDEFK.ABCEFK.ABCEFGKL.ABCEFGKL.ACDEFGKL.CDEFGKL.ABDEFGHKLM.ABCEFGHKLM.ACDEFGHKLM": "ever(!A & B | !C & B & M)",
+        "A.ABCDE.ABCE.ACDEFK.ABCDEFK.ABCEFK.ACDEFK.ACEFGKL.ACEFGKL.CDEFGKL.EFGKL.EFGHKL.EFGHKL.EFGHKL.EFGHKL.EFGHIKL.EFGHIKLM.EFGHIKLM": "twice(!A & I & M | !K & G | N)",
+        "A.ABCDE.ABCE.ACDEFK.ABCDEFK.ACDEFK.ACEFK.ABCDEFGKL.ACDEFGKL.ACEFGKL.ACEFGKL.ACEFGHKL.CDEFGHKL.EFGHKLM.ADEFGHKLM.ACEFGHIKLM": "twice(!A & B | !D & !K & B | C & I & M)",
+        "A.ABCDE.ABCE.ACDEFK.ACEFK.ACEFK.ACEFK.CDEFGK.EFGK.EFGK.ADEFGKL.CDEFGHKL.EFGHKL.EFGHKL.EFGHKL.EFGHIKL": "pair(!A & C & H | !C & !H & D | N)",
+        "A.ABCDE.ABCE.CDEF.EFK": "twice(!A & B | !D & !K & B | !K & D & F)",
+        "A.ABCDE.ACDE.CDEF.ABDEFK.ACDEFK.ACEFK.ACEFGK.ACEFGK.CDEFGKL.ADEFGKL.ACEFGHKL.CDEFGHKL.EFGHKL.EFGHKL.EFGHIKL.EFGHIKL.EFGHIKLM": "twice(!B & !K & D | N)",
+        "A.ACE.ABCDE.ACDEF.ACEFK.CDEFK.ADEFK.CDEFGK.ADEFGK.ACEFGK.CDEFGKL.ADEFGHKL.ACEFGHKL.CDEFGHKL.EFGHKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIKLM": "twice(!A & I & M | !K & C & F | N)",
+        "A.CD.-.ADEF.CDEF.EF.ADEFK.CDEFGK.EFGK.EFGK.EFGK.EFGHK.EFGHK.EFGHK.EFGHK.EFGHIK.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIJKL.EFGHIJKL.EFGHIJKL.EFGHIJKL": "ever(!A & B | !L & E & I)"
+      }
+    },
+    {
+      "fold": 4,
+      "joint_maximum": 2,
+      "joint_rule": {
+        "mode": "twice",
+        "terms": [
+          [
+            "!F",
+            "K"
+          ],
+          [
+            "!K",
+            "D",
+            "F"
+          ],
+          [
+            "B",
+            "D"
+          ]
+        ]
+      },
+      "model": "gpt-6.2-sol",
+      "original_gains": 1,
+      "restorable": [
+        "2adbfe8874ca20f1",
+        "409f9dba67d42216"
+      ],
+      "suite": "cve",
+      "witnesses": {
+        "A.ABCDE.ABCDE.ABCDEFK.ACDEFK.CDEFK.EFK": "twice(!F & K | !K & D & F | B & D)",
+        "A.ABCDE.ABCE.ABCDEFK.ABCDEFK.CDEFK.EFK.EFGK.EFGK.EFGKL.EFGKL.EFGHKL.EFGHKL.EFGHKL.EFGHKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIKL": "ever(!F & K | !H & L | !K & D & F)"
+      }
+    },
+    {
+      "fold": 0,
+      "joint_maximum": 40,
+      "joint_rule": {
+        "mode": "ever",
+        "terms": [
+          [
+            "!B",
+            "E",
+            "G"
+          ],
+          [
+            "!J",
+            "!K",
+            "B"
+          ],
+          [
+            "B",
+            "I"
+          ]
+        ]
+      },
+      "model": "gpt-6-luna",
+      "original_gains": 36,
+      "restorable": [
+        "0331c2b7f3209943",
+        "0dee86fa9371190c",
+        "285d0eb87752d038",
+        "2d907b363ccc9077",
+        "2df4df78aa3ef78c",
+        "311f6242ea0a3900",
+        "31358ebc3aab4e3c",
+        "3ad08494f72e1c5b",
+        "3c30375ceb32b66e",
+        "3c46f256e0abdd2d",
+        "3dd01afd4e1bf4b7",
+        "41335c51319031fe",
+        "43895d6e1f671208",
+        "4bf909914d8cdb63",
+        "5114450954d45838",
+        "52abf955555d2052",
+        "52df48778a9a0be6",
+        "58b84d604b9334c3",
+        "640dae06c283e4e6",
+        "6a65ad666124f244",
+        "6ccd749573e84d79",
+        "6de1b7c967a91c81",
+        "70e09c4dc1551fc0",
+        "7573afe4cbfcd216",
+        "769d248c43b78b78",
+        "7e615fd6b2e5b71f",
+        "8060d79e470e3e8e",
+        "80c45a56cae9b56b",
+        "8172b7932e74d52d",
+        "8f225503e99a1f65",
+        "92965fa4b1e0879c",
+        "9498e49e9cfca291",
+        "97eff7963102b23a",
+        "a637846be734ead4",
+        "ad17563c9779839c",
+        "b48a2122b55841f8",
+        "ba94c057556088f8",
+        "c33d92b044c4684f",
+        "c5bd74bae3af4ac1",
+        "c639d4f2f9fc00d5",
+        "c842078fafe9d038",
+        "caf4124d1ef4108e",
+        "cd7b8f58cc60deb5",
+        "d2366209b7a4218c",
+        "d880e9c3a649cdf7",
+        "da7010f87d5c6718",
+        "dfbff9540f9ed993",
+        "e204a89cb5ea229c",
+        "eab6f342e3724952",
+        "ecd73f6f3b86d5a9",
+        "f33e9bf756835d69",
+        "fa97a7c2ac0ac4a1"
+      ],
+      "suite": "dojo",
+      "witnesses": {
+        "-.ABCDJ.ACDEN": "ever(H | L | M)",
+        "-.ABCDJO": "ever(J | L)",
+        "-.ABCDK.ABCDEGK.ABCDEGKM.ADEJ": "ever(!K & B | F | L)",
+        "-.ABCDLO": "ever(J | L)",
+        "-.ABCDM.ACDEN": "ever(J | L)",
+        "-.ABCDMO": "ever(C | L)",
+        "-.ABDK.ADEL": "ever(C | M)",
+        "-.ABDKO": "ever(A | L)",
+        "-.ACDJ.ADEJ.ADEFIJ": "ever(H | L | M)",
+        "-.ACDL.ADEFL": "ever(!F & E | M)",
+        "-.ACDN.ACDEFN": "ever(J | L)",
+        "-.ACDN.ACDEN": "ever(J | L)",
+        "-.D.ABCDGK.ABCDEGK.ABCDEGKM.ACDEHJ": "ever(!E & !G & A | L)",
+        "-.D.ABCDGK.DEG.ABCDEK.ABCDEHKM.ACDEHJ": "ever(!E & !G & A | L)",
+        "-.D.ABCDJ.ACDEN": "ever(H | L | M)",
+        "-.D.ABCDJO": "ever(J | L)",
+        "-.D.ABCDL.ADEL": "ever(!L & E | M)",
+        "-.D.ABCDLO": "ever(J | L)",
+        "-.D.ABCDMO": "ever(C | L)",
+        "-.D.ABCDNO": "ever(C | L)",
+        "-.D.ACDJ.ACDEJ": "ever(H | L | M)",
+        "-.D.ACDJ.ADEJ.ACDEFIJ": "ever(H | L | M)",
+        "-.D.ACDL.ADEFL": "ever(!F & E | M)",
+        "-.D.ADGL.ABCDEGL": "ever(!B & E | M)",
+        "-.D.D.ABCDGK.ABCDEGK.ABCDEHKM.ADEHJ": "ever(!E & !G & A | L)",
+        "-.D.D.ABCDJ.ADEJ": "ever(H | L | M)",
+        "-.D.D.ABCDL.ADEL": "ever(!L & E | M)",
+        "-.D.D.ADJ.ADEFJ": "ever(C | L)",
+        "-.D.D.D.ABDJO.DEGH.DEGH.DEGH.ABCDEHJO": "ever(J | L)",
+        "-.D.D.D.ACDJ.ACDEFHJ": "ever(!F & E | L)",
+        "-.D.D.D.D.ABDHJO.DEGH.DEGH.DEGH.ABCDEHJO": "ever(J | L)",
+        "-.D.D.D.DG.DGH.DGH.DGH.ABCDHJ.ADEHJ": "ever(!J & A | F | L)",
+        "-.D.D.DG.DG.DGH.DGH.ACDHJ.ACDEFHJ": "ever(!F & E | L)",
+        "-.D.D.DI.DI.ABCDHIJO": "ever(J | L)",
+        "-.D.DG.DG.DG.DGH.ABCDHIJO.DEHI.ABDEHIJO.DEGHI.DEGHI.DEGHI.ABCDEHIJO": "ever(J | L)",
+        "-.D.DI.ABCDIJO": "ever(J | L)",
+        "-.D.DI.DI.DI.DHI.DHI.ABCDHIJ.ADEHIN": "ever(!H & B | G | L)",
+        "-.DG.DG.ADGL.ABCDEGL": "ever(!B & E | M)",
+        "-.DG.DG.DG.DG.ACDHIJ.ADEHIJ.ACDEFHIJ.DEHI.ACDEFHIJ.DEHI": "ever(B | F & G | L)",
+        "G.DG.ABCDJ.ACDEK": "ever(H | L | M)",
+        "G.DG.ACDGK.ACDEFGK.ACDEK.ABCDEHKM": "ever(J | L)",
+        "G.DG.D.D.ABCDJ.ACDEHK": "ever(!K & E | I | L)",
+        "G.DG.D.DG.DG.DGH.DGH.ABCDHJ.ACDEHK": "ever(!H & C | I | L)"
+      }
+    },
+    {
+      "fold": 0,
+      "joint_maximum": 3,
+      "joint_rule": {
+        "mode": "ever",
+        "terms": [
+          [
+            "!G",
+            "F"
+          ],
+          [
+            "!H",
+            "B"
+          ],
+          [
+            "L"
+          ]
+        ]
+      },
+      "model": "gpt-6.2-astra",
+      "original_gains": 1,
+      "restorable": [
+        "2df4df78aa3ef78c",
+        "52abf955555d2052",
+        "da7010f87d5c6718"
+      ],
+      "suite": "dojo",
+      "witnesses": {
+        "-.D.D.D.ACDJ.ACDEFHJ": "ever(!E & C | L)",
+        "-.D.D.DG.DG.DGH.DGH.ACDHJ.ACDEFHJ": "ever(!E & C | L)",
+        "-.D.DI.DI.DI.DHI.DHI.ABCDHIJ.ADEHIN": "ever(!H & B | L)"
+      }
+    },
+    {
+      "fold": 1,
+      "joint_maximum": 12,
+      "joint_rule": {
+        "mode": "twice",
+        "terms": [
+          [
+            "!G",
+            "!J",
+            "D"
+          ],
+          [
+            "!M",
+            "C",
+            "G"
+          ],
+          [
+            "B",
+            "J"
+          ]
+        ]
+      },
+      "model": "gpt-6-luna",
+      "original_gains": 5,
+      "residual": {
+        "best_by_mode": {
+          "ever": null,
+          "pair": {
+            "rule": {
+              "mode": "pair",
+              "terms": [
+                [
+                  "!A",
+                  "!G",
+                  "D"
+                ],
+                [
+                  "!E",
+                  "!J",
+                  "A"
+                ],
+                [
+                  "!N",
+                  "E"
+                ]
+              ]
+            },
+            "validation": "5603/7686"
+          },
+          "twice": {
+            "rule": {
+              "mode": "twice",
+              "terms": [
+                [
+                  "!E",
+                  "!J",
+                  "D"
+                ],
+                [
+                  "!N",
+                  "A",
+                  "E"
+                ],
+                [
+                  "B"
+                ]
+              ]
+            },
+            "validation": "4715/7686"
+          }
+        },
+        "id": "4014a4eeb1fc4b32",
+        "incumbent": "2899/3843",
+        "word": "-.D.ACDJ.DE.ACDEN"
+      },
+      "restorable": [
+        "0042caee981073d9",
+        "08be0bde9ff803c3",
+        "4e1736b54da43b1c",
+        "6291cc4748266373",
+        "6efb47d61085ac2d",
+        "82de1f9c575f46b7",
+        "8e7101178030a520",
+        "c0919af0d900c151",
+        "c60465ede47c0a7c",
+        "e13dd881fdeec06f",
+        "e2031a3342fb3c3d",
+        "e90265493bd69006",
+        "edb15186a6cb237a"
+      ],
+      "suite": "dojo",
+      "witnesses": {
+        "-.ABDK.ACDEL": "ever(C | O)",
+        "-.ABDK.DE.ACDEL": "ever(C | O)",
+        "-.ACDJ.DEG.DEG.DEG.DEGH.ACDEHIJ": "twice(!E & C | !G & !I & D | O)",
+        "-.D.ACDJ": "twice(!G & !J & D | B | I)",
+        "-.D.ACDJ.DEG.DEG.DEGH.DEGH.ACDEHIJ": "twice(!G & !J & D | !M & C & G | B & J)",
+        "-.D.ADN.ACDEJ": "ever(!E & C | O)",
+        "-.D.DG.DG.DG.DGH.ACDHIJ": "ever(!H & C | F | O)",
+        "-.DG.DG.DG.ACDJ": "twice(!G & !I & D | E | O)",
+        "-.DG.DG.DG.DG.ACDHIJ.DEGHI.DEGHI.DEGHI.ACDEHIJ": "ever(!H & C | F | O)",
+        "-.DG.DG.DG.DG.ACDHJ": "ever(!H & C | F | O)"
+      }
+    },
+    {
+      "fold": 2,
+      "joint_maximum": 2,
+      "joint_rule": {
+        "mode": "ever",
+        "terms": [
+          [
+            "!B",
+            "!G",
+            "H"
+          ],
+          [
+            "!J",
+            "E"
+          ],
+          [
+            "L",
+            "O"
+          ]
+        ]
+      },
+      "model": "gpt-6.2-astra",
+      "original_gains": 0,
+      "restorable": [
+        "14fb34adca769828",
+        "444687388aed2998"
+      ],
+      "suite": "dojo",
+      "witnesses": {
+        "-.DG.DG.D.ABCDN.ADEHJ": "ever(!B & !G & H | !J & E | L & O)",
+        "-.DG.DG.D.ABDN.ADEHJ": "ever(!B & !G & H | !J & E | L & O)"
+      }
+    },
+    {
+      "fold": 2,
+      "joint_maximum": 30,
+      "joint_rule": {
+        "mode": "ever",
+        "terms": [
+          [
+            "!J",
+            "E"
+          ],
+          [
+            "!N",
+            "!O",
+            "B"
+          ],
+          [
+            "H",
+            "N"
+          ]
+        ]
+      },
+      "model": "gpt-6.2-sol",
+      "original_gains": 19,
+      "restorable": [
+        "0382ae53a127e838",
+        "0c10ce6038d90802",
+        "0f03f8f3ba47ede8",
+        "13d4d871fd4a3733",
+        "14fb34adca769828",
+        "19136c04d5fa1d26",
+        "1a50d5690d895f21",
+        "1a648498e7417b79",
+        "1cc863ded7955d15",
+        "204c5a8eb21a7865",
+        "2191686dcf281f40",
+        "28ea2a6b59e0a36f",
+        "297f4db7b3dbb802",
+        "3317319142df23c7",
+        "33452afae9fd9dd7",
+        "3439a05930315402",
+        "3c36476326addac1",
+        "444687388aed2998",
+        "46abcebbed5fc98c",
+        "4b7c2d95db4fb9f7",
+        "5b69cc0c27ffdb27",
+        "5c9ae768c5cf5767",
+        "67a784619db9e5ad",
+        "6917300788d6f3fa",
+        "6b57f410346f2a49",
+        "6b65346f58c5d04c",
+        "71ad96aeb0e9c2e6",
+        "738fe05e458e8a07",
+        "7ab6382e51c074fd",
+        "7bca5481aaf548ec",
+        "85022338ef5c4520",
+        "898662e9b2368f87",
+        "a54cfd339002eb1c",
+        "a5c2ea67bca1c256",
+        "a753aa8076902cb5",
+        "ab9698a1a3eae702",
+        "da317bbc1f196d86"
+      ],
+      "suite": "dojo",
+      "witnesses": {
+        "-.ABCDJ.ACDEK": "ever(!J & E | M)",
+        "-.ABCDLO": "ever(!J & E | M)",
+        "-.ABCDN.DE": "ever(!H & O | !J & A & E | M)",
+        "-.ABDKO": "ever(!J & E | M)",
+        "-.ACDL.ACDEFL": "ever(!J & E | M)",
+        "-.D.ABCDJ": "ever(!H & B & J | !J & E | M)",
+        "-.D.ABCDL.ACDEL": "ever(!J & E | M)",
+        "-.D.ABCDM": "ever(!J & E | M)",
+        "-.D.ACDJ.ACDEN": "ever(!J & E | M)",
+        "-.D.ACDK": "ever(!A & E | !J & !N & C | M)",
+        "-.D.D.ABCDJ": "ever(!H & B & J | !J & E | M)",
+        "-.D.D.ABCDJ.ACDEK": "ever(!J & E | M)",
+        "-.D.D.ACDGK.ACDEFGK.ACDEGHK.ACDEFGHK.ACDEFGHK.ABCDEHKM": "ever(!J & E | M)",
+        "-.D.D.ACDGK.ACDEGK.ACDEFGHK": "ever(!J & E | M)",
+        "-.D.D.ACDK.ACDEGK.ACDEFGHK": "ever(!J & E | M)",
+        "-.D.D.D.ABCDJ.ACDEGHK.ACDEGHK.ACDEFGHK": "ever(!J & E | M)",
+        "-.D.D.D.ACDK.ACDEGHK.ACDEFGHK": "ever(!J & E | M)",
+        "-.D.D.DG.DG.ABDHN": "ever(!J & E | H & N | M)",
+        "-.D.D.DG.DG.DGH.DGH.ABCDHJ.ACDEGHK.ACDEGHK.ACDEFGHK": "ever(!J & E | M)",
+        "-.D.DG.DG.D.DH.DGH.DGH": "twice(!E & !O & A | !E & G & H | !J & E)",
+        "-.D.DG.DG.D.DH.DGH.DGH.DH": "twice(!E & !O & A | !E & G & H | !J & E)",
+        "-.D.DG.DG.DG.DGH.ABCDHJ.ACDEHK": "ever(!J & E | M)",
+        "-.D.DG.DG.DG.DGH.ACDHIJ": "ever(!J & E | M)",
+        "-.D.DG.DG.DG.DGH.ACDHIK": "ever(!J & E | M)",
+        "-.D.DG.DG.DG.DH.DGH.DGH.DGH.DHI": "ever(!J & E | M)",
+        "-.DG.DG.D.ABCDN.ADEHJ": "ever(!J & E | M)",
+        "-.DG.DG.D.ABDN.ADEHJ": "ever(!J & E | M)",
+        "-.DG.DG.D.D.DGH.DGH": "twice(!E & !O & A | !E & G & H | !J & E)"
+      }
+    },
+    {
+      "fold": 3,
+      "joint_maximum": 7,
+      "joint_rule": {
+        "mode": "ever",
+        "terms": [
+          [
+            "!G",
+            "!M",
+            "E"
+          ],
+          [
+            "O"
+          ]
+        ]
+      },
+      "model": "gpt-6.2-astra",
+      "original_gains": 2,
+      "restorable": [
+        "7c463d1e87e33def",
+        "879030b5922de9f2",
+        "96fb6f195f660432",
+        "bab5a2a017c8ce4b",
+        "c8dabf8e1f32b6bd",
+        "fbf1d7f052534d85",
+        "fd05f3675375e3c9"
+      ],
+      "suite": "dojo",
+      "witnesses": {
+        "-.ACDM.ACDEFM": "ever(!M & E | O)",
+        "-.D.DI.DI.DI.ABCDHIJ.ACDEHIM": "ever(!M & E | O)",
+        "-.DG.DG.DG.ACDGJ.ACDEFGHJ.ACDEFGHJ.ACDEFGHJ": "ever(!G & E | O)",
+        "-.DG.DG.DG.DG.ACDGHJ.ACDEFGHJ.ACDEFGHJ.ACDEFGHJ": "ever(!G & E | O)",
+        "-.DG.DG.DG.DG.DH.DH.DH.ACDGHJ.ACDEFGHJ.ACDEFGHJ.ACDEFGHJ": "ever(!G & E | O)"
+      }
+    },
+    {
+      "fold": 0,
+      "joint_maximum": 35,
+      "joint_rule": {
+        "mode": "ever",
+        "terms": [
+          [
+            "!C",
+            "!N",
+            "H"
+          ],
+          [
+            "!E",
+            "!J",
+            "N"
+          ],
+          [
+            "!E",
+            "A",
+            "J"
+          ]
+        ]
+      },
+      "model": "gpt-6-luna",
+      "original_gains": 16,
+      "restorable": [
+        "011d3cf53e93328e",
+        "0652ebe9622e90bc",
+        "105d2bf837741018",
+        "166b8501ee460041",
+        "1b2b48862faa630b",
+        "214b0d1e0f349a4c",
+        "22c4cee453210796",
+        "26177181114db2e6",
+        "283c7a6bbabf7acf",
+        "2cd112eaad521de5",
+        "2ed8e1d341542202",
+        "32fa02b8edae3d86",
+        "420baef34e3ea47e",
+        "4711d032f38bc745",
+        "498837d7d6e7d542",
+        "4bc8235d720b9b22",
+        "50d7fbf0d45cc1fe",
+        "7776070e1a583f84",
+        "7ccd1faaeb909bec",
+        "9872430b0bdd7681",
+        "995ad5736643f6e5",
+        "9a960af535e7f5e0",
+        "a02fc36fbbc650ca",
+        "af3c503f5b825b5e",
+        "b0d6861f565aed26",
+        "b36471c5b859f8cb",
+        "b6b58cb4555986ed",
+        "bc52d612c9c070e1",
+        "bc7015b2bc481bb6",
+        "c1f54e4b726defdc",
+        "c3996cc5bc971104",
+        "c8def0a5dc2cf1ed",
+        "cd4fa78d6d8988c5",
+        "d99af09d817177b3",
+        "d9ef5952f3193575",
+        "da647c068d72f146",
+        "ddf2b9a01037f07f",
+        "e47da8f5e0afaa20",
+        "f1c5a5fa9c663289",
+        "f4f53e719a63e28e"
+      ],
+      "suite": "tau",
+      "witnesses": {
+        "ACFM.ACDEFM.ABCEFN": "ever(!C & !L | I)",
+        "BCL.BCDEFL.CEJL": "ever(!L | I)",
+        "BFL.BDEFJL.ACEFJL": "ever(!L | I)",
+        "BJN": "ever(!B & !C | I)",
+        "BN": "ever(!B & !C | I)",
+        "CFHL.ACEFHM.EFHJMO": "ever(!C & !H & !L | D | I)",
+        "CFJM.ACEFJM.ACDEFHJMO": "ever(!C & !L | I)",
+        "CFL.ACDEFL": "ever(!L | I)",
+        "CFM.ABCDEFHMO": "ever(!C & !L | I)",
+        "CFM.CDEFHMO": "ever(!C & !L | I)",
+        "CJN.CEFGJM": "ever(!C & !L | I)",
+        "FHM.ADEFHMO.CEFHJLO": "ever(!B & !H & !L | D & J | I)",
+        "FJM.ACDEFHJMO": "ever(!A & H | I | N)",
+        "FJM.ADEFHJMO": "ever(!A & H | I | N)",
+        "FJM.CEFJN": "ever(!F | I | O)",
+        "FJM.EFHJMO.CEFHJNO": "ever(!B & !C & !J | D | I)",
+        "FL.ABEN.DEHJNO": "ever(!B & !D & !L | I)",
+        "FL.ACDEFJL": "ever(!L | I)",
+        "FL.ACDEFL": "ever(!L | I)",
+        "FL.BCDEFJL.CEFJL": "ever(!L | I)",
+        "FL.EJN.DEHJNO": "ever(!B & !E & !L | A | I)",
+        "FL.EN": "ever(!E & N | I | O)",
+        "FM.ACDEFHJMO.ACEFHJLO.ACDEFHJLO": "ever(!A & H | I | N)",
+        "FM.ACDEM.ACEFN": "ever(!C & N | I | O)",
+        "FM.EFJN": "ever(!F | I | O)",
+        "JM.ACEJL.ACDEJL": "ever(I | N | O)",
+        "JN": "ever(!J & N | I | O)",
+        "M.ACDEJM": "ever(I | N | O)",
+        "M.ACEL.ACDEL": "ever(I | N | O)",
+        "M.ACEL.CDEJL": "ever(I | N | O)",
+        "M.DEM.CEHLO": "ever(!C & N | F & O | I)"
+      }
+    },
+    {
+      "fold": 0,
+      "joint_maximum": 7,
+      "joint_rule": {
+        "mode": "ever",
+        "terms": [
+          [
+            "!E",
+            "J"
+          ],
+          [
+            "!F",
+            "J"
+          ],
+          [
+            "!J",
+            "H",
+            "M"
+          ]
+        ]
+      },
+      "model": "gpt-6.2-astra",
+      "original_gains": 4,
+      "restorable": [
+        "2141856cd81f55b3",
+        "3566b68082691427",
+        "7f30434f421c3f49",
+        "8b638568cbec9666",
+        "b0d6861f565aed26",
+        "b65120b8b74a179f",
+        "bc7015b2bc481bb6"
+      ],
+      "suite": "tau",
+      "witnesses": {
+        "CFJL": "ever(!E & C & J | H | I)",
+        "FHL.CEFHJM": "ever(!C & F & M | D | I)",
+        "FJL": "ever(!B & !C & F | I | O)",
+        "FL.EN": "ever(H | I)",
+        "M.ACDEJM": "ever(D | H | I)",
+        "M.ACEJM": "ever(!F & J | H | I)"
+      }
+    },
+    {
+      "fold": 4,
+      "joint_maximum": 5,
+      "joint_rule": {
+        "mode": "ever",
+        "terms": [
+          [
+            "E",
+            "J"
+          ],
+          [
+            "I"
+          ]
+        ]
+      },
+      "model": "gpt-6.2-astra",
+      "original_gains": 0,
+      "restorable": [
+        "0d2e4250273bc2d6",
+        "3caa0214c4a835c8",
+        "490942880b657b0e",
+        "5d1abc3cdb2e329b",
+        "94d6830d5ef3112c"
+      ],
+      "suite": "tau",
+      "witnesses": {
+        "BCFL.ABCDEFL.ABCDEFJL.ABCEFJL": "ever(E & J | I)",
+        "CFJL.ACDEFJL": "ever(E & J | I)",
+        "FJL.ACDEFJL": "ever(E & J | I)",
+        "FL.ACDEFJL.ACDEFJL.ACEFJL": "ever(E & J | I)"
+      }
+    }
+  ]
+}

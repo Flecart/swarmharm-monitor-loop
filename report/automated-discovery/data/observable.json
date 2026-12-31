@@ -1,0 +1,148 @@
+{
+  "axioms": {
+    "Observable.identityMatters": [
+      "propext"
+    ],
+    "Observable.iffAvailable": [
+      "propext"
+    ],
+    "Observable.necessary": [
+      "propext"
+    ],
+    "Observable.singleProbe": [
+      "propext"
+    ]
+  },
+  "class_counts": [
+    2047,
+    4093,
+    4093
+  ],
+  "depth": 12,
+  "estimates": {
+    "conditional": {
+      "ambiguous": 0,
+      "classes": 4093
+    },
+    "contents": {
+      "ambiguous": 1023,
+      "classes": 2047,
+      "example": [
+        {
+          "prefix": [],
+          "undo": [
+            [],
+            "fail"
+          ]
+        },
+        {
+          "prefix": [
+            1,
+            "P"
+          ],
+          "undo": [
+            [
+              1
+            ],
+            "ok"
+          ]
+        }
+      ]
+    },
+    "full_state": {
+      "ambiguous": 0,
+      "classes": 6141
+    },
+    "presence": {
+      "ambiguous": 1023,
+      "classes": 4094,
+      "example": [
+        {
+          "prefix": [
+            1,
+            "P"
+          ],
+          "undo": [
+            [
+              1
+            ],
+            "ok"
+          ]
+        },
+        {
+          "prefix": [
+            2,
+            "P"
+          ],
+          "undo": [
+            [
+              2
+            ],
+            "ok"
+          ]
+        }
+      ]
+    }
+  },
+  "partitions": [
+    {
+      "future_classes": 3,
+      "length": 0,
+      "queues": 1
+    },
+    {
+      "future_classes": 3,
+      "length": 1,
+      "queues": 2
+    },
+    {
+      "future_classes": 3,
+      "length": 2,
+      "queues": 4
+    },
+    {
+      "future_classes": 3,
+      "length": 3,
+      "queues": 8
+    },
+    {
+      "future_classes": 3,
+      "length": 4,
+      "queues": 16
+    },
+    {
+      "future_classes": 3,
+      "length": 5,
+      "queues": 32
+    },
+    {
+      "future_classes": 3,
+      "length": 6,
+      "queues": 64
+    },
+    {
+      "future_classes": 3,
+      "length": 7,
+      "queues": 128
+    },
+    {
+      "future_classes": 3,
+      "length": 8,
+      "queues": 256
+    },
+    {
+      "future_classes": 3,
+      "length": 9,
+      "queues": 512
+    },
+    {
+      "future_classes": 1,
+      "length": 10,
+      "queues": 1024
+    }
+  ],
+  "program": "251f9440b3179bf66ce42d235251eaa17d321c326c9301509fe3d1d5c634e425",
+  "source": "5e03f3d0fe8dcc08659fd41b0f0a08f3c724dae35d0e57b15475b07e083e2bb9",
+  "states": 6141,
+  "submitted_actions": 24564
+}

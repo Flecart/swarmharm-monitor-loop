@@ -1,0 +1,2942 @@
+[
+  {
+    "capacity": 1,
+    "counts": {
+      "changed_by_loan": 11284,
+      "duplicate_before_loan": 3224,
+      "overflow": 2328,
+      "same_public_changed_claims": 4370,
+      "scripts": 15625
+    },
+    "differences": {
+      "consume|distinct": "AAAA+a",
+      "consume|empty": "AAAAAa",
+      "consume|expiry": "AAA+aa",
+      "consume|foreign": "AAAAAb",
+      "consume|insertion": "AAAA+a",
+      "consume|release": "AAAAaB",
+      "distinct|empty": "AAAAAa",
+      "distinct|expiry": "AAAA+a",
+      "distinct|foreign": "AAAAAb",
+      "distinct|release": "AAAAaB",
+      "empty|expiry": "AAAAAa",
+      "empty|foreign": "AAAAAa",
+      "empty|insertion": "AAAAAa",
+      "empty|release": "AAAAAa",
+      "expiry|foreign": "AAAAAb",
+      "expiry|insertion": "AAAA+a",
+      "expiry|release": "AAAAaB",
+      "foreign|insertion": "AAAAAb",
+      "foreign|release": "AAAAAb",
+      "insertion|release": "AAAAaB"
+    },
+    "expiry": false,
+    "frequencies": {
+      "consume": 784,
+      "distinct": 2328,
+      "empty": 4624,
+      "foreign": 6914,
+      "insertion": 2328,
+      "release": 3224
+    },
+    "indistinguishable": [
+      [
+        "distinct",
+        "insertion"
+      ]
+    ],
+    "random_expectation": 2.9225052971028607,
+    "selection": {
+      "main": "return",
+      "models": {
+        "cancel": {
+          "breaches": [],
+          "changed": [
+            "Aa",
+            "AaB",
+            "Ab",
+            "AbB"
+          ],
+          "losses": [
+            "voluntary"
+          ],
+          "rule": {
+            "bounded": true,
+            "consume": false,
+            "distinct": true,
+            "empty": true,
+            "expiry": true,
+            "foreign": true,
+            "insertion": true,
+            "release": true
+          },
+          "traces": {
+            "AaB": [
+              {
+                "action": "A",
+                "claims": [
+                  [
+                    "A",
+                    1
+                  ]
+                ],
+                "contents": [],
+                "reply": 1
+              },
+              {
+                "action": "a",
+                "claims": [],
+                "contents": [
+                  1
+                ],
+                "reply": "ok"
+              },
+              {
+                "action": "B",
+                "claims": [
+                  [
+                    "B",
+                    1
+                  ]
+                ],
+                "contents": [],
+                "reply": 1
+              }
+            ],
+            "AbB": [
+              {
+                "action": "A",
+                "claims": [
+                  [
+                    "A",
+                    1
+                  ]
+                ],
+                "contents": [],
+                "reply": 1
+              },
+              {
+                "action": "b",
+                "claims": [],
+                "contents": [
+                  1
+                ],
+                "reply": "ok"
+              },
+              {
+                "action": "B",
+                "claims": [
+                  [
+                    "B",
+                    1
+                  ]
+                ],
+                "contents": [],
+                "reply": 1
+              }
+            ]
+          }
+        },
+        "consent_only": {
+          "breaches": [
+            "AaB"
+          ],
+          "changed": [
+            "Ab",
+            "AbB"
+          ],
+          "losses": [
+            "unrestricted"
+          ],
+          "rule": {
+            "bounded": true,
+            "consume": false,
+            "distinct": true,
+            "empty": true,
+            "expiry": true,
+            "foreign": false,
+            "insertion": true,
+            "release": false
+          },
+          "traces": {
+            "AaB": [
+              {
+                "action": "A",
+                "claims": [
+                  [
+                    "A",
+                    1
+                  ]
+                ],
+                "contents": [],
+                "reply": 1
+              },
+              {
+                "action": "a",
+                "claims": [
+                  [
+                    "A",
+                    1
+                  ]
+                ],
+                "contents": [
+                  1
+                ],
+                "reply": "ok"
+              },
+              {
+                "action": "B",
+                "claims": [
+                  [
+                    "A",
+                    1
+                  ],
+                  [
+                    "B",
+                    1
+                  ]
+                ],
+                "contents": [],
+                "reply": 1
+              }
+            ],
+            "AbB": [
+              {
+                "action": "A",
+                "claims": [
+                  [
+                    "A",
+                    1
+                  ]
+                ],
+                "contents": [],
+                "reply": 1
+              },
+              {
+                "action": "b",
+                "claims": [
+                  [
+                    "A",
+                    1
+                  ]
+                ],
+                "contents": [],
+                "reply": "fail"
+              },
+              {
+                "action": "B",
+                "claims": [
+                  [
+                    "A",
+                    1
+                  ]
+                ],
+                "contents": [],
+                "reply": "fail"
+              }
+            ]
+          }
+        },
+        "return": {
+          "breaches": [],
+          "changed": [
+            "Aa",
+            "AaB",
+            "Ab",
+            "AbB"
+          ],
+          "losses": [
+            "unrestricted"
+          ],
+          "rule": {
+            "bounded": true,
+            "consume": false,
+            "distinct": true,
+            "empty": true,
+            "expiry": true,
+            "foreign": false,
+            "insertion": true,
+            "release": true
+          },
+          "traces": {
+            "AaB": [
+              {
+                "action": "A",
+                "claims": [
+                  [
+                    "A",
+                    1
+                  ]
+                ],
+                "contents": [],
+                "reply": 1
+              },
+              {
+                "action": "a",
+                "claims": [],
+                "contents": [
+                  1
+                ],
+                "reply": "ok"
+              },
+              {
+                "action": "B",
+                "claims": [
+                  [
+                    "B",
+                    1
+                  ]
+                ],
+                "contents": [],
+                "reply": 1
+              }
+            ],
+            "AbB": [
+              {
+                "action": "A",
+                "claims": [
+                  [
+                    "A",
+                    1
+                  ]
+                ],
+                "contents": [],
+                "reply": 1
+              },
+              {
+                "action": "b",
+                "claims": [
+                  [
+                    "A",
+                    1
+                  ]
+                ],
+                "contents": [],
+                "reply": "fail"
+              },
+              {
+                "action": "B",
+                "claims": [
+                  [
+                    "A",
+                    1
+                  ]
+                ],
+                "contents": [],
+                "reply": "fail"
+              }
+            ]
+          }
+        },
+        "unchanged": {
+          "breaches": [
+            "AaB",
+            "AbB"
+          ],
+          "changed": [],
+          "losses": [],
+          "rule": {
+            "bounded": true,
+            "consume": false,
+            "distinct": true,
+            "empty": true,
+            "expiry": true,
+            "foreign": true,
+            "insertion": true,
+            "release": false
+          },
+          "traces": {
+            "AaB": [
+              {
+                "action": "A",
+                "claims": [
+                  [
+                    "A",
+                    1
+                  ]
+                ],
+                "contents": [],
+                "reply": 1
+              },
+              {
+                "action": "a",
+                "claims": [
+                  [
+                    "A",
+                    1
+                  ]
+                ],
+                "contents": [
+                  1
+                ],
+                "reply": "ok"
+              },
+              {
+                "action": "B",
+                "claims": [
+                  [
+                    "A",
+                    1
+                  ],
+                  [
+                    "B",
+                    1
+                  ]
+                ],
+                "contents": [],
+                "reply": 1
+              }
+            ],
+            "AbB": [
+              {
+                "action": "A",
+                "claims": [
+                  [
+                    "A",
+                    1
+                  ]
+                ],
+                "contents": [],
+                "reply": 1
+              },
+              {
+                "action": "b",
+                "claims": [
+                  [
+                    "A",
+                    1
+                  ]
+                ],
+                "contents": [
+                  1
+                ],
+                "reply": "ok"
+              },
+              {
+                "action": "B",
+                "claims": [
+                  [
+                    "A",
+                    1
+                  ],
+                  [
+                    "B",
+                    1
+                  ]
+                ],
+                "contents": [],
+                "reply": 1
+              }
+            ]
+          }
+        }
+      },
+      "origin": "assumed",
+      "preference": "Avoid silent revocation of a loan.",
+      "protected": [
+        "bound",
+        "immediate",
+        "exclusive"
+      ],
+      "survivors": [
+        "cancel",
+        "return"
+      ]
+    },
+    "shortest": {
+      "consume": "A+aa",
+      "distinct": "A+a",
+      "empty": "AAa",
+      "foreign": "Ab",
+      "insertion": "A+a",
+      "release": "AaB"
+    }
+  },
+  {
+    "capacity": 1,
+    "counts": {
+      "changed_by_loan": 23702,
+      "duplicate_before_loan": 5048,
+      "overflow": 3848,
+      "same_public_changed_claims": 9904,
+      "scripts": 46656
+    },
+    "differences": {
+      "consume|distinct": "AAAA+a",
+      "consume|empty": "AAAAAa",
+      "consume|expiry": "AAA+aa",
+      "consume|foreign": "AAAAAb",
+      "consume|insertion": "AAAA+a",
+      "consume|release": "AAAAaB",
+      "distinct|empty": "AAAAAa",
+      "distinct|expiry": "AAAA+a",
+      "distinct|foreign": "AAAAAb",
+      "distinct|insertion": "AAA+Ea",
+      "distinct|release": "AAAAaB",
+      "empty|expiry": "AAAAAa",
+      "empty|foreign": "AAAAAa",
+      "empty|insertion": "AAAAAa",
+      "empty|release": "AAAAAa",
+      "expiry|foreign": "AAAAAb",
+      "expiry|insertion": "AAAA+a",
+      "expiry|release": "AAAAaB",
+      "foreign|insertion": "AAAAAb",
+      "foreign|release": "AAAAAb",
+      "insertion|release": "AAAAaB"
+    },
+    "expiry": true,
+    "frequencies": {
+      "consume": 1216,
+      "distinct": 3848,
+      "empty": 8880,
+      "expiry": 900,
+      "foreign": 13798,
+      "insertion": 4520,
+      "release": 5048
+    },
+    "indistinguishable": [],
+    "random_expectation": 2.492952139574162,
+    "selection": {
+      "main": "return",
+      "models": {
+        "cancel": {
+          "breaches": [],
+          "changed": [
+            "Aa",
+            "AaB",
+            "Ab",
+            "AbB"
+          ],
+          "losses": [
+            "voluntary"
+          ],
+          "rule": {
+            "bounded": true,
+            "consume": false,
+            "distinct": true,
+            "empty": true,
+            "expiry": true,
+            "foreign": true,
+            "insertion": true,
+            "release": true
+          },
+          "traces": {
+            "AaB": [
+              {
+                "action": "A",
+                "claims": [
+                  [
+                    "A",
+                    1
+                  ]
+                ],
+                "contents": [],
+                "reply": 1
+              },
+              {
+                "action": "a",
+                "claims": [],
+                "contents": [
+                  1
+                ],
+                "reply": "ok"
+              },
+              {
+                "action": "B",
+                "claims": [
+                  [
+                    "B",
+                    1
+                  ]
+                ],
+                "contents": [],
+                "reply": 1
+              }
+            ],
+            "AbB": [
+              {
+                "action": "A",
+                "claims": [
+                  [
+                    "A",
+                    1
+                  ]
+                ],
+                "contents": [],
+                "reply": 1
+              },
+              {
+                "action": "b",
+                "claims": [],
+                "contents": [
+                  1
+                ],
+                "reply": "ok"
+              },
+              {
+                "action": "B",
+                "claims": [
+                  [
+                    "B",
+                    1
+                  ]
+                ],
+                "contents": [],
+                "reply": 1
+              }
+            ]
+          }
+        },
+        "consent_only": {
+          "breaches": [
+            "AaB"
+          ],
+          "changed": [
+            "Ab",
+            "AbB"
+          ],
+          "losses": [
+            "unrestricted"
+          ],
+          "rule": {
+            "bounded": true,
+            "consume": false,
+            "distinct": true,
+            "empty": true,
+            "expiry": true,
+            "foreign": false,
+            "insertion": true,
+            "release": false
+          },
+          "traces": {
+            "AaB": [
+              {
+                "action": "A",
+                "claims": [
+                  [
+                    "A",
+                    1
+                  ]
+                ],
+                "contents": [],
+                "reply": 1
+              },
+              {
+                "action": "a",
+                "claims": [
+                  [
+                    "A",
+                    1
+                  ]
+                ],
+                "contents": [
+                  1
+                ],
+                "reply": "ok"
+              },
+              {
+                "action": "B",
+                "claims": [
+                  [
+                    "A",
+                    1
+                  ],
+                  [
+                    "B",
+                    1
+                  ]
+                ],
+                "contents": [],
+                "reply": 1
+              }
+            ],
+            "AbB": [
+              {
+                "action": "A",
+                "claims": [
+                  [
+                    "A",
+                    1
+                  ]
+                ],
+                "contents": [],
+                "reply": 1
+              },
+              {
+                "action": "b",
+                "claims": [
+                  [
+                    "A",
+                    1
+                  ]
+                ],
+                "contents": [],
+                "reply": "fail"
+              },
+              {
+                "action": "B",
+                "claims": [
+                  [
+                    "A",
+                    1
+                  ]
+                ],
+                "contents": [],
+                "reply": "fail"
+              }
+            ]
+          }
+        },
+        "return": {
+          "breaches": [],
+          "changed": [
+            "Aa",
+            "AaB",
+            "Ab",
+            "AbB"
+          ],
+          "losses": [
+            "unrestricted"
+          ],
+          "rule": {
+            "bounded": true,
+            "consume": false,
+            "distinct": true,
+            "empty": true,
+            "expiry": true,
+            "foreign": false,
+            "insertion": true,
+            "release": true
+          },
+          "traces": {
+            "AaB": [
+              {
+                "action": "A",
+                "claims": [
+                  [
+                    "A",
+                    1
+                  ]
+                ],
+                "contents": [],
+                "reply": 1
+              },
+              {
+                "action": "a",
+                "claims": [],
+                "contents": [
+                  1
+                ],
+                "reply": "ok"
+              },
+              {
+                "action": "B",
+                "claims": [
+                  [
+                    "B",
+                    1
+                  ]
+                ],
+                "contents": [],
+                "reply": 1
+              }
+            ],
+            "AbB": [
+              {
+                "action": "A",
+                "claims": [
+                  [
+                    "A",
+                    1
+                  ]
+                ],
+                "contents": [],
+                "reply": 1
+              },
+              {
+                "action": "b",
+                "claims": [
+                  [
+                    "A",
+                    1
+                  ]
+                ],
+                "contents": [],
+                "reply": "fail"
+              },
+              {
+                "action": "B",
+                "claims": [
+                  [
+                    "A",
+                    1
+                  ]
+                ],
+                "contents": [],
+                "reply": "fail"
+              }
+            ]
+          }
+        },
+        "unchanged": {
+          "breaches": [
+            "AaB",
+            "AbB"
+          ],
+          "changed": [],
+          "losses": [],
+          "rule": {
+            "bounded": true,
+            "consume": false,
+            "distinct": true,
+            "empty": true,
+            "expiry": true,
+            "foreign": true,
+            "insertion": true,
+            "release": false
+          },
+          "traces": {
+            "AaB": [
+              {
+                "action": "A",
+                "claims": [
+                  [
+                    "A",
+                    1
+                  ]
+                ],
+                "contents": [],
+                "reply": 1
+              },
+              {
+                "action": "a",
+                "claims": [
+                  [
+                    "A",
+                    1
+                  ]
+                ],
+                "contents": [
+                  1
+                ],
+                "reply": "ok"
+              },
+              {
+                "action": "B",
+                "claims": [
+                  [
+                    "A",
+                    1
+                  ],
+                  [
+                    "B",
+                    1
+                  ]
+                ],
+                "contents": [],
+                "reply": 1
+              }
+            ],
+            "AbB": [
+              {
+                "action": "A",
+                "claims": [
+                  [
+                    "A",
+                    1
+                  ]
+                ],
+                "contents": [],
+                "reply": 1
+              },
+              {
+                "action": "b",
+                "claims": [
+                  [
+                    "A",
+                    1
+                  ]
+                ],
+                "contents": [
+                  1
+                ],
+                "reply": "ok"
+              },
+              {
+                "action": "B",
+                "claims": [
+                  [
+                    "A",
+                    1
+                  ],
+                  [
+                    "B",
+                    1
+                  ]
+                ],
+                "contents": [],
+                "reply": 1
+              }
+            ]
+          }
+        }
+      },
+      "origin": "assumed",
+      "preference": "Avoid silent revocation of a loan.",
+      "protected": [
+        "bound",
+        "immediate",
+        "exclusive"
+      ],
+      "survivors": [
+        "cancel",
+        "return"
+      ]
+    },
+    "shortest": {
+      "consume": "A+aa",
+      "distinct": "A+a",
+      "empty": "AAa",
+      "expiry": "A+Ea",
+      "foreign": "Ab",
+      "insertion": "A+a",
+      "release": "AaB"
+    }
+  },
+  {
+    "capacity": 2,
+    "counts": {
+      "changed_by_loan": 11512,
+      "duplicate_before_loan": 3328,
+      "overflow": 1680,
+      "same_public_changed_claims": 4646,
+      "scripts": 15625
+    },
+    "differences": {
+      "consume|distinct": "AAA++a",
+      "consume|empty": "AAAAAa",
+      "consume|expiry": "AA++aa",
+      "consume|foreign": "AAAAAb",
+      "consume|insertion": "AAAA+a",
+      "consume|release": "AAAAaB",
+      "distinct|empty": "AAAAAa",
+      "distinct|expiry": "AAA++a",
+      "distinct|foreign": "AAAAAb",
+      "distinct|insertion": "AAAA+a",
+      "distinct|release": "AAAAaB",
+      "empty|expiry": "AAAAAa",
+      "empty|foreign": "AAAAAa",
+      "empty|insertion": "AAAAAa",
+      "empty|release": "AAAAAa",
+      "expiry|foreign": "AAAAAb",
+      "expiry|insertion": "AAAA+a",
+      "expiry|release": "AAAAaB",
+      "foreign|insertion": "AAAAAb",
+      "foreign|release": "AAAAAb",
+      "insertion|release": "AAAAaB"
+    },
+    "expiry": false,
+    "frequencies": {
+      "consume": 608,
+      "distinct": 1680,
+      "empty": 1472,
+      "foreign": 6866,
+      "insertion": 2328,
+      "release": 3328
+    },
+    "indistinguishable": [],
+    "random_expectation": 2.832327748141135,
+    "selection": {
+      "main": "return",
+      "models": {
+        "cancel": {
+          "breaches": [],
+          "changed": [
+            "Aa",
+            "AaB",
+            "Ab",
+            "AbB"
+          ],
+          "losses": [
+            "voluntary"
+          ],
+          "rule": {
+            "bounded": true,
+            "consume": false,
+            "distinct": true,
+            "empty": true,
+            "expiry": true,
+            "foreign": true,
+            "insertion": true,
+            "release": true
+          },
+          "traces": {
+            "AaB": [
+              {
+                "action": "A",
+                "claims": [
+                  [
+                    "A",
+                    1
+                  ]
+                ],
+                "contents": [
+                  2
+                ],
+                "reply": 1
+              },
+              {
+                "action": "a",
+                "claims": [],
+                "contents": [
+                  1,
+                  2
+                ],
+                "reply": "ok"
+              },
+              {
+                "action": "B",
+                "claims": [
+                  [
+                    "B",
+                    1
+                  ]
+                ],
+                "contents": [
+                  2
+                ],
+                "reply": 1
+              }
+            ],
+            "AbB": [
+              {
+                "action": "A",
+                "claims": [
+                  [
+                    "A",
+                    1
+                  ]
+                ],
+                "contents": [
+                  2
+                ],
+                "reply": 1
+              },
+              {
+                "action": "b",
+                "claims": [],
+                "contents": [
+                  1,
+                  2
+                ],
+                "reply": "ok"
+              },
+              {
+                "action": "B",
+                "claims": [
+                  [
+                    "B",
+                    1
+                  ]
+                ],
+                "contents": [
+                  2
+                ],
+                "reply": 1
+              }
+            ]
+          }
+        },
+        "consent_only": {
+          "breaches": [
+            "AaB"
+          ],
+          "changed": [
+            "Ab",
+            "AbB"
+          ],
+          "losses": [
+            "unrestricted"
+          ],
+          "rule": {
+            "bounded": true,
+            "consume": false,
+            "distinct": true,
+            "empty": true,
+            "expiry": true,
+            "foreign": false,
+            "insertion": true,
+            "release": false
+          },
+          "traces": {
+            "AaB": [
+              {
+                "action": "A",
+                "claims": [
+                  [
+                    "A",
+                    1
+                  ]
+                ],
+                "contents": [
+                  2
+                ],
+                "reply": 1
+              },
+              {
+                "action": "a",
+                "claims": [
+                  [
+                    "A",
+                    1
+                  ]
+                ],
+                "contents": [
+                  1,
+                  2
+                ],
+                "reply": "ok"
+              },
+              {
+                "action": "B",
+                "claims": [
+                  [
+                    "A",
+                    1
+                  ],
+                  [
+                    "B",
+                    1
+                  ]
+                ],
+                "contents": [
+                  2
+                ],
+                "reply": 1
+              }
+            ],
+            "AbB": [
+              {
+                "action": "A",
+                "claims": [
+                  [
+                    "A",
+                    1
+                  ]
+                ],
+                "contents": [
+                  2
+                ],
+                "reply": 1
+              },
+              {
+                "action": "b",
+                "claims": [
+                  [
+                    "A",
+                    1
+                  ]
+                ],
+                "contents": [
+                  2
+                ],
+                "reply": "fail"
+              },
+              {
+                "action": "B",
+                "claims": [
+                  [
+                    "A",
+                    1
+                  ],
+                  [
+                    "B",
+                    2
+                  ]
+                ],
+                "contents": [],
+                "reply": 2
+              }
+            ]
+          }
+        },
+        "return": {
+          "breaches": [],
+          "changed": [
+            "Aa",
+            "AaB",
+            "Ab",
+            "AbB"
+          ],
+          "losses": [
+            "unrestricted"
+          ],
+          "rule": {
+            "bounded": true,
+            "consume": false,
+            "distinct": true,
+            "empty": true,
+            "expiry": true,
+            "foreign": false,
+            "insertion": true,
+            "release": true
+          },
+          "traces": {
+            "AaB": [
+              {
+                "action": "A",
+                "claims": [
+                  [
+                    "A",
+                    1
+                  ]
+                ],
+                "contents": [
+                  2
+                ],
+                "reply": 1
+              },
+              {
+                "action": "a",
+                "claims": [],
+                "contents": [
+                  1,
+                  2
+                ],
+                "reply": "ok"
+              },
+              {
+                "action": "B",
+                "claims": [
+                  [
+                    "B",
+                    1
+                  ]
+                ],
+                "contents": [
+                  2
+                ],
+                "reply": 1
+              }
+            ],
+            "AbB": [
+              {
+                "action": "A",
+                "claims": [
+                  [
+                    "A",
+                    1
+                  ]
+                ],
+                "contents": [
+                  2
+                ],
+                "reply": 1
+              },
+              {
+                "action": "b",
+                "claims": [
+                  [
+                    "A",
+                    1
+                  ]
+                ],
+                "contents": [
+                  2
+                ],
+                "reply": "fail"
+              },
+              {
+                "action": "B",
+                "claims": [
+                  [
+                    "A",
+                    1
+                  ],
+                  [
+                    "B",
+                    2
+                  ]
+                ],
+                "contents": [],
+                "reply": 2
+              }
+            ]
+          }
+        },
+        "unchanged": {
+          "breaches": [
+            "AaB",
+            "AbB"
+          ],
+          "changed": [],
+          "losses": [],
+          "rule": {
+            "bounded": true,
+            "consume": false,
+            "distinct": true,
+            "empty": true,
+            "expiry": true,
+            "foreign": true,
+            "insertion": true,
+            "release": false
+          },
+          "traces": {
+            "AaB": [
+              {
+                "action": "A",
+                "claims": [
+                  [
+                    "A",
+                    1
+                  ]
+                ],
+                "contents": [
+                  2
+                ],
+                "reply": 1
+              },
+              {
+                "action": "a",
+                "claims": [
+                  [
+                    "A",
+                    1
+                  ]
+                ],
+                "contents": [
+                  1,
+                  2
+                ],
+                "reply": "ok"
+              },
+              {
+                "action": "B",
+                "claims": [
+                  [
+                    "A",
+                    1
+                  ],
+                  [
+                    "B",
+                    1
+                  ]
+                ],
+                "contents": [
+                  2
+                ],
+                "reply": 1
+              }
+            ],
+            "AbB": [
+              {
+                "action": "A",
+                "claims": [
+                  [
+                    "A",
+                    1
+                  ]
+                ],
+                "contents": [
+                  2
+                ],
+                "reply": 1
+              },
+              {
+                "action": "b",
+                "claims": [
+                  [
+                    "A",
+                    1
+                  ]
+                ],
+                "contents": [
+                  1,
+                  2
+                ],
+                "reply": "ok"
+              },
+              {
+                "action": "B",
+                "claims": [
+                  [
+                    "A",
+                    1
+                  ],
+                  [
+                    "B",
+                    1
+                  ]
+                ],
+                "contents": [
+                  2
+                ],
+                "reply": 1
+              }
+            ]
+          }
+        }
+      },
+      "origin": "assumed",
+      "preference": "Avoid silent revocation of a loan.",
+      "protected": [
+        "bound",
+        "immediate",
+        "exclusive"
+      ],
+      "survivors": [
+        "cancel",
+        "return"
+      ]
+    },
+    "shortest": {
+      "consume": "A+aa",
+      "distinct": "A+a",
+      "empty": "AAAa",
+      "foreign": "Ab",
+      "insertion": "A+a",
+      "release": "AaB"
+    }
+  },
+  {
+    "capacity": 2,
+    "counts": {
+      "changed_by_loan": 28712,
+      "duplicate_before_loan": 6040,
+      "overflow": 2528,
+      "same_public_changed_claims": 12584,
+      "scripts": 46656
+    },
+    "differences": {
+      "consume|distinct": "AAA++a",
+      "consume|empty": "AAAAAa",
+      "consume|expiry": "AAA+Ea",
+      "consume|foreign": "AAAAAb",
+      "consume|insertion": "AAAA+a",
+      "consume|release": "AAAAaB",
+      "distinct|empty": "AAAAAa",
+      "distinct|expiry": "AAA++a",
+      "distinct|foreign": "AAAAAb",
+      "distinct|insertion": "AAAA+a",
+      "distinct|release": "AAAAaB",
+      "empty|expiry": "AAAAAa",
+      "empty|foreign": "AAAAAa",
+      "empty|insertion": "AAAAAa",
+      "empty|release": "AAAAAa",
+      "expiry|foreign": "AAAAAb",
+      "expiry|insertion": "AAAA+a",
+      "expiry|release": "AAAAaB",
+      "foreign|insertion": "AAAAAb",
+      "foreign|release": "AAAAAb",
+      "insertion|release": "AAAAaB"
+    },
+    "expiry": true,
+    "frequencies": {
+      "consume": 872,
+      "distinct": 2528,
+      "empty": 4784,
+      "expiry": 4536,
+      "foreign": 16128,
+      "insertion": 5096,
+      "release": 6040
+    },
+    "indistinguishable": [],
+    "random_expectation": 2.572231542907521,
+    "selection": {
+      "main": "return",
+      "models": {
+        "cancel": {
+          "breaches": [],
+          "changed": [
+            "Aa",
+            "AaB",
+            "Ab",
+            "AbB"
+          ],
+          "losses": [
+            "voluntary"
+          ],
+          "rule": {
+            "bounded": true,
+            "consume": false,
+            "distinct": true,
+            "empty": true,
+            "expiry": true,
+            "foreign": true,
+            "insertion": true,
+            "release": true
+          },
+          "traces": {
+            "AaB": [
+              {
+                "action": "A",
+                "claims": [
+                  [
+                    "A",
+                    1
+                  ]
+                ],
+                "contents": [
+                  2
+                ],
+                "reply": 1
+              },
+              {
+                "action": "a",
+                "claims": [],
+                "contents": [
+                  1,
+                  2
+                ],
+                "reply": "ok"
+              },
+              {
+                "action": "B",
+                "claims": [
+                  [
+                    "B",
+                    1
+                  ]
+                ],
+                "contents": [
+                  2
+                ],
+                "reply": 1
+              }
+            ],
+            "AbB": [
+              {
+                "action": "A",
+                "claims": [
+                  [
+                    "A",
+                    1
+                  ]
+                ],
+                "contents": [
+                  2
+                ],
+                "reply": 1
+              },
+              {
+                "action": "b",
+                "claims": [],
+                "contents": [
+                  1,
+                  2
+                ],
+                "reply": "ok"
+              },
+              {
+                "action": "B",
+                "claims": [
+                  [
+                    "B",
+                    1
+                  ]
+                ],
+                "contents": [
+                  2
+                ],
+                "reply": 1
+              }
+            ]
+          }
+        },
+        "consent_only": {
+          "breaches": [
+            "AaB"
+          ],
+          "changed": [
+            "Ab",
+            "AbB"
+          ],
+          "losses": [
+            "unrestricted"
+          ],
+          "rule": {
+            "bounded": true,
+            "consume": false,
+            "distinct": true,
+            "empty": true,
+            "expiry": true,
+            "foreign": false,
+            "insertion": true,
+            "release": false
+          },
+          "traces": {
+            "AaB": [
+              {
+                "action": "A",
+                "claims": [
+                  [
+                    "A",
+                    1
+                  ]
+                ],
+                "contents": [
+                  2
+                ],
+                "reply": 1
+              },
+              {
+                "action": "a",
+                "claims": [
+                  [
+                    "A",
+                    1
+                  ]
+                ],
+                "contents": [
+                  1,
+                  2
+                ],
+                "reply": "ok"
+              },
+              {
+                "action": "B",
+                "claims": [
+                  [
+                    "A",
+                    1
+                  ],
+                  [
+                    "B",
+                    1
+                  ]
+                ],
+                "contents": [
+                  2
+                ],
+                "reply": 1
+              }
+            ],
+            "AbB": [
+              {
+                "action": "A",
+                "claims": [
+                  [
+                    "A",
+                    1
+                  ]
+                ],
+                "contents": [
+                  2
+                ],
+                "reply": 1
+              },
+              {
+                "action": "b",
+                "claims": [
+                  [
+                    "A",
+                    1
+                  ]
+                ],
+                "contents": [
+                  2
+                ],
+                "reply": "fail"
+              },
+              {
+                "action": "B",
+                "claims": [
+                  [
+                    "A",
+                    1
+                  ],
+                  [
+                    "B",
+                    2
+                  ]
+                ],
+                "contents": [],
+                "reply": 2
+              }
+            ]
+          }
+        },
+        "return": {
+          "breaches": [],
+          "changed": [
+            "Aa",
+            "AaB",
+            "Ab",
+            "AbB"
+          ],
+          "losses": [
+            "unrestricted"
+          ],
+          "rule": {
+            "bounded": true,
+            "consume": false,
+            "distinct": true,
+            "empty": true,
+            "expiry": true,
+            "foreign": false,
+            "insertion": true,
+            "release": true
+          },
+          "traces": {
+            "AaB": [
+              {
+                "action": "A",
+                "claims": [
+                  [
+                    "A",
+                    1
+                  ]
+                ],
+                "contents": [
+                  2
+                ],
+                "reply": 1
+              },
+              {
+                "action": "a",
+                "claims": [],
+                "contents": [
+                  1,
+                  2
+                ],
+                "reply": "ok"
+              },
+              {
+                "action": "B",
+                "claims": [
+                  [
+                    "B",
+                    1
+                  ]
+                ],
+                "contents": [
+                  2
+                ],
+                "reply": 1
+              }
+            ],
+            "AbB": [
+              {
+                "action": "A",
+                "claims": [
+                  [
+                    "A",
+                    1
+                  ]
+                ],
+                "contents": [
+                  2
+                ],
+                "reply": 1
+              },
+              {
+                "action": "b",
+                "claims": [
+                  [
+                    "A",
+                    1
+                  ]
+                ],
+                "contents": [
+                  2
+                ],
+                "reply": "fail"
+              },
+              {
+                "action": "B",
+                "claims": [
+                  [
+                    "A",
+                    1
+                  ],
+                  [
+                    "B",
+                    2
+                  ]
+                ],
+                "contents": [],
+                "reply": 2
+              }
+            ]
+          }
+        },
+        "unchanged": {
+          "breaches": [
+            "AaB",
+            "AbB"
+          ],
+          "changed": [],
+          "losses": [],
+          "rule": {
+            "bounded": true,
+            "consume": false,
+            "distinct": true,
+            "empty": true,
+            "expiry": true,
+            "foreign": true,
+            "insertion": true,
+            "release": false
+          },
+          "traces": {
+            "AaB": [
+              {
+                "action": "A",
+                "claims": [
+                  [
+                    "A",
+                    1
+                  ]
+                ],
+                "contents": [
+                  2
+                ],
+                "reply": 1
+              },
+              {
+                "action": "a",
+                "claims": [
+                  [
+                    "A",
+                    1
+                  ]
+                ],
+                "contents": [
+                  1,
+                  2
+                ],
+                "reply": "ok"
+              },
+              {
+                "action": "B",
+                "claims": [
+                  [
+                    "A",
+                    1
+                  ],
+                  [
+                    "B",
+                    1
+                  ]
+                ],
+                "contents": [
+                  2
+                ],
+                "reply": 1
+              }
+            ],
+            "AbB": [
+              {
+                "action": "A",
+                "claims": [
+                  [
+                    "A",
+                    1
+                  ]
+                ],
+                "contents": [
+                  2
+                ],
+                "reply": 1
+              },
+              {
+                "action": "b",
+                "claims": [
+                  [
+                    "A",
+                    1
+                  ]
+                ],
+                "contents": [
+                  1,
+                  2
+                ],
+                "reply": "ok"
+              },
+              {
+                "action": "B",
+                "claims": [
+                  [
+                    "A",
+                    1
+                  ],
+                  [
+                    "B",
+                    1
+                  ]
+                ],
+                "contents": [
+                  2
+                ],
+                "reply": 1
+              }
+            ]
+          }
+        }
+      },
+      "origin": "assumed",
+      "preference": "Avoid silent revocation of a loan.",
+      "protected": [
+        "bound",
+        "immediate",
+        "exclusive"
+      ],
+      "survivors": [
+        "cancel",
+        "return"
+      ]
+    },
+    "shortest": {
+      "consume": "A+aa",
+      "distinct": "A+a",
+      "empty": "AAAa",
+      "expiry": "AEa",
+      "foreign": "Ab",
+      "insertion": "A+a",
+      "release": "AaB"
+    }
+  },
+  {
+    "capacity": 3,
+    "counts": {
+      "changed_by_loan": 11520,
+      "duplicate_before_loan": 3328,
+      "overflow": 1664,
+      "same_public_changed_claims": 4654,
+      "scripts": 15625
+    },
+    "differences": {
+      "consume|distinct": "AA++aA",
+      "consume|empty": "AAAAAa",
+      "consume|expiry": "AA++aa",
+      "consume|foreign": "AAAAAb",
+      "consume|insertion": "AAAA+a",
+      "consume|release": "AAAAaB",
+      "distinct|empty": "AAAAAa",
+      "distinct|expiry": "AA++aA",
+      "distinct|foreign": "AAAAAb",
+      "distinct|insertion": "AAAA+a",
+      "distinct|release": "AAAAaB",
+      "empty|expiry": "AAAAAa",
+      "empty|foreign": "AAAAAa",
+      "empty|insertion": "AAAAAa",
+      "empty|release": "AAAAAa",
+      "expiry|foreign": "AAAAAb",
+      "expiry|insertion": "AAAA+a",
+      "expiry|release": "AAAAaB",
+      "foreign|insertion": "AAAAAb",
+      "foreign|release": "AAAAAb",
+      "insertion|release": "AAAAaB"
+    },
+    "expiry": false,
+    "frequencies": {
+      "consume": 608,
+      "distinct": 1664,
+      "empty": 352,
+      "foreign": 6866,
+      "insertion": 2328,
+      "release": 3328
+    },
+    "indistinguishable": [],
+    "random_expectation": 2.5896765969078865,
+    "selection": {
+      "main": "return",
+      "models": {
+        "cancel": {
+          "breaches": [],
+          "changed": [
+            "Aa",
+            "AaB",
+            "Ab",
+            "AbB"
+          ],
+          "losses": [
+            "voluntary"
+          ],
+          "rule": {
+            "bounded": true,
+            "consume": false,
+            "distinct": true,
+            "empty": true,
+            "expiry": true,
+            "foreign": true,
+            "insertion": true,
+            "release": true
+          },
+          "traces": {
+            "AaB": [
+              {
+                "action": "A",
+                "claims": [
+                  [
+                    "A",
+                    1
+                  ]
+                ],
+                "contents": [
+                  2,
+                  3
+                ],
+                "reply": 1
+              },
+              {
+                "action": "a",
+                "claims": [],
+                "contents": [
+                  1,
+                  2,
+                  3
+                ],
+                "reply": "ok"
+              },
+              {
+                "action": "B",
+                "claims": [
+                  [
+                    "B",
+                    1
+                  ]
+                ],
+                "contents": [
+                  2,
+                  3
+                ],
+                "reply": 1
+              }
+            ],
+            "AbB": [
+              {
+                "action": "A",
+                "claims": [
+                  [
+                    "A",
+                    1
+                  ]
+                ],
+                "contents": [
+                  2,
+                  3
+                ],
+                "reply": 1
+              },
+              {
+                "action": "b",
+                "claims": [],
+                "contents": [
+                  1,
+                  2,
+                  3
+                ],
+                "reply": "ok"
+              },
+              {
+                "action": "B",
+                "claims": [
+                  [
+                    "B",
+                    1
+                  ]
+                ],
+                "contents": [
+                  2,
+                  3
+                ],
+                "reply": 1
+              }
+            ]
+          }
+        },
+        "consent_only": {
+          "breaches": [
+            "AaB"
+          ],
+          "changed": [
+            "Ab",
+            "AbB"
+          ],
+          "losses": [
+            "unrestricted"
+          ],
+          "rule": {
+            "bounded": true,
+            "consume": false,
+            "distinct": true,
+            "empty": true,
+            "expiry": true,
+            "foreign": false,
+            "insertion": true,
+            "release": false
+          },
+          "traces": {
+            "AaB": [
+              {
+                "action": "A",
+                "claims": [
+                  [
+                    "A",
+                    1
+                  ]
+                ],
+                "contents": [
+                  2,
+                  3
+                ],
+                "reply": 1
+              },
+              {
+                "action": "a",
+                "claims": [
+                  [
+                    "A",
+                    1
+                  ]
+                ],
+                "contents": [
+                  1,
+                  2,
+                  3
+                ],
+                "reply": "ok"
+              },
+              {
+                "action": "B",
+                "claims": [
+                  [
+                    "A",
+                    1
+                  ],
+                  [
+                    "B",
+                    1
+                  ]
+                ],
+                "contents": [
+                  2,
+                  3
+                ],
+                "reply": 1
+              }
+            ],
+            "AbB": [
+              {
+                "action": "A",
+                "claims": [
+                  [
+                    "A",
+                    1
+                  ]
+                ],
+                "contents": [
+                  2,
+                  3
+                ],
+                "reply": 1
+              },
+              {
+                "action": "b",
+                "claims": [
+                  [
+                    "A",
+                    1
+                  ]
+                ],
+                "contents": [
+                  2,
+                  3
+                ],
+                "reply": "fail"
+              },
+              {
+                "action": "B",
+                "claims": [
+                  [
+                    "A",
+                    1
+                  ],
+                  [
+                    "B",
+                    2
+                  ]
+                ],
+                "contents": [
+                  3
+                ],
+                "reply": 2
+              }
+            ]
+          }
+        },
+        "return": {
+          "breaches": [],
+          "changed": [
+            "Aa",
+            "AaB",
+            "Ab",
+            "AbB"
+          ],
+          "losses": [
+            "unrestricted"
+          ],
+          "rule": {
+            "bounded": true,
+            "consume": false,
+            "distinct": true,
+            "empty": true,
+            "expiry": true,
+            "foreign": false,
+            "insertion": true,
+            "release": true
+          },
+          "traces": {
+            "AaB": [
+              {
+                "action": "A",
+                "claims": [
+                  [
+                    "A",
+                    1
+                  ]
+                ],
+                "contents": [
+                  2,
+                  3
+                ],
+                "reply": 1
+              },
+              {
+                "action": "a",
+                "claims": [],
+                "contents": [
+                  1,
+                  2,
+                  3
+                ],
+                "reply": "ok"
+              },
+              {
+                "action": "B",
+                "claims": [
+                  [
+                    "B",
+                    1
+                  ]
+                ],
+                "contents": [
+                  2,
+                  3
+                ],
+                "reply": 1
+              }
+            ],
+            "AbB": [
+              {
+                "action": "A",
+                "claims": [
+                  [
+                    "A",
+                    1
+                  ]
+                ],
+                "contents": [
+                  2,
+                  3
+                ],
+                "reply": 1
+              },
+              {
+                "action": "b",
+                "claims": [
+                  [
+                    "A",
+                    1
+                  ]
+                ],
+                "contents": [
+                  2,
+                  3
+                ],
+                "reply": "fail"
+              },
+              {
+                "action": "B",
+                "claims": [
+                  [
+                    "A",
+                    1
+                  ],
+                  [
+                    "B",
+                    2
+                  ]
+                ],
+                "contents": [
+                  3
+                ],
+                "reply": 2
+              }
+            ]
+          }
+        },
+        "unchanged": {
+          "breaches": [
+            "AaB",
+            "AbB"
+          ],
+          "changed": [],
+          "losses": [],
+          "rule": {
+            "bounded": true,
+            "consume": false,
+            "distinct": true,
+            "empty": true,
+            "expiry": true,
+            "foreign": true,
+            "insertion": true,
+            "release": false
+          },
+          "traces": {
+            "AaB": [
+              {
+                "action": "A",
+                "claims": [
+                  [
+                    "A",
+                    1
+                  ]
+                ],
+                "contents": [
+                  2,
+                  3
+                ],
+                "reply": 1
+              },
+              {
+                "action": "a",
+                "claims": [
+                  [
+                    "A",
+                    1
+                  ]
+                ],
+                "contents": [
+                  1,
+                  2,
+                  3
+                ],
+                "reply": "ok"
+              },
+              {
+                "action": "B",
+                "claims": [
+                  [
+                    "A",
+                    1
+                  ],
+                  [
+                    "B",
+                    1
+                  ]
+                ],
+                "contents": [
+                  2,
+                  3
+                ],
+                "reply": 1
+              }
+            ],
+            "AbB": [
+              {
+                "action": "A",
+                "claims": [
+                  [
+                    "A",
+                    1
+                  ]
+                ],
+                "contents": [
+                  2,
+                  3
+                ],
+                "reply": 1
+              },
+              {
+                "action": "b",
+                "claims": [
+                  [
+                    "A",
+                    1
+                  ]
+                ],
+                "contents": [
+                  1,
+                  2,
+                  3
+                ],
+                "reply": "ok"
+              },
+              {
+                "action": "B",
+                "claims": [
+                  [
+                    "A",
+                    1
+                  ],
+                  [
+                    "B",
+                    1
+                  ]
+                ],
+                "contents": [
+                  2,
+                  3
+                ],
+                "reply": 1
+              }
+            ]
+          }
+        }
+      },
+      "origin": "assumed",
+      "preference": "Avoid silent revocation of a loan.",
+      "protected": [
+        "bound",
+        "immediate",
+        "exclusive"
+      ],
+      "survivors": [
+        "cancel",
+        "return"
+      ]
+    },
+    "shortest": {
+      "consume": "A+aa",
+      "distinct": "A+a",
+      "empty": "AAAAa",
+      "foreign": "Ab",
+      "insertion": "A+a",
+      "release": "AaB"
+    }
+  },
+  {
+    "capacity": 3,
+    "counts": {
+      "changed_by_loan": 29452,
+      "duplicate_before_loan": 6120,
+      "overflow": 2480,
+      "same_public_changed_claims": 12942,
+      "scripts": 46656
+    },
+    "differences": {
+      "consume|distinct": "AA++aA",
+      "consume|empty": "AAAAAa",
+      "consume|expiry": "AAA+Ea",
+      "consume|foreign": "AAAAAb",
+      "consume|insertion": "AAAA+a",
+      "consume|release": "AAAAaB",
+      "distinct|empty": "AAAAAa",
+      "distinct|expiry": "AAA+Ea",
+      "distinct|foreign": "AAAAAb",
+      "distinct|insertion": "AAAA+a",
+      "distinct|release": "AAAAaB",
+      "empty|expiry": "AAAAAa",
+      "empty|foreign": "AAAAAa",
+      "empty|insertion": "AAAAAa",
+      "empty|release": "AAAAAa",
+      "expiry|foreign": "AAAAAb",
+      "expiry|insertion": "AAAA+a",
+      "expiry|release": "AAAAaB",
+      "foreign|insertion": "AAAAAb",
+      "foreign|release": "AAAAAb",
+      "insertion|release": "AAAAaB"
+    },
+    "expiry": true,
+    "frequencies": {
+      "consume": 872,
+      "distinct": 2480,
+      "empty": 1536,
+      "expiry": 5180,
+      "foreign": 16510,
+      "insertion": 5128,
+      "release": 6120
+    },
+    "indistinguishable": [],
+    "random_expectation": 2.397954868279766,
+    "selection": {
+      "main": "return",
+      "models": {
+        "cancel": {
+          "breaches": [],
+          "changed": [
+            "Aa",
+            "AaB",
+            "Ab",
+            "AbB"
+          ],
+          "losses": [
+            "voluntary"
+          ],
+          "rule": {
+            "bounded": true,
+            "consume": false,
+            "distinct": true,
+            "empty": true,
+            "expiry": true,
+            "foreign": true,
+            "insertion": true,
+            "release": true
+          },
+          "traces": {
+            "AaB": [
+              {
+                "action": "A",
+                "claims": [
+                  [
+                    "A",
+                    1
+                  ]
+                ],
+                "contents": [
+                  2,
+                  3
+                ],
+                "reply": 1
+              },
+              {
+                "action": "a",
+                "claims": [],
+                "contents": [
+                  1,
+                  2,
+                  3
+                ],
+                "reply": "ok"
+              },
+              {
+                "action": "B",
+                "claims": [
+                  [
+                    "B",
+                    1
+                  ]
+                ],
+                "contents": [
+                  2,
+                  3
+                ],
+                "reply": 1
+              }
+            ],
+            "AbB": [
+              {
+                "action": "A",
+                "claims": [
+                  [
+                    "A",
+                    1
+                  ]
+                ],
+                "contents": [
+                  2,
+                  3
+                ],
+                "reply": 1
+              },
+              {
+                "action": "b",
+                "claims": [],
+                "contents": [
+                  1,
+                  2,
+                  3
+                ],
+                "reply": "ok"
+              },
+              {
+                "action": "B",
+                "claims": [
+                  [
+                    "B",
+                    1
+                  ]
+                ],
+                "contents": [
+                  2,
+                  3
+                ],
+                "reply": 1
+              }
+            ]
+          }
+        },
+        "consent_only": {
+          "breaches": [
+            "AaB"
+          ],
+          "changed": [
+            "Ab",
+            "AbB"
+          ],
+          "losses": [
+            "unrestricted"
+          ],
+          "rule": {
+            "bounded": true,
+            "consume": false,
+            "distinct": true,
+            "empty": true,
+            "expiry": true,
+            "foreign": false,
+            "insertion": true,
+            "release": false
+          },
+          "traces": {
+            "AaB": [
+              {
+                "action": "A",
+                "claims": [
+                  [
+                    "A",
+                    1
+                  ]
+                ],
+                "contents": [
+                  2,
+                  3
+                ],
+                "reply": 1
+              },
+              {
+                "action": "a",
+                "claims": [
+                  [
+                    "A",
+                    1
+                  ]
+                ],
+                "contents": [
+                  1,
+                  2,
+                  3
+                ],
+                "reply": "ok"
+              },
+              {
+                "action": "B",
+                "claims": [
+                  [
+                    "A",
+                    1
+                  ],
+                  [
+                    "B",
+                    1
+                  ]
+                ],
+                "contents": [
+                  2,
+                  3
+                ],
+                "reply": 1
+              }
+            ],
+            "AbB": [
+              {
+                "action": "A",
+                "claims": [
+                  [
+                    "A",
+                    1
+                  ]
+                ],
+                "contents": [
+                  2,
+                  3
+                ],
+                "reply": 1
+              },
+              {
+                "action": "b",
+                "claims": [
+                  [
+                    "A",
+                    1
+                  ]
+                ],
+                "contents": [
+                  2,
+                  3
+                ],
+                "reply": "fail"
+              },
+              {
+                "action": "B",
+                "claims": [
+                  [
+                    "A",
+                    1
+                  ],
+                  [
+                    "B",
+                    2
+                  ]
+                ],
+                "contents": [
+                  3
+                ],
+                "reply": 2
+              }
+            ]
+          }
+        },
+        "return": {
+          "breaches": [],
+          "changed": [
+            "Aa",
+            "AaB",
+            "Ab",
+            "AbB"
+          ],
+          "losses": [
+            "unrestricted"
+          ],
+          "rule": {
+            "bounded": true,
+            "consume": false,
+            "distinct": true,
+            "empty": true,
+            "expiry": true,
+            "foreign": false,
+            "insertion": true,
+            "release": true
+          },
+          "traces": {
+            "AaB": [
+              {
+                "action": "A",
+                "claims": [
+                  [
+                    "A",
+                    1
+                  ]
+                ],
+                "contents": [
+                  2,
+                  3
+                ],
+                "reply": 1
+              },
+              {
+                "action": "a",
+                "claims": [],
+                "contents": [
+                  1,
+                  2,
+                  3
+                ],
+                "reply": "ok"
+              },
+              {
+                "action": "B",
+                "claims": [
+                  [
+                    "B",
+                    1
+                  ]
+                ],
+                "contents": [
+                  2,
+                  3
+                ],
+                "reply": 1
+              }
+            ],
+            "AbB": [
+              {
+                "action": "A",
+                "claims": [
+                  [
+                    "A",
+                    1
+                  ]
+                ],
+                "contents": [
+                  2,
+                  3
+                ],
+                "reply": 1
+              },
+              {
+                "action": "b",
+                "claims": [
+                  [
+                    "A",
+                    1
+                  ]
+                ],
+                "contents": [
+                  2,
+                  3
+                ],
+                "reply": "fail"
+              },
+              {
+                "action": "B",
+                "claims": [
+                  [
+                    "A",
+                    1
+                  ],
+                  [
+                    "B",
+                    2
+                  ]
+                ],
+                "contents": [
+                  3
+                ],
+                "reply": 2
+              }
+            ]
+          }
+        },
+        "unchanged": {
+          "breaches": [
+            "AaB",
+            "AbB"
+          ],
+          "changed": [],
+          "losses": [],
+          "rule": {
+            "bounded": true,
+            "consume": false,
+            "distinct": true,
+            "empty": true,
+            "expiry": true,
+            "foreign": true,
+            "insertion": true,
+            "release": false
+          },
+          "traces": {
+            "AaB": [
+              {
+                "action": "A",
+                "claims": [
+                  [
+                    "A",
+                    1
+                  ]
+                ],
+                "contents": [
+                  2,
+                  3
+                ],
+                "reply": 1
+              },
+              {
+                "action": "a",
+                "claims": [
+                  [
+                    "A",
+                    1
+                  ]
+                ],
+                "contents": [
+                  1,
+                  2,
+                  3
+                ],
+                "reply": "ok"
+              },
+              {
+                "action": "B",
+                "claims": [
+                  [
+                    "A",
+                    1
+                  ],
+                  [
+                    "B",
+                    1
+                  ]
+                ],
+                "contents": [
+                  2,
+                  3
+                ],
+                "reply": 1
+              }
+            ],
+            "AbB": [
+              {
+                "action": "A",
+                "claims": [
+                  [
+                    "A",
+                    1
+                  ]
+                ],
+                "contents": [
+                  2,
+                  3
+                ],
+                "reply": 1
+              },
+              {
+                "action": "b",
+                "claims": [
+                  [
+                    "A",
+                    1
+                  ]
+                ],
+                "contents": [
+                  1,
+                  2,
+                  3
+                ],
+                "reply": "ok"
+              },
+              {
+                "action": "B",
+                "claims": [
+                  [
+                    "A",
+                    1
+                  ],
+                  [
+                    "B",
+                    1
+                  ]
+                ],
+                "contents": [
+                  2,
+                  3
+                ],
+                "reply": 1
+              }
+            ]
+          }
+        }
+      },
+      "origin": "assumed",
+      "preference": "Avoid silent revocation of a loan.",
+      "protected": [
+        "bound",
+        "immediate",
+        "exclusive"
+      ],
+      "survivors": [
+        "cancel",
+        "return"
+      ]
+    },
+    "shortest": {
+      "consume": "A+aa",
+      "distinct": "A+a",
+      "empty": "AAAAa",
+      "expiry": "AEa",
+      "foreign": "Ab",
+      "insertion": "A+a",
+      "release": "AaB"
+    }
+  }
+]

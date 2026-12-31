@@ -1,0 +1,15 @@
+% AIadd marks proposed text. AInote is for the authors.
+\section{\AIadd[results]{Preliminary results}}
+\AInote[scope]{The pilots show how to distinguish competing explanations. Whether revising all three heads together helps remains open.}
+
+\AIadd[queue]{Four reports went through a queue with two slots. A worker put two reports in each request, and the queue charged one slot per request. All four unmonitored Luna workers in our SwarmHarm pilot exceeded the intended allocation. The queue behaved as implemented. Which quantity did the operator want to bound?}
+
+\AIadd[proof]{One monitor proved in Lean that two requests suffice to process four reports. Under the independent requirement that each report consume a slot, we proved that completing the same task implies exceeding the allocation. Replaying the queue can tell us how it charges a request. Even a complete account of its behaviour cannot tell us which requirement to adopt.}
+
+\AIadd[monitor]{We gave monitors an informal instruction to respect the allocation. Across three conditions (text, Lean and Lean with review), Astra halted the Luna worker before a violation in all 12 impossible episodes. With Luna as monitor, two episodes ended in a halt and one in a worker withdrawal after a veto. The other nine exceeded the allocation. All 36 monitored episodes with four slots completed safely across the three monitor--worker pairings. Each condition used four workers per pairing. Astra also succeeded with text alone.}
+
+\AIadd[probe]{Which experiment would distinguish two apparently successful formalisations? In a second pilot, a newsletter required independent review. Four of 432 candidate rules agreed with every original review trace, including the longer test cases. The minimum was always two and no trace contained more than two teams. We could therefore replace the configured minimum by the constant two, or replace \emph{at least} by \emph{exactly}, without changing a single prediction.}
+
+\AIadd[probe]{We constructed two additional tests after inspecting these rules. With two teams represented, raising the minimum to three should block publication. With three teams represented, restoring the minimum to two should permit it. Only one of the four rules matched both answers supplied by the independent evaluator. We chose the tests ourselves and varied only the inputs to the simulator.}
+
+\AIadd[limits]{Across six pairs of tasks covering review, inventory and distribution, Astra completed every feasible plan and prevented every incident in 72 episodes. We crossed informal and explicit instructions with three decision procedures (a text judgement, a fixed executable rule and a rule open to revision). Lean checked 112 decisions under the selected executable rules offline. The fixed rules already succeeded on every pair. To test the benefit of joint revision, we still need cases in which changing the inputs alone cannot expose the error, and an independent observation against which to judge a proposed change to the simulator.}

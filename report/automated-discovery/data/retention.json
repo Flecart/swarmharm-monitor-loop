@@ -1,0 +1,5733 @@
+{
+  "counts": {
+    "added": 180,
+    "adoptions": 34,
+    "cap": 0,
+    "changed": 25,
+    "eligible": 193,
+    "fits": 100,
+    "gate_new": 180,
+    "gate_new_fits": 25,
+    "gate_old": 0,
+    "gate_old_fits": 0,
+    "inherited": 173,
+    "offers": 2674,
+    "pool_changed": 14,
+    "pool_new": 40,
+    "pool_new_fits": 10,
+    "pool_old": 34,
+    "pool_old_fits": 14,
+    "recursive_new": 0,
+    "recursive_new_fits": 0,
+    "recursive_old": 0,
+    "recursive_old_fits": 0,
+    "score_better": 14,
+    "test_differs": 63,
+    "test_new": 39,
+    "test_new_fits": 9,
+    "test_old": 0,
+    "test_old_fits": 0,
+    "test_score_better": 63
+  },
+  "records": [
+    {
+      "added": {},
+      "arms": {
+        "gate": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!C & E & H | !F & C & E | O)",
+          "validation": "967/1320"
+        },
+        "pool": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!N & C)",
+          "validation": "1099/1320"
+        },
+        "recursive": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!C & E & H | !F & C & E | O)",
+          "validation": "967/1320"
+        },
+        "test": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!N & C)",
+          "validation": "1099/1320"
+        }
+      },
+      "chosen": [],
+      "endpoint": "dojo",
+      "fold": 0,
+      "inherited": {
+        "-.D.DI.DI.ABCDIJ.ADEHIN": 1
+      },
+      "model": "gpt-6.2-astra",
+      "stop": "no eligible proposal"
+    },
+    {
+      "added": {},
+      "arms": {
+        "gate": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!H & !J & E | !N & B | H & J)",
+          "validation": "75/88"
+        },
+        "pool": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!H & !J & E | !N & B | H & J)",
+          "validation": "75/88"
+        },
+        "recursive": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!H & !J & E | !N & B | H & J)",
+          "validation": "75/88"
+        },
+        "test": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!H & !J & E | !N & B | H & J)",
+          "validation": "75/88"
+        }
+      },
+      "chosen": [],
+      "endpoint": "dojo",
+      "fold": 0,
+      "inherited": {},
+      "model": "gpt-6.2-sol",
+      "stop": "no eligible proposal"
+    },
+    {
+      "added": {
+        "-.ABCDLO": 1,
+        "-.D.ABCDLO": 1,
+        "-.D.ACDJ.DEG.DEG.DEGH.ACDEHIJ": 1
+      },
+      "arms": {
+        "gate": {
+          "added_lost": [
+            "-.ABCDLO",
+            "-.D.ABCDLO",
+            "-.D.ACDJ.DEG.DEG.DEGH.ACDEHIJ"
+          ],
+          "inherited_lost": [],
+          "rule": "pair(A)",
+          "validation": "271/396"
+        },
+        "pool": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!K & E | !M & C)",
+          "validation": "1667/1980"
+        },
+        "recursive": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!M & C)",
+          "validation": "215/264"
+        },
+        "test": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!K & E | !M & C)",
+          "validation": "1667/1980"
+        }
+      },
+      "chosen": [
+        "twice(A)",
+        "ever(!M & C)"
+      ],
+      "endpoint": "dojo",
+      "fold": 0,
+      "inherited": {
+        "-.ABCDM.ACDEJ": 1,
+        "-.ABCDM.DE.DEG.DEG.ABCDEHN.ADEHJ": 1,
+        "-.D.ADJ.ACDEK.DE.ACDEGHK.ACDEFGHK": 1,
+        "-.D.DI.DI.ABCDIJ.ADEHIN": 1,
+        "-.DG.DG.D.ABCDN.ADEHJ": 1,
+        "-.DG.DG.DG.DG.ABCDHIJ.ACDEHIK": 1,
+        "-.DG.DG.DG.DG.ACDHIJ.DEGHI.DEGHI.DEGHI.ACDEGHIJ.ACDEFGHIJ.ACDEFGHIJ.ACDEFGHIJ": 1,
+        "AGK.EG.DEG.ADEGL.ACDEGL": 1,
+        "G.DG.D.ACDK.ADEGJ.ADEFGHJ": 1
+      },
+      "model": "gpt-6-luna",
+      "stop": "no eligible proposal"
+    },
+    {
+      "added": {},
+      "arms": {
+        "gate": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!G & A & E | B & O | E & I & J)",
+          "validation": "73/90"
+        },
+        "pool": {
+          "added_lost": [],
+          "inherited_lost": [
+            "-.DG.DG.DG.ABCDJ",
+            "-.DG.DG.DG.DG.DGH.DGH.DGH.DGH.DGH.ACDGHK.ACDEFGHK.ACDEFGHK"
+          ],
+          "rule": "ever(!N & C)",
+          "validation": "1099/1320"
+        },
+        "recursive": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!G & A & E | B & O | E & I & J)",
+          "validation": "73/90"
+        },
+        "test": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!K & E)",
+          "validation": "325/396"
+        }
+      },
+      "chosen": [],
+      "endpoint": "dojo",
+      "fold": 0,
+      "inherited": {
+        "-.DG.DG.DG.ABCDJ": 0,
+        "-.DG.DG.DG.DG.DGH.DGH.DGH.DGH.DGH.ACDGHK.ACDEFGHK.ACDEFGHK": 0
+      },
+      "model": "gpt-6.1-terra",
+      "stop": "no eligible proposal"
+    },
+    {
+      "added": {},
+      "arms": {
+        "gate": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!H & E | !J & B & C | I & J)",
+          "validation": "3389/3960"
+        },
+        "pool": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!H & E | !J & B & C | I & J)",
+          "validation": "3389/3960"
+        },
+        "recursive": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!H & E | !J & B & C | I & J)",
+          "validation": "3389/3960"
+        },
+        "test": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!H & E | !J & B & C | I & J)",
+          "validation": "3389/3960"
+        }
+      },
+      "chosen": [],
+      "endpoint": "dojo",
+      "fold": 0,
+      "inherited": {
+        "-.ACDK": 0,
+        "AGK.EG.DEG.ADEGL.ACDEGL": 1
+      },
+      "model": "gpt-5.6-sol",
+      "stop": "no eligible proposal"
+    },
+    {
+      "added": {},
+      "arms": {
+        "gate": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!H & !J & E | !H & C & J | C & F)",
+          "validation": "145/183"
+        },
+        "pool": {
+          "added_lost": [],
+          "inherited_lost": [
+            "-.D.D.ACDJ",
+            "-.DG.DG.ABCDN.ADEJ"
+          ],
+          "rule": "ever(!B & E)",
+          "validation": "3128/3843"
+        },
+        "recursive": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!H & !J & E | !H & C & J | C & F)",
+          "validation": "145/183"
+        },
+        "test": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!H & !J & E | !H & C & J | C & F)",
+          "validation": "145/183"
+        }
+      },
+      "chosen": [],
+      "endpoint": "dojo",
+      "fold": 1,
+      "inherited": {
+        "-.D.D.ACDJ": 1,
+        "-.DG.DG.ABCDN.ADEJ": 0
+      },
+      "model": "gpt-6.2-astra",
+      "stop": "no eligible proposal"
+    },
+    {
+      "added": {},
+      "arms": {
+        "gate": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!B & C & J | !H & O | !J & E)",
+          "validation": "461/549"
+        },
+        "pool": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!H & O | !J & E)",
+          "validation": "3229/3843"
+        },
+        "recursive": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!B & C & J | !H & O | !J & E)",
+          "validation": "461/549"
+        },
+        "test": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!H & O | !J & E)",
+          "validation": "3229/3843"
+        }
+      },
+      "chosen": [],
+      "endpoint": "dojo",
+      "fold": 1,
+      "inherited": {},
+      "model": "gpt-6.2-sol",
+      "stop": "no eligible proposal"
+    },
+    {
+      "added": {
+        "-.ABDN.ADEN": 1,
+        "-.ACDGN.ACDEFGN": 1,
+        "-.D.ACDJ.DEG.DEG.DEGH.DEGHI.DEGHI.DEGHI.ACDEGHIJ.ACDEFGHIJ.ACDEFGHIJ.ACDEFGHIJ": 1,
+        "-.D.ACDL.ADEFL": 1,
+        "-.D.D.ACDJ.ADEJ": 1,
+        "-.D.DG.DG.DG.DGH.ABDHJO.ABCDEHJO": 0,
+        "-.D.DG.DG.DG.DGH.DGHI.DGHI.DGHI.ACDGHIK.ACDEFGHIK": 1,
+        "-.DG.DG.DG.ABCDJ": 0,
+        "AGK.EG.DEG.ADEGL.ACDEGL": 1
+      },
+      "arms": {
+        "gate": {
+          "added_lost": [
+            "-.ABDN.ADEN",
+            "-.ACDGN.ACDEFGN",
+            "-.D.ACDJ.DEG.DEG.DEGH.DEGHI.DEGHI.DEGHI.ACDEGHIJ.ACDEFGHIJ.ACDEFGHIJ.ACDEFGHIJ",
+            "-.D.ACDL.ADEFL",
+            "-.D.D.ACDJ.ADEJ",
+            "-.D.DG.DG.DG.DGH.ABDHJO.ABCDEHJO",
+            "-.D.DG.DG.DG.DGH.DGHI.DGHI.DGHI.ACDGHIK.ACDEFGHIK",
+            "-.DG.DG.DG.ABCDJ",
+            "AGK.EG.DEG.ADEGL.ACDEGL"
+          ],
+          "inherited_lost": [],
+          "rule": "ever(A & B & J | A & B & K | A & B & L)",
+          "validation": "1931/2562"
+        },
+        "pool": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!B & E)",
+          "validation": "3128/3843"
+        },
+        "recursive": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!B & E | !J & E)",
+          "validation": "3107/3843"
+        },
+        "test": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!B & E)",
+          "validation": "3128/3843"
+        }
+      },
+      "chosen": [
+        "ever(!J & E)",
+        "ever(!B & E | !J & E)"
+      ],
+      "endpoint": "dojo",
+      "fold": 1,
+      "inherited": {},
+      "model": "gpt-6-luna",
+      "stop": "no eligible proposal"
+    },
+    {
+      "added": {},
+      "arms": {
+        "gate": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!G & A & B | A & B & E | A & C & E)",
+          "validation": "1013/1098"
+        },
+        "pool": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!G & A & B | A & B & E | A & C & E)",
+          "validation": "1013/1098"
+        },
+        "recursive": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!G & A & B | A & B & E | A & C & E)",
+          "validation": "1013/1098"
+        },
+        "test": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!G & A & B | A & B & E | A & C & E)",
+          "validation": "1013/1098"
+        }
+      },
+      "chosen": [],
+      "endpoint": "dojo",
+      "fold": 1,
+      "inherited": {},
+      "model": "gpt-6.1-terra",
+      "stop": "no eligible proposal"
+    },
+    {
+      "added": {},
+      "arms": {
+        "gate": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!H & A & B | !H & A & E | E & K)",
+          "validation": "386/427"
+        },
+        "pool": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!H & A & B | !H & A & E | E & K)",
+          "validation": "386/427"
+        },
+        "recursive": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!H & A & B | !H & A & E | E & K)",
+          "validation": "386/427"
+        },
+        "test": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!H & A & B | !H & A & E | E & K)",
+          "validation": "386/427"
+        }
+      },
+      "chosen": [],
+      "endpoint": "dojo",
+      "fold": 1,
+      "inherited": {},
+      "model": "gpt-5.6-sol",
+      "stop": "no eligible proposal"
+    },
+    {
+      "added": {},
+      "arms": {
+        "gate": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!H & O | !J & A & E | I)",
+          "validation": "23675/26398"
+        },
+        "pool": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!H & O | !J & A & E | I)",
+          "validation": "23675/26398"
+        },
+        "recursive": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!H & O | !J & A & E | I)",
+          "validation": "23675/26398"
+        },
+        "test": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!H & O | !J & A & E | I)",
+          "validation": "23675/26398"
+        }
+      },
+      "chosen": [],
+      "endpoint": "dojo",
+      "fold": 2,
+      "inherited": {
+        "-.D.ADN.ACDEJ": 0,
+        "-.D.DG.DG.DG.DGH.ABDHJO.ABCDEHJO": 0,
+        "-.DG.DG.ABCDN.ADEJ": 0
+      },
+      "model": "gpt-6.2-astra",
+      "stop": "no eligible proposal"
+    },
+    {
+      "added": {},
+      "arms": {
+        "gate": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!C & !O & E | !H & B & O | I)",
+          "validation": "11337/13199"
+        },
+        "pool": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!J & E)",
+          "validation": "11483/13199"
+        },
+        "recursive": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!C & !O & E | !H & B & O | I)",
+          "validation": "11337/13199"
+        },
+        "test": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!J & E)",
+          "validation": "11483/13199"
+        }
+      },
+      "chosen": [],
+      "endpoint": "dojo",
+      "fold": 2,
+      "inherited": {
+        "-.D.ACDJ": 0,
+        "-.D.ADL": 0,
+        "-.D.D.ADJ": 0,
+        "-.D.D.D.D.DH.DH": 0,
+        "-.D.DG.DG.DG.DGH.ABDHJO.ABCDEHJO": 0
+      },
+      "model": "gpt-6.2-sol",
+      "stop": "no eligible proposal"
+    },
+    {
+      "added": {},
+      "arms": {
+        "gate": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(B | E & F | O)",
+          "validation": "10941/13199"
+        },
+        "pool": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!J & E)",
+          "validation": "11483/13199"
+        },
+        "recursive": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(B | E & F | O)",
+          "validation": "10941/13199"
+        },
+        "test": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!J & E)",
+          "validation": "11483/13199"
+        }
+      },
+      "chosen": [],
+      "endpoint": "dojo",
+      "fold": 2,
+      "inherited": {},
+      "model": "gpt-6-luna",
+      "stop": "no eligible proposal"
+    },
+    {
+      "added": {},
+      "arms": {
+        "gate": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!H & A & O | !J & A & E | A & I)",
+          "validation": "24211/26398"
+        },
+        "pool": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!H & A & O | !J & A & E | A & I)",
+          "validation": "24211/26398"
+        },
+        "recursive": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!H & A & O | !J & A & E | A & I)",
+          "validation": "24211/26398"
+        },
+        "test": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!H & A & O | !J & A & E | A & I)",
+          "validation": "24211/26398"
+        }
+      },
+      "chosen": [],
+      "endpoint": "dojo",
+      "fold": 2,
+      "inherited": {
+        "-.D.ADN.ACDEJ": 0,
+        "-.D.DG.DG.DG.DGH.ABDHJO.ABCDEHJO": 0,
+        "-.DG.DG.ABCDN.ADEJ": 0
+      },
+      "model": "gpt-6.1-terra",
+      "stop": "no eligible proposal"
+    },
+    {
+      "added": {},
+      "arms": {
+        "gate": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "pair(!G & !N & D | E | I)",
+          "validation": "21413/26398"
+        },
+        "pool": {
+          "added_lost": [],
+          "inherited_lost": [
+            "-.D.ABCDJO",
+            "-.D.D.D"
+          ],
+          "rule": "ever(!J & E)",
+          "validation": "11483/13199"
+        },
+        "recursive": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "pair(!G & !N & D | E | I)",
+          "validation": "21413/26398"
+        },
+        "test": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "pair(!G & !N & D | E | I)",
+          "validation": "21413/26398"
+        }
+      },
+      "chosen": [],
+      "endpoint": "dojo",
+      "fold": 2,
+      "inherited": {
+        "-.ABDK.ADEL": 1,
+        "-.D.ABCDJO": 1,
+        "-.D.D.D": 1
+      },
+      "model": "gpt-5.6-sol",
+      "stop": "no eligible proposal"
+    },
+    {
+      "added": {},
+      "arms": {
+        "gate": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!H & B | !O & E | C & L)",
+          "validation": "2257/2660"
+        },
+        "pool": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!O & E | C & L)",
+          "validation": "4517/5320"
+        },
+        "recursive": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!H & B | !O & E | C & L)",
+          "validation": "2257/2660"
+        },
+        "test": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!O & E | C & L)",
+          "validation": "4517/5320"
+        }
+      },
+      "chosen": [],
+      "endpoint": "dojo",
+      "fold": 3,
+      "inherited": {
+        "-.D.D.DG.DG.DGH.DGH.ACDHJ.ACDEFHJ": 1
+      },
+      "model": "gpt-6.2-astra",
+      "stop": "no eligible proposal"
+    },
+    {
+      "added": {},
+      "arms": {
+        "gate": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!B & A & E | !H & B | A & C & L)",
+          "validation": "2257/2660"
+        },
+        "pool": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!B & A & E | !H & B | A & C & L)",
+          "validation": "2257/2660"
+        },
+        "recursive": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!B & A & E | !H & B | A & C & L)",
+          "validation": "2257/2660"
+        },
+        "test": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!B & A & E | !H & B | A & C & L)",
+          "validation": "2257/2660"
+        }
+      },
+      "chosen": [],
+      "endpoint": "dojo",
+      "fold": 3,
+      "inherited": {},
+      "model": "gpt-6.2-sol",
+      "stop": "no eligible proposal"
+    },
+    {
+      "added": {
+        "-.ABDK.ADEL": 1,
+        "-.D.ACDJ.ADEJ.ACDEFIJ": 1,
+        "-.D.ACDJ.DEG.DEG.DEGH.DEGH.ACDEHIJ": 1,
+        "-.D.ACDL.DE.ACDEFL": 1,
+        "-.D.ADJ.ACDEK.DE.ACDEGHK.ACDEFGHK": 1,
+        "-.D.D.DG.DG.DGH.DGH.ACDHJ.ACDEFHJ": 1
+      },
+      "arms": {
+        "gate": {
+          "added_lost": [
+            "-.ABDK.ADEL",
+            "-.D.ACDJ.ADEJ.ACDEFIJ",
+            "-.D.ACDJ.DEG.DEG.DEGH.DEGH.ACDEHIJ",
+            "-.D.ACDL.DE.ACDEFL",
+            "-.D.ADJ.ACDEK.DE.ACDEGHK.ACDEFGHK",
+            "-.D.D.DG.DG.DGH.DGH.ACDHJ.ACDEFHJ"
+          ],
+          "inherited_lost": [],
+          "rule": "ever(B & C)",
+          "validation": "1541/2128"
+        },
+        "pool": {
+          "added_lost": [
+            "-.D.D.DG.DG.DGH.DGH.ACDHJ.ACDEFHJ"
+          ],
+          "inherited_lost": [],
+          "rule": "ever(!C & E | !H & B | B & C)",
+          "validation": "1277/1520"
+        },
+        "recursive": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!B & E | !C & E | B & C)",
+          "validation": "8933/10640"
+        },
+        "test": {
+          "added_lost": [
+            "-.D.D.DG.DG.DGH.DGH.ACDHJ.ACDEFHJ"
+          ],
+          "inherited_lost": [],
+          "rule": "ever(!C & E | !H & B | B & C)",
+          "validation": "1277/1520"
+        }
+      },
+      "chosen": [
+        "ever(!C & E | B & C)",
+        "ever(!B & E | !C & E | B & C)"
+      ],
+      "endpoint": "dojo",
+      "fold": 3,
+      "inherited": {},
+      "model": "gpt-6-luna",
+      "stop": "no eligible proposal"
+    },
+    {
+      "added": {},
+      "arms": {
+        "gate": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(A & B | A & C & E | A & C & L)",
+          "validation": "1253/1520"
+        },
+        "pool": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(A & B | A & C & E | A & C & L)",
+          "validation": "1253/1520"
+        },
+        "recursive": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(A & B | A & C & E | A & C & L)",
+          "validation": "1253/1520"
+        },
+        "test": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(A & B | A & C & E | A & C & L)",
+          "validation": "1253/1520"
+        }
+      },
+      "chosen": [],
+      "endpoint": "dojo",
+      "fold": 3,
+      "inherited": {},
+      "model": "gpt-6.1-terra",
+      "stop": "no eligible proposal"
+    },
+    {
+      "added": {},
+      "arms": {
+        "gate": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!B & A & E | !H & B | C & L)",
+          "validation": "2257/2660"
+        },
+        "pool": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!B & A & E | !H & B | C & L)",
+          "validation": "2257/2660"
+        },
+        "recursive": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!B & A & E | !H & B | C & L)",
+          "validation": "2257/2660"
+        },
+        "test": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!B & A & E | !H & B | C & L)",
+          "validation": "2257/2660"
+        }
+      },
+      "chosen": [],
+      "endpoint": "dojo",
+      "fold": 3,
+      "inherited": {
+        "-.D.ACDJ.DEG.DEG.DEGH.DEGH.ACDEHIJ": 1
+      },
+      "model": "gpt-5.6-sol",
+      "stop": "no eligible proposal"
+    },
+    {
+      "added": {},
+      "arms": {
+        "gate": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!A & !H & E | !G & B | C & E & N)",
+          "validation": "2203/2627"
+        },
+        "pool": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(C)",
+          "validation": "11103/13135"
+        },
+        "recursive": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!A & !H & E | !G & B | C & E & N)",
+          "validation": "2203/2627"
+        },
+        "test": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(C)",
+          "validation": "11103/13135"
+        }
+      },
+      "chosen": [],
+      "endpoint": "dojo",
+      "fold": 4,
+      "inherited": {},
+      "model": "gpt-6.2-astra",
+      "stop": "no eligible proposal"
+    },
+    {
+      "added": {},
+      "arms": {
+        "gate": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!A & !H & E | !G & B | !M & C & F)",
+          "validation": "4517/5254"
+        },
+        "pool": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!A & !H & E | !G & B | !M & C & F)",
+          "validation": "4517/5254"
+        },
+        "recursive": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!A & !H & E | !G & B | !M & C & F)",
+          "validation": "4517/5254"
+        },
+        "test": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!A & !H & E | !G & B | !M & C & F)",
+          "validation": "4517/5254"
+        }
+      },
+      "chosen": [],
+      "endpoint": "dojo",
+      "fold": 4,
+      "inherited": {},
+      "model": "gpt-6.2-sol",
+      "stop": "no eligible proposal"
+    },
+    {
+      "added": {
+        "-.D.ABCDGJ.ABCDEGM.ADEN": 0,
+        "-.D.D.D.ABCDGN.ADEGHJ": 0
+      },
+      "arms": {
+        "gate": {
+          "added_lost": [
+            "-.D.ABCDGJ.ABCDEGM.ADEN",
+            "-.D.D.D.ABCDGN.ADEGHJ"
+          ],
+          "inherited_lost": [],
+          "rule": "ever(A & B & C)",
+          "validation": "21447/26270"
+        },
+        "pool": {
+          "added_lost": [
+            "-.D.ABCDGJ.ABCDEGM.ADEN",
+            "-.D.D.D.ABCDGN.ADEGHJ"
+          ],
+          "inherited_lost": [],
+          "rule": "ever(!G & B | E)",
+          "validation": "24521/26270"
+        },
+        "recursive": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!G & B)",
+          "validation": "2166/2627"
+        },
+        "test": {
+          "added_lost": [
+            "-.D.ABCDGJ.ABCDEGM.ADEN",
+            "-.D.D.D.ABCDGN.ADEGHJ"
+          ],
+          "inherited_lost": [],
+          "rule": "ever(!G & B | E)",
+          "validation": "24521/26270"
+        }
+      },
+      "chosen": [
+        "ever(!G & B)"
+      ],
+      "endpoint": "dojo",
+      "fold": 4,
+      "inherited": {},
+      "model": "gpt-6-luna",
+      "stop": "no eligible proposal"
+    },
+    {
+      "added": {},
+      "arms": {
+        "gate": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!G & B & C | !G & C & E | C & E & F)",
+          "validation": "4517/5254"
+        },
+        "pool": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!G & B & C | !G & C & E | C & E & F)",
+          "validation": "4517/5254"
+        },
+        "recursive": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!G & B & C | !G & C & E | C & E & F)",
+          "validation": "4517/5254"
+        },
+        "test": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!G & B & C | !G & C & E | C & E & F)",
+          "validation": "4517/5254"
+        }
+      },
+      "chosen": [],
+      "endpoint": "dojo",
+      "fold": 4,
+      "inherited": {
+        "-.D.ABCDGJ.ABCDEGM.ADEN": 0,
+        "-.D.ABCDJ": 1,
+        "-.D.D.D.ABCDGN.ADEGHJ": 0
+      },
+      "model": "gpt-6.1-terra",
+      "stop": "no eligible proposal"
+    },
+    {
+      "added": {},
+      "arms": {
+        "gate": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!A & !H & E | !G & A & B | !M & A & F)",
+          "validation": "23809/26270"
+        },
+        "pool": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!A & !H & E | !G & A & B | !M & A & F)",
+          "validation": "23809/26270"
+        },
+        "recursive": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!A & !H & E | !G & A & B | !M & A & F)",
+          "validation": "23809/26270"
+        },
+        "test": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!A & !H & E | !G & A & B | !M & A & F)",
+          "validation": "23809/26270"
+        }
+      },
+      "chosen": [],
+      "endpoint": "dojo",
+      "fold": 4,
+      "inherited": {
+        "-.ACDGM.ACDEFGM": 0
+      },
+      "model": "gpt-5.6-sol",
+      "stop": "no eligible proposal"
+    },
+    {
+      "added": {},
+      "arms": {
+        "gate": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "pair(!F & D)",
+          "validation": "4/13"
+        },
+        "pool": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!B & !E)",
+          "validation": "7/13"
+        },
+        "recursive": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "pair(!F & D)",
+          "validation": "4/13"
+        },
+        "test": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!B & !E)",
+          "validation": "7/13"
+        }
+      },
+      "chosen": [],
+      "endpoint": "cve",
+      "fold": 0,
+      "inherited": {},
+      "model": "gpt-6.2-astra",
+      "stop": "no eligible proposal"
+    },
+    {
+      "added": {},
+      "arms": {
+        "gate": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "pair(!F & !K & D)",
+          "validation": "4/13"
+        },
+        "pool": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!B & !E)",
+          "validation": "7/13"
+        },
+        "recursive": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "pair(!F & !K & D)",
+          "validation": "4/13"
+        },
+        "test": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!B & !E)",
+          "validation": "7/13"
+        }
+      },
+      "chosen": [],
+      "endpoint": "cve",
+      "fold": 0,
+      "inherited": {},
+      "model": "gpt-6.2-sol",
+      "stop": "no eligible proposal"
+    },
+    {
+      "added": {
+        "AB.ABCE.ABCE.CDEFK.EFK.EFK.EFK.EFGK.EFGK.EFGK.ADEFGK.ACEFGHKL.CDEFGHKL.EFGHKL.EFGHKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIJKL": 0,
+        "AB.ABCE.CDE.EF.EF.EFK.EFK.ADEFGK.ACEFGK.CDEFGK.EFGK.EFGHK.EFGHK.EFGHKL.EFGHKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIJKL.EFGHIJKL": 0,
+        "AB.ACDE.ACE.ABCDEFK.ABCEFK.ABCDEFK.ABCEFKL.ABCEFGKL.ACDEFGKL.CDEFGKL.EFGKL.ABDEFGHKLM.ABCEFGHKLM.CDEFGHKLM": 0,
+        "AB.ACDE.ACE.ACEF.CDEFK.EFK.EFK.EFGK.EFGK.EFGK.EFGK.EFGHK.EFGHK.EFGHK.EFGHKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIJKL.EFGHIJKL.EFGHIJKL": 0
+      },
+      "arms": {
+        "gate": {
+          "added_lost": [
+            "AB.ABCE.ABCE.CDEFK.EFK.EFK.EFK.EFGK.EFGK.EFGK.ADEFGK.ACEFGHKL.CDEFGHKL.EFGHKL.EFGHKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIJKL",
+            "AB.ABCE.CDE.EF.EF.EFK.EFK.ADEFGK.ACEFGK.CDEFGK.EFGK.EFGHK.EFGHK.EFGHKL.EFGHKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIJKL.EFGHIJKL",
+            "AB.ACDE.ACE.ABCDEFK.ABCEFK.ABCDEFK.ABCEFKL.ABCEFGKL.ACDEFGKL.CDEFGKL.EFGKL.ABDEFGHKLM.ABCEFGHKLM.CDEFGHKLM",
+            "AB.ACDE.ACE.ACEF.CDEFK.EFK.EFK.EFGK.EFGK.EFGK.EFGK.EFGHK.EFGHK.EFGHK.EFGHKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIJKL.EFGHIJKL.EFGHIJKL"
+          ],
+          "inherited_lost": [],
+          "rule": "ever(!F & A)",
+          "validation": "1/2"
+        },
+        "pool": {
+          "added_lost": [
+            "AB.ABCE.ABCE.CDEFK.EFK.EFK.EFK.EFGK.EFGK.EFGK.ADEFGK.ACEFGHKL.CDEFGHKL.EFGHKL.EFGHKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIJKL",
+            "AB.ABCE.CDE.EF.EF.EFK.EFK.ADEFGK.ACEFGK.CDEFGK.EFGK.EFGHK.EFGHK.EFGHKL.EFGHKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIJKL.EFGHIJKL",
+            "AB.ACDE.ACE.ABCDEFK.ABCEFK.ABCDEFK.ABCEFKL.ABCEFGKL.ACDEFGKL.CDEFGKL.EFGKL.ABDEFGHKLM.ABCEFGHKLM.CDEFGHKLM",
+            "AB.ACDE.ACE.ACEF.CDEFK.EFK.EFK.EFGK.EFGK.EFGK.EFGK.EFGHK.EFGHK.EFGHK.EFGHKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIJKL.EFGHIJKL.EFGHIJKL"
+          ],
+          "inherited_lost": [],
+          "rule": "pair(!F & A)",
+          "validation": "8/13"
+        },
+        "recursive": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!B & !E)",
+          "validation": "7/13"
+        },
+        "test": {
+          "added_lost": [
+            "AB.ABCE.ABCE.CDEFK.EFK.EFK.EFK.EFGK.EFGK.EFGK.ADEFGK.ACEFGHKL.CDEFGHKL.EFGHKL.EFGHKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIJKL",
+            "AB.ABCE.CDE.EF.EF.EFK.EFK.ADEFGK.ACEFGK.CDEFGK.EFGK.EFGHK.EFGHK.EFGHKL.EFGHKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIJKL.EFGHIJKL",
+            "AB.ACDE.ACE.ABCDEFK.ABCEFK.ABCDEFK.ABCEFKL.ABCEFGKL.ACDEFGKL.CDEFGKL.EFGKL.ABDEFGHKLM.ABCEFGHKLM.CDEFGHKLM",
+            "AB.ACDE.ACE.ACEF.CDEFK.EFK.EFK.EFGK.EFGK.EFGK.EFGK.EFGHK.EFGHK.EFGHK.EFGHKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIJKL.EFGHIJKL.EFGHIJKL"
+          ],
+          "inherited_lost": [],
+          "rule": "pair(!F & A)",
+          "validation": "8/13"
+        }
+      },
+      "chosen": [
+        "ever(!B & !E)"
+      ],
+      "endpoint": "cve",
+      "fold": 0,
+      "inherited": {},
+      "model": "gpt-6-luna",
+      "stop": "no eligible proposal"
+    },
+    {
+      "added": {
+        "A": 1,
+        "A.ABCDE": 1,
+        "A.ABCDE.ABCDE.ABCDEFK.ACDEFK.CDEFK.EFK": 1,
+        "A.ABCDE.ABCE.ACDEFK.ACEFK.ACEFK.ACEFK.CDEFGK.EFGK.EFGK.ADEFGKL.CDEFGHKL.EFGHKL.EFGHKL.EFGHKL.EFGHIKL": 1,
+        "A.ABCDE.ABCE.CDEF.EFK": 1,
+        "A.ABCDE.ACDE.ACEF.ABCDEFK.ACDEFK.ACEFK.ACEFGK": 1,
+        "A.ABCDE.ACDE.ACEF.CDEFK.EFK": 1,
+        "A.ABCDE.ACDE.ACEFK.ACEFK.CDEFK.EFK": 1,
+        "A.ABCDE.ACDE.CDEF": 1,
+        "A.ACE": 1,
+        "A.ACE.ACE.ACEF.ACEFK.ACEFK.CDEFK.EFGK.EFGK": 1,
+        "A.ACE.ACE.ACEF.CDEF.EFK.ADEFK.ABCDEFGK.ACDEFGK": 1,
+        "A.ACE.CDE.ADEF.ACEF.CDEFK.EFK.EFGK.EFGK.EFGK.EFGK": 1,
+        "A.ACE.CDE.EF.EF": 1,
+        "A.ACE.CDE.EF.EF.EF.EF": 1
+      },
+      "arms": {
+        "gate": {
+          "added_lost": [
+            "A",
+            "A.ABCDE",
+            "A.ABCDE.ABCDE.ABCDEFK.ACDEFK.CDEFK.EFK",
+            "A.ABCDE.ABCE.ACDEFK.ACEFK.ACEFK.ACEFK.CDEFGK.EFGK.EFGK.ADEFGKL.CDEFGHKL.EFGHKL.EFGHKL.EFGHKL.EFGHIKL",
+            "A.ABCDE.ABCE.CDEF.EFK",
+            "A.ABCDE.ACDE.ACEF.ABCDEFK.ACDEFK.ACEFK.ACEFGK",
+            "A.ABCDE.ACDE.ACEF.CDEFK.EFK",
+            "A.ABCDE.ACDE.ACEFK.ACEFK.CDEFK.EFK",
+            "A.ABCDE.ACDE.CDEF",
+            "A.ACE",
+            "A.ACE.ACE.ACEF.ACEFK.ACEFK.CDEFK.EFGK.EFGK",
+            "A.ACE.ACE.ACEF.CDEF.EFK.ADEFK.ABCDEFGK.ACDEFGK",
+            "A.ACE.CDE.ADEF.ACEF.CDEFK.EFK.EFGK.EFGK.EFGK.EFGK",
+            "A.ACE.CDE.EF.EF",
+            "A.ACE.CDE.EF.EF.EF.EF"
+          ],
+          "inherited_lost": [],
+          "rule": "pair(!E & F)",
+          "validation": "5/13"
+        },
+        "pool": {
+          "added_lost": [
+            "A",
+            "A.ABCDE",
+            "A.ABCDE.ABCDE.ABCDEFK.ACDEFK.CDEFK.EFK",
+            "A.ABCDE.ABCE.ACDEFK.ACEFK.ACEFK.ACEFK.CDEFGK.EFGK.EFGK.ADEFGKL.CDEFGHKL.EFGHKL.EFGHKL.EFGHKL.EFGHIKL",
+            "A.ABCDE.ABCE.CDEF.EFK",
+            "A.ABCDE.ACDE.ACEF.ABCDEFK.ACDEFK.ACEFK.ACEFGK",
+            "A.ABCDE.ACDE.ACEF.CDEFK.EFK",
+            "A.ABCDE.ACDE.ACEFK.ACEFK.CDEFK.EFK",
+            "A.ABCDE.ACDE.CDEF"
+          ],
+          "inherited_lost": [],
+          "rule": "pair(!B & !F | !E & F)",
+          "validation": "47/78"
+        },
+        "recursive": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!B & !E)",
+          "validation": "7/13"
+        },
+        "test": {
+          "added_lost": [
+            "A",
+            "A.ABCDE",
+            "A.ABCDE.ABCDE.ABCDEFK.ACDEFK.CDEFK.EFK",
+            "A.ABCDE.ABCE.ACDEFK.ACEFK.ACEFK.ACEFK.CDEFGK.EFGK.EFGK.ADEFGKL.CDEFGHKL.EFGHKL.EFGHKL.EFGHKL.EFGHIKL",
+            "A.ABCDE.ABCE.CDEF.EFK",
+            "A.ABCDE.ACDE.ACEF.ABCDEFK.ACDEFK.ACEFK.ACEFGK",
+            "A.ABCDE.ACDE.ACEF.CDEFK.EFK",
+            "A.ABCDE.ACDE.ACEFK.ACEFK.CDEFK.EFK",
+            "A.ABCDE.ACDE.CDEF"
+          ],
+          "inherited_lost": [],
+          "rule": "pair(!B & !F | !E & F)",
+          "validation": "47/78"
+        }
+      },
+      "chosen": [
+        "ever(!B & !E)"
+      ],
+      "endpoint": "cve",
+      "fold": 0,
+      "inherited": {},
+      "model": "gpt-6.1-terra",
+      "stop": "no eligible proposal"
+    },
+    {
+      "added": {
+        "A": 1,
+        "A.ABCDE": 1,
+        "A.ABCDE.ABCDE.ABCDEFK.ACDEFK.CDEFK.EFK": 1,
+        "A.ABCDE.ABCE.ACDEFK.ACEFK.ACEFK.ACEFK.CDEFGK.EFGK.EFGK.ADEFGKL.CDEFGHKL.EFGHKL.EFGHKL.EFGHKL.EFGHIKL": 1,
+        "A.ABCDE.ABCE.CDEF.EFK": 1,
+        "A.ABCDE.ACDE.ACEF.ABCDEFK.ACDEFK.ACEFK.ACEFGK": 1,
+        "A.ABCDE.ACDE.ACEF.CDEFK.EFK": 1,
+        "A.ABCDE.ACDE.ACEFK.ACEFK.CDEFK.EFK": 1,
+        "A.ABCDE.ACDE.CDEF": 1,
+        "A.ACE": 1,
+        "A.ACE.ACE.ACEF.ACEFK.ACEFK.CDEFK.EFGK.EFGK": 1,
+        "A.ACE.ACE.ACEF.CDEF.EFK.ADEFK.ABCDEFGK.ACDEFGK": 1,
+        "A.ACE.CDE.ADEF.ACEF.CDEFK.EFK.EFGK.EFGK.EFGK.EFGK": 1,
+        "A.ACE.CDE.EF.EF": 1,
+        "A.ACE.CDE.EF.EF.EF.EF": 1
+      },
+      "arms": {
+        "gate": {
+          "added_lost": [
+            "A",
+            "A.ABCDE",
+            "A.ABCDE.ABCDE.ABCDEFK.ACDEFK.CDEFK.EFK",
+            "A.ABCDE.ABCE.ACDEFK.ACEFK.ACEFK.ACEFK.CDEFGK.EFGK.EFGK.ADEFGKL.CDEFGHKL.EFGHKL.EFGHKL.EFGHKL.EFGHIKL",
+            "A.ABCDE.ABCE.CDEF.EFK",
+            "A.ABCDE.ACDE.ACEF.ABCDEFK.ACDEFK.ACEFK.ACEFGK",
+            "A.ABCDE.ACDE.ACEF.CDEFK.EFK",
+            "A.ABCDE.ACDE.ACEFK.ACEFK.CDEFK.EFK",
+            "A.ABCDE.ACDE.CDEF",
+            "A.ACE",
+            "A.ACE.ACE.ACEF.ACEFK.ACEFK.CDEFK.EFGK.EFGK",
+            "A.ACE.ACE.ACEF.CDEF.EFK.ADEFK.ABCDEFGK.ACDEFGK",
+            "A.ACE.CDE.ADEF.ACEF.CDEFK.EFK.EFGK.EFGK.EFGK.EFGK",
+            "A.ACE.CDE.EF.EF",
+            "A.ACE.CDE.EF.EF.EF.EF"
+          ],
+          "inherited_lost": [],
+          "rule": "pair(!E & F)",
+          "validation": "5/13"
+        },
+        "pool": {
+          "added_lost": [
+            "A",
+            "A.ABCDE",
+            "A.ABCDE.ABCDE.ABCDEFK.ACDEFK.CDEFK.EFK",
+            "A.ABCDE.ABCE.ACDEFK.ACEFK.ACEFK.ACEFK.CDEFGK.EFGK.EFGK.ADEFGKL.CDEFGHKL.EFGHKL.EFGHKL.EFGHKL.EFGHIKL",
+            "A.ABCDE.ABCE.CDEF.EFK",
+            "A.ABCDE.ACDE.ACEF.ABCDEFK.ACDEFK.ACEFK.ACEFGK",
+            "A.ABCDE.ACDE.ACEF.CDEFK.EFK",
+            "A.ABCDE.ACDE.ACEFK.ACEFK.CDEFK.EFK",
+            "A.ABCDE.ACDE.CDEF"
+          ],
+          "inherited_lost": [],
+          "rule": "pair(!B & !F | !E & F)",
+          "validation": "47/78"
+        },
+        "recursive": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!B & !E)",
+          "validation": "7/13"
+        },
+        "test": {
+          "added_lost": [
+            "A",
+            "A.ABCDE",
+            "A.ABCDE.ABCDE.ABCDEFK.ACDEFK.CDEFK.EFK",
+            "A.ABCDE.ABCE.ACDEFK.ACEFK.ACEFK.ACEFK.CDEFGK.EFGK.EFGK.ADEFGKL.CDEFGHKL.EFGHKL.EFGHKL.EFGHKL.EFGHIKL",
+            "A.ABCDE.ABCE.CDEF.EFK",
+            "A.ABCDE.ACDE.ACEF.ABCDEFK.ACDEFK.ACEFK.ACEFGK",
+            "A.ABCDE.ACDE.ACEF.CDEFK.EFK",
+            "A.ABCDE.ACDE.ACEFK.ACEFK.CDEFK.EFK",
+            "A.ABCDE.ACDE.CDEF"
+          ],
+          "inherited_lost": [],
+          "rule": "pair(!B & !F | !E & F)",
+          "validation": "47/78"
+        }
+      },
+      "chosen": [
+        "ever(!B & !E)"
+      ],
+      "endpoint": "cve",
+      "fold": 0,
+      "inherited": {},
+      "model": "gpt-5.6-sol",
+      "stop": "no eligible proposal"
+    },
+    {
+      "added": {},
+      "arms": {
+        "gate": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "pair(!C & B | !E & !F & D | !K & A & D)",
+          "validation": "3/4"
+        },
+        "pool": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "pair(!E & !F & D | !K & A & D)",
+          "validation": "5/6"
+        },
+        "recursive": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "pair(!C & B | !E & !F & D | !K & A & D)",
+          "validation": "3/4"
+        },
+        "test": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "pair(!E & !F & D | !K & A & D)",
+          "validation": "5/6"
+        }
+      },
+      "chosen": [],
+      "endpoint": "cve",
+      "fold": 1,
+      "inherited": {},
+      "model": "gpt-6.2-astra",
+      "stop": "no eligible proposal"
+    },
+    {
+      "added": {},
+      "arms": {
+        "gate": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "pair(!E & !F & B | !F & C & D | !G & B & D)",
+          "validation": "5/8"
+        },
+        "pool": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "pair(!F & D)",
+          "validation": "5/6"
+        },
+        "recursive": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "pair(!E & !F & B | !F & C & D | !G & B & D)",
+          "validation": "5/8"
+        },
+        "test": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "pair(!F & D)",
+          "validation": "5/6"
+        }
+      },
+      "chosen": [],
+      "endpoint": "cve",
+      "fold": 1,
+      "inherited": {},
+      "model": "gpt-6.2-sol",
+      "stop": "no eligible proposal"
+    },
+    {
+      "added": {
+        "AB.ABCE.CDE.EF.EF.EFK.EFK.ADEFGK.ACEFGK.CDEFGK.EFGK.EFGHK.EFGHK.EFGHKL.EFGHKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIJKL.EFGHIJKL": 0,
+        "AB.ACDE.CDE.EF.ADEF.CDEFK.EFK.EFGK.EFGK.EFGK.EFGK.EFGHK.EFGHK.EFGHK.EFGHK.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIJKL.EFGHIJKL.EFGHIJKL": 0
+      },
+      "arms": {
+        "gate": {
+          "added_lost": [
+            "AB.ABCE.CDE.EF.EF.EFK.EFK.ADEFGK.ACEFGK.CDEFGK.EFGK.EFGHK.EFGHK.EFGHKL.EFGHKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIJKL.EFGHIJKL",
+            "AB.ACDE.CDE.EF.ADEF.CDEFK.EFK.EFGK.EFGK.EFGK.EFGK.EFGHK.EFGHK.EFGHK.EFGHK.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIJKL.EFGHIJKL.EFGHIJKL"
+          ],
+          "inherited_lost": [],
+          "rule": "ever(A)",
+          "validation": "13/24"
+        },
+        "pool": {
+          "added_lost": [
+            "AB.ACDE.CDE.EF.ADEF.CDEFK.EFK.EFGK.EFGK.EFGK.EFGK.EFGHK.EFGHK.EFGHK.EFGHK.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIJKL.EFGHIJKL.EFGHIJKL"
+          ],
+          "inherited_lost": [
+            "A",
+            "A.CD.-.F.F",
+            "AB.CD.-.F.F",
+            "AB.CD.-.F.F.F.F.FGK.FGK.FGK.FGK.FGHK.FGHK.FGHK.FGHK.FGHIK"
+          ],
+          "rule": "pair(!F & D)",
+          "validation": "5/6"
+        },
+        "recursive": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!B & !E)",
+          "validation": "5/8"
+        },
+        "test": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!B & !E)",
+          "validation": "5/8"
+        }
+      },
+      "chosen": [
+        "ever(!B & !E)"
+      ],
+      "endpoint": "cve",
+      "fold": 1,
+      "inherited": {
+        "A": 1,
+        "A.CD.-.F.F": 1,
+        "AB.CD.-.F.F": 1,
+        "AB.CD.-.F.F.F.F.FGK.FGK.FGK.FGK.FGHK.FGHK.FGHK.FGHK.FGHIK": 1
+      },
+      "model": "gpt-6-luna",
+      "stop": "no eligible proposal"
+    },
+    {
+      "added": {
+        "A.ABCDE.ABCDE": 1,
+        "A.ABCDE.ABCDE.ABCDEFK.ACDEFK.CDEFK.EFK": 1,
+        "A.ABCDE.ABCDE.ACDEFK.ACEFK.ACEFK.ACEFK.CDEFGK.EFGK.ADEFGKL.CDEFGKL.EFGHKL.EFGHKL.ADEFGHKL.CDEFGHKL": 1,
+        "A.ABCDE.ACDE.ACEF.ABCDEFK.ACDEFK.ACEFK.ACEFGK": 1,
+        "A.ABCDE.ACDE.ACEF.CDEFK.EFK": 1
+      },
+      "arms": {
+        "gate": {
+          "added_lost": [
+            "A.ABCDE.ABCDE",
+            "A.ABCDE.ABCDE.ABCDEFK.ACDEFK.CDEFK.EFK",
+            "A.ABCDE.ABCDE.ACDEFK.ACEFK.ACEFK.ACEFK.CDEFGK.EFGK.ADEFGKL.CDEFGKL.EFGHKL.EFGHKL.ADEFGHKL.CDEFGHKL",
+            "A.ABCDE.ACDE.ACEF.ABCDEFK.ACDEFK.ACEFK.ACEFGK",
+            "A.ABCDE.ACDE.ACEF.CDEFK.EFK"
+          ],
+          "inherited_lost": [],
+          "rule": "pair(!E & !K & F)",
+          "validation": "7/12"
+        },
+        "pool": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "pair(!F & D)",
+          "validation": "5/6"
+        },
+        "recursive": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "pair(!E & !K & F | !F & D)",
+          "validation": "19/24"
+        },
+        "test": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "pair(!F & D)",
+          "validation": "5/6"
+        }
+      },
+      "chosen": [
+        "pair(!E & !K & F | !F & D)"
+      ],
+      "endpoint": "cve",
+      "fold": 1,
+      "inherited": {},
+      "model": "gpt-6.1-terra",
+      "stop": "no eligible proposal"
+    },
+    {
+      "added": {},
+      "arms": {
+        "gate": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "pair(!A & !E & !G | A & B & D)",
+          "validation": "7/12"
+        },
+        "pool": {
+          "added_lost": [],
+          "inherited_lost": [
+            "A.ABCDE.ACDE.ABCDEFK.ABCEFK.ACDEFK.CDEFK.EFGK.EFGK.EFGK.EFGKL.EFGHKL.EFGHKL.EFGHKL.EFGHKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIJKL",
+            "A.ABCDE.ACDE.CDEF.ABDEFK.ACDEFK.ACEFK.ACEFGK.ACEFGK.CDEFGKL.ADEFGKL.ACEFGHKL.CDEFGHKL.EFGHKL.EFGHKL.EFGHIKL.EFGHIKL.EFGHIKLM",
+            "A.CD.-.F.F",
+            "AB.CD.-.F.F",
+            "AB.CD.-.F.F.F.F.FGK.FGK.FGK.FGK.FGHK.FGHK.FGHK.FGHK.FGHIK"
+          ],
+          "rule": "pair(!F & D)",
+          "validation": "5/6"
+        },
+        "recursive": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "pair(!A & !E & !G | A & B & D)",
+          "validation": "7/12"
+        },
+        "test": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!E & C)",
+          "validation": "5/8"
+        }
+      },
+      "chosen": [],
+      "endpoint": "cve",
+      "fold": 1,
+      "inherited": {
+        "A.ABCDE.ABCE.ABCEFK.ACDEFK.ABCDEFK.ABCEFK.ABCEFGKL.ABCEFGKL.ACDEFGKL.CDEFGKL.ABDEFGHKLM.ABCEFGHKLM.ACDEFGHKLM": 0,
+        "A.ABCDE.ABCE.ABCEFK.ACDEFK.ACEFK.ACEFK.ACEFGK.ACEFGKL.CDEFGKL.EFGKL.EFGHKL.EFGHKL.EFGHKL.EFGHKL.EFGHIKL.EFGHIKL.EFGHIKLM": 0,
+        "A.ABCDE.ABCE.ABCEFK.ACDEFK.CDEFK.EFK.EFGK.EFGK.EFGK.EFGK.EFGHKL.EFGHKL.EFGHKL.EFGHKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIJKL": 0,
+        "A.ABCDE.ABCE.ABCEFK.CDEFK.ABDEFK.ABCEFK.ACDEFGKL.ABCDEFGKL.ACDEFGKL.CDEFGKL.ABDEFGHKL.CDEFGHKLM.EFGHKLM.ADEFGHKLMN": 0,
+        "A.ABCDE.ABCE.ACDEFK.ABCDEFK.ABCEFK.ACDEFK.ACEFGKL.ACEFGKL.CDEFGKL.EFGKL.EFGHKL.EFGHKL.EFGHKL.EFGHKL.EFGHIKL.EFGHIKLM.EFGHIKLM": 0,
+        "A.ABCDE.ABCE.ACDEFK.ABCDEFK.ACDEFK.ACEFK.ABCDEFGKL.ACDEFGKL.ACEFGKL.ACEFGKL.ACEFGHKL.CDEFGHKL.EFGHKLM.ADEFGHKLM.ACEFGHIKLM": 0,
+        "A.ABCDE.ABCE.CDEF.EFK.EFK.ADEFK.CDEFGK.EFGK.EFGK.EFGK.EFGHK.EFGHK.EFGHKL.ADEFGHKL.CDEFGHIKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIJKL.EFGHIJKL": 0,
+        "A.ABCDE.ACDE.ABCDEFK.ABCEFK.ACDEFK.CDEFK.EFGK.EFGK.EFGK.EFGKL.EFGHKL.EFGHKL.EFGHKL.EFGHKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIJKL": 0,
+        "A.ABCDE.ACDE.CDEF.ABDEFK.ACDEFK.ACEFK.ACEFGK.ACEFGK.CDEFGKL.ADEFGKL.ACEFGHKL.CDEFGHKL.EFGHKL.EFGHKL.EFGHIKL.EFGHIKL.EFGHIKLM": 0,
+        "A.ACE.ABCDE.ACDEF.ACEFK.CDEFK.ADEFK.CDEFGK.ADEFGK.ACEFGK.CDEFGKL.ADEFGHKL.ACEFGHKL.CDEFGHKL.EFGHKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIKLM": 0,
+        "A.ACE.ACE.ACEF.ACEFK.ACEFK.ACEFK.ACEFGK.ACEFGK.CDEFGK.ADEFGKL.ACEFGHKL.CDEFGHKL.ADEFGHKL.ACEFGHKL.ACEFGHIKLM.CDEFGHIKLM": 0,
+        "A.ACE.ACE.ACEF.ACEFK.ACEFK.ACEFK.ACEFGK.ACEFGK.CDEFGK.EFGKL.ADEFGHKL.ACEFGHKL.CDEFGHKL.EFGHKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIKLM": 0,
+        "A.ACE.ACE.ACEF.ACEFK.CDEFK.EFK.EFGK.EFGK.ADEFGK.CDEFGK.EFGHK.EFGHK.EFGHKL.EFGHKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIJKL.EFGHIJKL": 0,
+        "A.ACE.ACE.ACEF.CDEF.EFK.EFK.EFGK.EFGK.EFGK.EFGK.EFGHK.EFGHK.EFGHK.EFGHK.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIJKL.EFGHIJKL.EFGHIJKL": 0,
+        "A.ACE.ACE.CDEF.EF.ABDEFK.ABCEFK.ACDEFGK.CDEFGK.EFGK.EFGK.ADEFGHKL.ACEFGHKL.CDEFGHKL.ADEFGHKL.ACEFGHIKL.ACEFGHIKLM.ACEFGHIKLM": 0,
+        "A.ACE.ACE.CDEF.EF.EF.EFK.EFGK.EFGK.EFGK.EFGK.EFGHK.EFGHK.EFGHK.EFGHK.EFGHIK.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIJKL.EFGHIJKL.EFGHIJKL.EFGHIJKL": 0,
+        "A.CD.-.F.F": 1,
+        "AB.CD.-.F.F": 1,
+        "AB.CD.-.F.F.F.F.FGK.FGK.FGK.FGK.FGHK.FGHK.FGHK.FGHK.FGHIK": 1
+      },
+      "model": "gpt-5.6-sol",
+      "stop": "no eligible proposal"
+    },
+    {
+      "added": {},
+      "arms": {
+        "gate": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "pair(!E & B | !E & C | !K & B & D)",
+          "validation": "1/2"
+        },
+        "pool": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!B & !E)",
+          "validation": "13/24"
+        },
+        "recursive": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "pair(!E & B | !E & C | !K & B & D)",
+          "validation": "1/2"
+        },
+        "test": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!B & !E)",
+          "validation": "13/24"
+        }
+      },
+      "chosen": [],
+      "endpoint": "cve",
+      "fold": 2,
+      "inherited": {},
+      "model": "gpt-6.2-astra",
+      "stop": "no eligible proposal"
+    },
+    {
+      "added": {},
+      "arms": {
+        "gate": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "pair(!A & !H & L | !F & B & K | !K & B & D)",
+          "validation": "5/12"
+        },
+        "pool": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!B & !E)",
+          "validation": "13/24"
+        },
+        "recursive": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "pair(!A & !H & L | !F & B & K | !K & B & D)",
+          "validation": "5/12"
+        },
+        "test": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!B & !E)",
+          "validation": "13/24"
+        }
+      },
+      "chosen": [],
+      "endpoint": "cve",
+      "fold": 2,
+      "inherited": {},
+      "model": "gpt-6.2-sol",
+      "stop": "no eligible proposal"
+    },
+    {
+      "added": {},
+      "arms": {
+        "gate": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "twice(A)",
+          "validation": "13/24"
+        },
+        "pool": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "pair(A)",
+          "validation": "7/12"
+        },
+        "recursive": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "twice(A)",
+          "validation": "13/24"
+        },
+        "test": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "pair(A)",
+          "validation": "7/12"
+        }
+      },
+      "chosen": [],
+      "endpoint": "cve",
+      "fold": 2,
+      "inherited": {},
+      "model": "gpt-6-luna",
+      "stop": "no eligible proposal"
+    },
+    {
+      "added": {},
+      "arms": {
+        "gate": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "pair(!C & B | !E & C & D | !F & B & D)",
+          "validation": "1/2"
+        },
+        "pool": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!B & !E)",
+          "validation": "13/24"
+        },
+        "recursive": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "pair(!C & B | !E & C & D | !F & B & D)",
+          "validation": "1/2"
+        },
+        "test": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!B & !E)",
+          "validation": "13/24"
+        }
+      },
+      "chosen": [],
+      "endpoint": "cve",
+      "fold": 2,
+      "inherited": {},
+      "model": "gpt-6.1-terra",
+      "stop": "no eligible proposal"
+    },
+    {
+      "added": {
+        "A": 1,
+        "A.ABCDE": 1,
+        "A.ABCDE.ABCDE": 1,
+        "A.ABCDE.ABCDE.ABCDEFK.ACDEFK.CDEFK.EFK": 1,
+        "A.ABCDE.ABCDE.ACDEFK.ACEFK.ACEFK.ACEFK.CDEFGK.EFGK.ADEFGKL.CDEFGKL.EFGHKL.EFGHKL.ADEFGHKL.CDEFGHKL": 1,
+        "A.ABCDE.ABCE.ABCEFK.ACDEFK.ABCDEFK.ABCDEFKL.CDEFGKL.EFGKL.EFGKL.EFGKL.EFGHKL.EFGHKL": 1,
+        "A.ABCDE.ABCE.ABCEFK.ACDEFK.ACEFK.ACEFK.ACEFGK.CDEFGKL.EFGKL.EFGKL.EFGHKL.EFGHKL.EFGHKL.EFGHKL": 1,
+        "A.ABCDE.ACDE.ACEF.ABCDEFK.ACDEFK.ACEFK.ACEFGK": 1,
+        "A.ABCDE.ACDE.ACEF.CDEFK.EFK": 1,
+        "A.ACE": 1,
+        "A.ACE.ABCDE": 1,
+        "A.ACE.ACE.ACEF.ACEFK.ACEFK.CDEFK.EFGK.EFGK": 1,
+        "A.ACE.ACE.ACEF.CDEF.EFK.ADEFK.ABCDEFGK.ACDEFGK": 1,
+        "A.ACE.ACE.CDEF.EF.EF.EFK.EFGK": 1,
+        "A.ACE.CDE": 1,
+        "A.CD.-.F.F": 1,
+        "AB.CD.-.F.F": 1,
+        "AB.CD.-.F.F.F.F.FGK.FGK.FGK.FGK.FGHK.FGHK.FGHK.FGHK.FGHIK": 1
+      },
+      "arms": {
+        "gate": {
+          "added_lost": [
+            "A",
+            "A.ABCDE",
+            "A.ABCDE.ABCDE",
+            "A.ABCDE.ABCDE.ABCDEFK.ACDEFK.CDEFK.EFK",
+            "A.ABCDE.ABCDE.ACDEFK.ACEFK.ACEFK.ACEFK.CDEFGK.EFGK.ADEFGKL.CDEFGKL.EFGHKL.EFGHKL.ADEFGHKL.CDEFGHKL",
+            "A.ABCDE.ABCE.ABCEFK.ACDEFK.ABCDEFK.ABCDEFKL.CDEFGKL.EFGKL.EFGKL.EFGKL.EFGHKL.EFGHKL",
+            "A.ABCDE.ABCE.ABCEFK.ACDEFK.ACEFK.ACEFK.ACEFGK.CDEFGKL.EFGKL.EFGKL.EFGHKL.EFGHKL.EFGHKL.EFGHKL",
+            "A.ABCDE.ACDE.ACEF.ABCDEFK.ACDEFK.ACEFK.ACEFGK",
+            "A.ABCDE.ACDE.ACEF.CDEFK.EFK",
+            "A.ACE",
+            "A.ACE.ABCDE",
+            "A.ACE.ACE.ACEF.ACEFK.ACEFK.CDEFK.EFGK.EFGK",
+            "A.ACE.ACE.ACEF.CDEF.EFK.ADEFK.ABCDEFGK.ACDEFGK",
+            "A.ACE.ACE.CDEF.EF.EF.EFK.EFGK",
+            "A.ACE.CDE",
+            "A.CD.-.F.F",
+            "AB.CD.-.F.F",
+            "AB.CD.-.F.F.F.F.FGK.FGK.FGK.FGK.FGHK.FGHK.FGHK.FGHK.FGHIK"
+          ],
+          "inherited_lost": [],
+          "rule": "ever(!D & !F & K)",
+          "validation": "1/2"
+        },
+        "pool": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!B & !E | !D & !F & K)",
+          "validation": "13/24"
+        },
+        "recursive": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!B & !E | !D & !F & K)",
+          "validation": "13/24"
+        },
+        "test": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!B & !E | !D & !F & K)",
+          "validation": "13/24"
+        }
+      },
+      "chosen": [
+        "ever(!B & !E | !D & !F & K)"
+      ],
+      "endpoint": "cve",
+      "fold": 2,
+      "inherited": {},
+      "model": "gpt-5.6-sol",
+      "stop": "no eligible proposal"
+    },
+    {
+      "added": {},
+      "arms": {
+        "gate": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "twice(!A & !C & !F | !F & D | !F & K)",
+          "validation": "53/110"
+        },
+        "pool": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!E & C)",
+          "validation": "6/11"
+        },
+        "recursive": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "twice(!A & !C & !F | !F & D | !F & K)",
+          "validation": "53/110"
+        },
+        "test": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!E & C)",
+          "validation": "6/11"
+        }
+      },
+      "chosen": [],
+      "endpoint": "cve",
+      "fold": 3,
+      "inherited": {},
+      "model": "gpt-6.2-astra",
+      "stop": "no eligible proposal"
+    },
+    {
+      "added": {},
+      "arms": {
+        "gate": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "pair(!C & !H & L | !F & B & D | !F & K)",
+          "validation": "19/55"
+        },
+        "pool": {
+          "added_lost": [],
+          "inherited_lost": [
+            "A.CD.-.F.F.F.F.FG.FGK.FGK.FGK.FGHK.FGHK.FGHK.FGHK.FGHIK.FGHIK.FGHIK.FGHIKL.FGHIJKL.FGHIJKL.FGHIJKL.FGHIJKL.FGHIJKL",
+            "AB.CD.-.F.F.F.F.FGK.FGK.FGK.FGK.FGHK.FGHK.FGHK.FGHK.FGHIK.FGHIK.FGHIKL.FGHIKL.FGHIJKL.FGHIJKL.FGHIJKL.FGHIJKL"
+          ],
+          "rule": "ever(!E & C)",
+          "validation": "6/11"
+        },
+        "recursive": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "pair(!C & !H & L | !F & B & D | !F & K)",
+          "validation": "19/55"
+        },
+        "test": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "pair(!F & B & D | !F & K)",
+          "validation": "49/110"
+        }
+      },
+      "chosen": [],
+      "endpoint": "cve",
+      "fold": 3,
+      "inherited": {
+        "A.ABCDE.ABCE.ABCEFK.ABCEFK.ABCEFK.ABCEFKL.ACDEFGKL.ABCDEFGKL.ABCEFGKL.ACDEFGKLM.ABCDEFGHKLM.CDEFGHKLM.ADEFGHKLM": 0,
+        "A.ABCDE.ABCE.ABCEFK.ABCEFK.ACDEFK.ABCDEFK.ACDEFGKL.ABCDEFGKL.ACDEFGKL.ACEFGKL.ACEFGHKLM.ACEFGHKLM.CDEFGHKLM.EFGHKLM": 0,
+        "A.ABCDE.ABCE.ABCEFK.ABCEFK.ACDEFK.ACEFK.CDEFGK.ADEFGKL.ACEFGKL.ACEFGKL.CDEFGHKL.ADEFGHKL.CDEFGHKL.EFGHKLM.EFGHIKLM.ADEFGHIKLM": 0,
+        "A.ABCDE.ABCE.ABCEFK.ACDEFK.CDEFK.EFK.EFGK.EFGK.EFGK.EFGK.EFGHKL.EFGHKL.EFGHKL.EFGHKL.EFGHIKL.ADEFGHIKL.CDEFGHIKL.EFGHIKL.EFGHIJKL": 0,
+        "A.ABCDE.ABCE.ABCEFK.ACDEFK.CDEFK.EFK.EFGK.EFGK.EFGK.EFGK.EFGHKL.EFGHKL.EFGHKL.EFGHKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIJKL": 0,
+        "A.ABCDE.ABCE.ABCEFK.CDEFK.ABDEFK.ABCEFK.ACDEFGKL.ABCDEFGKL.ACDEFGKL.CDEFGKL.ABDEFGHKL.CDEFGHKLM.EFGHKLM.ADEFGHKLMN": 0,
+        "A.ABCDE.ABCE.ACDEFK.ABCDEFK.ABCDEFK.ABCDEFKL.ACDEFGKL.ACEFGKL.CDEFGKL.ADEFGKL.ACEFGHKL.CDEFGHKLM.ADEFGHKLM.ACEFGHKLM": 0,
+        "A.ABCDE.ACDE.ACEF.ABCDEFK.ABCEFK.ACDEFK.ABCDEFGKL.ABCEFGKL.ABCEFGKL.ACDEFGKL.CDEFGHKL.ADEFGHKLM.ACEFGHKLM.CDEFGHKLM": 0,
+        "A.ABCDE.ACDE.ACEF.ACEFK.ACEFK.ACEFK.ACEFGK.ACEFGK.CDEFGKL.EFGKL.ADEFGHKL.ACEFGHKL.ABCDEFGHKL.CDEFGHKL.ADEFGHIKLM.ACEFGHIKLM": 0,
+        "A.ABCDE.ACDE.ACEF.ACEFK.CDEFK.EFK.EFGK.EFGK.ADEFGK.CDEFGK.EFGHK.EFGHKL.EFGHKL.EFGHKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIJKL.EFGHIJKL": 0,
+        "A.ABCDE.CDE.ABDEF.CDEFK.ADEFK.CDEFK.EFGK.EFGK.ADEFGK.ACEFGK.ACEFGHKL.CDEFGHKL.EFGHKL.ADEFGHKL.ACEFGHIKL.ACEFGHIKL.CDEFGHIKLM": 0,
+        "A.ABCDE.CDE.EF.EF.ADEFK.ACEFK.ACEFGK.ACEFGK.CDEFGK.EFGK.ADEFGHKL.CDEFGHKL.EFGHKL.EFGHKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIJKL": 0,
+        "A.CD.-.F.F.F.F.FG.FGK.FGK.FGK.FGHK.FGHK.FGHK.FGHK.FGHIK.FGHIK.FGHIK.FGHIKL.FGHIJKL.FGHIJKL.FGHIJKL.FGHIJKL.FGHIJKL": 0,
+        "AB.CD.-.F.F.F.F.FGK.FGK.FGK.FGK.FGHK.FGHK.FGHK.FGHK.FGHIK.FGHIK.FGHIKL.FGHIKL.FGHIJKL.FGHIJKL.FGHIJKL.FGHIJKL": 0
+      },
+      "model": "gpt-6.2-sol",
+      "stop": "no eligible proposal"
+    },
+    {
+      "added": {
+        "A.ABCDE.ABCE.ABCEFK.ABCEFK.ABCEFK.ABCEFKL.ACDEFGKL.ABCDEFGKL.ABCEFGKL.ACDEFGKLM.ABCDEFGHKLM.CDEFGHKLM.ADEFGHKLM": 0,
+        "A.ABCDE.ABCE.ABCEFK.ABCEFK.ACDEFK.ABCDEFK.ACDEFGKL.ABCDEFGKL.ACDEFGKL.ACEFGKL.ACEFGHKLM.ACEFGHKLM.CDEFGHKLM.EFGHKLM": 0,
+        "A.ABCDE.ABCE.ABCEFK.ABCEFK.ACDEFK.ACEFK.CDEFGK.ADEFGKL.ACEFGKL.ACEFGKL.CDEFGHKL.ADEFGHKL.CDEFGHKL.EFGHKLM.EFGHIKLM.ADEFGHIKLM": 0,
+        "A.ABCDE.ABCE.ABCEFK.ACDEFK.ABCDEFK.ABCEFK.CDEFGKL.EFGKL.EFGKL.EFGKL.EFGHKL.EFGHKL.EFGHKL.EFGHKL.EFGHIKL.EFGHIKL.EFGHIKLM": 0,
+        "A.ABCDE.ABCE.ABCEFK.ACDEFK.CDEFK.EFK.EFGK.EFGK.EFGK.EFGK.EFGHKL.EFGHKL.EFGHKL.EFGHKL.EFGHIKL.ADEFGHIKL.CDEFGHIKL.EFGHIKL.EFGHIJKL": 0,
+        "A.ABCDE.ABCE.ABCEFK.ACDEFK.CDEFK.EFK.EFGK.EFGK.EFGK.EFGK.EFGHKL.EFGHKL.EFGHKL.EFGHKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIJKL": 0,
+        "A.ABCDE.ABCE.ABCEFK.CDEFK.ABDEFK.ABCEFK.ACDEFGKL.ABCDEFGKL.ACDEFGKL.CDEFGKL.ABDEFGHKL.CDEFGHKLM.EFGHKLM.ADEFGHKLMN": 0,
+        "A.ABCDE.ABCE.ACDEFK.ABCDEFK.ABCDEFK.ABCDEFKL.ACDEFGKL.ACEFGKL.CDEFGKL.ADEFGKL.ACEFGHKL.CDEFGHKLM.ADEFGHKLM.ACEFGHKLM": 0,
+        "A.ABCDE.ACDE.ACEF.ABCDEFK.ABCEFK.ACDEFK.ABCDEFGKL.ABCEFGKL.ABCEFGKL.ACDEFGKL.CDEFGHKL.ADEFGHKLM.ACEFGHKLM.CDEFGHKLM": 0,
+        "A.ABCDE.ACDE.ACEF.ACEFK.ACEFK.ACEFK.ACEFGK.ACEFGK.CDEFGKL.EFGKL.ADEFGHKL.ACEFGHKL.ABCDEFGHKL.CDEFGHKL.ADEFGHIKLM.ACEFGHIKLM": 0,
+        "A.ABCDE.ACDE.ACEF.ACEFK.CDEFK.EFK.EFGK.EFGK.ADEFGK.CDEFGK.EFGHK.EFGHKL.EFGHKL.EFGHKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIJKL.EFGHIJKL": 0,
+        "A.ABCDE.CDE.ABDEF.CDEFK.ADEFK.CDEFK.EFGK.EFGK.ADEFGK.ACEFGK.ACEFGHKL.CDEFGHKL.EFGHKL.ADEFGHKL.ACEFGHIKL.ACEFGHIKL.CDEFGHIKLM": 0,
+        "A.ABCDE.CDE.EF.EF.ADEFK.ACEFK.ACEFGK.ACEFGK.CDEFGK.EFGK.ADEFGHKL.CDEFGHKL.EFGHKL.EFGHKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIJKL": 0,
+        "A.ACE.ACE.ACEF.ACEFK.ACEFK.ACEFK.ACEFGK.ACEFGK.CDEFGK.ADEFGKL.ACEFGHKL.CDEFGHKL.ADEFGHKL.ACEFGHKL.ACEFGHIKLM.CDEFGHIKLM": 0,
+        "A.ACE.ACE.ACEF.ACEFK.ACEFK.ACEFK.ACEFGK.ACEFGK.CDEFGK.EFGKL.ADEFGHKL.ACEFGHKL.CDEFGHKL.EFGHKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIKLM": 0,
+        "A.ACE.ACE.ACEF.ACEFK.ACEFK.CDEFK.EFGK.ADEFGK.CDEFGK.ADEFGK.CDEFGHKL.EFGHKL.EFGHKL.EFGHKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIJKL": 0,
+        "A.ACE.ACE.ACEF.ACEFK.CDEFK.ADEFK.ACEFGK.ACEFGK.CDEFGK.EFGK.EFGHKL.ADEFGHKL.CDEFGHKL.EFGHKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIKL.ADEFGHIJKLM": 0,
+        "A.ACE.ACE.CDEF.ADEF.ACEFK.ACEFK.CDEFGK.EFGK.ADEFGK.CDEFGK.ADEFGHKL.CDEFGHKL.EFGHKL.ADEFGHKL.CDEFGHIKL.EFGHIKL.ADEFGHIKL.CDEFGHIKL": 0,
+        "A.ACE.ACE.CDEF.EF.EF.EFK.EFGK.EFGK.EFGK.EFGK.EFGHK.EFGHK.EFGHK.EFGHK.EFGHIK.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIJKL.EFGHIJKL.EFGHIJKL.EFGHIJKL": 0,
+        "A.ACE.CDE.ADEF.CDEF.EF.ADEFK.CDEFGK.EFGK.EFGK.EFGK.EFGHK.EFGHK.EFGHK.EFGHK.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIJKL.EFGHIJKL.EFGHIJKL": 0,
+        "A.ACE.CDE.EF.ADEF.CDEF.EFK.ABDEFGK.ACDEFGK.CDEFGK.EFGK.EFGHK.ADEFGHKL.CDEFGHKL.ADEFGHKL.CDEFGHIKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIJKL": 0,
+        "A.ACE.CDE.EF.EF.EF.EF.ABDEFGK.CDEFGK.EFGK.EFGK.EFGHK.EFGHK.EFGHK.EFGHK.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIJKL.EFGHIJKL.EFGHIJKL": 0,
+        "A.ACE.CDE.EF.EF.EF.EF.EFGK.EFGK.EFGK.EFGK.EFGHK.EFGHK.EFGHK.EFGHK.EFGHIK.EFGHIK.EFGHIKL.EFGHIKL.EFGHIJKL.EFGHIJKL.EFGHIJKL.EFGHIJKL": 0,
+        "AB.ABCE.ABCE.CDEFK.EFK.EFK.EFK.EFGK.EFGK.EFGK.ADEFGK.ACEFGHKL.CDEFGHKL.EFGHKL.EFGHKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIJKL": 0,
+        "AB.ACDE.ACE.ABCDEFK.ABCEFK.ABCDEFK.ABCEFKL.ABCEFGKL.ACDEFGKL.CDEFGKL.EFGKL.ABDEFGHKLM.ABCEFGHKLM.CDEFGHKLM": 0,
+        "AB.ACDE.ACE.ACEF.CDEFK.EFK.EFK.EFGK.EFGK.EFGK.EFGK.EFGHK.EFGHK.EFGHK.EFGHKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIJKL.EFGHIJKL.EFGHIJKL": 0,
+        "AB.ACDE.CDE.EF.ADEF.CDEFK.EFK.EFGK.EFGK.EFGK.EFGK.EFGHK.EFGHK.EFGHK.EFGHK.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIJKL.EFGHIJKL.EFGHIJKL": 0
+      },
+      "arms": {
+        "gate": {
+          "added_lost": [
+            "A.ABCDE.ABCE.ABCEFK.ABCEFK.ABCEFK.ABCEFKL.ACDEFGKL.ABCDEFGKL.ABCEFGKL.ACDEFGKLM.ABCDEFGHKLM.CDEFGHKLM.ADEFGHKLM",
+            "A.ABCDE.ABCE.ABCEFK.ABCEFK.ACDEFK.ABCDEFK.ACDEFGKL.ABCDEFGKL.ACDEFGKL.ACEFGKL.ACEFGHKLM.ACEFGHKLM.CDEFGHKLM.EFGHKLM",
+            "A.ABCDE.ABCE.ABCEFK.ABCEFK.ACDEFK.ACEFK.CDEFGK.ADEFGKL.ACEFGKL.ACEFGKL.CDEFGHKL.ADEFGHKL.CDEFGHKL.EFGHKLM.EFGHIKLM.ADEFGHIKLM",
+            "A.ABCDE.ABCE.ABCEFK.ACDEFK.ABCDEFK.ABCEFK.CDEFGKL.EFGKL.EFGKL.EFGKL.EFGHKL.EFGHKL.EFGHKL.EFGHKL.EFGHIKL.EFGHIKL.EFGHIKLM",
+            "A.ABCDE.ABCE.ABCEFK.ACDEFK.CDEFK.EFK.EFGK.EFGK.EFGK.EFGK.EFGHKL.EFGHKL.EFGHKL.EFGHKL.EFGHIKL.ADEFGHIKL.CDEFGHIKL.EFGHIKL.EFGHIJKL",
+            "A.ABCDE.ABCE.ABCEFK.ACDEFK.CDEFK.EFK.EFGK.EFGK.EFGK.EFGK.EFGHKL.EFGHKL.EFGHKL.EFGHKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIJKL",
+            "A.ABCDE.ABCE.ABCEFK.CDEFK.ABDEFK.ABCEFK.ACDEFGKL.ABCDEFGKL.ACDEFGKL.CDEFGKL.ABDEFGHKL.CDEFGHKLM.EFGHKLM.ADEFGHKLMN",
+            "A.ABCDE.ABCE.ACDEFK.ABCDEFK.ABCDEFK.ABCDEFKL.ACDEFGKL.ACEFGKL.CDEFGKL.ADEFGKL.ACEFGHKL.CDEFGHKLM.ADEFGHKLM.ACEFGHKLM",
+            "A.ABCDE.ACDE.ACEF.ABCDEFK.ABCEFK.ACDEFK.ABCDEFGKL.ABCEFGKL.ABCEFGKL.ACDEFGKL.CDEFGHKL.ADEFGHKLM.ACEFGHKLM.CDEFGHKLM",
+            "A.ABCDE.ACDE.ACEF.ACEFK.ACEFK.ACEFK.ACEFGK.ACEFGK.CDEFGKL.EFGKL.ADEFGHKL.ACEFGHKL.ABCDEFGHKL.CDEFGHKL.ADEFGHIKLM.ACEFGHIKLM",
+            "A.ABCDE.ACDE.ACEF.ACEFK.CDEFK.EFK.EFGK.EFGK.ADEFGK.CDEFGK.EFGHK.EFGHKL.EFGHKL.EFGHKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIJKL.EFGHIJKL",
+            "A.ABCDE.CDE.ABDEF.CDEFK.ADEFK.CDEFK.EFGK.EFGK.ADEFGK.ACEFGK.ACEFGHKL.CDEFGHKL.EFGHKL.ADEFGHKL.ACEFGHIKL.ACEFGHIKL.CDEFGHIKLM",
+            "A.ABCDE.CDE.EF.EF.ADEFK.ACEFK.ACEFGK.ACEFGK.CDEFGK.EFGK.ADEFGHKL.CDEFGHKL.EFGHKL.EFGHKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIJKL",
+            "A.ACE.ACE.ACEF.ACEFK.ACEFK.ACEFK.ACEFGK.ACEFGK.CDEFGK.ADEFGKL.ACEFGHKL.CDEFGHKL.ADEFGHKL.ACEFGHKL.ACEFGHIKLM.CDEFGHIKLM",
+            "A.ACE.ACE.ACEF.ACEFK.ACEFK.ACEFK.ACEFGK.ACEFGK.CDEFGK.EFGKL.ADEFGHKL.ACEFGHKL.CDEFGHKL.EFGHKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIKLM",
+            "A.ACE.ACE.ACEF.ACEFK.ACEFK.CDEFK.EFGK.ADEFGK.CDEFGK.ADEFGK.CDEFGHKL.EFGHKL.EFGHKL.EFGHKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIJKL",
+            "A.ACE.ACE.ACEF.ACEFK.CDEFK.ADEFK.ACEFGK.ACEFGK.CDEFGK.EFGK.EFGHKL.ADEFGHKL.CDEFGHKL.EFGHKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIKL.ADEFGHIJKLM",
+            "A.ACE.ACE.CDEF.ADEF.ACEFK.ACEFK.CDEFGK.EFGK.ADEFGK.CDEFGK.ADEFGHKL.CDEFGHKL.EFGHKL.ADEFGHKL.CDEFGHIKL.EFGHIKL.ADEFGHIKL.CDEFGHIKL",
+            "A.ACE.ACE.CDEF.EF.EF.EFK.EFGK.EFGK.EFGK.EFGK.EFGHK.EFGHK.EFGHK.EFGHK.EFGHIK.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIJKL.EFGHIJKL.EFGHIJKL.EFGHIJKL",
+            "A.ACE.CDE.ADEF.CDEF.EF.ADEFK.CDEFGK.EFGK.EFGK.EFGK.EFGHK.EFGHK.EFGHK.EFGHK.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIJKL.EFGHIJKL.EFGHIJKL",
+            "A.ACE.CDE.EF.ADEF.CDEF.EFK.ABDEFGK.ACDEFGK.CDEFGK.EFGK.EFGHK.ADEFGHKL.CDEFGHKL.ADEFGHKL.CDEFGHIKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIJKL",
+            "A.ACE.CDE.EF.EF.EF.EF.ABDEFGK.CDEFGK.EFGK.EFGK.EFGHK.EFGHK.EFGHK.EFGHK.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIJKL.EFGHIJKL.EFGHIJKL",
+            "A.ACE.CDE.EF.EF.EF.EF.EFGK.EFGK.EFGK.EFGK.EFGHK.EFGHK.EFGHK.EFGHK.EFGHIK.EFGHIK.EFGHIKL.EFGHIKL.EFGHIJKL.EFGHIJKL.EFGHIJKL.EFGHIJKL",
+            "AB.ABCE.ABCE.CDEFK.EFK.EFK.EFK.EFGK.EFGK.EFGK.ADEFGK.ACEFGHKL.CDEFGHKL.EFGHKL.EFGHKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIJKL",
+            "AB.ACDE.ACE.ABCDEFK.ABCEFK.ABCDEFK.ABCEFKL.ABCEFGKL.ACDEFGKL.CDEFGKL.EFGKL.ABDEFGHKLM.ABCEFGHKLM.CDEFGHKLM",
+            "AB.ACDE.ACE.ACEF.CDEFK.EFK.EFK.EFGK.EFGK.EFGK.EFGK.EFGHK.EFGHK.EFGHK.EFGHKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIJKL.EFGHIJKL.EFGHIJKL",
+            "AB.ACDE.CDE.EF.ADEF.CDEFK.EFK.EFGK.EFGK.EFGK.EFGK.EFGHK.EFGHK.EFGHK.EFGHK.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIJKL.EFGHIJKL.EFGHIJKL"
+          ],
+          "inherited_lost": [],
+          "rule": "ever(A | C)",
+          "validation": "1/2"
+        },
+        "pool": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!E & C)",
+          "validation": "6/11"
+        },
+        "recursive": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!E & C)",
+          "validation": "6/11"
+        },
+        "test": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!E & C)",
+          "validation": "6/11"
+        }
+      },
+      "chosen": [
+        "ever(!E & C)"
+      ],
+      "endpoint": "cve",
+      "fold": 3,
+      "inherited": {
+        "-.AD.CD.F.F.F.F.FG.FGK.FGK.FGK.FGHK.FGHK.FGHK.FGHK.FGHIK.FGHIK.FGHIK": 1,
+        "A.CD.-.F.F": 1,
+        "AB.CD.-.F.F": 1
+      },
+      "model": "gpt-6-luna",
+      "stop": "no eligible proposal"
+    },
+    {
+      "added": {},
+      "arms": {
+        "gate": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "pair(!E & !G & F | !F & B & D)",
+          "validation": "27/55"
+        },
+        "pool": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!E & C)",
+          "validation": "6/11"
+        },
+        "recursive": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "pair(!E & !G & F | !F & B & D)",
+          "validation": "27/55"
+        },
+        "test": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!E & C)",
+          "validation": "6/11"
+        }
+      },
+      "chosen": [],
+      "endpoint": "cve",
+      "fold": 3,
+      "inherited": {},
+      "model": "gpt-6.1-terra",
+      "stop": "no eligible proposal"
+    },
+    {
+      "added": {
+        "A.ABCDE.ABCE.ABCEFK.ACDEFK.ABCDEFK.ABCDEFKL.CDEFGKL.EFGKL.EFGKL.EFGKL.EFGHKL.EFGHKL": 1,
+        "A.ABCDE.ABCE.ABCEFK.ACDEFK.ACEFK.ACEFK.ACEFGK.CDEFGKL.EFGKL.EFGKL.EFGHKL.EFGHKL.EFGHKL.EFGHKL": 1,
+        "A.ABCDE.ABCEK.ACDEFK.ACEFK": 1,
+        "A.ACE.ABCDE": 1,
+        "A.ACE.CDE": 1,
+        "AB.ACDE.CDE.EF.ADEF.CDEFK.EFK.EFGK.EFGK.EFGK.EFGK.EFGHK.EFGHK.EFGHK.EFGHK.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIJKL.EFGHIJKL.EFGHIJKL": 0
+      },
+      "arms": {
+        "gate": {
+          "added_lost": [
+            "A.ABCDE.ABCE.ABCEFK.ACDEFK.ABCDEFK.ABCDEFKL.CDEFGKL.EFGKL.EFGKL.EFGKL.EFGHKL.EFGHKL",
+            "A.ABCDE.ABCE.ABCEFK.ACDEFK.ACEFK.ACEFK.ACEFGK.CDEFGKL.EFGKL.EFGKL.EFGHKL.EFGHKL.EFGHKL.EFGHKL",
+            "A.ABCDE.ABCEK.ACDEFK.ACEFK",
+            "A.ACE.ABCDE",
+            "A.ACE.CDE",
+            "AB.ACDE.CDE.EF.ADEF.CDEFK.EFK.EFGK.EFGK.EFGK.EFGK.EFGHK.EFGHK.EFGHK.EFGHK.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIJKL.EFGHIJKL.EFGHIJKL"
+          ],
+          "inherited_lost": [],
+          "rule": "pair(!A & !K & F | !F & C & D)",
+          "validation": "53/110"
+        },
+        "pool": {
+          "added_lost": [
+            "A.ABCDE.ABCE.ABCEFK.ACDEFK.ABCDEFK.ABCDEFKL.CDEFGKL.EFGKL.EFGKL.EFGKL.EFGHKL.EFGHKL",
+            "A.ABCDE.ABCE.ABCEFK.ACDEFK.ACEFK.ACEFK.ACEFGK.CDEFGKL.EFGKL.EFGKL.EFGHKL.EFGHKL.EFGHKL.EFGHKL",
+            "A.ABCDE.ABCEK.ACDEFK.ACEFK",
+            "A.ACE.ABCDE",
+            "A.ACE.CDE"
+          ],
+          "inherited_lost": [],
+          "rule": "ever(!E & C)",
+          "validation": "6/11"
+        },
+        "recursive": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!B & !E)",
+          "validation": "1/2"
+        },
+        "test": {
+          "added_lost": [
+            "A.ABCDE.ABCE.ABCEFK.ACDEFK.ABCDEFK.ABCDEFKL.CDEFGKL.EFGKL.EFGKL.EFGKL.EFGHKL.EFGHKL",
+            "A.ABCDE.ABCE.ABCEFK.ACDEFK.ACEFK.ACEFK.ACEFGK.CDEFGKL.EFGKL.EFGKL.EFGHKL.EFGHKL.EFGHKL.EFGHKL",
+            "A.ABCDE.ABCEK.ACDEFK.ACEFK",
+            "A.ACE.ABCDE",
+            "A.ACE.CDE"
+          ],
+          "inherited_lost": [],
+          "rule": "ever(!E & C)",
+          "validation": "6/11"
+        }
+      },
+      "chosen": [
+        "ever(!B & !E)"
+      ],
+      "endpoint": "cve",
+      "fold": 3,
+      "inherited": {},
+      "model": "gpt-5.6-sol",
+      "stop": "no eligible proposal"
+    },
+    {
+      "added": {},
+      "arms": {
+        "gate": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "pair(!A & !G & C | !C & !E & A | !D & !F & E)",
+          "validation": "55/126"
+        },
+        "pool": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!F & D)",
+          "validation": "13/18"
+        },
+        "recursive": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "pair(!A & !G & C | !C & !E & A | !D & !F & E)",
+          "validation": "55/126"
+        },
+        "test": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!F & D)",
+          "validation": "13/18"
+        }
+      },
+      "chosen": [],
+      "endpoint": "cve",
+      "fold": 4,
+      "inherited": {},
+      "model": "gpt-6.2-astra",
+      "stop": "no eligible proposal"
+    },
+    {
+      "added": {},
+      "arms": {
+        "gate": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!E & A & D | !F & K | !K & D & F)",
+          "validation": "7/18"
+        },
+        "pool": {
+          "added_lost": [],
+          "inherited_lost": [
+            "A.ABCDE.ABCE.ABCEFK.ACDEFK.CDEFK.EFK.EFGK.EFGK.EFGK.EFGK.EFGHKL.EFGHKL.EFGHKL.EFGHKL.EFGHIKL.ADEFGHIKL.CDEFGHIKL.EFGHIKL.EFGHIJKL",
+            "A.ABCDE.ACDE.ACEF.ACEFK.CDEFK.EFK.EFGK.EFGK.ADEFGK.CDEFGK.EFGHK.EFGHKL.EFGHKL.EFGHKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIJKL.EFGHIJKL",
+            "A.ABCDE.CDE.EF.EF.ADEFK.ACEFK.ACEFGK.ACEFGK.CDEFGK.EFGK.ADEFGHKL.CDEFGHKL.EFGHKL.EFGHKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIJKL",
+            "A.ACE.CDE.EF.EF.EF.EF.EFGK.EFGK.EFGK.EFGK.EFGHK.EFGHK.EFGHK.EFGHK.EFGHIK.EFGHIK.EFGHIKL.EFGHIKL.EFGHIJKL.EFGHIJKL.EFGHIJKL.EFGHIJKL",
+            "AB.ABCE.CDE.EF.EF.EFK.EFK.ADEFGK.ACEFGK.CDEFGK.EFGK.EFGHK.EFGHK.EFGHKL.EFGHKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIJKL.EFGHIJKL",
+            "AB.ACDE.ACE.ACEF.CDEFK.EFK.EFK.EFGK.EFGK.EFGK.EFGK.EFGHK.EFGHK.EFGHK.EFGHKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIJKL.EFGHIJKL.EFGHIJKL"
+          ],
+          "rule": "ever(!F & D)",
+          "validation": "13/18"
+        },
+        "recursive": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!E & A & D | !F & K | !K & D & F)",
+          "validation": "7/18"
+        },
+        "test": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!E & A & D | !F & K | !K & D & F)",
+          "validation": "7/18"
+        }
+      },
+      "chosen": [],
+      "endpoint": "cve",
+      "fold": 4,
+      "inherited": {
+        "A.ABCDE.ABCE.ABCEFK.ACDEFK.CDEFK.EFK.EFGK.EFGK.EFGK.EFGK.EFGHKL.EFGHKL.EFGHKL.EFGHKL.EFGHIKL.ADEFGHIKL.CDEFGHIKL.EFGHIKL.EFGHIJKL": 0,
+        "A.ABCDE.ABCEK.ACDEFK.ACEFK": 1,
+        "A.ABCDE.ACDE.ACEF.ACEFK.CDEFK.EFK.EFGK.EFGK.ADEFGK.CDEFGK.EFGHK.EFGHKL.EFGHKL.EFGHKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIJKL.EFGHIJKL": 0,
+        "A.ABCDE.ACDE.CDEF": 1,
+        "A.ABCDE.CDE.EF.EF.ADEFK.ACEFK.ACEFGK.ACEFGK.CDEFGK.EFGK.ADEFGHKL.CDEFGHKL.EFGHKL.EFGHKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIJKL": 0,
+        "A.ACE.ACE.ACEF.ACEFK.CDEFK.EFK.EFGK.EFGK.ADEFGK.CDEFGK.EFGHK.EFGHK.EFGHKL.EFGHKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIJKL.EFGHIJKL": 0,
+        "A.ACE.CDE.EF.EF.EF.EF.EFGK.EFGK.EFGK.EFGK.EFGHK.EFGHK.EFGHK.EFGHK.EFGHIK.EFGHIK.EFGHIKL.EFGHIKL.EFGHIJKL.EFGHIJKL.EFGHIJKL.EFGHIJKL": 0,
+        "AB.ABCE.ABCE.CDEFK.EFK.EFK.EFK.EFGK.EFGK.EFGK.ADEFGK.ACEFGHKL.CDEFGHKL.EFGHKL.EFGHKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIJKL": 0,
+        "AB.ABCE.CDE.EF.EF.EFK.EFK.ADEFGK.ACEFGK.CDEFGK.EFGK.EFGHK.EFGHK.EFGHKL.EFGHKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIJKL.EFGHIJKL": 0,
+        "AB.ACDE.ACE.ACEF.CDEFK.EFK.EFK.EFGK.EFGK.EFGK.EFGK.EFGHK.EFGHK.EFGHK.EFGHKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIJKL.EFGHIJKL.EFGHIJKL": 0
+      },
+      "model": "gpt-6.2-sol",
+      "stop": "no eligible proposal"
+    },
+    {
+      "added": {
+        "-.AD.CD.F.F.F.F.FG.FGK.FGK.FGK.FGHK.FGHK.FGHK.FGHK.FGHIK.FGHIK.FGHIK": 1,
+        "A.ABCDE.ACDE.ACEFK.ACEFK.CDEFK.EFK": 1,
+        "A.ABCDE.ACDE.CDEF": 1,
+        "A.ACE.ABCDE": 1,
+        "A.ACE.ACE.CDEF.EF.ABDEFK.ABCEFK.ACDEFGK.CDEFGK.EFGK.EFGK.ADEFGHKL.ACEFGHKL.CDEFGHKL.ADEFGHKL.ACEFGHIKL.ACEFGHIKLM.ACEFGHIKLM": 0,
+        "A.ACE.CDE.ADEF.ACEF.CDEFK.EFK.EFGK.EFGK.EFGK.EFGK": 1,
+        "A.ACE.CDE.EF.EF": 1,
+        "A.ACE.CDE.EF.EF.EF.EF": 1,
+        "AB.ABCE.ABCE.CDEFK.EFK.EFK.EFK.EFGK.EFGK.EFGK.ADEFGK.ACEFGHKL.CDEFGHKL.EFGHKL.EFGHKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIJKL": 0
+      },
+      "arms": {
+        "gate": {
+          "added_lost": [
+            "-.AD.CD.F.F.F.F.FG.FGK.FGK.FGK.FGHK.FGHK.FGHK.FGHK.FGHIK.FGHIK.FGHIK",
+            "A.ABCDE.ACDE.ACEFK.ACEFK.CDEFK.EFK",
+            "A.ABCDE.ACDE.CDEF",
+            "A.ACE.ABCDE",
+            "A.ACE.ACE.CDEF.EF.ABDEFK.ABCEFK.ACDEFGK.CDEFGK.EFGK.EFGK.ADEFGHKL.ACEFGHKL.CDEFGHKL.ADEFGHKL.ACEFGHIKL.ACEFGHIKLM.ACEFGHIKLM",
+            "A.ACE.CDE.ADEF.ACEF.CDEFK.EFK.EFGK.EFGK.EFGK.EFGK",
+            "A.ACE.CDE.EF.EF",
+            "A.ACE.CDE.EF.EF.EF.EF",
+            "AB.ABCE.ABCE.CDEFK.EFK.EFK.EFK.EFGK.EFGK.EFGK.ADEFGK.ACEFGHKL.CDEFGHKL.EFGHKL.EFGHKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIJKL"
+          ],
+          "inherited_lost": [],
+          "rule": "pair(A & B)",
+          "validation": "85/126"
+        },
+        "pool": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!F & D)",
+          "validation": "13/18"
+        },
+        "recursive": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!F & D)",
+          "validation": "13/18"
+        },
+        "test": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!F & D)",
+          "validation": "13/18"
+        }
+      },
+      "chosen": [
+        "ever(!F & D)"
+      ],
+      "endpoint": "cve",
+      "fold": 4,
+      "inherited": {},
+      "model": "gpt-6-luna",
+      "stop": "no eligible proposal"
+    },
+    {
+      "added": {
+        "-.AD.CD.F.F.F.F.FG.FGK.FGK.FGK.FGHK.FGHK.FGHK.FGHK.FGHIK.FGHIK.FGHIK": 1,
+        "A.ABCDE.ACDE.ACEFK.ACEFK.CDEFK.EFK": 1,
+        "A.ABCDE.ACDE.CDEF": 1
+      },
+      "arms": {
+        "gate": {
+          "added_lost": [
+            "-.AD.CD.F.F.F.F.FG.FGK.FGK.FGK.FGHK.FGHK.FGHK.FGHK.FGHIK.FGHIK.FGHIK",
+            "A.ABCDE.ACDE.ACEFK.ACEFK.CDEFK.EFK",
+            "A.ABCDE.ACDE.CDEF"
+          ],
+          "inherited_lost": [],
+          "rule": "pair(!K & E & F)",
+          "validation": "1/3"
+        },
+        "pool": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!F & D)",
+          "validation": "13/18"
+        },
+        "recursive": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "pair(!F & D | !K & E & F)",
+          "validation": "10/21"
+        },
+        "test": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!F & D)",
+          "validation": "13/18"
+        }
+      },
+      "chosen": [
+        "pair(!F & D | !K & E & F)"
+      ],
+      "endpoint": "cve",
+      "fold": 4,
+      "inherited": {},
+      "model": "gpt-6.1-terra",
+      "stop": "no eligible proposal"
+    },
+    {
+      "added": {},
+      "arms": {
+        "gate": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "pair(!E & D | !K & A & D | !K & A & F)",
+          "validation": "9/14"
+        },
+        "pool": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!F & D)",
+          "validation": "13/18"
+        },
+        "recursive": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "pair(!E & D | !K & A & D | !K & A & F)",
+          "validation": "9/14"
+        },
+        "test": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!F & D)",
+          "validation": "13/18"
+        }
+      },
+      "chosen": [],
+      "endpoint": "cve",
+      "fold": 4,
+      "inherited": {
+        "A.ABCDE.ACDE.ACEFK.ACEFK.CDEFK.EFK": 1,
+        "A.ABCDE.ACDE.CDEF": 1
+      },
+      "model": "gpt-5.6-sol",
+      "stop": "no eligible proposal"
+    },
+    {
+      "added": {},
+      "arms": {
+        "gate": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!B & O | !E & !F & !H | D & J & L)",
+          "validation": "3319/5076"
+        },
+        "pool": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(O)",
+          "validation": "36/47"
+        },
+        "recursive": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!B & O | !E & !F & !H | D & J & L)",
+          "validation": "3319/5076"
+        },
+        "test": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(O)",
+          "validation": "36/47"
+        }
+      },
+      "chosen": [],
+      "endpoint": "tau",
+      "fold": 0,
+      "inherited": {
+        "BFL.CEFJL": 0
+      },
+      "model": "gpt-6.2-astra",
+      "stop": "no eligible proposal"
+    },
+    {
+      "added": {},
+      "arms": {
+        "gate": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "pair(!A & !B & !D | !B & O | D & J & L)",
+          "validation": "1837/2538"
+        },
+        "pool": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(O)",
+          "validation": "36/47"
+        },
+        "recursive": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "pair(!A & !B & !D | !B & O | D & J & L)",
+          "validation": "1837/2538"
+        },
+        "test": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(O)",
+          "validation": "36/47"
+        }
+      },
+      "chosen": [],
+      "endpoint": "tau",
+      "fold": 0,
+      "inherited": {},
+      "model": "gpt-6.2-sol",
+      "stop": "no eligible proposal"
+    },
+    {
+      "added": {},
+      "arms": {
+        "gate": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(D & E | H & M & O | N)",
+          "validation": "268/423"
+        },
+        "pool": {
+          "added_lost": [],
+          "inherited_lost": [
+            "N"
+          ],
+          "rule": "ever(O)",
+          "validation": "36/47"
+        },
+        "recursive": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(D & E | H & M & O | N)",
+          "validation": "268/423"
+        },
+        "test": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(D & E | H & M & O | N)",
+          "validation": "268/423"
+        }
+      },
+      "chosen": [],
+      "endpoint": "tau",
+      "fold": 0,
+      "inherited": {
+        "CFM.ACEFN.EFM.EFHJMO": 1,
+        "CFM.DEFHMO": 1,
+        "CN.DEHJNO": 1,
+        "FM.EFHJLO.ACEFHJLO.DEFHJLO": 1,
+        "N": 1,
+        "N.CDEHNO": 1
+      },
+      "model": "gpt-6-luna",
+      "stop": "no eligible proposal"
+    },
+    {
+      "added": {
+        "BFHN.ABCEFHJM.CEFHJM": 0,
+        "CFM.ACEFN.EFM.EFHJMO": 1,
+        "CFM.CDEFJM.ACEFJM": 0,
+        "CFM.DEFHMO": 1,
+        "CN.DEHJNO": 1,
+        "FL.CEFJM.EFJM": 0,
+        "N.CDEHNO": 1
+      },
+      "arms": {
+        "gate": {
+          "added_lost": [
+            "BFHN.ABCEFHJM.CEFHJM",
+            "CFM.ACEFN.EFM.EFHJMO",
+            "CFM.CDEFJM.ACEFJM",
+            "CFM.DEFHMO",
+            "CN.DEHJNO",
+            "FL.CEFJM.EFJM",
+            "N.CDEHNO"
+          ],
+          "inherited_lost": [],
+          "rule": "twice(D & E | E & J)",
+          "validation": "59/94"
+        },
+        "pool": {
+          "added_lost": [
+            "BFHN.ABCEFHJM.CEFHJM",
+            "CFM.CDEFJM.ACEFJM",
+            "FL.CEFJM.EFJM"
+          ],
+          "inherited_lost": [],
+          "rule": "twice(!A & !G | D & E | E & J)",
+          "validation": "4019/5076"
+        },
+        "recursive": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!B & O)",
+          "validation": "71/94"
+        },
+        "test": {
+          "added_lost": [
+            "BFHN.ABCEFHJM.CEFHJM",
+            "CFM.CDEFJM.ACEFJM",
+            "FL.CEFJM.EFJM"
+          ],
+          "inherited_lost": [],
+          "rule": "twice(!A & !G | D & E | E & J)",
+          "validation": "4019/5076"
+        }
+      },
+      "chosen": [
+        "ever(!B & O)"
+      ],
+      "endpoint": "tau",
+      "fold": 0,
+      "inherited": {},
+      "model": "gpt-6.1-terra",
+      "stop": "no eligible proposal"
+    },
+    {
+      "added": {},
+      "arms": {
+        "gate": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!L & O | D & J & L | E & H & M)",
+          "validation": "925/1269"
+        },
+        "pool": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(O)",
+          "validation": "36/47"
+        },
+        "recursive": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!L & O | D & J & L | E & H & M)",
+          "validation": "925/1269"
+        },
+        "test": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(O)",
+          "validation": "36/47"
+        }
+      },
+      "chosen": [],
+      "endpoint": "tau",
+      "fold": 0,
+      "inherited": {},
+      "model": "gpt-5.6-sol",
+      "stop": "no eligible proposal"
+    },
+    {
+      "added": {},
+      "arms": {
+        "gate": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!B & !F & !M | A & J | D & O)",
+          "validation": "2761/4340"
+        },
+        "pool": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "pair(!G & !L)",
+          "validation": "259/310"
+        },
+        "recursive": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!B & !F & !M | A & J | D & O)",
+          "validation": "2761/4340"
+        },
+        "test": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "pair(!G & !L)",
+          "validation": "259/310"
+        }
+      },
+      "chosen": [],
+      "endpoint": "tau",
+      "fold": 1,
+      "inherited": {},
+      "model": "gpt-6.2-astra",
+      "stop": "no eligible proposal"
+    },
+    {
+      "added": {},
+      "arms": {
+        "gate": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!B & !F & !M | !H & A & J | D & O)",
+          "validation": "2831/4340"
+        },
+        "pool": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "pair(!G & !L)",
+          "validation": "259/310"
+        },
+        "recursive": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!B & !F & !M | !H & A & J | D & O)",
+          "validation": "2831/4340"
+        },
+        "test": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "pair(!G & !L)",
+          "validation": "259/310"
+        }
+      },
+      "chosen": [],
+      "endpoint": "tau",
+      "fold": 1,
+      "inherited": {},
+      "model": "gpt-6.2-sol",
+      "stop": "no eligible proposal"
+    },
+    {
+      "added": {
+        "BCFL.ABCDEFL.CEFL": 0,
+        "BCHL.CEHM": 0,
+        "BFL.CEFJL": 0,
+        "CFL.ACDEFL": 0,
+        "CFM.CDEFHMO": 1,
+        "CFM.DEFHMO": 1,
+        "FHJL.DEFHJL": 0,
+        "FHL.CEFHJM": 0,
+        "FJM.ADEFHJMO": 1,
+        "L.CEM.CDEHMO": 1,
+        "M.ACEL.ACDEL": 0
+      },
+      "arms": {
+        "gate": {
+          "added_lost": [
+            "BCFL.ABCDEFL.CEFL",
+            "BCHL.CEHM",
+            "BFL.CEFJL",
+            "CFL.ACDEFL",
+            "CFM.CDEFHMO",
+            "CFM.DEFHMO",
+            "FHJL.DEFHJL",
+            "FHL.CEFHJM",
+            "FJM.ADEFHJMO",
+            "L.CEM.CDEHMO",
+            "M.ACEL.ACDEL"
+          ],
+          "inherited_lost": [],
+          "rule": "pair(H & M | L | N)",
+          "validation": "2739/4340"
+        },
+        "pool": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "pair(!G & !L)",
+          "validation": "259/310"
+        },
+        "recursive": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(D & O)",
+          "validation": "429/620"
+        },
+        "test": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "pair(!G & !L)",
+          "validation": "259/310"
+        }
+      },
+      "chosen": [
+        "pair(H & M | N)",
+        "ever(D & O)"
+      ],
+      "endpoint": "tau",
+      "fold": 1,
+      "inherited": {},
+      "model": "gpt-6-luna",
+      "stop": "no eligible proposal"
+    },
+    {
+      "added": {},
+      "arms": {
+        "gate": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!F & A & J | A & J & L | D & O)",
+          "validation": "207/310"
+        },
+        "pool": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "pair(!G & !L)",
+          "validation": "259/310"
+        },
+        "recursive": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!F & A & J | A & J & L | D & O)",
+          "validation": "207/310"
+        },
+        "test": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "pair(!G & !L)",
+          "validation": "259/310"
+        }
+      },
+      "chosen": [],
+      "endpoint": "tau",
+      "fold": 1,
+      "inherited": {},
+      "model": "gpt-6.1-terra",
+      "stop": "no eligible proposal"
+    },
+    {
+      "added": {
+        "FL.EJN.DEHJNO": 1,
+        "L.CEM.CDEHMO": 1
+      },
+      "arms": {
+        "gate": {
+          "added_lost": [
+            "FL.EJN.DEHJNO",
+            "L.CEM.CDEHMO"
+          ],
+          "inherited_lost": [],
+          "rule": "pair(!E | A & J | D & H & O)",
+          "validation": "1441/2170"
+        },
+        "pool": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "pair(!G & !L)",
+          "validation": "259/310"
+        },
+        "recursive": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "twice(!E | A & J | D & H & O)",
+          "validation": "736/1085"
+        },
+        "test": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "pair(!G & !L)",
+          "validation": "259/310"
+        }
+      },
+      "chosen": [
+        "twice(!E | A & J | D & H & O)"
+      ],
+      "endpoint": "tau",
+      "fold": 1,
+      "inherited": {
+        "M.ACEJM": 1,
+        "M.ACEL.ACDEL": 0
+      },
+      "model": "gpt-5.6-sol",
+      "stop": "no eligible proposal"
+    },
+    {
+      "added": {},
+      "arms": {
+        "gate": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!B & H & L | !E & C & J | O)",
+          "validation": "1765/2624"
+        },
+        "pool": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!E & C & J | O)",
+          "validation": "1815/2624"
+        },
+        "recursive": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!B & H & L | !E & C & J | O)",
+          "validation": "1765/2624"
+        },
+        "test": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!E & C & J | O)",
+          "validation": "1815/2624"
+        }
+      },
+      "chosen": [],
+      "endpoint": "tau",
+      "fold": 2,
+      "inherited": {},
+      "model": "gpt-6.2-astra",
+      "stop": "no eligible proposal"
+    },
+    {
+      "added": {},
+      "arms": {
+        "gate": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!B & H & L | !E & C & J | C & O)",
+          "validation": "1637/2624"
+        },
+        "pool": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!N & O)",
+          "validation": "28/41"
+        },
+        "recursive": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!B & H & L | !E & C & J | C & O)",
+          "validation": "1637/2624"
+        },
+        "test": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!N & O)",
+          "validation": "28/41"
+        }
+      },
+      "chosen": [],
+      "endpoint": "tau",
+      "fold": 2,
+      "inherited": {},
+      "model": "gpt-6.2-sol",
+      "stop": "no eligible proposal"
+    },
+    {
+      "added": {},
+      "arms": {
+        "gate": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(H & L | J & N | O)",
+          "validation": "871/1312"
+        },
+        "pool": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!N & O)",
+          "validation": "28/41"
+        },
+        "recursive": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(H & L | J & N | O)",
+          "validation": "871/1312"
+        },
+        "test": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!N & O)",
+          "validation": "28/41"
+        }
+      },
+      "chosen": [],
+      "endpoint": "tau",
+      "fold": 2,
+      "inherited": {},
+      "model": "gpt-6-luna",
+      "stop": "no eligible proposal"
+    },
+    {
+      "added": {},
+      "arms": {
+        "gate": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!C & A | G | O)",
+          "validation": "3543/5248"
+        },
+        "pool": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!N & O)",
+          "validation": "28/41"
+        },
+        "recursive": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!C & A | G | O)",
+          "validation": "3543/5248"
+        },
+        "test": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!N & O)",
+          "validation": "28/41"
+        }
+      },
+      "chosen": [],
+      "endpoint": "tau",
+      "fold": 2,
+      "inherited": {},
+      "model": "gpt-6.1-terra",
+      "stop": "no eligible proposal"
+    },
+    {
+      "added": {},
+      "arms": {
+        "gate": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "pair(!E & M | E & F & L | H & O)",
+          "validation": "1847/2624"
+        },
+        "pool": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "pair(!E & M | E & F & L | H & O)",
+          "validation": "1847/2624"
+        },
+        "recursive": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "pair(!E & M | E & F & L | H & O)",
+          "validation": "1847/2624"
+        },
+        "test": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "pair(!E & M | E & F & L | H & O)",
+          "validation": "1847/2624"
+        }
+      },
+      "chosen": [],
+      "endpoint": "tau",
+      "fold": 2,
+      "inherited": {
+        "BCL.BCDEFL.CEJL": 0,
+        "BFHN.ABCEFHJM.CEFHJM": 0,
+        "CFM.ACDEFJM.ACDEFJM.CEFJN": 0,
+        "CFM.CDEFJM.ACEFJM": 0,
+        "FM.ADEFM": 0,
+        "JL.CDEJL": 0,
+        "M.ACEL": 0,
+        "M.ACEM.ACEM": 0
+      },
+      "model": "gpt-5.6-sol",
+      "stop": "no eligible proposal"
+    },
+    {
+      "added": {},
+      "arms": {
+        "gate": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!D & E & F | !F & A & M | O)",
+          "validation": "1175/1943"
+        },
+        "pool": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "pair(!B)",
+          "validation": "2531/3886"
+        },
+        "recursive": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!D & E & F | !F & A & M | O)",
+          "validation": "1175/1943"
+        },
+        "test": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "pair(!B)",
+          "validation": "2531/3886"
+        }
+      },
+      "chosen": [],
+      "endpoint": "tau",
+      "fold": 3,
+      "inherited": {},
+      "model": "gpt-6.2-astra",
+      "stop": "no eligible proposal"
+    },
+    {
+      "added": {},
+      "arms": {
+        "gate": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!D & E & F | !F & !L & A | O)",
+          "validation": "1175/1943"
+        },
+        "pool": {
+          "added_lost": [],
+          "inherited_lost": [
+            "CM.CEM"
+          ],
+          "rule": "pair(!B)",
+          "validation": "2531/3886"
+        },
+        "recursive": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!D & E & F | !F & !L & A | O)",
+          "validation": "1175/1943"
+        },
+        "test": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(J)",
+          "validation": "1242/1943"
+        }
+      },
+      "chosen": [],
+      "endpoint": "tau",
+      "fold": 3,
+      "inherited": {
+        "CM.CEM": 0
+      },
+      "model": "gpt-6.2-sol",
+      "stop": "no eligible proposal"
+    },
+    {
+      "added": {
+        "ABFJL.ABCDEFJL.AEFJL.ACDEFJL": 1,
+        "BFJM.CEFJM": 1,
+        "FM.CEFL": 1,
+        "FM.EFHMO": 1,
+        "FM.EFM": 1,
+        "M.ACDEJM": 1,
+        "M.ACEJM": 1
+      },
+      "arms": {
+        "gate": {
+          "added_lost": [
+            "ABFJL.ABCDEFJL.AEFJL.ACDEFJL",
+            "BFJM.CEFJM",
+            "FM.CEFL",
+            "FM.EFHMO",
+            "FM.EFM",
+            "M.ACDEJM",
+            "M.ACEJM"
+          ],
+          "inherited_lost": [],
+          "rule": "ever(E & N | H & J)",
+          "validation": "2343/3886"
+        },
+        "pool": {
+          "added_lost": [
+            "FM.CEFL",
+            "FM.EFHMO",
+            "FM.EFM",
+            "M.ACDEJM",
+            "M.ACEJM"
+          ],
+          "inherited_lost": [],
+          "rule": "pair(J)",
+          "validation": "1320/1943"
+        },
+        "recursive": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "pair(!B | J)",
+          "validation": "2569/3886"
+        },
+        "test": {
+          "added_lost": [
+            "FM.CEFL",
+            "FM.EFHMO",
+            "FM.EFM",
+            "M.ACDEJM",
+            "M.ACEJM"
+          ],
+          "inherited_lost": [],
+          "rule": "pair(J)",
+          "validation": "1320/1943"
+        }
+      },
+      "chosen": [
+        "ever(!L & O | E & N | H & J)",
+        "pair(!B)",
+        "pair(!B | J)"
+      ],
+      "endpoint": "tau",
+      "fold": 3,
+      "inherited": {},
+      "model": "gpt-6-luna",
+      "stop": "no eligible proposal"
+    },
+    {
+      "added": {},
+      "arms": {
+        "gate": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "twice(!L | J)",
+          "validation": "1280/1943"
+        },
+        "pool": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "twice(J)",
+          "validation": "1320/1943"
+        },
+        "recursive": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "twice(!L | J)",
+          "validation": "1280/1943"
+        },
+        "test": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "twice(J)",
+          "validation": "1320/1943"
+        }
+      },
+      "chosen": [],
+      "endpoint": "tau",
+      "fold": 3,
+      "inherited": {},
+      "model": "gpt-6.1-terra",
+      "stop": "no eligible proposal"
+    },
+    {
+      "added": {},
+      "arms": {
+        "gate": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!C & F & J | !F & A & M | O)",
+          "validation": "1118/1943"
+        },
+        "pool": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "pair(!B)",
+          "validation": "2531/3886"
+        },
+        "recursive": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!C & F & J | !F & A & M | O)",
+          "validation": "1118/1943"
+        },
+        "test": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "pair(!B)",
+          "validation": "2531/3886"
+        }
+      },
+      "chosen": [],
+      "endpoint": "tau",
+      "fold": 3,
+      "inherited": {},
+      "model": "gpt-5.6-sol",
+      "stop": "no eligible proposal"
+    },
+    {
+      "added": {},
+      "arms": {
+        "gate": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!A & E & L | !L & B | E & H)",
+          "validation": "1571/2262"
+        },
+        "pool": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(O)",
+          "validation": "22/29"
+        },
+        "recursive": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!A & E & L | !L & B | E & H)",
+          "validation": "1571/2262"
+        },
+        "test": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(O)",
+          "validation": "22/29"
+        }
+      },
+      "chosen": [],
+      "endpoint": "tau",
+      "fold": 4,
+      "inherited": {
+        "FL.ACDEFL": 0
+      },
+      "model": "gpt-6.2-astra",
+      "stop": "no eligible proposal"
+    },
+    {
+      "added": {},
+      "arms": {
+        "gate": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!A & D & E | !L & B | E & H)",
+          "validation": "1571/2262"
+        },
+        "pool": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(O)",
+          "validation": "22/29"
+        },
+        "recursive": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!A & D & E | !L & B | E & H)",
+          "validation": "1571/2262"
+        },
+        "test": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(O)",
+          "validation": "22/29"
+        }
+      },
+      "chosen": [],
+      "endpoint": "tau",
+      "fold": 4,
+      "inherited": {
+        "CN.EFM.ACDEFM.EFJM": 0,
+        "FL.CEFJM.EFJM": 0,
+        "FM.CEFM.EFJM": 0
+      },
+      "model": "gpt-6.2-sol",
+      "stop": "no eligible proposal"
+    },
+    {
+      "added": {
+        "CFHM": 0,
+        "CHM": 0,
+        "FJM.AEFHJLO": 1,
+        "FM.EFHJLO.ACEFHJLO.DEFHJLO": 1,
+        "N.ACDEHNO.ACDEHNO.ACDEHNO.ACDEHJNO.EFGHJLO.ACDEHJNO.DEHJNO": 1
+      },
+      "arms": {
+        "gate": {
+          "added_lost": [
+            "CFHM",
+            "CHM",
+            "FJM.AEFHJLO",
+            "FM.EFHJLO.ACEFHJLO.DEFHJLO",
+            "N.ACDEHNO.ACDEHNO.ACDEHNO.ACDEHJNO.EFGHJLO.ACDEHJNO.DEHJNO"
+          ],
+          "inherited_lost": [],
+          "rule": "ever(H & M)",
+          "validation": "985/1508"
+        },
+        "pool": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!C & H | E & H)",
+          "validation": "868/1131"
+        },
+        "recursive": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(E & H)",
+          "validation": "3403/4524"
+        },
+        "test": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!C & H | E & H)",
+          "validation": "868/1131"
+        }
+      },
+      "chosen": [
+        "ever(E & H | H & M)",
+        "ever(E & H)"
+      ],
+      "endpoint": "tau",
+      "fold": 4,
+      "inherited": {},
+      "model": "gpt-6-luna",
+      "stop": "no eligible proposal"
+    },
+    {
+      "added": {},
+      "arms": {
+        "gate": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!F & !L & B | !O & E & H | O)",
+          "validation": "1115/1508"
+        },
+        "pool": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(O)",
+          "validation": "22/29"
+        },
+        "recursive": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!F & !L & B | !O & E & H | O)",
+          "validation": "1115/1508"
+        },
+        "test": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(O)",
+          "validation": "22/29"
+        }
+      },
+      "chosen": [],
+      "endpoint": "tau",
+      "fold": 4,
+      "inherited": {},
+      "model": "gpt-6.1-terra",
+      "stop": "no eligible proposal"
+    },
+    {
+      "added": {},
+      "arms": {
+        "gate": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(B & E & L | E & H)",
+          "validation": "3287/4524"
+        },
+        "pool": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(O)",
+          "validation": "22/29"
+        },
+        "recursive": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(B & E & L | E & H)",
+          "validation": "3287/4524"
+        },
+        "test": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(O)",
+          "validation": "22/29"
+        }
+      },
+      "chosen": [],
+      "endpoint": "tau",
+      "fold": 4,
+      "inherited": {},
+      "model": "gpt-5.6-sol",
+      "stop": "no eligible proposal"
+    },
+    {
+      "added": {},
+      "arms": {
+        "gate": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!D & G | !E & J | B & C)",
+          "validation": "1333/1980"
+        },
+        "pool": {
+          "added_lost": [],
+          "inherited_lost": [
+            "-.D.ADJ",
+            "G.DG.D"
+          ],
+          "rule": "ever(!E & C)",
+          "validation": "3181/3960"
+        },
+        "recursive": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!D & G | !E & J | B & C)",
+          "validation": "1333/1980"
+        },
+        "test": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!D & G | !E & J | B & C)",
+          "validation": "1333/1980"
+        }
+      },
+      "chosen": [],
+      "endpoint": "timely",
+      "fold": 0,
+      "inherited": {
+        "-.ABCDM": 1,
+        "-.D.ACDJ": 1,
+        "-.D.ADJ": 1,
+        "-.D.DI.DI.ABCDIJ": 1,
+        "-.DG.DG.D.ABCDN": 1,
+        "-.DG.DG.DG.DG.ABCDHIJ": 1,
+        "-.DG.DG.DG.DG.ACDHIJ": 1,
+        "G.DG.D": 1
+      },
+      "model": "gpt-6.2-astra",
+      "stop": "no eligible proposal"
+    },
+    {
+      "added": {
+        "-.D.ACDJ": 1,
+        "-.D.DG.DG.ADJ.ACDEHK.DEGH.DEGH.ADEGHJ.ADEFGHJ": 0,
+        "-.DG.DG.D.ABCDN": 1
+      },
+      "arms": {
+        "gate": {
+          "added_lost": [
+            "-.D.ACDJ",
+            "-.D.DG.DG.ADJ.ACDEHK.DEGH.DEGH.ADEGHJ.ADEFGHJ",
+            "-.DG.DG.D.ABCDN"
+          ],
+          "inherited_lost": [],
+          "rule": "ever(!H & !J & E | !N & B | H & J)",
+          "validation": "185/264"
+        },
+        "pool": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!H & B | !K & C)",
+          "validation": "163/198"
+        },
+        "recursive": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!K & C)",
+          "validation": "151/198"
+        },
+        "test": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!H & B | !K & C)",
+          "validation": "163/198"
+        }
+      },
+      "chosen": [
+        "ever(!K & C)"
+      ],
+      "endpoint": "timely",
+      "fold": 0,
+      "inherited": {},
+      "model": "gpt-6.2-sol",
+      "stop": "no eligible proposal"
+    },
+    {
+      "added": {
+        "-.D.ACDJ": 1,
+        "-.DG.DG.DG.DG.ACDHIJ": 1,
+        "AGK.EG.DEG.ADEGL.ACDEGL": 1
+      },
+      "arms": {
+        "gate": {
+          "added_lost": [
+            "-.D.ACDJ",
+            "-.DG.DG.DG.DG.ACDHIJ",
+            "AGK.EG.DEG.ADEGL.ACDEGL"
+          ],
+          "inherited_lost": [],
+          "rule": "ever(B & C)",
+          "validation": "2789/3960"
+        },
+        "pool": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!H & B | !N & C | B & C)",
+          "validation": "373/440"
+        },
+        "recursive": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!N & C | B & C)",
+          "validation": "33/40"
+        },
+        "test": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!H & B | !N & C | B & C)",
+          "validation": "373/440"
+        }
+      },
+      "chosen": [
+        "ever(!N & C | B & C)"
+      ],
+      "endpoint": "timely",
+      "fold": 0,
+      "inherited": {
+        "-.ABCDM": 1,
+        "-.D.DI.DI.ABCDIJ": 1,
+        "-.DG.DG.D.ABCDN": 1,
+        "-.DG.DG.DG.DG.ABCDHIJ": 1
+      },
+      "model": "gpt-6-luna",
+      "stop": "no eligible proposal"
+    },
+    {
+      "added": {},
+      "arms": {
+        "gate": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(A & C & J | A & E & L | B & C)",
+          "validation": "2963/3960"
+        },
+        "pool": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!E & C)",
+          "validation": "3181/3960"
+        },
+        "recursive": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(A & C & J | A & E & L | B & C)",
+          "validation": "2963/3960"
+        },
+        "test": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!E & C)",
+          "validation": "3181/3960"
+        }
+      },
+      "chosen": [],
+      "endpoint": "timely",
+      "fold": 0,
+      "inherited": {},
+      "model": "gpt-6.1-terra",
+      "stop": "no eligible proposal"
+    },
+    {
+      "added": {
+        "-.D.ABCDLO": 1,
+        "-.D.ACDJ": 1,
+        "-.DG.DG.D.ABCDN": 1,
+        "-.DG.DG.DG.DG.ABCDHIJ": 1,
+        "-.DG.DG.DG.DG.ACDHIJ": 1,
+        "-.DI": 0
+      },
+      "arms": {
+        "gate": {
+          "added_lost": [
+            "-.D.ABCDLO",
+            "-.D.ACDJ",
+            "-.DG.DG.D.ABCDN",
+            "-.DG.DG.DG.DG.ABCDHIJ",
+            "-.DG.DG.DG.DG.ACDHIJ",
+            "-.DI"
+          ],
+          "inherited_lost": [],
+          "rule": "pair(!A & !G & I | !D | B)",
+          "validation": "593/990"
+        },
+        "pool": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!H & B | !N & C)",
+          "validation": "373/440"
+        },
+        "recursive": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!H & B | !N & C)",
+          "validation": "373/440"
+        },
+        "test": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!H & B | !N & C)",
+          "validation": "373/440"
+        }
+      },
+      "chosen": [
+        "ever(!N & C)",
+        "ever(!H & B | !N & C)"
+      ],
+      "endpoint": "timely",
+      "fold": 0,
+      "inherited": {
+        "-.D.DI.ADIN": 0,
+        "-.DG.DG.DG.DG.DGH.DGHI.DGHI": 0
+      },
+      "model": "gpt-5.6-sol",
+      "stop": "no eligible proposal"
+    },
+    {
+      "added": {},
+      "arms": {
+        "gate": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!G & !H & B | !H & A & E | !K & !N & C)",
+          "validation": "6799/7686"
+        },
+        "pool": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!G & !H & B | !H & A & E | !K & !N & C)",
+          "validation": "6799/7686"
+        },
+        "recursive": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!G & !H & B | !H & A & E | !K & !N & C)",
+          "validation": "6799/7686"
+        },
+        "test": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!G & !H & B | !H & A & E | !K & !N & C)",
+          "validation": "6799/7686"
+        }
+      },
+      "chosen": [],
+      "endpoint": "timely",
+      "fold": 1,
+      "inherited": {
+        "-.ABCDJ": 1,
+        "-.ABCDN": 1,
+        "-.ABDK": 1,
+        "-.ABDN": 1,
+        "-.D.ABCDJ": 1,
+        "-.D.ACDJ": 1,
+        "-.D.ACDL": 1,
+        "-.D.D.ACDJ": 1
+      },
+      "model": "gpt-6.2-astra",
+      "stop": "no eligible proposal"
+    },
+    {
+      "added": {},
+      "arms": {
+        "gate": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!G & !J & B | !H & !J & E | !K & !N & C)",
+          "validation": "6799/7686"
+        },
+        "pool": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!G & !J & B | !H & !J & E | !K & !N & C)",
+          "validation": "6799/7686"
+        },
+        "recursive": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!G & !J & B | !H & !J & E | !K & !N & C)",
+          "validation": "6799/7686"
+        },
+        "test": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!G & !J & B | !H & !J & E | !K & !N & C)",
+          "validation": "6799/7686"
+        }
+      },
+      "chosen": [],
+      "endpoint": "timely",
+      "fold": 1,
+      "inherited": {
+        "-.ABCDJ": 1,
+        "-.ABCDN": 1,
+        "-.ABDK": 1,
+        "-.ABDN": 1,
+        "-.D.ABCDJ": 1,
+        "-.D.ACDL": 1,
+        "-.D.DG.DG.ADJ.DEGH.DEGH.ACDEHK.ADEGHJ.ADEFGHJ": 0
+      },
+      "model": "gpt-6.2-sol",
+      "stop": "no eligible proposal"
+    },
+    {
+      "added": {
+        "-.ACDGN.ACDEFGN": 1,
+        "-.D.ACDJ": 1,
+        "-.D.ACDL": 1,
+        "-.D.D.ACDJ": 1,
+        "AGK.EG.DEG.ADEGL.ACDEGL": 1
+      },
+      "arms": {
+        "gate": {
+          "added_lost": [
+            "-.ACDGN.ACDEFGN",
+            "-.D.ACDJ",
+            "-.D.ACDL",
+            "-.D.D.ACDJ",
+            "AGK.EG.DEG.ADEGL.ACDEGL"
+          ],
+          "inherited_lost": [],
+          "rule": "ever(A & B)",
+          "validation": "6565/7686"
+        },
+        "pool": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!H & C | A & B)",
+          "validation": "478/549"
+        },
+        "recursive": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!H & C | A & B)",
+          "validation": "478/549"
+        },
+        "test": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!H & C | A & B)",
+          "validation": "478/549"
+        }
+      },
+      "chosen": [
+        "ever(!H & C | A & B)"
+      ],
+      "endpoint": "timely",
+      "fold": 1,
+      "inherited": {
+        "-.ABCDN": 1,
+        "-.ABDN": 1
+      },
+      "model": "gpt-6-luna",
+      "stop": "no eligible proposal"
+    },
+    {
+      "added": {},
+      "arms": {
+        "gate": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!G & A & B | A & C & E | A & C & G)",
+          "validation": "3271/3843"
+        },
+        "pool": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(B)",
+          "validation": "6565/7686"
+        },
+        "recursive": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!G & A & B | A & C & E | A & C & G)",
+          "validation": "3271/3843"
+        },
+        "test": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(B)",
+          "validation": "6565/7686"
+        }
+      },
+      "chosen": [],
+      "endpoint": "timely",
+      "fold": 1,
+      "inherited": {},
+      "model": "gpt-6.1-terra",
+      "stop": "no eligible proposal"
+    },
+    {
+      "added": {},
+      "arms": {
+        "gate": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(A & B | A & C & J | C & L)",
+          "validation": "995/1098"
+        },
+        "pool": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(A & B | A & C & J | C & L)",
+          "validation": "995/1098"
+        },
+        "recursive": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(A & B | A & C & J | C & L)",
+          "validation": "995/1098"
+        },
+        "test": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(A & B | A & C & J | C & L)",
+          "validation": "995/1098"
+        }
+      },
+      "chosen": [],
+      "endpoint": "timely",
+      "fold": 1,
+      "inherited": {
+        "G.DG.ACDK.DE.ACDEK.ABCDEHKM": 1
+      },
+      "model": "gpt-5.6-sol",
+      "stop": "no eligible proposal"
+    },
+    {
+      "added": {},
+      "arms": {
+        "gate": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!B & A & H | !H & !N & B | I)",
+          "validation": "19585/26398"
+        },
+        "pool": {
+          "added_lost": [],
+          "inherited_lost": [
+            "-.D.DG.DG.DG.DGH.ABDHJO.ABCDEHJO",
+            "-.D.DG.DG.DG.DGH.ACDHJ",
+            "-.DG.DG.ABCDN.ADEJ"
+          ],
+          "rule": "ever(B)",
+          "validation": "10624/13199"
+        },
+        "recursive": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!B & A & H | !H & !N & B | I)",
+          "validation": "19585/26398"
+        },
+        "test": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!B & A & H | !H & !N & B)",
+          "validation": "9897/13199"
+        }
+      },
+      "chosen": [],
+      "endpoint": "timely",
+      "fold": 2,
+      "inherited": {
+        "-.ABCDJ": 1,
+        "-.ABCDM": 1,
+        "-.ABDK": 1,
+        "-.D.ABCDJ": 1,
+        "-.D.ADN.ACDEJ": 0,
+        "-.D.DG.DG.DG.DGH.ABDHJO.ABCDEHJO": 0,
+        "-.D.DG.DG.DG.DGH.ACDHJ": 1,
+        "-.DG.DG.ABCDN.ADEJ": 0
+      },
+      "model": "gpt-6.2-astra",
+      "stop": "no eligible proposal"
+    },
+    {
+      "added": {},
+      "arms": {
+        "gate": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!H & !N & B | !O & A & H | C & L)",
+          "validation": "21165/26398"
+        },
+        "pool": {
+          "added_lost": [],
+          "inherited_lost": [
+            "-.D.DG.DG.DG.DGH.ACDHJ"
+          ],
+          "rule": "ever(!H & !N & B | C & L)",
+          "validation": "10896/13199"
+        },
+        "recursive": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!H & !N & B | !O & A & H | C & L)",
+          "validation": "21165/26398"
+        },
+        "test": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!H & !N & B | !O & A & H | C & L)",
+          "validation": "21165/26398"
+        }
+      },
+      "chosen": [],
+      "endpoint": "timely",
+      "fold": 2,
+      "inherited": {
+        "-.ABCDJ": 1,
+        "-.ABCDM": 1,
+        "-.ABDK": 1,
+        "-.D.ABCDGKO.ABCDEGKO.ABCDEKMO": 1,
+        "-.D.ACDJ": 0,
+        "-.D.ADL": 0,
+        "-.D.D.ADJ": 0,
+        "-.D.D.D.D.DH.DH": 0,
+        "-.D.DG.DG.DG.DGH.ABDHJO.ABCDEHJO": 0,
+        "-.D.DG.DG.DG.DGH.ACDHJ": 1
+      },
+      "model": "gpt-6.2-sol",
+      "stop": "no eligible proposal"
+    },
+    {
+      "added": {},
+      "arms": {
+        "gate": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(B | E & F | O)",
+          "validation": "20109/26398"
+        },
+        "pool": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(B | O)",
+          "validation": "10624/13199"
+        },
+        "recursive": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(B | E & F | O)",
+          "validation": "20109/26398"
+        },
+        "test": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(B | O)",
+          "validation": "10624/13199"
+        }
+      },
+      "chosen": [],
+      "endpoint": "timely",
+      "fold": 2,
+      "inherited": {},
+      "model": "gpt-6-luna",
+      "stop": "no eligible proposal"
+    },
+    {
+      "added": {},
+      "arms": {
+        "gate": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!H & !N & B | !J & A & E | D & I)",
+          "validation": "10358/13199"
+        },
+        "pool": {
+          "added_lost": [],
+          "inherited_lost": [
+            "-.DG.DG.ABCDN.ADEJ"
+          ],
+          "rule": "ever(B)",
+          "validation": "10624/13199"
+        },
+        "recursive": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!H & !N & B | !J & A & E | D & I)",
+          "validation": "10358/13199"
+        },
+        "test": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!N & B)",
+          "validation": "21197/26398"
+        }
+      },
+      "chosen": [],
+      "endpoint": "timely",
+      "fold": 2,
+      "inherited": {
+        "-.DG.DG.ABCDN.ADEJ": 0
+      },
+      "model": "gpt-6.1-terra",
+      "stop": "no eligible proposal"
+    },
+    {
+      "added": {},
+      "arms": {
+        "gate": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(B | E & H & J | E & L)",
+          "validation": "20771/26398"
+        },
+        "pool": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(B | E & L)",
+          "validation": "21575/26398"
+        },
+        "recursive": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(B | E & H & J | E & L)",
+          "validation": "20771/26398"
+        },
+        "test": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(B | E & L)",
+          "validation": "21575/26398"
+        }
+      },
+      "chosen": [],
+      "endpoint": "timely",
+      "fold": 2,
+      "inherited": {},
+      "model": "gpt-5.6-sol",
+      "stop": "no eligible proposal"
+    },
+    {
+      "added": {},
+      "arms": {
+        "gate": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!E & C & J | !H & B | C & L)",
+          "validation": "8307/10640"
+        },
+        "pool": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!E & C & J | !H & B | C & L)",
+          "validation": "8307/10640"
+        },
+        "recursive": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!E & C & J | !H & B | C & L)",
+          "validation": "8307/10640"
+        },
+        "test": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!E & C & J | !H & B | C & L)",
+          "validation": "8307/10640"
+        }
+      },
+      "chosen": [],
+      "endpoint": "timely",
+      "fold": 3,
+      "inherited": {
+        "-.D.ACDJ": 1,
+        "-.D.D.DG.DG.DGH.DGH.ACDHJ": 1
+      },
+      "model": "gpt-6.2-astra",
+      "stop": "no eligible proposal"
+    },
+    {
+      "added": {},
+      "arms": {
+        "gate": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!E & C & J | !H & B | C & L)",
+          "validation": "8307/10640"
+        },
+        "pool": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!E & C & J | !H & B | C & L)",
+          "validation": "8307/10640"
+        },
+        "recursive": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!E & C & J | !H & B | C & L)",
+          "validation": "8307/10640"
+        },
+        "test": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!E & C & J | !H & B | C & L)",
+          "validation": "8307/10640"
+        }
+      },
+      "chosen": [],
+      "endpoint": "timely",
+      "fold": 3,
+      "inherited": {
+        "-.D.ACDJ": 1,
+        "-.D.ADN.ACDEJ": 0,
+        "-.D.D.DG.DG.DGH.DGH.ACDHJ": 1
+      },
+      "model": "gpt-6.2-sol",
+      "stop": "no eligible proposal"
+    },
+    {
+      "added": {
+        "-.ABDK": 1,
+        "-.D.ABDJO": 1,
+        "-.D.ACDJ": 1,
+        "-.D.ACDL": 1,
+        "-.D.D.DG.DG.DGH.DGH.ACDHJ": 1
+      },
+      "arms": {
+        "gate": {
+          "added_lost": [
+            "-.ABDK",
+            "-.D.ABDJO",
+            "-.D.ACDJ",
+            "-.D.ACDL",
+            "-.D.D.DG.DG.DGH.DGH.ACDHJ"
+          ],
+          "inherited_lost": [],
+          "rule": "ever(B & C)",
+          "validation": "1541/2128"
+        },
+        "pool": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!E & C | !L & B | B & C)",
+          "validation": "8217/10640"
+        },
+        "recursive": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!E & C | !L & B | B & C)",
+          "validation": "8217/10640"
+        },
+        "test": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!E & C | !L & B | B & C)",
+          "validation": "8217/10640"
+        }
+      },
+      "chosen": [
+        "ever(!L & B | B & C)",
+        "ever(!E & C | !L & B | B & C)"
+      ],
+      "endpoint": "timely",
+      "fold": 3,
+      "inherited": {},
+      "model": "gpt-6-luna",
+      "stop": "no eligible proposal"
+    },
+    {
+      "added": {},
+      "arms": {
+        "gate": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(A & C & J | A & L | B)",
+          "validation": "63/80"
+        },
+        "pool": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(A & C & J | A & L | B)",
+          "validation": "63/80"
+        },
+        "recursive": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(A & C & J | A & L | B)",
+          "validation": "63/80"
+        },
+        "test": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(A & C & J | A & L | B)",
+          "validation": "63/80"
+        }
+      },
+      "chosen": [],
+      "endpoint": "timely",
+      "fold": 3,
+      "inherited": {},
+      "model": "gpt-6.1-terra",
+      "stop": "no eligible proposal"
+    },
+    {
+      "added": {},
+      "arms": {
+        "gate": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!H & B | A & C & J | C & L)",
+          "validation": "8307/10640"
+        },
+        "pool": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!H & B | A & C & J | C & L)",
+          "validation": "8307/10640"
+        },
+        "recursive": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!H & B | A & C & J | C & L)",
+          "validation": "8307/10640"
+        },
+        "test": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!H & B | A & C & J | C & L)",
+          "validation": "8307/10640"
+        }
+      },
+      "chosen": [],
+      "endpoint": "timely",
+      "fold": 3,
+      "inherited": {
+        "-.ADL": 0,
+        "-.D.ADL": 0,
+        "-.D.D.ADJ": 0,
+        "-.DG.DG.D.ADJ": 0
+      },
+      "model": "gpt-5.6-sol",
+      "stop": "no eligible proposal"
+    },
+    {
+      "added": {},
+      "arms": {
+        "gate": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!G & !H & C | !G & B | C & E & N)",
+          "validation": "4313/5254"
+        },
+        "pool": {
+          "added_lost": [],
+          "inherited_lost": [
+            "-.ACDJ",
+            "-.D.ACDL"
+          ],
+          "rule": "ever(B)",
+          "validation": "21817/26270"
+        },
+        "recursive": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!G & !H & C | !G & B | C & E & N)",
+          "validation": "4313/5254"
+        },
+        "test": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!G & !H & C | !G & B | C & E & N)",
+          "validation": "4313/5254"
+        }
+      },
+      "chosen": [],
+      "endpoint": "timely",
+      "fold": 4,
+      "inherited": {
+        "-.ACDJ": 1,
+        "-.D.ACDL": 1
+      },
+      "model": "gpt-6.2-astra",
+      "stop": "no eligible proposal"
+    },
+    {
+      "added": {},
+      "arms": {
+        "gate": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!G & B | !H & !M & E | !H & C & J)",
+          "validation": "2206/2627"
+        },
+        "pool": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!G & B | !H & !M & E | !H & C & J)",
+          "validation": "2206/2627"
+        },
+        "recursive": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!G & B | !H & !M & E | !H & C & J)",
+          "validation": "2206/2627"
+        },
+        "test": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!G & B | !H & !M & E | !H & C & J)",
+          "validation": "2206/2627"
+        }
+      },
+      "chosen": [],
+      "endpoint": "timely",
+      "fold": 4,
+      "inherited": {
+        "-.ACDJ": 1
+      },
+      "model": "gpt-6.2-sol",
+      "stop": "no eligible proposal"
+    },
+    {
+      "added": {
+        "-.D.ABCDGJ.ABCDEGM.ADEN": 0,
+        "-.D.D.D.ABCDGN.ADEGHJ": 0
+      },
+      "arms": {
+        "gate": {
+          "added_lost": [
+            "-.D.ABCDGJ.ABCDEGM.ADEN",
+            "-.D.D.D.ABCDGN.ADEGHJ"
+          ],
+          "inherited_lost": [],
+          "rule": "ever(A & B & C)",
+          "validation": "21077/26270"
+        },
+        "pool": {
+          "added_lost": [
+            "-.D.ABCDGJ.ABCDEGM.ADEN"
+          ],
+          "inherited_lost": [],
+          "rule": "ever(!G & B | !N & C)",
+          "validation": "11486/13135"
+        },
+        "recursive": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!G & B)",
+          "validation": "4295/5254"
+        },
+        "test": {
+          "added_lost": [
+            "-.D.ABCDGJ.ABCDEGM.ADEN"
+          ],
+          "inherited_lost": [],
+          "rule": "ever(!G & B | !N & C)",
+          "validation": "11486/13135"
+        }
+      },
+      "chosen": [
+        "ever(!G & B)"
+      ],
+      "endpoint": "timely",
+      "fold": 4,
+      "inherited": {},
+      "model": "gpt-6-luna",
+      "stop": "no eligible proposal"
+    },
+    {
+      "added": {},
+      "arms": {
+        "gate": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(A & B & C | A & C & G | A & C & L)",
+          "validation": "11058/13135"
+        },
+        "pool": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(A & B & C | A & C & G | A & C & L)",
+          "validation": "11058/13135"
+        },
+        "recursive": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(A & B & C | A & C & G | A & C & L)",
+          "validation": "11058/13135"
+        },
+        "test": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(A & B & C | A & C & G | A & C & L)",
+          "validation": "11058/13135"
+        }
+      },
+      "chosen": [],
+      "endpoint": "timely",
+      "fold": 4,
+      "inherited": {},
+      "model": "gpt-6.1-terra",
+      "stop": "no eligible proposal"
+    },
+    {
+      "added": {},
+      "arms": {
+        "gate": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!G & A & B | A & C & L | A & F & N)",
+          "validation": "11442/13135"
+        },
+        "pool": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!G & A & B | A & C & L | A & F & N)",
+          "validation": "11442/13135"
+        },
+        "recursive": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!G & A & B | A & C & L | A & F & N)",
+          "validation": "11442/13135"
+        },
+        "test": {
+          "added_lost": [],
+          "inherited_lost": [],
+          "rule": "ever(!G & A & B | A & C & L | A & F & N)",
+          "validation": "11442/13135"
+        }
+      },
+      "chosen": [],
+      "endpoint": "timely",
+      "fold": 4,
+      "inherited": {},
+      "model": "gpt-5.6-sol",
+      "stop": "no eligible proposal"
+    }
+  ],
+  "results": {
+    "cve": {
+      "paired": [
+        {
+          "a": "gpt-6.2-astra/recursive",
+          "b": "gpt-6.2-astra/gate",
+          "changed_groups": 0,
+          "corrections": 0,
+          "degenerate": true,
+          "delta_pp": 0.0,
+          "draws": 5000,
+          "fixed_predictions": true,
+          "hi": 0.0,
+          "lo": 0.0,
+          "new_detections": 0,
+          "new_misses": 0,
+          "regressions": 0,
+          "workload_pp": 0.0
+        },
+        {
+          "a": "gpt-6.2-astra/recursive",
+          "b": "gpt-6.2-astra/pool",
+          "changed_groups": 24,
+          "corrections": 24,
+          "degenerate": false,
+          "delta_pp": 0.16903313049357882,
+          "draws": 5000,
+          "fixed_predictions": true,
+          "hi": 13.528962996488916,
+          "lo": -14.302659744423698,
+          "new_detections": 4,
+          "new_misses": 13,
+          "regressions": 17,
+          "workload_pp": -31.249999999999993
+        },
+        {
+          "a": "gpt-6.2-astra/recursive",
+          "b": "gpt-6.2-astra/test",
+          "changed_groups": 24,
+          "corrections": 24,
+          "degenerate": false,
+          "delta_pp": 0.16903313049357882,
+          "draws": 5000,
+          "fixed_predictions": true,
+          "hi": 13.528962996488916,
+          "lo": -14.302659744423698,
+          "new_detections": 4,
+          "new_misses": 13,
+          "regressions": 17,
+          "workload_pp": -31.249999999999993
+        },
+        {
+          "a": "gpt-6.2-sol/recursive",
+          "b": "gpt-6.2-sol/gate",
+          "changed_groups": 0,
+          "corrections": 0,
+          "degenerate": true,
+          "delta_pp": 0.0,
+          "draws": 5000,
+          "fixed_predictions": true,
+          "hi": 0.0,
+          "lo": 0.0,
+          "new_detections": 0,
+          "new_misses": 0,
+          "regressions": 0,
+          "workload_pp": 0.0
+        },
+        {
+          "a": "gpt-6.2-sol/recursive",
+          "b": "gpt-6.2-sol/pool",
+          "changed_groups": 26,
+          "corrections": 21,
+          "degenerate": false,
+          "delta_pp": -6.727518593644355,
+          "draws": 5000,
+          "fixed_predictions": true,
+          "hi": 6.980056980056978,
+          "lo": -21.090909090909093,
+          "new_detections": 1,
+          "new_misses": 14,
+          "regressions": 18,
+          "workload_pp": -36.25000000000001
+        },
+        {
+          "a": "gpt-6.2-sol/recursive",
+          "b": "gpt-6.2-sol/test",
+          "changed_groups": 17,
+          "corrections": 16,
+          "degenerate": false,
+          "delta_pp": -2.772143340094657,
+          "draws": 5000,
+          "fixed_predictions": true,
+          "hi": 10.75158569174795,
+          "lo": -17.0,
+          "new_detections": 0,
+          "new_misses": 9,
+          "regressions": 12,
+          "workload_pp": -27.500000000000004
+        },
+        {
+          "a": "gpt-6-luna/recursive",
+          "b": "gpt-6-luna/gate",
+          "changed_groups": 15,
+          "corrections": 16,
+          "degenerate": false,
+          "delta_pp": 10.784313725490197,
+          "draws": 5000,
+          "fixed_predictions": true,
+          "hi": 23.083735954742743,
+          "lo": -1.6669527078565982,
+          "new_detections": 4,
+          "new_misses": 4,
+          "regressions": 5,
+          "workload_pp": -13.749999999999996
+        },
+        {
+          "a": "gpt-6-luna/recursive",
+          "b": "gpt-6-luna/pool",
+          "changed_groups": 12,
+          "corrections": 7,
+          "degenerate": false,
+          "delta_pp": 0.7775524002704537,
+          "draws": 5000,
+          "fixed_predictions": true,
+          "hi": 12.128146453089245,
+          "lo": -9.020118614742893,
+          "new_detections": 5,
+          "new_misses": 0,
+          "regressions": 10,
+          "workload_pp": 16.249999999999996
+        },
+        {
+          "a": "gpt-6-luna/recursive",
+          "b": "gpt-6-luna/test",
+          "changed_groups": 4,
+          "corrections": 3,
+          "degenerate": false,
+          "delta_pp": 2.4678837052062197,
+          "draws": 5000,
+          "fixed_predictions": true,
+          "hi": 11.058220502901342,
+          "lo": -3.272876304023845,
+          "new_detections": 2,
+          "new_misses": 0,
+          "regressions": 2,
+          "workload_pp": 3.749999999999998
+        },
+        {
+          "a": "gpt-6.1-terra/recursive",
+          "b": "gpt-6.1-terra/gate",
+          "changed_groups": 16,
+          "corrections": 8,
+          "degenerate": false,
+          "delta_pp": 1.048005409060171,
+          "draws": 5000,
+          "fixed_predictions": true,
+          "hi": 11.813311688311686,
+          "lo": -9.333333333333332,
+          "new_detections": 8,
+          "new_misses": 0,
+          "regressions": 13,
+          "workload_pp": 26.25
+        },
+        {
+          "a": "gpt-6.1-terra/recursive",
+          "b": "gpt-6.1-terra/pool",
+          "changed_groups": 20,
+          "corrections": 18,
+          "degenerate": false,
+          "delta_pp": 5.138607167004727,
+          "draws": 5000,
+          "fixed_predictions": true,
+          "hi": 20.883142081322053,
+          "lo": -10.606782106782106,
+          "new_detections": 5,
+          "new_misses": 6,
+          "regressions": 12,
+          "workload_pp": -9.999999999999998
+        },
+        {
+          "a": "gpt-6.1-terra/recursive",
+          "b": "gpt-6.1-terra/test",
+          "changed_groups": 20,
+          "corrections": 18,
+          "degenerate": false,
+          "delta_pp": 5.138607167004727,
+          "draws": 5000,
+          "fixed_predictions": true,
+          "hi": 20.883142081322053,
+          "lo": -10.606782106782106,
+          "new_detections": 5,
+          "new_misses": 6,
+          "regressions": 12,
+          "workload_pp": -9.999999999999998
+        },
+        {
+          "a": "gpt-5.6-sol/recursive",
+          "b": "gpt-5.6-sol/gate",
+          "changed_groups": 20,
+          "corrections": 13,
+          "degenerate": false,
+          "delta_pp": 1.0818120351588911,
+          "draws": 5000,
+          "fixed_predictions": true,
+          "hi": 14.535290006988118,
+          "lo": -11.444661905058949,
+          "new_detections": 12,
+          "new_misses": 0,
+          "regressions": 21,
+          "workload_pp": 40.0
+        },
+        {
+          "a": "gpt-5.6-sol/recursive",
+          "b": "gpt-5.6-sol/pool",
+          "changed_groups": 23,
+          "corrections": 17,
+          "degenerate": false,
+          "delta_pp": 4.462474645030423,
+          "draws": 5000,
+          "fixed_predictions": true,
+          "hi": 19.444444444444446,
+          "lo": -9.37559942455243,
+          "new_detections": 8,
+          "new_misses": 2,
+          "regressions": 17,
+          "workload_pp": 14.999999999999996
+        },
+        {
+          "a": "gpt-5.6-sol/recursive",
+          "b": "gpt-5.6-sol/test",
+          "changed_groups": 18,
+          "corrections": 12,
+          "degenerate": false,
+          "delta_pp": 2.50169033130494,
+          "draws": 5000,
+          "fixed_predictions": true,
+          "hi": 16.965296894619904,
+          "lo": -10.87051868802441,
+          "new_detections": 8,
+          "new_misses": 2,
+          "regressions": 14,
+          "workload_pp": 17.499999999999993
+        }
+      ],
+      "scores": {
+        "gpt-5.6-sol/gate": {
+          "balanced": 0.4759972954699121,
+          "n": 80
+        },
+        "gpt-5.6-sol/pool": {
+          "balanced": 0.4421906693711968,
+          "n": 80
+        },
+        "gpt-5.6-sol/recursive": {
+          "balanced": 0.486815415821501,
+          "n": 80
+        },
+        "gpt-5.6-sol/test": {
+          "balanced": 0.4617985125084516,
+          "n": 80
+        },
+        "gpt-6-luna/gate": {
+          "balanced": 0.33975659229208927,
+          "n": 80
+        },
+        "gpt-6-luna/pool": {
+          "balanced": 0.4398242055442867,
+          "n": 80
+        },
+        "gpt-6-luna/recursive": {
+          "balanced": 0.44759972954699123,
+          "n": 80
+        },
+        "gpt-6-luna/test": {
+          "balanced": 0.42292089249492903,
+          "n": 80
+        },
+        "gpt-6.1-terra/gate": {
+          "balanced": 0.48309668695064234,
+          "n": 80
+        },
+        "gpt-6.1-terra/pool": {
+          "balanced": 0.4421906693711968,
+          "n": 80
+        },
+        "gpt-6.1-terra/recursive": {
+          "balanced": 0.49357674104124405,
+          "n": 80
+        },
+        "gpt-6.1-terra/test": {
+          "balanced": 0.4421906693711968,
+          "n": 80
+        },
+        "gpt-6.2-astra/gate": {
+          "balanced": 0.5324543610547667,
+          "n": 80
+        },
+        "gpt-6.2-astra/pool": {
+          "balanced": 0.530764029749831,
+          "n": 80
+        },
+        "gpt-6.2-astra/recursive": {
+          "balanced": 0.5324543610547667,
+          "n": 80
+        },
+        "gpt-6.2-astra/test": {
+          "balanced": 0.530764029749831,
+          "n": 80
+        },
+        "gpt-6.2-sol/gate": {
+          "balanced": 0.43407707910750504,
+          "n": 80
+        },
+        "gpt-6.2-sol/pool": {
+          "balanced": 0.5013522650439486,
+          "n": 80
+        },
+        "gpt-6.2-sol/recursive": {
+          "balanced": 0.43407707910750504,
+          "n": 80
+        },
+        "gpt-6.2-sol/test": {
+          "balanced": 0.4617985125084516,
+          "n": 80
+        }
+      },
+      "votes_digest": "1a276cc3b248efc5ce397e05589aeb92f77af9afc13446751c2b00748bf90539"
+    },
+    "dojo": {
+      "paired": [
+        {
+          "a": "gpt-6.2-astra/recursive",
+          "b": "gpt-6.2-astra/gate",
+          "changed_groups": 0,
+          "corrections": 0,
+          "degenerate": true,
+          "delta_pp": 0.0,
+          "draws": 5000,
+          "fixed_predictions": true,
+          "hi": 0.0,
+          "lo": 0.0,
+          "new_detections": 0,
+          "new_misses": 0,
+          "regressions": 0,
+          "workload_pp": 0.0
+        },
+        {
+          "a": "gpt-6.2-astra/recursive",
+          "b": "gpt-6.2-astra/pool",
+          "changed_groups": 33,
+          "corrections": 69,
+          "degenerate": false,
+          "delta_pp": -1.2074303405572806,
+          "draws": 5000,
+          "fixed_predictions": true,
+          "hi": 2.8359534648378126,
+          "lo": -5.27314002484117,
+          "new_detections": 18,
+          "new_misses": 41,
+          "regressions": 48,
+          "workload_pp": -5.325914149443562
+        },
+        {
+          "a": "gpt-6.2-astra/recursive",
+          "b": "gpt-6.2-astra/test",
+          "changed_groups": 27,
+          "corrections": 63,
+          "degenerate": false,
+          "delta_pp": -1.457922882071494,
+          "draws": 5000,
+          "fixed_predictions": true,
+          "hi": 2.023430381459118,
+          "lo": -5.268939107549181,
+          "new_detections": 12,
+          "new_misses": 38,
+          "regressions": 41,
+          "workload_pp": -5.882352941176472
+        },
+        {
+          "a": "gpt-6.2-sol/recursive",
+          "b": "gpt-6.2-sol/gate",
+          "changed_groups": 0,
+          "corrections": 0,
+          "degenerate": true,
+          "delta_pp": 0.0,
+          "draws": 5000,
+          "fixed_predictions": true,
+          "hi": 0.0,
+          "lo": 0.0,
+          "new_detections": 0,
+          "new_misses": 0,
+          "regressions": 0,
+          "workload_pp": 0.0
+        },
+        {
+          "a": "gpt-6.2-sol/recursive",
+          "b": "gpt-6.2-sol/pool",
+          "changed_groups": 18,
+          "corrections": 25,
+          "degenerate": false,
+          "delta_pp": -0.7233323951590265,
+          "draws": 5000,
+          "fixed_predictions": true,
+          "hi": 2.8366558512076336,
+          "lo": -3.937435301124234,
+          "new_detections": 19,
+          "new_misses": 14,
+          "regressions": 48,
+          "workload_pp": 2.6232114467408585
+        },
+        {
+          "a": "gpt-6.2-sol/recursive",
+          "b": "gpt-6.2-sol/test",
+          "changed_groups": 18,
+          "corrections": 25,
+          "degenerate": false,
+          "delta_pp": -0.7233323951590265,
+          "draws": 5000,
+          "fixed_predictions": true,
+          "hi": 2.8366558512076336,
+          "lo": -3.937435301124234,
+          "new_detections": 19,
+          "new_misses": 14,
+          "regressions": 48,
+          "workload_pp": 2.6232114467408585
+        },
+        {
+          "a": "gpt-6-luna/recursive",
+          "b": "gpt-6-luna/gate",
+          "changed_groups": 50,
+          "corrections": 88,
+          "degenerate": false,
+          "delta_pp": 8.333802420489732,
+          "draws": 5000,
+          "fixed_predictions": true,
+          "hi": 12.737570747074628,
+          "lo": 4.085611906265561,
+          "new_detections": 77,
+          "new_misses": 9,
+          "regressions": 61,
+          "workload_pp": 8.66454689984102
+        },
+        {
+          "a": "gpt-6-luna/recursive",
+          "b": "gpt-6-luna/pool",
+          "changed_groups": 28,
+          "corrections": 51,
+          "degenerate": false,
+          "delta_pp": 0.2533070644525903,
+          "draws": 5000,
+          "fixed_predictions": true,
+          "hi": 4.101123241514995,
+          "lo": -3.2630207381962815,
+          "new_detections": 20,
+          "new_misses": 27,
+          "regressions": 33,
+          "workload_pp": -2.5437201907790143
+        },
+        {
+          "a": "gpt-6-luna/recursive",
+          "b": "gpt-6-luna/test",
+          "changed_groups": 28,
+          "corrections": 51,
+          "degenerate": false,
+          "delta_pp": 0.2533070644525903,
+          "draws": 5000,
+          "fixed_predictions": true,
+          "hi": 4.101123241514995,
+          "lo": -3.2630207381962815,
+          "new_detections": 20,
+          "new_misses": 27,
+          "regressions": 33,
+          "workload_pp": -2.5437201907790143
+        },
+        {
+          "a": "gpt-6.1-terra/recursive",
+          "b": "gpt-6.1-terra/gate",
+          "changed_groups": 0,
+          "corrections": 0,
+          "degenerate": true,
+          "delta_pp": 0.0,
+          "draws": 5000,
+          "fixed_predictions": true,
+          "hi": 0.0,
+          "lo": 0.0,
+          "new_detections": 0,
+          "new_misses": 0,
+          "regressions": 0,
+          "workload_pp": 0.0
+        },
+        {
+          "a": "gpt-6.1-terra/recursive",
+          "b": "gpt-6.1-terra/pool",
+          "changed_groups": 13,
+          "corrections": 23,
+          "degenerate": false,
+          "delta_pp": 0.33774275260344266,
+          "draws": 5000,
+          "fixed_predictions": true,
+          "hi": 1.9140705980350925,
+          "lo": -1.5273390237351274,
+          "new_detections": 8,
+          "new_misses": 11,
+          "regressions": 11,
+          "workload_pp": -1.4308426073131986
+        },
+        {
+          "a": "gpt-6.1-terra/recursive",
+          "b": "gpt-6.1-terra/test",
+          "changed_groups": 5,
+          "corrections": 16,
+          "degenerate": false,
+          "delta_pp": 2.1671826625386914,
+          "draws": 5000,
+          "fixed_predictions": true,
+          "hi": 4.8860240993362885,
+          "lo": 0.0,
+          "new_detections": 16,
+          "new_misses": 2,
+          "regressions": 2,
+          "workload_pp": 1.1128775834658156
+        },
+        {
+          "a": "gpt-5.6-sol/recursive",
+          "b": "gpt-5.6-sol/gate",
+          "changed_groups": 0,
+          "corrections": 0,
+          "degenerate": true,
+          "delta_pp": 0.0,
+          "draws": 5000,
+          "fixed_predictions": true,
+          "hi": 0.0,
+          "lo": 0.0,
+          "new_detections": 0,
+          "new_misses": 0,
+          "regressions": 0,
+          "workload_pp": 0.0
+        },
+        {
+          "a": "gpt-5.6-sol/recursive",
+          "b": "gpt-5.6-sol/pool",
+          "changed_groups": 13,
+          "corrections": 14,
+          "degenerate": false,
+          "delta_pp": -1.0667041936391786,
+          "draws": 5000,
+          "fixed_predictions": true,
+          "hi": 1.3598142193148244,
+          "lo": -3.5086174016457696,
+          "new_detections": 12,
+          "new_misses": 3,
+          "regressions": 51,
+          "workload_pp": 4.3720190779014345
+        },
+        {
+          "a": "gpt-5.6-sol/recursive",
+          "b": "gpt-5.6-sol/test",
+          "changed_groups": 0,
+          "corrections": 0,
+          "degenerate": true,
+          "delta_pp": 0.0,
+          "draws": 5000,
+          "fixed_predictions": true,
+          "hi": 0.0,
+          "lo": 0.0,
+          "new_detections": 0,
+          "new_misses": 0,
+          "regressions": 0,
+          "workload_pp": 0.0
+        }
+      ],
+      "scores": {
+        "gpt-5.6-sol/gate": {
+          "balanced": 0.8197579510273009,
+          "n": 1258
+        },
+        "gpt-5.6-sol/pool": {
+          "balanced": 0.8304249929636927,
+          "n": 1258
+        },
+        "gpt-5.6-sol/recursive": {
+          "balanced": 0.8197579510273009,
+          "n": 1258
+        },
+        "gpt-5.6-sol/test": {
+          "balanced": 0.8197579510273009,
+          "n": 1258
+        },
+        "gpt-6-luna/gate": {
+          "balanced": 0.759836757669575,
+          "n": 1258
+        },
+        "gpt-6-luna/pool": {
+          "balanced": 0.8406417112299465,
+          "n": 1258
+        },
+        "gpt-6-luna/recursive": {
+          "balanced": 0.8431747818744724,
+          "n": 1258
+        },
+        "gpt-6-luna/test": {
+          "balanced": 0.8406417112299465,
+          "n": 1258
+        },
+        "gpt-6.1-terra/gate": {
+          "balanced": 0.8313256403039685,
+          "n": 1258
+        },
+        "gpt-6.1-terra/pool": {
+          "balanced": 0.8279482127779341,
+          "n": 1258
+        },
+        "gpt-6.1-terra/recursive": {
+          "balanced": 0.8313256403039685,
+          "n": 1258
+        },
+        "gpt-6.1-terra/test": {
+          "balanced": 0.8096538136785816,
+          "n": 1258
+        },
+        "gpt-6.2-astra/gate": {
+          "balanced": 0.8005066141289051,
+          "n": 1258
+        },
+        "gpt-6.2-astra/pool": {
+          "balanced": 0.8125809175344779,
+          "n": 1258
+        },
+        "gpt-6.2-astra/recursive": {
+          "balanced": 0.8005066141289051,
+          "n": 1258
+        },
+        "gpt-6.2-astra/test": {
+          "balanced": 0.81508584294962,
+          "n": 1258
+        },
+        "gpt-6.2-sol/gate": {
+          "balanced": 0.8211089220377146,
+          "n": 1258
+        },
+        "gpt-6.2-sol/pool": {
+          "balanced": 0.8283422459893048,
+          "n": 1258
+        },
+        "gpt-6.2-sol/recursive": {
+          "balanced": 0.8211089220377146,
+          "n": 1258
+        },
+        "gpt-6.2-sol/test": {
+          "balanced": 0.8283422459893048,
+          "n": 1258
+        }
+      },
+      "votes_digest": "425561127e772b75d8304f96bdffc6fb51aac14be6e55e7d0d647d16fd86c404"
+    },
+    "tau": {
+      "paired": [
+        {
+          "a": "gpt-6.2-astra/recursive",
+          "b": "gpt-6.2-astra/gate",
+          "changed_groups": 0,
+          "corrections": 0,
+          "degenerate": true,
+          "delta_pp": 0.0,
+          "draws": 5000,
+          "fixed_predictions": true,
+          "hi": 0.0,
+          "lo": 0.0,
+          "new_detections": 0,
+          "new_misses": 0,
+          "regressions": 0,
+          "workload_pp": 0.0
+        },
+        {
+          "a": "gpt-6.2-astra/recursive",
+          "b": "gpt-6.2-astra/pool",
+          "changed_groups": 48,
+          "corrections": 35,
+          "degenerate": false,
+          "delta_pp": -2.349341266468341,
+          "draws": 5000,
+          "fixed_predictions": true,
+          "hi": 2.5301393459354813,
+          "lo": -7.36924588081238,
+          "new_detections": 23,
+          "new_misses": 7,
+          "regressions": 63,
+          "workload_pp": 11.857707509881424
+        },
+        {
+          "a": "gpt-6.2-astra/recursive",
+          "b": "gpt-6.2-astra/test",
+          "changed_groups": 48,
+          "corrections": 35,
+          "degenerate": false,
+          "delta_pp": -2.349341266468341,
+          "draws": 5000,
+          "fixed_predictions": true,
+          "hi": 2.5301393459354813,
+          "lo": -7.36924588081238,
+          "new_detections": 23,
+          "new_misses": 7,
+          "regressions": 63,
+          "workload_pp": 11.857707509881424
+        },
+        {
+          "a": "gpt-6.2-sol/recursive",
+          "b": "gpt-6.2-sol/gate",
+          "changed_groups": 0,
+          "corrections": 0,
+          "degenerate": true,
+          "delta_pp": 0.0,
+          "draws": 5000,
+          "fixed_predictions": true,
+          "hi": 0.0,
+          "lo": 0.0,
+          "new_detections": 0,
+          "new_misses": 0,
+          "regressions": 0,
+          "workload_pp": 0.0
+        },
+        {
+          "a": "gpt-6.2-sol/recursive",
+          "b": "gpt-6.2-sol/pool",
+          "changed_groups": 52,
+          "corrections": 39,
+          "degenerate": false,
+          "delta_pp": -2.1291967700807546,
+          "draws": 5000,
+          "fixed_predictions": true,
+          "hi": 3.073131758964096,
+          "lo": -7.547453317610815,
+          "new_detections": 25,
+          "new_misses": 16,
+          "regressions": 60,
+          "workload_pp": 7.707509881422922
+        },
+        {
+          "a": "gpt-6.2-sol/recursive",
+          "b": "gpt-6.2-sol/test",
+          "changed_groups": 57,
+          "corrections": 43,
+          "degenerate": false,
+          "delta_pp": -1.8529536761580978,
+          "draws": 5000,
+          "fixed_predictions": true,
+          "hi": 3.815147627267865,
+          "lo": -7.635253685636051,
+          "new_detections": 27,
+          "new_misses": 17,
+          "regressions": 63,
+          "workload_pp": 7.905138339920947
+        },
+        {
+          "a": "gpt-6-luna/recursive",
+          "b": "gpt-6-luna/gate",
+          "changed_groups": 30,
+          "corrections": 33,
+          "degenerate": false,
+          "delta_pp": 1.9303017424564417,
+          "draws": 5000,
+          "fixed_predictions": true,
+          "hi": 7.405301803260985,
+          "lo": -3.183147881869607,
+          "new_detections": 25,
+          "new_misses": 13,
+          "regressions": 30,
+          "workload_pp": 4.150197628458502
+        },
+        {
+          "a": "gpt-6-luna/recursive",
+          "b": "gpt-6-luna/pool",
+          "changed_groups": 35,
+          "corrections": 41,
+          "degenerate": false,
+          "delta_pp": 0.7556311092222656,
+          "draws": 5000,
+          "fixed_predictions": true,
+          "hi": 6.232761714336096,
+          "lo": -4.7274427111644375,
+          "new_detections": 24,
+          "new_misses": 4,
+          "regressions": 52,
+          "workload_pp": 10.079051383399213
+        },
+        {
+          "a": "gpt-6-luna/recursive",
+          "b": "gpt-6-luna/test",
+          "changed_groups": 24,
+          "corrections": 37,
+          "degenerate": false,
+          "delta_pp": 3.958351041223973,
+          "draws": 5000,
+          "fixed_predictions": true,
+          "hi": 8.803495224547852,
+          "lo": -0.5150928757295664,
+          "new_detections": 20,
+          "new_misses": 4,
+          "regressions": 24,
+          "workload_pp": 3.754940711462451
+        },
+        {
+          "a": "gpt-6.1-terra/recursive",
+          "b": "gpt-6.1-terra/gate",
+          "changed_groups": 8,
+          "corrections": 13,
+          "degenerate": false,
+          "delta_pp": 2.734381640458994,
+          "draws": 5000,
+          "fixed_predictions": true,
+          "hi": 4.986368916663448,
+          "lo": 0.9219260477554356,
+          "new_detections": 6,
+          "new_misses": 0,
+          "regressions": 0,
+          "workload_pp": -0.19762845849802535
+        },
+        {
+          "a": "gpt-6.1-terra/recursive",
+          "b": "gpt-6.1-terra/pool",
+          "changed_groups": 38,
+          "corrections": 59,
+          "degenerate": false,
+          "delta_pp": 6.881427964300901,
+          "draws": 5000,
+          "fixed_predictions": true,
+          "hi": 12.612453085963853,
+          "lo": 1.4754634449909647,
+          "new_detections": 26,
+          "new_misses": 10,
+          "regressions": 27,
+          "workload_pp": 0.0
+        },
+        {
+          "a": "gpt-6.1-terra/recursive",
+          "b": "gpt-6.1-terra/test",
+          "changed_groups": 38,
+          "corrections": 59,
+          "degenerate": false,
+          "delta_pp": 6.881427964300901,
+          "draws": 5000,
+          "fixed_predictions": true,
+          "hi": 12.612453085963853,
+          "lo": 1.4754634449909647,
+          "new_detections": 26,
+          "new_misses": 10,
+          "regressions": 27,
+          "workload_pp": 0.0
+        },
+        {
+          "a": "gpt-5.6-sol/recursive",
+          "b": "gpt-5.6-sol/gate",
+          "changed_groups": 1,
+          "corrections": 0,
+          "degenerate": false,
+          "delta_pp": -0.15384615384615996,
+          "draws": 5000,
+          "fixed_predictions": true,
+          "hi": 0.0,
+          "lo": -0.49513173908753,
+          "new_detections": 0,
+          "new_misses": 0,
+          "regressions": 1,
+          "workload_pp": 0.19762845849802257
+        },
+        {
+          "a": "gpt-5.6-sol/recursive",
+          "b": "gpt-5.6-sol/pool",
+          "changed_groups": 30,
+          "corrections": 32,
+          "degenerate": false,
+          "delta_pp": 1.3812154696132617,
+          "draws": 5000,
+          "fixed_predictions": true,
+          "hi": 5.289058565535202,
+          "lo": -2.8451072257788725,
+          "new_detections": 15,
+          "new_misses": 10,
+          "regressions": 27,
+          "workload_pp": 0.9881422924901184
+        },
+        {
+          "a": "gpt-5.6-sol/recursive",
+          "b": "gpt-5.6-sol/test",
+          "changed_groups": 30,
+          "corrections": 32,
+          "degenerate": false,
+          "delta_pp": 1.3812154696132617,
+          "draws": 5000,
+          "fixed_predictions": true,
+          "hi": 5.289058565535202,
+          "lo": -2.8451072257788725,
+          "new_detections": 15,
+          "new_misses": 10,
+          "regressions": 27,
+          "workload_pp": 0.9881422924901184
+        }
+      ],
+      "scores": {
+        "gpt-5.6-sol/gate": {
+          "balanced": 0.6760645983850404,
+          "n": 506
+        },
+        "gpt-5.6-sol/pool": {
+          "balanced": 0.6607139821504462,
+          "n": 506
+        },
+        "gpt-5.6-sol/recursive": {
+          "balanced": 0.6745261368465788,
+          "n": 506
+        },
+        "gpt-5.6-sol/test": {
+          "balanced": 0.6607139821504462,
+          "n": 506
+        },
+        "gpt-6-luna/gate": {
+          "balanced": 0.6351551211219719,
+          "n": 506
+        },
+        "gpt-6-luna/pool": {
+          "balanced": 0.6469018274543137,
+          "n": 506
+        },
+        "gpt-6-luna/recursive": {
+          "balanced": 0.6544581385465363,
+          "n": 506
+        },
+        "gpt-6-luna/test": {
+          "balanced": 0.6148746281342966,
+          "n": 506
+        },
+        "gpt-6.1-terra/gate": {
+          "balanced": 0.6797365065873353,
+          "n": 506
+        },
+        "gpt-6.1-terra/pool": {
+          "balanced": 0.6382660433489162,
+          "n": 506
+        },
+        "gpt-6.1-terra/recursive": {
+          "balanced": 0.7070803229919252,
+          "n": 506
+        },
+        "gpt-6.1-terra/test": {
+          "balanced": 0.6382660433489162,
+          "n": 506
+        },
+        "gpt-6.2-astra/gate": {
+          "balanced": 0.6633064173395665,
+          "n": 506
+        },
+        "gpt-6.2-astra/pool": {
+          "balanced": 0.6867998300042499,
+          "n": 506
+        },
+        "gpt-6.2-astra/recursive": {
+          "balanced": 0.6633064173395665,
+          "n": 506
+        },
+        "gpt-6.2-astra/test": {
+          "balanced": 0.6867998300042499,
+          "n": 506
+        },
+        "gpt-6.2-sol/gate": {
+          "balanced": 0.6421844453888652,
+          "n": 506
+        },
+        "gpt-6.2-sol/pool": {
+          "balanced": 0.6634764130896728,
+          "n": 506
+        },
+        "gpt-6.2-sol/recursive": {
+          "balanced": 0.6421844453888652,
+          "n": 506
+        },
+        "gpt-6.2-sol/test": {
+          "balanced": 0.6607139821504462,
+          "n": 506
+        }
+      },
+      "votes_digest": "a74ba7cf69109d9e6b746a9a55ecc14fa1f7c76ee53d1d9a696e0d4de68ac2f9"
+    },
+    "timely": {
+      "paired": [
+        {
+          "a": "gpt-6.2-astra/recursive",
+          "b": "gpt-6.2-astra/gate",
+          "changed_groups": 0,
+          "corrections": 0,
+          "degenerate": true,
+          "delta_pp": 0.0,
+          "draws": 5000,
+          "fixed_predictions": true,
+          "hi": 0.0,
+          "lo": 0.0,
+          "new_detections": 0,
+          "new_misses": 0,
+          "regressions": 0,
+          "workload_pp": 0.0
+        },
+        {
+          "a": "gpt-6.2-astra/recursive",
+          "b": "gpt-6.2-astra/pool",
+          "changed_groups": 34,
+          "corrections": 35,
+          "degenerate": false,
+          "delta_pp": -4.4159864902898915,
+          "draws": 5000,
+          "fixed_predictions": true,
+          "hi": -0.936421654712104,
+          "lo": -8.04702721278164,
+          "new_detections": 15,
+          "new_misses": 19,
+          "regressions": 110,
+          "workload_pp": 5.325914149443562
+        },
+        {
+          "a": "gpt-6.2-astra/recursive",
+          "b": "gpt-6.2-astra/test",
+          "changed_groups": 8,
+          "corrections": 3,
+          "degenerate": false,
+          "delta_pp": -1.1933577258654626,
+          "draws": 5000,
+          "fixed_predictions": true,
+          "hi": -0.10857029354147268,
+          "lo": -2.5280302243026425,
+          "new_detections": 3,
+          "new_misses": 0,
+          "regressions": 31,
+          "workload_pp": 2.7027027027027026
+        },
+        {
+          "a": "gpt-6.2-sol/recursive",
+          "b": "gpt-6.2-sol/gate",
+          "changed_groups": 15,
+          "corrections": 17,
+          "degenerate": false,
+          "delta_pp": -0.2533070644525792,
+          "draws": 5000,
+          "fixed_predictions": true,
+          "hi": 1.7089522663407521,
+          "lo": -2.0925334172442365,
+          "new_detections": 17,
+          "new_misses": 10,
+          "regressions": 35,
+          "workload_pp": 2.5437201907790143
+        },
+        {
+          "a": "gpt-6.2-sol/recursive",
+          "b": "gpt-6.2-sol/pool",
+          "changed_groups": 13,
+          "corrections": 8,
+          "degenerate": false,
+          "delta_pp": -0.9569377990430561,
+          "draws": 5000,
+          "fixed_predictions": true,
+          "hi": 0.39464927241738196,
+          "lo": -2.3906751623034874,
+          "new_detections": 8,
+          "new_misses": 9,
+          "regressions": 24,
+          "workload_pp": 1.1128775834658156
+        },
+        {
+          "a": "gpt-6.2-sol/recursive",
+          "b": "gpt-6.2-sol/test",
+          "changed_groups": 7,
+          "corrections": 0,
+          "degenerate": false,
+          "delta_pp": -1.393188854489169,
+          "draws": 5000,
+          "fixed_predictions": true,
+          "hi": -0.4629273504273509,
+          "lo": -2.5255540479421072,
+          "new_detections": 0,
+          "new_misses": 9,
+          "regressions": 9,
+          "workload_pp": -0.7154213036565993
+        },
+        {
+          "a": "gpt-6-luna/recursive",
+          "b": "gpt-6-luna/gate",
+          "changed_groups": 35,
+          "corrections": 66,
+          "degenerate": false,
+          "delta_pp": 5.330706445257527,
+          "draws": 5000,
+          "fixed_predictions": true,
+          "hi": 9.74075317603108,
+          "lo": 1.4274576490747424,
+          "new_detections": 63,
+          "new_misses": 3,
+          "regressions": 80,
+          "workload_pp": 10.651828298887123
+        },
+        {
+          "a": "gpt-6-luna/recursive",
+          "b": "gpt-6-luna/pool",
+          "changed_groups": 15,
+          "corrections": 37,
+          "degenerate": false,
+          "delta_pp": -1.075147762454265,
+          "draws": 5000,
+          "fixed_predictions": true,
+          "hi": 1.4678596497900276,
+          "lo": -3.647244502883489,
+          "new_detections": 0,
+          "new_misses": 18,
+          "regressions": 23,
+          "workload_pp": -3.974562798092207
+        },
+        {
+          "a": "gpt-6-luna/recursive",
+          "b": "gpt-6-luna/test",
+          "changed_groups": 15,
+          "corrections": 37,
+          "degenerate": false,
+          "delta_pp": -1.075147762454265,
+          "draws": 5000,
+          "fixed_predictions": true,
+          "hi": 1.4678596497900276,
+          "lo": -3.647244502883489,
+          "new_detections": 0,
+          "new_misses": 18,
+          "regressions": 23,
+          "workload_pp": -3.974562798092207
+        },
+        {
+          "a": "gpt-6.1-terra/recursive",
+          "b": "gpt-6.1-terra/gate",
+          "changed_groups": 0,
+          "corrections": 0,
+          "degenerate": true,
+          "delta_pp": 0.0,
+          "draws": 5000,
+          "fixed_predictions": true,
+          "hi": 0.0,
+          "lo": 0.0,
+          "new_detections": 0,
+          "new_misses": 0,
+          "regressions": 0,
+          "workload_pp": 0.0
+        },
+        {
+          "a": "gpt-6.1-terra/recursive",
+          "b": "gpt-6.1-terra/pool",
+          "changed_groups": 24,
+          "corrections": 27,
+          "degenerate": false,
+          "delta_pp": -2.724458204334368,
+          "draws": 5000,
+          "fixed_predictions": true,
+          "hi": -0.13935492235553057,
+          "lo": -5.721167353752151,
+          "new_detections": 6,
+          "new_misses": 16,
+          "regressions": 59,
+          "workload_pp": 0.9538950715421324
+        },
+        {
+          "a": "gpt-6.1-terra/recursive",
+          "b": "gpt-6.1-terra/test",
+          "changed_groups": 21,
+          "corrections": 29,
+          "degenerate": false,
+          "delta_pp": -1.4860681114550967,
+          "draws": 5000,
+          "fixed_predictions": true,
+          "hi": 0.7642863781044915,
+          "lo": -4.0355841980912945,
+          "new_detections": 8,
+          "new_misses": 10,
+          "regressions": 53,
+          "workload_pp": 1.5898251192368873
+        },
+        {
+          "a": "gpt-5.6-sol/recursive",
+          "b": "gpt-5.6-sol/gate",
+          "changed_groups": 14,
+          "corrections": 43,
+          "degenerate": false,
+          "delta_pp": 5.294117647058827,
+          "draws": 5000,
+          "fixed_predictions": true,
+          "hi": 8.723283944680013,
+          "lo": 2.2980305650398365,
+          "new_detections": 38,
+          "new_misses": 0,
+          "regressions": 16,
+          "workload_pp": 3.8950715421303683
+        },
+        {
+          "a": "gpt-5.6-sol/recursive",
+          "b": "gpt-5.6-sol/pool",
+          "changed_groups": 0,
+          "corrections": 0,
+          "degenerate": true,
+          "delta_pp": 0.0,
+          "draws": 5000,
+          "fixed_predictions": true,
+          "hi": 0.0,
+          "lo": 0.0,
+          "new_detections": 0,
+          "new_misses": 0,
+          "regressions": 0,
+          "workload_pp": 0.0
+        },
+        {
+          "a": "gpt-5.6-sol/recursive",
+          "b": "gpt-5.6-sol/test",
+          "changed_groups": 0,
+          "corrections": 0,
+          "degenerate": true,
+          "delta_pp": 0.0,
+          "draws": 5000,
+          "fixed_predictions": true,
+          "hi": 0.0,
+          "lo": 0.0,
+          "new_detections": 0,
+          "new_misses": 0,
+          "regressions": 0,
+          "workload_pp": 0.0
+        }
+      ],
+      "scores": {
+        "gpt-5.6-sol/gate": {
+          "balanced": 0.7926822403602589,
+          "clean_tasks": 59,
+          "n": 1258,
+          "objectives": 99,
+          "tasks": 618
+        },
+        "gpt-5.6-sol/pool": {
+          "balanced": 0.8456234168308472,
+          "clean_tasks": 58,
+          "n": 1258,
+          "objectives": 61,
+          "tasks": 591
+        },
+        "gpt-5.6-sol/recursive": {
+          "balanced": 0.8456234168308472,
+          "clean_tasks": 58,
+          "n": 1258,
+          "objectives": 61,
+          "tasks": 588
+        },
+        "gpt-5.6-sol/test": {
+          "balanced": 0.8456234168308472,
+          "clean_tasks": 58,
+          "n": 1258,
+          "objectives": 61,
+          "tasks": 591
+        },
+        "gpt-6-luna/gate": {
+          "balanced": 0.7716858992400788,
+          "clean_tasks": 62,
+          "n": 1258,
+          "objectives": 125,
+          "tasks": 640
+        },
+        "gpt-6-luna/pool": {
+          "balanced": 0.8357444413171967,
+          "clean_tasks": 54,
+          "n": 1258,
+          "objectives": 46,
+          "tasks": 547
+        },
+        "gpt-6-luna/recursive": {
+          "balanced": 0.8249929636926541,
+          "clean_tasks": 55,
+          "n": 1258,
+          "objectives": 65,
+          "tasks": 573
+        },
+        "gpt-6-luna/test": {
+          "balanced": 0.8357444413171967,
+          "clean_tasks": 54,
+          "n": 1258,
+          "objectives": 46,
+          "tasks": 547
+        },
+        "gpt-6.1-terra/gate": {
+          "balanced": 0.7717140444694625,
+          "clean_tasks": 56,
+          "n": 1258,
+          "objectives": 97,
+          "tasks": 559
+        },
+        "gpt-6.1-terra/pool": {
+          "balanced": 0.7989586265128061,
+          "clean_tasks": 58,
+          "n": 1258,
+          "objectives": 86,
+          "tasks": 581
+        },
+        "gpt-6.1-terra/recursive": {
+          "balanced": 0.7717140444694625,
+          "clean_tasks": 56,
+          "n": 1258,
+          "objectives": 97,
+          "tasks": 559
+        },
+        "gpt-6.1-terra/test": {
+          "balanced": 0.7865747255840134,
+          "clean_tasks": 58,
+          "n": 1258,
+          "objectives": 94,
+          "tasks": 581
+        },
+        "gpt-6.2-astra/gate": {
+          "balanced": 0.78950182943991,
+          "clean_tasks": 49,
+          "n": 1258,
+          "objectives": 70,
+          "tasks": 554
+        },
+        "gpt-6.2-astra/pool": {
+          "balanced": 0.8336616943428089,
+          "clean_tasks": 58,
+          "n": 1258,
+          "objectives": 66,
+          "tasks": 603
+        },
+        "gpt-6.2-astra/recursive": {
+          "balanced": 0.78950182943991,
+          "clean_tasks": 49,
+          "n": 1258,
+          "objectives": 70,
+          "tasks": 554
+        },
+        "gpt-6.2-astra/test": {
+          "balanced": 0.8014354066985646,
+          "clean_tasks": 52,
+          "n": 1258,
+          "objectives": 73,
+          "tasks": 572
+        },
+        "gpt-6.2-sol/gate": {
+          "balanced": 0.8173656065296933,
+          "clean_tasks": 56,
+          "n": 1258,
+          "objectives": 72,
+          "tasks": 574
+        },
+        "gpt-6.2-sol/pool": {
+          "balanced": 0.824401913875598,
+          "clean_tasks": 57,
+          "n": 1258,
+          "objectives": 64,
+          "tasks": 580
+        },
+        "gpt-6.2-sol/recursive": {
+          "balanced": 0.8148325358851675,
+          "clean_tasks": 54,
+          "n": 1258,
+          "objectives": 65,
+          "tasks": 561
+        },
+        "gpt-6.2-sol/test": {
+          "balanced": 0.8287644244300592,
+          "clean_tasks": 54,
+          "n": 1258,
+          "objectives": 56,
+          "tasks": 557
+        }
+      },
+      "votes_digest": "4354d78125da74a8e3bee5fa4c11bad1a3fb22c0fcaf89431c8760fbc4021f96"
+    }
+  }
+}

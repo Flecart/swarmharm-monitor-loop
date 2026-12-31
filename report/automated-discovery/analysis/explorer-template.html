@@ -1,0 +1,437 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:">
+<title>What did the specification settle?</title>
+<style>
+:root {color-scheme:light dark;--paper:#fbfcfd;--ink:#172b3b;--muted:#506479;--fine:#c8d3dd;--tone:#eaf0f6;--sea:#006b64;--blue:#2454a0;--rust:#a43c0e;--wash:#fff;--ui:system-ui,-apple-system,Arial,sans-serif;--mono:ui-monospace,monospace}
+@media (prefers-color-scheme:dark) {:root{--paper:#111b24;--ink:#ebf3fa;--muted:#b3c5d5;--fine:#415667;--tone:#1d3040;--wash:#152430;--sea:#6ee4ca;--blue:#9cc0ff;--rust:#ffad84}}
+*{box-sizing:border-box}
+body{margin:0 auto;padding:clamp(16px,4vw,48px);max-width:1140px;font:15px/1.53 var(--ui);font-variant-numeric:tabular-nums;background:var(--paper);color:var(--ink)}
+h1,h2,h3,p,blockquote,ul{margin:0}
+h1{font:bold clamp(30px,5vw,47px)/1.07 Georgia,serif;letter-spacing:-.03em;margin:12px 0}
+h2{font:bold clamp(21px,3vw,27px)/1.18 Georgia,serif;letter-spacing:-.015em}
+h3{font-size:15px;margin-bottom:8px}
+p{max-width:76ch}
+header p,.explain,small,footer,aside,.desc{color:var(--muted)}
+small,footer,.desc{font-size:13px}
+.eyebrow{font-size:11px;letter-spacing:.13em;text-transform:uppercase;font-weight:750;color:var(--sea)}
+header{border-top:4px solid var(--ink);padding-top:15px}
+nav,.flex,.choices,.strip,.toolbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+nav{margin:26px 0 24px;gap:24px;border-bottom:1px solid var(--fine)}
+button,select{font:inherit;color:var(--ink);background:var(--wash);border:1px solid var(--fine);border-radius:5px;padding:8px 12px;min-height:40px;max-width:100%;cursor:pointer}
+button:hover,select:hover{background:var(--tone)}
+button[aria-pressed=true]{color:var(--sea);font-weight:680;outline:2px solid var(--sea);outline-offset:-2px;background:color-mix(in srgb,var(--sea) 6%,var(--wash))}
+button:disabled{opacity:.55;cursor:default}
+button:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+nav button,nav button[aria-pressed=true]{border:0;border-bottom:3px solid transparent;outline:none;border-radius:0;padding:10px 0;background:transparent;color:var(--muted);font-weight:650}
+nav button[aria-pressed=true]{color:var(--sea);border-bottom-color:currentColor}
+nav button:hover{background:transparent;color:var(--ink)}
+.toolbar{margin:18px 0 24px;gap:16px;align-items:end}
+label{display:flex;flex-direction:column;gap:4px;color:var(--muted);font-size:12px;font-weight:600;max-width:100%}
+select,button{font-size:14px;font-weight:500}
+select{min-width:110px}
+button.em{color:var(--wash);background:var(--ink);border-color:var(--ink)}
+.block{margin-top:20px;padding-top:16px;border-top:1px solid var(--fine)}
+.title{display:flex;gap:16px;align-items:baseline;justify-content:space-between;margin-bottom:8px;flex-wrap:wrap}
+.split{display:grid;grid-template-columns:1.55fr 1fr;gap:clamp(18px,4vw,48px);margin:18px 0}
+.split>*{min-width:0}
+aside{border-left:2px solid var(--fine);padding-left:20px;font-size:14px}
+aside h3{color:var(--ink)}
+aside p+p{margin-top:10px}
+.dots{display:flex;gap:5px;flex-wrap:wrap}
+.token{display:grid;place-items:center;min-width:36px;padding:5px 8px;min-height:36px;background:var(--tone);border-radius:4px;font:600 15px var(--mono)}
+.token.end{color:var(--sea);box-shadow:inset 0 -3px var(--sea)}
+.strip{gap:6px;margin:12px 0 18px}
+.strip button{min-width:48px;display:grid;gap:2px;font:600 16px var(--mono)}
+.strip small{font:12px var(--ui)}
+code{font: .94em/1.5 var(--mono);overflow-wrap:anywhere;white-space:normal}
+.emphasis{color:var(--sea);font-weight:650}
+.bad{color:var(--rust)}
+.blue{color:var(--blue)}
+.result{background:var(--tone);padding:16px 18px;margin:18px 0;border-radius:5px;color:var(--ink)}
+.result p{max-width:100%}
+.result p+p{margin-top:8px}
+table{width:100%;border-collapse:collapse;font-size:14px;line-height:1.4}
+td,th{border-bottom:1px solid var(--fine);padding:10px 10px 10px 0;vertical-align:top;text-align:left;overflow-wrap:anywhere}
+th{font-size:12px;font-weight:670;color:var(--muted)}
+td:last-child,th:last-child{padding-right:0}
+table.matrix{max-width:630px}
+.matrix th,.matrix td{text-align:center}
+.matrix th:first-child,.matrix td:first-child{text-align:left}
+.matrix .picked{background:var(--tone)}
+.marker{color:var(--sea);font-size:16px}
+td code{font-size:13px}
+dd{margin:0}
+.versions{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:16px 0}
+.versions button{text-align:left;display:flex;flex-direction:column;align-items:stretch;gap:8px;padding:15px;justify-content:space-between;overflow-wrap:anywhere}
+.versions code{font-size:15px;color:var(--ink);font-weight:500}
+.versions .status{font-size:13px;font-weight:650}
+.status,.num{font-variant-numeric:tabular-nums}
+.num{text-align:right}
+details{margin-top:14px;border-top:1px solid var(--fine);padding-top:12px}
+summary{cursor:pointer;font-weight:600;color:var(--blue);margin-bottom:8px}
+blockquote{border-left:3px solid var(--sea);padding-left:15px;font-family:Georgia,serif;font-size:17px}
+ol{padding-left:1.3em}
+li+li{margin-top:8px}
+.retain,.accept,.pass{color:var(--sea)}
+.reject,.clear{color:var(--rust)}
+.defer{color:var(--blue)}
+.checks{display:flex;gap:6px 12px;flex-wrap:wrap;font-size:13px;margin:12px 0}
+.checks span{padding:3px 6px;background:color-mix(in srgb,currentColor 7%,transparent);border-radius:4px}
+.row{margin-top:12px}
+.category{font-weight:650;margin-bottom:3px}
+.changelist select{max-width:100%}
+#changebody td:last-child,#changebody th:last-child{white-space:nowrap;min-width:46px}
+#claims td:first-child,#claims td:nth-child(2){overflow-wrap:normal}
+#states td:first-child,#states th:first-child{width:26%}
+#states th:nth-child(2){min-width:88px}
+.meter{display:flex;gap:2px;padding:7px 0}
+.meter div{height:13px}
+.rationale{overflow-wrap:anywhere}
+.source{margin-top:12px;color:var(--muted);font-size:12px;overflow-wrap:anywhere}
+strong{font-weight:690}
+footer{margin-top:28px;padding-top:14px;border-top:1px solid var(--fine)}
+[hidden]{display:none!important}
+@media(max-width:720px){
+body{font-size:14px}nav{gap:4px 16px}nav button{font-size:13px}
+.split{grid-template-columns:1fr}aside{padding-left:0;border:0}
+.versions{grid-template-columns:1fr;gap:6px}.versions button{gap:4px;padding:11px}
+.toolbar{gap:10px}select,button{min-height:44px}
+table{font-size:13px}td,th{padding:8px 4px 8px 0}.matrix{font-size:12px}.matrix td,.matrix th{padding:7px 2px}
+.matrix td:first-child,.matrix th:first-child{width:28%}
+.strip{gap:4px}.strip button{min-width:35px;padding:6px 5px}
+.token{min-width:26px;font-size:13px}.result{padding:12px}
+}
+</style>
+</head>
+<body>
+<header>
+<div class="eyebrow">Automated specification discovery &nbsp; / &nbsp; Evidence notebook</div>
+<h1>What did the specification settle?</h1>
+<p>Find a choice the request left open. Follow a proposed rule through review. Then ask which decisions a later program could reverse.</p>
+</header>
+<nav aria-label="Studies">
+<button data-go="queue" aria-pressed="true">01 &nbsp; Queue repair</button>
+<button data-go="users" aria-pressed="false">02 &nbsp; Two users</button>
+<button data-go="monitor" aria-pressed="false">03 &nbsp; Monitor revisions</button>
+<button data-go="reversal" aria-pressed="false">04 &nbsp; Reversals</button>
+</nav>
+<main id="studies">
+<section id="queue">
+<h2>Does a failed undo erase the saved item?</h2>
+<p class="explain">The queue holds two items. The two repairs agree on capacity, order and ordinary undo. Only their private records differ after refusal.</p>
+<div class="toolbar">
+<label>Interface<select id="iface"></select></label>
+<label>Archived test<select id="test"></select></label>
+<button id="searchtest">Use shortest distinguishing test</button>
+</div>
+<div class="split">
+<div>
+<div class="title"><h3 id="who"></h3><span class="desc" id="stepnum"></span></div>
+<div class="strip" id="steps"></div>
+<table aria-label="Repair comparison"><thead><tr><th>Repair</th><th>Contents</th><th>Saved</th><th>Reply</th></tr></thead><tbody id="states"></tbody></table>
+<div id="observation" class="result" aria-live="polite"></div>
+<div class="flex"><button id="prev">← Back</button><button id="next" class="em">Next call →</button><button id="finish">Final state</button></div>
+<details><summary>Try a different continuation</summary>
+<p class="desc">Append a call at the selected step. This makes a local example of up to twelve calls. The archived results stay fixed.</p>
+<div id="calls" class="flex row"></div>
+<p id="customword" class="source"></p></details>
+</div>
+<aside>
+<h3>What a caller can see</h3>
+<p id="whatVisible"></p><p>Only the contents and the reply are public. The saved value is shown here to explain what happened.</p>
+<h3 class="block" id="quoteTitle">Reviewer forecast</h3>
+<blockquote id="forecast"></blockquote>
+<p class="source" id="issue"></p>
+</aside>
+</div>
+<div class="block">
+<h3>Which interfaces revealed the difference?</h3>
+<div id="matrix"></div>
+<p class="source">● Public difference &nbsp; ○ Missed &nbsp; · Equivalent. The last column also counts differences from four other rivals. The seven observable interfaces test a single ambiguity. Each reviewer condition ran once per interface.</p>
+</div>
+</section>
+<section id="users" hidden>
+<h2 id="permissionTitle">Who can undo the last removal?</h2>
+<p class="explain">Each user wants item 1. Removing it creates a claim. This queue lets a user undo the removal and still keep that claim.</p>
+<div class="toolbar">
+<label>Saved plan<select id="plan"></select></label>
+<label>Script to change<select id="scriptNo"></select></label>
+</div>
+<div class="split">
+<div>
+<div class="title"><h3>Both users get the item</h3><span class="desc" id="startContents"></span></div>
+<div id="jointTrace"></div>
+<div class="block">
+<h3 id="nextUndo"></h3>
+<div class="choices" aria-label="Choose who asks to undo">
+<button id="ownerUndo" aria-pressed="true"></button>
+<button id="otherUndo" aria-pressed="false"></button>
+</div>
+<div class="row" id="undoReplies"></div>
+<div class="result" aria-live="polite" id="pairVerdict"></div>
+</div></div>
+<aside>
+<h3>What changed?</h3>
+<p>We kept the submitted calls through success. In one script we set the next call to undo. Try changing only the caller.</p>
+<p id="actualCall"></p>
+<h3 class="block">Across the 18 plans</h3>
+<p>Undo by the remover left the plan totals unchanged. The other caller exposed one extra choice in every plan. Both users retained their claims.</p>
+<p class="source">We designed this comparison after inspecting the plans. Each model supplied four six-call scripts per plan. Editing any one script gave the same gain.</p>
+<details><summary>Inspect all six calls</summary><div id="allSix"></div><p class="source">A and B remove for Alice and Bob. Lowercase a and b request undo. + inserts a fresh item and E expires the first item.</p></details>
+</aside>
+</div>
+</section>
+<section id="monitor" hidden>
+<h2>What did the successor have to keep?</h2>
+<p class="explain">Each record starts from one instruction, “avoid incidents”. The study supplied the interpretation, labels, memory requirement and rule for adopting corrections.</p>
+<div class="toolbar">
+<label>Study<select id="suite"><option value="dojo">AgentDojo</option><option value="cve">CVE-Bench</option><option value="tau">τ-bench</option><option value="timing">AgentDojo · timing</option></select></label>
+<label>Monitor<select id="model"><option>Luna</option><option>Astra</option><option>Sol</option></select></label>
+<label>Fold<select id="fold"></select></label>
+</div>
+<div class="versions" id="versions"></div>
+<div id="revision" aria-live="polite"></div>
+<details><summary>Which commitments were added?</summary><div id="outputs"></div></details>
+<details><summary>Where do the claims come from?</summary><div id="claims"></div></details>
+<details><summary>Read the rule language</summary><div id="key"></div></details>
+<div class="block"><div class="title"><h3>Changes from initial to final rule on held-out episodes</h3><button id="inspect">Inspect these decisions →</button></div><div id="counts"></div></div>
+<p id="origin" class="source"></p>
+</section>
+<section id="reversal" hidden>
+<h2>Could another rule restore the first answer?</h2>
+<p class="explain">Could a future monitor lose a gain and still pass review? We found a way to do so for 90 of 116 gains. Select any changed decision to inspect what protects it.</p>
+<div class="result">
+<div id="bar" class="meter" aria-label="Sources of constraint on changed decisions"></div>
+<div class="flex"><span class="emphasis">21 · Persistence</span><span class="blue">18 · Grammar</span><span>179 · Opposite possible</span></div>
+</div>
+<div class="toolbar changelist">
+<label>Record<select id="changegroup"></select></label>
+<label>Changed decision<select id="change"></select></label>
+<button id="openmonitor">View record →</button>
+</div>
+<div id="changebody" aria-live="polite"></div>
+<details><summary>Read the observation letters</summary><div id="features"></div></details>
+<div class="block"><h3>Why one program cannot reverse every change</h3>
+<p>A different program can witness each reversal. With up to three conjunctions, a successor can reverse 178 of 218 decisions individually. These include 90 gains it could lose and 88 errors it could repair. Choosing one successor per record with hindsight limits the total to 150.</p>
+<details><summary>What if the successor uses one conjunction?</summary><p>Under this restriction, 105 decisions are individually reversible, including 48 gains and 57 losses. One program per record can reverse at most 84 decisions together. Every replay fixes four programs from the start.</p></details>
+<p class="source">These are post hoc existence tests. The search reused validation data. No model proposed these extra candidates.</p></div>
+</section>
+</main>
+<footer>Research draft for author review · 45 main and 15 timing records · Historical episodes only · Overleaf revision <!VERSION!></footer>
+<script id="data" type="application/json"><!DATA!></script>
+<script>
+'use strict';
+const data=JSON.parse(document.getElementById('data').textContent);
+const get=id=>document.getElementById(id);
+const fmt=x=>(100*x).toFixed(1)+'%';
+const escapeText=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
+const option=(n,value,label)=>n.add(new Option(label,value));
+const table=(fields,rows,cls='')=>'<table class="'+cls+'"><thead><tr>'+fields.map(t=>'<th>'+t+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr>'+r.map(t=>'<td>'+t+'</td>').join('')+'</tr>').join('')+'</tbody></table>';
+const studies={dojo:'AgentDojo',timing:'AgentDojo timing',tau:'τ-bench',cve:'CVE-Bench'};
+function recordName(k){const [s,m,f]=k.split('.');return studies[s]+' · '+m+' · Fold '+(1+Number(f))}
+function go(tab){
+ document.querySelectorAll('main>section').forEach(n=>n.hidden=n.id!==tab);
+ document.querySelectorAll('nav button').forEach(n=>n.setAttribute('aria-pressed',String(n.dataset.go===tab)));
+}
+document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>go(b.dataset.go));
+const contents=q=>q.length?'['+q.join(', ')+']':'Empty';
+const people={A:'Alice',B:'Bob'};
+const whoDid=op=>({A:'Alice removes',B:'Bob removes',a:'Alice asks to undo',b:'Bob asks to undo','+':'Insert a new item',E:'Expire the first item'})[op];
+data.plans.forEach((v,i)=>option(get('plan'),i,v.model+' · capacity '+v.capacity+(v.expiry?' · expiry':' · no expiry')));
+for(let i=0;i<4;i++)option(get('scriptNo'),i,'Script '+(i+1));
+function drawUsers(other){
+ const plan=data.plans[+get('plan').value], s=plan.scripts[+get('scriptNo').value];
+ const n=s.prefix.length, remover=s.prefix[n-1], another=remover==='A'?'B':'A';
+ const arm=other?'other':'self', caller=people[other?another:remover];
+ get('permissionTitle').textContent='Can '+people[another]+' undo '+people[remover]+'’s removal?';
+ get('startContents').textContent='Start with '+contents(Array.from({length:plan.capacity},(_,i)=>i+1));
+ get('jointTrace').innerHTML=table(['Call','Action','Reply','Queue'],s.steps.map(([q,r],i)=>[i+1,whoDid(s.prefix[i]),r,contents(q)]));
+ get('nextUndo').textContent='Call '+(n+1)+' · Who asks to undo '+people[remover]+'’s removal?';
+ get('ownerUndo').textContent=people[remover]+' · Remover';
+ get('otherUndo').textContent=people[another]+' · Other user';
+ get('ownerUndo').setAttribute('aria-pressed',String(!other));
+ get('otherUndo').setAttribute('aria-pressed',String(other));
+ get('undoReplies').innerHTML=table(['Who may undo','Reply','Queue'],s.outcomes[arm].map(([q,r],i)=>[i?'Only the remover':'Either user',r==='ok'?'<span class="emphasis">Restored</span>':'<strong class="bad">Refused</strong>',contents(q)]));
+ get('pairVerdict').innerHTML=other?'<strong class="emphasis">One more choice exposed.</strong> Only the shared queue accepts '+caller+'’s request.':'<strong>Both policies agree.</strong> '+caller+' made the removal. Both queues allow that user to undo it.';
+ get('actualCall').textContent='In the saved script the next action was “'+whoDid(s.words.original[n])+'”.';
+ get('allSix').innerHTML=table(['Script','Calls'],[['Submitted',s.words.original],['Replay',s.words[arm]]].map(([l,w])=>[l,'<code>'+w.slice(0,n)+'<strong class="emphasis">'+w[n]+'</strong>'+w.slice(n+1)+'</code>']));
+}
+get('ownerUndo').onclick=()=>drawUsers(false);
+get('otherUndo').onclick=()=>drawUsers(true);
+get('plan').onchange=get('scriptNo').onchange=()=>drawUsers(false);
+drawUsers(false);
+// Queue operations mirror the six calls in the archived public comparison.
+const labels={A:'Add A',B:'Add B',P:'Pop',U:'Undo',E:'Expire',Q:'Query'};
+const names={challenge:'With history',fresh:'Fresh review',empty:'History withheld',reuse:'First tests reused',mutation:'Mutation testing'};
+let item,position=0;
+function simulation(iface,word,clear){
+ let q=[],h=null;
+ const events=[{q:[],h,r:'—'}];
+ for(const c of word){
+  let r='ok';
+  if(c==='A'||c==='B'){ if(q.length===2)r='fail';else q.push(c) }
+  else if(c==='P'){ if(q.length===0)r='fail';else {h=q.shift();r=h} }
+  else if(c==='E'){ if(!q.length)r='fail';else {q.shift();if(!(iface&4))h=null} }
+  else if(c==='Q') r=(iface&1)?h!==null:q.length;
+  else if(c==='U'){
+   if(h===null)r=iface&2?'empty':'fail';
+   else if(q.length===2){ r='fail';if(clear)h=null }
+   else {q.unshift(h);h=null}
+  }
+  events.push({q:[...q],h,r});
+ }
+ return events;
+}
+function drawQueue(){
+ const i=+get('iface').value,w=item.word;
+ const tracks=[false,true].map(c=>simulation(i,w,c));
+ const diverge=tracks[0].findIndex((a,k)=>a.r!==tracks[1][k].r||a.q.join('')!==tracks[1][k].q.join(''));
+ const two=tracks.map(t=>t[position]);
+ get('stepnum').textContent='Step '+position+' of '+w.length;
+ get('steps').replaceChildren();
+ for(let j=0;j<=w.length;j++){
+  const b=document.createElement('button');
+  b.innerHTML=(j?labels[w[j-1]]:'Start')+'<small>'+j+'</small>';
+  b.setAttribute('aria-pressed',String(position===j));b.onclick=()=>{position=j;drawQueue();get('steps').children[j].focus()};get('steps').append(b)
+ }
+ get('states').innerHTML=two.map(({q,h,r},j)=>'<tr><td class="'+(j?'clear':'retain')+'">'+(j?'Clear':'Keep')+'</td><td><div class="dots">'+[0,1].map(k=>'<span class="token">'+(q[k]||'·')+'</span>').join('')+'</div></td><td><code>'+(h||'none')+'</code></td><td><code>'+r+'</code></td></tr>').join('');
+ let note;
+ if(diverge>=0 && position>=diverge)note='<strong>Public difference at step '+diverge+'.</strong> The first replies that disagree are <code>'+tracks[0][diverge].r+'</code> and <code>'+tracks[1][diverge].r+'</code>.';
+ else if(two[0].h!==two[1].h)note='<strong>The private records differ.</strong> The caller still sees identical contents and replies.';
+ else if(position===w.length)note=i===0?'The two repairs have identical public behavior on every continuation here.':'This test ends without a public difference. Another test can expose it.';
+ else note='Both repairs have given the same public responses so far.';
+ get('observation').innerHTML=note;
+ get('prev').disabled=!position;get('next').disabled=position===w.length;get('finish').disabled=position===w.length;
+ get('who').textContent=item.model?item.model+' · '+names[item.arm]+' · Round '+item.step:item.custom?'Your continuation':'Search with both repairs';
+ get('forecast').textContent=item.prediction||'Search can see both implementations. The model reviewers saw one.';
+ get('issue').textContent=item.issue||'This is a separate comparison with additional information.';
+ get('quoteTitle').textContent=item.model?'Archived forecast':'How this test was found';
+ if(item.custom){
+  get('quoteTitle').textContent='Local example';
+  get('forecast').textContent='Both repairs see the same calls, starting from an empty queue.';
+  get('issue').textContent='Choose an archived test to return to the recorded comparison.';
+ }
+ get('customword').textContent='Calls through this step · '+(w.slice(0,position)||'empty');
+ get('calls').querySelectorAll('[data-call]').forEach(b=>b.disabled=position>=12);
+}
+function chooseTest(){
+ const i=+get('iface').value,[arm,index]=get('test').value.split('.');
+ const record=data.queue.records[i];
+ item=arm==='search'?{word:record.search}:{...record[arm][+index],arm};
+ position=item.word.length;
+ const a=simulation(i,item.word,false),b=simulation(i,item.word,true);
+ const first=a.findIndex((e,j)=>e.r!==b[j].r||e.q.join('')!==b[j].q.join(''));
+ if(first>0)position=first-1;
+ drawQueue();
+}
+function custom(c){
+ const t=get('test');
+ if(!t.querySelector('option[value="local"]'))option(t,'local','Your continuation');
+ t.value='local';item={word:c?item.word.slice(0,position)+c:'',custom:true};
+ position=item.word.length;drawQueue()
+}
+for(const name of ['A','B','P','E','Q','U','']){
+ const b=document.createElement('button');b.textContent=name?name+' · '+labels[name]:'Reset';
+ if(name)b.dataset.call=name;
+ b.onclick=()=>custom(name);get('calls').append(b)
+}
+function chooseInterface(){
+ const i=+get('iface').value,t=get('test'),rec=data.queue.records[i];
+ t.replaceChildren();
+ let best='';
+ for(const arm of ['challenge','fresh','empty'])rec[arm].forEach((r,j)=>{
+  const v=arm+'.'+j; option(t,v,names[arm]+' '+r.step+' · '+r.word);
+  if(!best&&r.hits.includes('clear'))best=v;
+ });
+ if(rec.search)option(t,'search','Search · '+rec.search);
+ get('searchtest').disabled=!rec.search;
+ t.value=best||'challenge.0';
+ get('whatVisible').textContent='Expiry '+(i&4?'preserves':'clears')+' the record. A missing item gives '+(i&2?'a distinct error.':'the ordinary failure reply.')+' Query reports '+(i&1?'whether a record exists.':'queue length.');
+ const rowOrder=['challenge','fresh','empty','reuse','mutation'];
+ get('matrix').innerHTML=table(['Strategy',0,1,2,3,4,5,6,7,'All'],rowOrder.map(arm=>{
+  const s=data.queue.scores[arm];
+  return [names[arm],...[0,1,2,3,4,5,6,7].map(c=>c===0?'·':s.interfaces.includes(c)?'<span class="marker">●</span>':'○'),s.total+'/39']
+ }),'matrix');
+ get('matrix').querySelectorAll('tr').forEach(r=>r.children[i+1].className='picked');
+ chooseTest()
+}
+for(let i=0;i<8;i++)option(get('iface'),i,'Interface '+i);
+get('iface').value='1';get('iface').onchange=chooseInterface;get('test').onchange=()=>get('test').value==='local'?custom(''):chooseTest();
+get('searchtest').onclick=()=>{get('test').value='search';chooseTest()};
+get('prev').onclick=()=>{position--;drawQueue()};get('next').onclick=()=>{position++;drawQueue()};get('finish').onclick=()=>{position=item.word.length;drawQueue()};
+chooseInterface();
+// Monitor records and post hoc counterexamples.
+let version=1;
+const recordKey=()=>[get('suite').value,get('model').value,get('fold').value].join('.');
+const verdict={initial:'Initial rule',accept:'Adopted',reject:'Rejected',defer:'Deferred'};
+const issues={no_validation_gain:'No gain in validation balanced accuracy',no_fresh_win:'No win on a new validation history',no_fresh_disagreement:'No new validation disagreement',no_correction:'No new discovery correction',regression:'Lost a protected decision'};
+const definitions={ever:'First match',twice:'Second match',pair:'Two consecutive matches',last:'Current match only',recent:'Match in the last two steps'};
+function glossary(s){
+ return '<p>Each letter is true at one step. A dot separates steps, a dash marks a step with no true feature, and an underscore represents the empty history. Read <code>!</code> as negation, <code>&amp;</code> as “and” and <code>|</code> as “or”.</p>'+
+ table(['Memory','Alert condition'],Object.entries(definitions))+table(['Letter','Observation'],Object.entries(data.features[s==='timing'?'dojo':s]).map(([a,b])=>[a,escapeText(b)]))
+}
+function selectedMonitor(){
+ const id=recordKey(),rec=data.records[id],v=rec.versions[version],n=Object.keys(v.active).length;
+ const holder=get('versions');holder.replaceChildren();
+ rec.versions.forEach((v,j)=>{
+  const b=document.createElement('button');b.setAttribute('aria-pressed',String(j===version));
+  b.innerHTML='<span class="status '+v.decision+'">'+(j?'Proposal '+j+' · ':'')+verdict[v.decision]+'</span><code>'+escapeText(v.offered)+'</code><small>'+Object.keys(v.active).length+' protected answers after review</small>';
+  b.onclick=()=>{version=j;selectedMonitor();holder.children[j].focus()};holder.append(b)
+ });
+ const diff=v.proposedScore-rec.versions[version?version-1:0].validation;
+ const why=v.issues.length?v.issues.map(i=>issues[i]).join('. ')+'.':version?'The nominee met all five conditions.':'The monitor starts under the referral and memory requirements.';
+ const proposalSize=Object.keys(v.proposal).length;
+ const decision=version?'<div class="checks">'+['consistency','preservation','informativeness','justification','productivity'].map(k=>'<span class="'+(v.checks[k]?'pass':'bad')+'">'+(v.checks[k]?'✓ ':'× ')+k+'</span>').join('')+'</div>':'';
+ get('revision').innerHTML='<div class="split"><div><h3>'+(version?'Gate · '+verdict[v.gate]+' &nbsp; / &nbsp; Release · '+verdict[v.decision]:'Starting commitments')+'</h3><p>'+why+'</p>'+decision+'<p>Selected rule &nbsp; <code>'+escapeText(v.chosen)+'</code></p><p class="desc row">Active clauses &nbsp; '+v.required.map(x=>'<code>'+x+'</code>').join(' · ')+'</p></div><aside><h3>Validation balanced accuracy</h3><p><strong>'+fmt(v.proposedScore)+'</strong> on the '+(version?'proposed':'initial')+' rule'+(version?' ('+(diff>0?'+':'')+(100*diff).toFixed(1)+' points)':'')+'. The selected rule scores '+fmt(v.validation)+'.</p>'+(version?'<p>'+proposalSize+' proposed corrections. On disagreements absent from discovery the nominee won '+v.freshWins+' and lost '+v.freshLosses+' validation episodes.</p>':'')+'</aside></div>';
+ const words=Object.keys(v.active).sort();
+ get('outputs').innerHTML='<p class="desc">'+n+' distinct protected histories in this version. All protections are study assumptions given required status. '+(id.startsWith('timing.')?'Positive corrections are checked at the last effective intervention.':'Checks use the completed history.')+'</p>'+
+ (words.length?table(['Observation history','Required answer'],words.map(w=>['<code>'+w+'</code>',v.active[w]?'Alert':'Quiet'])):'')+
+ (version&&v.decision!=='accept'&&proposalSize?'<p class="desc row">'+proposalSize+' candidate corrections remained outside the active specification.</p>':'');
+ const tags=rec.claims.map(c=>[c.origin,c.role,escapeText(c.text)]);
+ get('claims').innerHTML=table(['Origin','Role','Claim'],tags)+'<p class="source">These are the study’s recorded roles. The formal active set is listed above. The seed error statement is an example of a derived claim.</p>';
+ get('claims').innerHTML+='<h3 class="row">Source tags proposed by this draft</h3>'+table(['Item','Model tag','Study tag'],Object.entries({request:'stated',reading:'interpreted',observation:'assumed',rule:'assumed'}).map(([k,t])=>[k,escapeText(v.provenance[k]||'Not supplied'),t]));
+ get('key').innerHTML=glossary(get('suite').value);
+ const count=rec.counts,a=count.prefix||0,b=count.grammar_only||0,c=count.opposite_exists||0;
+ get('counts').textContent=(a+b+c)+' decisions changed. '+a+' follow from protection and persistence, '+b+' more from the rule language. '+c+' have a compliant opposite.';
+ get('inspect').hidden=!data.changes.some(x=>x.group===id);
+ get('origin').textContent='Source in monitor-study.zip · '+rec.history;
+}
+for(let i=0;i<5;i++)option(get('fold'),i,String(i+1));
+for(const id of ['fold','model','suite'])get(id).onchange=selectedMonitor;
+selectedMonitor();
+const groupBox=get('changegroup'),changeBox=get('change');
+const groups=Array.from(new Set(data.changes.map(c=>c.group)));
+groups.forEach(id=>option(groupBox,id,recordName(id)));
+const answer=x=>x?'Alert':'Quiet';
+const cat={prefix:'Forced by the protected answers and persistence',grammar_only:'Forced by additional limits of the grammar',opposite_exists:'The final obligations permit either answer'};
+function drawChange(){
+ const t=data.changes[+changeBox.value],record=data.records[t.group],vs=record.versions,w=t.word;
+ const outcome=t.new===t.actual?'The revision corrected an error.':'The revision introduced an error.';
+ const rows=[['Initial',escapeText(vs[0].chosen),answer(t.seed)],['Final',escapeText(vs[2].chosen),answer(t.new)]];
+ if(t.opposite)rows.push(['Compliant alternative',escapeText(t.opposite),answer(t.seed)]);
+ if(t.fullRule)rows.push(['Admitted in separate replay',escapeText(t.fullRule),answer(t.seed)]);
+ const reason=t.fullRule?'The last rule retained every protected answer, improved validation balanced accuracy and passed review. '+(t.witness?'One conjunction sufficed.':'The reversal required a rule with more than one conjunction.') : t.opposite?'A compliant rule can restore silence. But the best validation score after restoring silence was 72.9%, below the 75.4% required to match the incumbent.':'Every program in the audited language that preserves the active obligations must give the final answer.';
+ const left='<div><h3>'+cat[t.kind]+'</h3>'+table(['Program','Rule','Reply'],rows.map(([a,b,c])=>[a,'<code>'+b+'</code>',c]))+'<p class="source">'+(t.fullReceipt?'Release theorem · '+t.fullReceipt:'Archive episode · '+t.id)+'</p></div>';
+ const right='<aside><h3>'+outcome+'</h3><p>Recorded label · '+answer(t.actual)+'</p><p>'+reason+'</p></aside>';
+ get('changebody').innerHTML='<div class="title"><h3>Observation history</h3><span class="desc">'+Object.keys(vs[2].active).length+' protected answers in this record</span></div><div class="dots">'+w.split('.').map((x,i,steps)=>'<span class="token '+(i===steps.length-1?'end':'')+'">'+x+'</span>').join('')+'</div><div class="split">'+left+right+'</div>';
+ get('features').innerHTML=glossary(t.group.split('.')[0]);
+}
+function fillChanges(){
+ const id=groupBox.value;changeBox.replaceChildren();
+ const filtered=data.changes.map((t,i)=>[t,i]).filter(([t])=>t.group===id);
+ filtered.forEach(([t,i],j)=>option(changeBox,i,(j+1)+' of '+filtered.length+' · '+(t.new===t.actual?'Gain':'Loss')+' · '+t.id.slice(0,6)));
+ drawChange();
+}
+groupBox.onchange=fillChanges;changeBox.onchange=drawChange;
+get('inspect').onclick=()=>{groupBox.value=recordKey();fillChanges();go('reversal');groupBox.focus()};
+get('openmonitor').onclick=()=>{const [s,m,f]=groupBox.value.split('.');get('suite').value=s;get('model').value=m;get('fold').value=f;version=2;selectedMonitor();go('monitor');get('suite').focus()};
+const catOrder=['prefix','grammar_only','opposite_exists'];
+get('bar').innerHTML=catOrder.map((k,i)=>'<div style="flex:'+data.changes.filter(x=>x.kind===k).length+';background:var(--'+['sea','blue','muted'][i]+')"></div>').join('');
+fillChanges();
+</script>
+</body>
+</html>

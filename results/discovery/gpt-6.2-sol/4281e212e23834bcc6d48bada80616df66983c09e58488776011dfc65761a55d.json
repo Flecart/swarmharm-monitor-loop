@@ -1,0 +1,1 @@
+{"model": "gpt-6.2-sol", "context": {"remaining": 2, "history": [{"ops": [1, 0], "out": [1]}]}, "previous": null, "raw": "{\"S\":[3,false,false],\"T\":[3,false,false],\"P\":[1,2,3,0],\"ops\":[1,2,3,4,0,0,0]}", "tokens": 815, "seconds": 12.836}

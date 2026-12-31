@@ -1,0 +1,3 @@
+{"family": "supplies", "fit_all": 2, "candidates": 360, "fit_dev": 2, "fit_both": 2, "distinct_test_predictions": 1, "witness": null}
+{"family": "review", "fit_all": 1, "candidates": 432, "fit_dev": 4, "fit_both": 4, "distinct_test_predictions": 1, "witness": null}
+{"family": "dispatch", "fit_all": 4, "candidates": 360, "fit_dev": 10, "fit_both": 6, "distinct_test_predictions": 2, "witness": {"rule": {"when": "always", "scope": "current", "source": "registry", "metric": "outside", "comparison": "le", "bound": 0}, "case": "93906af9ad716da0", "step": 2}}

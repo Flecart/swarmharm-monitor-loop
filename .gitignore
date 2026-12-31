@@ -2,3 +2,10 @@ __pycache__/
 .lake/
 # live git repo the Lean monitors write into; a snapshot is in results/monitor-specs/
 /monitor-specs/
+/overleaf/
+
+# Independent working checkouts and transient pilot files
+/automated-formal-discovery/
+/report/guidebook-2026-12-29/overleaf/
+/results/.pilot.lock
+/results/pilot.log

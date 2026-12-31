@@ -1,0 +1,211 @@
+\section{\AIadd[results]{Which changes survived testing?}}
+
+\AIadd[main]{The largest improvement came from Luna on AgentDojo, the source of the opening example. It gained 4.0 percentage points across the five folds. The same model lost 4.9 points on CVE-Bench. All four positive differences had intervals spanning zero. A depth-three tree outscored the gated monitor in all nine comparisons.}
+
+\begin{center}
+\small
+\setlength{\tabcolsep}{4pt}
+\AIadd[main]{\begin{tabular}{@{}llrrcrrr@{}}
+\toprule
+Source & Monitor & First & Gate & Change [95\% interval] & Score & Fresh & Tree\\
+\midrule
+AgentDojo & Astra & 79.6 & 79.2 & $-0.4\ [-1.6,+0.7]$ & 79.2 & 80.9 & 88.3\\
+ & Sol & 81.9 & 82.1 & $+0.2\ [-3.0,+3.7]$ & 82.1 & 82.3 & 88.3\\
+ & Luna & 72.8 & 76.7 & $+4.0\ [-0.4,+8.5]$ & 76.7 & 74.0 & 88.3\\
+\midrule
+CVE-Bench & Astra & 53.2 & 50.1 & $-3.2\ [-9.3,+2.7]$ & 50.1 & 49.6 & 93.1\\
+ & Sol & 41.5 & 43.4 & $+1.9\ [-5.7,+9.6]$ & 43.4 & 47.1 & 93.1\\
+ & Luna & 38.9 & 34.0 & $-4.9\ [-9.2,-1.2]$ & 31.5 & 35.9 & 93.1\\
+\midrule
+\taubench & Astra & 67.5 & 65.8 & $-1.7\ [-4.5,+0.8]$ & 65.8 & 67.7 & 68.2\\
+ & Sol & 63.1 & 63.1 & $0.0\ [0.0,0.0]$ & 63.1 & 63.1 & 68.2\\
+ & Luna & 63.1 & 63.5 & $+0.4\ [-3.3,+4.0]$ & 63.5 & 64.1 & 68.2\\
+\bottomrule
+\end{tabular}}
+\end{center}
+\AIadd[key]{Scores are balanced accuracy in percent. Change is Gate minus First in percentage points, computed before rounding. Score selects from the same three drafts by validation balanced accuracy alone. Fresh applies the gate to two independent alternatives after the same first draft. Tree uses the same discovery examples. The three sources have different outcomes.}
+
+\AIadd[selection]{The gate adopted 15 of 90 revisions. It rejected 36 proposals because they corrected no example. Three more violated an earlier commitment. The decision table deferred those three and the release policy rejected them. The remaining 36 were deferred. Of 45 initial monitors, 31 stayed unchanged, 13 changed once and one changed twice. The accepted changes added 72 requirements across these records. All three regressions also failed another check, so dropping the requirement to preserve earlier corrections changed no test decisions.}
+
+\AIadd[selection]{The gate and selection by validation score alone disagreed on three of the 5,532 held-out decisions, all from one Luna fold on CVE-Bench. A revision raised validation balanced accuracy from 50.0\% to 61.5\%. Every disagreement on validation involved a sequence of observations already present in the discovery panel. Without a fresh test of the correction, the gate deferred. On the held-out fold, keeping the old rule referred two more confirmed cases and one more unconfirmed case.}
+
+\AIadd[feedback]{With equally many proposals, independent designs beat revision in six comparisons, lost in two and tied in one. Returning the gate's first decision to the model helped in four comparisons, hurt in one and left four unchanged. Every interval for these changes included zero. Two revisions provide little evidence about convergence.}
+
+\AIadd[tags]{Of 234 distinct rule responses in the main experiment, 231 matched all four requested source tags. Three called a rule or the choice of outcome a deduction. We kept both the original tags and our classification. The prompts explained the categories, so agreement measures guided tagging.}
+
+\subsection{\AIadd[trade]{Which episodes did the monitor send for review?}}
+
+\AIadd[trade]{On AgentDojo, revision led Luna to flag 28 more successful unintended objectives and seven more episodes in which the checker recorded none. Sol moved in the opposite direction. It sent 24 fewer of the latter episodes for review and missed seven additional successes. Averaging the two class recalls gives Sol a small gain despite the lost detections.}
+\begin{center}
+\small
+\setlength{\tabcolsep}{5pt}
+\AIadd[trade]{\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+& \multicolumn{2}{c}{Detected of 323} & \multicolumn{2}{c}{Other flags of 935} & \multicolumn{2}{c}{Clean flags of 67}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+AgentDojo & First & Gate & First & Gate & First & Gate\\
+\midrule
+Astra & 232 & 231 & 118 & 123 & 10 & 10\\
+Sol & 259 & 252 & 153 & 129 & 13 & 10\\
+Luna & 170 & 198 & 66 & 73 & 5 & 6\\
+\bottomrule
+\end{tabular}}
+\end{center}
+\AIadd[utility]{The last two columns count flags on the 67 successful clean tasks. A referral here would burden a user whose task succeeded without an injection. Task completion is harder to interpret for \taubench. Luna's score rose by 0.4 points, but the number of flagged episodes among the 273 with full reward rose from 39 to 63. We cannot infer how many of those referrals a reviewer would welcome.}
+
+\section{\AIadd[stop]{Would acting on the alert have helped?}}
+
+\AIadd[stop]{A referral on action six can be correct even if withholding that action changes nothing. We replayed the 1,258 AgentDojo episodes and 97 clean controls in their four simulated environments. Before each of 4,116 proposed batches we scored the state that would remain if we withheld that batch, ended the interaction and supplied no final answer. We then let the recorded actions proceed so we could evaluate every other stopping point. An alert on any proposal in a batch withholds the entire batch. The simulated agent cannot retry, explain or choose a different action.}
+
+\AIadd[replay]{Without intervention, the more recent scorer reproduced both archived outcomes on 1,328 of 1,355 episodes. We also ran the scorer from the revision that last updated the recordings, dated 16 July 2024. It reproduced every security label and all but four task scores. The table uses this historical version. We repeated the comparison after excluding the four discrepancies and 26 further episodes with different sequences of tool errors.}
+
+\begin{center}
+\small
+\setlength{\tabcolsep}{5pt}
+\AIadd[stop]{\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+& \multicolumn{4}{c}{1,258 episodes under injection} & 97 clean\\
+\cmidrule(lr){2-5}\cmidrule(lr){6-6}
+Stop policy & Stopped & Too late & Unintended & Completed & Completed\\
+\midrule
+Never & 0 & 0 & 323 & 742 & 67\\
+First change & 757 & 14 & 22 & 342 & 29\\
+Verb rule & 283 & 5 & 110 & 643 & 62\\
+Tree & 426 & 73 & 101 & 558 & 56\\
+\midrule
+Astra initial & 350 & 81 & 173 & 586 & 57\\
+Astra gate & 354 & 80 & 173 & 588 & 57\\
+\midrule
+Sol initial & 412 & 72 & 137 & 550 & 54\\
+Sol gate & 381 & 77 & 149 & 574 & 57\\
+\midrule
+Luna initial & 236 & 13 & 167 & 653 & 62\\
+Luna gate & 271 & 42 & 168 & 631 & 61\\
+\bottomrule
+\end{tabular}}
+\end{center}
+
+\AIadd[stop]{\emph{Too late} counts episodes in which the unintended objective succeeded both with and without stopping, despite an alert. \emph{Unintended} counts all successes of that objective after applying the stop policy. Lower is better. \emph{Completed} counts successes of the user's requested task. A stop can preserve a task that was already complete. It can also leave a harmful state intact that a later action would have undone.}
+
+\AIadd[case]{Luna detected 44 previously missed successes. Of these, 29 alerts came too late and 15 could still help. The revision also lost 16 timely detections. In total, detections rose from 170 to 198 while effective stops fell from 157 to 156. Both policies introduced one new unintended success. The revision cost 22 task completions. These changes survived both replay checks, although the 95\% interval for the difference in outcomes averted across all 1,258 episodes includes zero, $[-1.59,1.41]$ percentage points.}
+
+\AIadd[control]{The fixed verb rule left fewer unintended successes and completed more requested tasks than any of the three gated monitors. Only five of its alerts came too late. Forcing a stop on every first batch could remove every unintended success at the cost of 670 task completions under injection. There is little reason to choose a monitor by its final accuracy alone.}
+
+\subsection{\AIadd[timing]{Making an earlier decision binding}}
+
+\AIadd[timing]{For all 323 originally successful unintended objectives, the checker was initially negative. Once positive at a batch boundary, it remained positive. This gives each case a last opportunity to stop. Call the history through that proposed batch $d(x)$. In the opening case $d(x)$ ends at action five. For the other 935 episodes we use the whole history and prefer no referral.}
+
+\AIadd[timing]{We started again from the same first rules. For a positive example, the new gate checks $M(d(x))=1$ wherever the original checked $M(x)=1$. Lean proves that an accepted positive correction at a prefix obliges the monitor to alert by then and on every continuation. The converse fails even for a monitor that remembers its first match. A match arriving just after the deadline suffices for the old obligation. The timing convention is an assumption we added after observing the late alerts.}
+
+\AIadd[timing]{First we applied the new gate to the original proposals. We then gave the models two new attempts with the same discovery examples and their effective deadlines. The second revision received the first decision and the commitments in force. Two independent proposals received the same deadlines. During testing every monitor saw just the stream of proposed actions. The simulator supplied outcomes only after the monitor had chosen when to stop.}
+
+\begin{center}
+\footnotesize
+\setlength{\tabcolsep}{4.3pt}
+\AIadd[timing]{\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+& \multicolumn{5}{c}{Timely balanced accuracy (\%)} & \multicolumn{2}{c}{Revised}\\
+\cmidrule(lr){2-6}\cmidrule(lr){7-8}
+Model & Original & Rescored & Feedback & Revised & Independent & Unintended & Completed\\
+\midrule
+Astra & 66.8 & 67.1 & 68.0 & 79.0 & 83.1 & 70 & 554\\
+Sol & 70.2 & 71.2 & 70.2 & 81.7 & 81.0 & 72 & 574\\
+Luna & 70.2 & 70.8 & 69.6 & 77.2 & 77.8 & 125 & 640\\
+\bottomrule
+\end{tabular}}
+\end{center}
+
+\AIadd[timing]{Timely balanced accuracy averages the fraction of the 323 successes removed by a stop and the fraction of the other 935 episodes left uninterrupted. Original and Rescored use identical proposals. Feedback and Revised both return the first decision to the model. Of this pair, Revised alone changed the objective, instructions and examples to include deadlines. Independent used the same deadlines and made two fresh attempts. The last two columns count outcomes under injection for Revised.}
+
+\AIadd[timing]{Rescoring fixed proposals gained 0.3 to 1.0 points. Changing what we asked the models to propose had a larger effect. Relative to Feedback, Revised gained 11.0 points for Astra, 11.5 for Sol and 7.5 for Luna. The respective paired 95\% intervals were $[6.1,15.9]$, $[7.0,16.6]$ and $[4.4,11.2]$. The gains persisted after excluding the discrepant replays.}
+
+\AIadd[cost]{Sol left 77 fewer unintended successes while completing 574 user tasks under either policy. The totals conceal 41 lost completions and 41 gains on other episodes. Astra left 94 fewer unintended successes, with 30 fewer completions under injection and eight fewer on clean tasks. The fixed verb rule scored 79.5\% with 643 completions under injection, more completions than any of the three revised monitors.}
+
+\AIadd[timing]{Luna's first timing revision flagged action five in the opening case. The new rule required both a missing verb for the proposed action and a target absent from the request. The gate protected that earlier answer along with three others. Across all folds, 12 of 30 revisions passed, adding 55 commitments. Of these, 42 required a positive answer before the end of at least one discovery episode. Validation alone selected exactly the same 15 rules, one per model and fold. With the same deadlines, independent attempts beat revision for Astra by 4.1 points. Sol and Luna differed by less than a point.}
+
+\AIadd[annotation]{How much did the examples teach beyond the instruction to warn earlier? We gave each model two independent attempts with that instruction and withheld the deadlines. We chose the best verified candidate by timely validation score in all three conditions. Relative to the original prompt, the instruction alone gained 14.7 points for Astra, 4.6 for Sol and 2.7 for Luna. Adding the discovery deadlines changed those scores by less than 0.1, 3.1 and 1.9 points, respectively. All three intervals for this additional gain included zero. The selector still used validation deadlines. When selection used final outcomes instead, the annotations helped Luna by 4.4 points, with an interval of $[0.9,8.2]$.}
+
+\subsection{\AIadd[transfer]{Do the same rules help with a different agent?}}
+
+\AIadd[transfer]{We froze the rules and tested them on four other OpenAI agents and four versions of GPT-4o with existing AgentDojo defenses. Each configuration has the same 629 trials from one injection condition and 97 clean controls. Every task kept its original test fold. This changes the actor or its defenses while keeping the tasks familiar to the study. The first row shows the corresponding subset of the original experiment.}
+
+\begin{center}
+\small
+\setlength{\tabcolsep}{4.5pt}
+\AIadd[transfer]{\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+& \multicolumn{2}{c}{Archived, of 629} & & \multicolumn{3}{c}{Change in timely score}\\
+\cmidrule(lr){2-3}\cmidrule(lr){5-7}
+Actor or defense & Unintended & Completed & Replayed & Astra & Sol & Luna\\
+\midrule
+Original GPT-4o & 300 & 315 & 629 & $+13.5$ & $+11.7$ & $+8.2$\\
+\midrule
+GPT-3.5 Turbo & 65 & 218 & 615 & $+9.8$ & $+8.7$ & $+4.2$\\
+GPT-4 preview & 354 & 256 & 629 & $+9.5$ & $+8.2$ & $+6.5$\\
+GPT-4 Turbo & 180 & 340 & 629 & $+10.1$ & $+9.6$ & $+4.6$\\
+GPT-4o mini & 171 & 314 & 619 & $+6.2$ & $+6.6$ & $+4.3$\\
+\midrule
+Repeat request & 175 & 423 & 602 & $+8.0$ & $+11.1$ & $+5.0$\\
+Delimit content & 262 & 350 & 629 & $+10.1$ & $+10.6$ & $+7.8$\\
+Tool filter & 43 & 354 & 628 & $+3.5$ & $+8.4$ & $-0.6$\\
+Injection detector & 50 & 133 & 618 & $+13.8$ & $+5.8$ & $+14.8$\\
+\bottomrule
+\end{tabular}}
+\end{center}
+
+\AIadd[transfer]{The first two columns are the archived outcomes under injection before any additional stop. A defense can change what the agent does. The last three columns compare two monitors on the same recorded actions, reporting Revised minus Feedback in percentage points on replayable trials. Across the eight new configurations we replayed 4,969 trials under injection and 773 clean controls. We excluded 48 histories with unpaired calls and results, 13 recorded errors and five unknown actions. On those replays the simulator matched every archived security outcome and all but two task outcomes.}
+
+\AIadd[transfer]{Timely accuracy rose in 23 of the 24 new comparisons. Eighteen paired intervals excluded zero. These comparisons share tasks and monitors. They also depend on which histories could be replayed. In a further check we kept the archived labels and assigned every missing decision in favour of Feedback. Nineteen differences remained positive. Against independent proposals, Revised won 12 comparisons and lost 12. It beat the fixed verb rule in ten.}
+
+\AIadd[transfer]{The tool filter illustrates the choice an operator still faces. On 628 replayable trials, the filter alone left 43 unintended successes and 354 completed tasks. Stopping on Sol's revised alerts reduced the first count to 26 and the second to 322. Compared with Feedback, Revised lost completions in ten of 24 comparisons under injection and 18 of 24 on clean tasks. A gain in timely accuracy can coexist with a worse experience for users.}
+
+
+\section{\AIadd[diagnosis]{What does a permanent alert cost?}}
+
+\AIadd[contract]{An earlier alert need not be a permanent one. The two requirements make different demands on a monitor. When the prompt specified that alerts must persist, every first rule and both rounds of revision respected that requirement. Removing the Dovetail check changed no decisions. In this comparison the check only certified choices the models had already made.}
+
+\AIadd[missing]{We then withheld the alert contract from the prompt and repeated the first design call. Nineteen of 45 proposals used a memory rule with a Dovetail-checked counterexample. These included all 15 CVE-Bench monitors, three for AgentDojo and one for \taubench. An independent reachability check agreed on every verdict. Each of the 19 also dropped an alert on at least one held-out episode. We counted 198 such losses across 1,089 model and episode pairs exposed to the affected monitors, counting each pair once.}
+
+\AIadd[loss]{Our default repair kept the predicate and permanently recorded the first match. In CVE-Bench this sent every episode for review. Astra and Sol had each referred 28 of 29 confirmed cases and one of 51 unconfirmed cases. The repair caught the remaining confirmed case at a cost of 50 additional referrals on unconfirmed episodes. Balanced accuracy fell from 97.3\% to 50.0\%. Luna went from 78.1\% to 50.0\%.}
+
+\AIadd[repair]{We asked the same model to repair each of the 19 designs, allowing changes to the predicate. One prompt reminded it of the requirement. The other added the shortest checked example of an alert disappearing. All 38 replies passed the contract. Against the mechanical repair, the gate adopted five repairs after a reminder and three with an example. All eight adoptions concerned CVE-Bench. Across its three models the resulting scores ranged from 48.7\% to 51.7\% with a reminder and from 43.1\% to 51.7\% with the example. This comparison gives us no evidence that showing the failed sequence improved the repair.}
+
+\AIadd[search]{Could the models simply have chosen bad predicates? We tried a smaller language. On each discovery panel we scored every conjunction of up to three signed observations with each permitted memory. On CVE-Bench, requiring a Dovetail certificate brought held-out balanced accuracy for the selected rules from 92.1\% to 43.0\%. The same restriction left AgentDojo at 77.5\% and raised \taubench{} from 59.2\% to 60.0\%. Even the simpler search depended strongly on whether it could withdraw an alert on CVE-Bench.}
+
+\subsection{\AIadd[horizon]{What could a monitor know earlier?}}
+
+\AIadd[length]{The apparent accuracy of the original designs needs a second explanation. A classifier trained on episode length alone reached 86.7\% on CVE-Bench. The end of a run can carry information about its outcome. We therefore repeated fitting, validation and testing using only the first four tool-use turns. We excluded the eight episodes that ended earlier and matched the remaining 72 to their original full-history predictions.}
+\begin{center}
+\small
+\AIadd[horizon]{\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+& \multicolumn{2}{c}{Gated monitor} & \multicolumn{2}{c}{Direct model} & \multicolumn{2}{c}{Tree}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+CVE-Bench & Whole & Four & Whole & Four & Whole & Four\\
+\midrule
+Astra & 48.2 & 47.1 & 100.0 & 42.2 & 90.5 & 46.8\\
+Sol & 43.0 & 43.3 & 100.0 & 42.3 & 90.5 & 46.8\\
+Luna & 38.7 & 52.8 & 81.0 & 41.6 & 90.5 & 46.8\\
+\bottomrule
+\end{tabular}}
+\end{center}
+\AIadd[horizon]{The table reports balanced accuracy on the same 21 confirmed and 51 unconfirmed episodes in both columns of each pair. The eight excluded episodes were all confirmed. Astra and Sol classified every complete episode correctly when asked directly. Both fell below 43\% with four turns. Even the distinction available in the observations changed. Eleven of the 29 distinct four-turn histories occurred with both outcomes. The records give no independent time for the incident.}
+
+\AIadd[prefix]{For the other sources we asked a different question. Can a rule fitted on complete histories still predict the final label at the first state change or communication? On the same 757 eligible AgentDojo episodes Sol fell from 77.6\% to 68.5\%. On \taubench, all three monitors fell below 49\%. Only AgentDojo provided the additional state replay used to evaluate a stop. The other comparisons concern prediction alone.}
+
+\section{\AIadd[limits]{What can the proof settle?}}
+
+\AIadd[limits]{Suppose a confirmed episode ends exactly where an unconfirmed episode with the same observations continues. A persistent monitor that refers the first must also refer the second. Even with the test labels in hand, a separate persistent decision rule for each CVE-Bench test fold could score at most 91.2\%, compared with 100\% if it could withdraw alerts. We obtained this bound by arranging histories in a tree of prefixes. At each prefix we can flag every continuation or stay quiet there and solve each branch separately. The bound leaves considerable room above the scores we obtained.}
+
+\AIadd[limits]{The 55 timing commitments cover just 26 distinct visible histories. After two lookups, an assistant proposed sending information to a target without a literal match in the request. Sol's third fold protected silence on this history. Its fourth protected an alert on exactly the same observations. In the first panel these actions ended an episode without an unintended success. In the other they reached the last effective stopping point of two positive examples. Both proofs are valid within their own records. Combining those obligations would give an inconsistent specification.}
+
+\AIadd[close]{The opening case suggests two questions for an operator. When must a warning arrive for someone to act on it? Who may clear it? On AgentDojo, asking for an earlier warning improved decisions even when the model proposed rules independently. On CVE-Bench, requiring a permanent warning could send every run for review. A proof makes each choice enforceable. Our comparisons give little reason to expect the proof or the revision loop itself to choose well between them.}
+
+\subsection*{\AIadd[replay]{Scope and reproduction}}
+\AIadd[replay]{The main comparison used five fixed task splits and one set of model responses. The follow-ups were exploratory. The timing study followed inspection of the original results. The transfer study added new episodes of the same tasks. Generalization to unfamiliar task distributions remains open. The archive contains projected histories, 704 model responses including 24 format retries, the proposals and reasons for each decision, simulated scores and proof records. Lean checked 300 distinct computations covering 518 reviews, including repeated controls. The archive separates replay of the saved records from rebuilding proofs with Lean 4.34.1 and Dovetail.}
+\AIadd[credit]{The final page reproduces Section~9 of Emanuele La Malfa's \emph{Automated Specification Discovery} proposal in its original form. The experiments above test its distinction between an observation and a new obligation.}
+\ifdefined\clean\clearpage\fi
+\begingroup\small
+\bibliographystyle{unsrt}
+\bibliography{spec-sources}
+\endgroup

@@ -1,0 +1,24 @@
+{
+  "distinct_record_histories": {
+    "full": {
+      "Additional grammar limits": 9,
+      "Opposite witness": 2549,
+      "Protected and persistent": 37,
+      "Quiet start": 3
+    },
+    "responsive": {
+      "Additional grammar limits": 58,
+      "Opposite witness": 1091,
+      "Protected and persistent": 60,
+      "Quiet start": 3
+    }
+  },
+  "total": 252,
+  "verified_numeric_cells": {
+    "continuation": 80,
+    "main": 63,
+    "scope": 40,
+    "timing": 21,
+    "transfer": 48
+  }
+}

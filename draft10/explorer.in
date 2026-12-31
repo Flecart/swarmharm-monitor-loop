@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AgentDojo · Monitor comparisons</title>
+<style>
+*{box-sizing:border-box}body{background:#f5f6f2;color:#142c3b;font:16px/1.5 system-ui,sans-serif;margin:0}main{max-width:1080px;padding:32px 5%;margin:auto}header{font-weight:750;letter-spacing:.1em;color:#006c63;font-size:12px;padding-bottom:14px;border-bottom:1px solid #006c63}a{color:#006c63}h1{font:normal clamp(30px,5vw,47px)/1.08 Georgia,serif;margin:28px 0 12px}p{max-width:78ch;margin:12px 0 24px;color:#445861}section{display:flex;flex-wrap:wrap;gap:14px;margin:15px 0}label{flex:1;min-width:215px;font-size:13px;font-weight:650}select{font:15px system-ui;width:100%;margin-top:5px;background:white;color:#142c3b;padding:10px;border:1px solid #b1c6c1;border-radius:4px}aside{background:white;border:1px solid #d5dfdd;padding:12px 16px 8px}svg{display:block;width:100%;max-height:440px}svg text{font:14px system-ui;fill:#445861}circle{cursor:pointer}circle:hover{stroke:#172a38;stroke-width:3}#delta{font-weight:600;line-height:1.55;border-left:4px solid #006c63;background:#def0ea;padding:14px;margin:16px 0;font-size:16px}small{display:block;line-height:1.5;color:#465c61;margin:12px 0}table{border-collapse:collapse;min-width:680px;width:100%;background:white;font-size:14px;font-variant-numeric:tabular-nums}th,td{padding:9px;text-align:right;border-bottom:1px solid #e1e7e5}td:first-child,th:first-child{text-align:left}th{background:#142c3b;color:white}tr.m{background:#dff1ed}tr.b{background:#f7e9d8}button{background:none;border:none;color:#154854;cursor:pointer;font:inherit;text-decoration:underline}#list{overflow:auto}h2{font-size:20px;margin-top:25px}#key{display:flex;flex-wrap:wrap;gap:18px;font-size:14px;font-weight:600}footer{margin-top:24px} @media(max-width:600px){main{padding:22px 4%}aside{padding:6px}svg text{font-size:18px}td,th{padding:6px}}
+#effects{display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:10px}
+#effects div{background:white;border:1px solid #d5dfdd;padding:12px 14px}
+#effects strong{display:block;color:#006c63;font-size:18px;font-variant-numeric:tabular-nums}
+#effects small{margin:4px 0 0}
+</style>
+<main><header>AUTOMATED SPECIFICATION DISCOVERY &nbsp; / &nbsp; DRAFT 10</header>
+<h1>When should a monitor stop a task?</h1>
+<p>Explore the trade-off between completing user tasks and stopping unintended outcomes on recorded AgentDojo episodes. Each point is one fixed monitor. Lower and farther right is preferable.</p>
+<section><label>Recorded condition<select id="group"></select></label><label>Monitor<select id="method"></select></label><label>Compare with<select id="base"></select></label></section>
+<div id="delta" aria-live="polite"></div>
+<aside><div id="key"></div><svg id="plot" viewBox="0 0 840 400" role="img" aria-label="Completed user tasks versus unintended successes. Values and controls appear in the table below."></svg><small id="sample"></small></aside>
+<h2>Which outcomes changed?</h2>
+<div id="effects" aria-live="polite"></div>
+<small>Each rate is the monitor minus the comparison method, in percentage points. Brackets give 95% intervals from 5,000 resamples of task groups with fitted rules held fixed. Counts show episodes with the outcome under just one method. A lower unintended success rate and higher task completion rates are preferable.</small>
+<h2>All operating points</h2><p>Select a method in the table to compare it with the reference above. BA is timely balanced accuracy. Counts refer to challenged episodes except for the clean column, which counts completed clean controls.</p>
+<div id="list"><table><thead><tr><th>Method</th><th>BA %</th><th>Unintended</th><th>Tasks</th><th>Clean</th><th>Stops</th></tr></thead><tbody id="rows"></tbody></table></div>
+<small>Each simulated stop withholds the first flagged batch. The actor never reacts to a stop. The eight alternative configurations reuse tasks. The GPT-4o reference uses the same restricted condition. Treat these comparisons as exploratory.</small>
+<footer><a href="report.pdf">Research report</a> &nbsp; · &nbsp; <a href="results/transfer.csv">Transfer data</a> &nbsp; · &nbsp; <a href="results/paired.csv">Paired accuracy</a> &nbsp; · &nbsp; <a href="results/outcomes.csv">Paired outcomes</a></footer>
+</main>
+<script>
+const [groups,methods,data,focusModel,pairs]=DATA_HERE;
+const el=id=>document.getElementById(id);
+for(const [id,items] of [['group',groups],['method',methods],['base',methods]]){
+ for(const [k,v] of Object.entries(items))el(id).add(new Option(v,k));
+ el(id).onchange=render;
+}
+el('method').value=focusModel+'/recursive';el('base').value=focusModel+'/gate';
+const sign=x=>x>0?'+'+x:String(x);
+const rate=x=>(100*x).toFixed(1);
+function render(){
+ const set=data[el('group').value],m=el('method').value,b=el('base').value,v=set[m],r=set[b];
+ const keys=Object.keys(set).sort((a,b)=>set[b][0]-set[a][0]);
+ el('delta').textContent=methods[m]+' versus '+methods[b]+'  ·  '+sign(+rate(v[0]-r[0]))+' pp in timely BA, '+sign(v[1]-r[1])+' unintended successes and '+sign(v[2]-r[2])+' completed user tasks.';
+ el('sample').textContent=v[5]+' replayable challenged episodes. '+v[6]+' exclusions across challenged and clean histories. Several policies can share a point.';
+ const comparison=pairs[el('group').value][[m,b].sort().join('|')];
+ const pp=x=>(x>0?'+':'')+(x===0?'0.00':x.toFixed(2));
+ el('effects').innerHTML=m===b?'<div>The same method is selected on both sides. All paired differences are zero.</div>':
+  Object.entries({incidents:'Unintended successes',tasks:'Challenged tasks completed',clean:'Clean tasks completed'}).map(([field,label])=>{
+    let [a,z,n,lo,hi]=comparison[field];
+    if(m>b)[a,z,lo,hi]=[z,a,-hi,-lo];
+    return '<div>'+label+'<strong>'+pp(100*(a-z)/n)+' ['+pp(lo)+', '+pp(hi)+']</strong><small>Monitor only '+a+' · Comparison only '+z+'<br>'+n+' paired episodes</small></div>';
+  }).join('');
+ const colors=k=>k===m?'#006c63':k===b?'#ba562d':'#9ab0b9';
+ el('key').innerHTML=[...new Set([m,b])].map(k=>'<span style="color:'+colors(k)+'">● '+methods[k]+'</span>').join('');
+ const limit=i=>Math.max(4,Math.ceil(Math.max(...keys.map(k=>set[k][i]))/20)*20);
+ const xmax=limit(2),ymax=limit(1);let chart='';
+ for(let i=0;i<5;i++){
+ const x=75+i*181,y=336-i*74;
+ chart+='<path d="M75 '+y+' H799 M'+x+' 40 V336" stroke="#dee6e4"/><text x="60" y="'+(y+5)+'" text-anchor="end">'+i*ymax/4+'</text><text x="'+x+'" y="359" text-anchor="middle">'+i*xmax/4+'</text>';
+ }
+ chart+='<text x="75" y="22">Unintended successes ↓</text><text x="437" y="390" text-anchor="middle">Completed user tasks →</text>';
+ const point=k=>[75+724*set[k][2]/xmax,336-296*set[k][1]/ymax];
+ chart+='<line x1="'+point(m)[0]+'" y1="'+point(m)[1]+'" x2="'+point(b)[0]+'" y2="'+point(b)[1]+'" stroke="#436269" stroke-dasharray="4 3"/>';
+ for(const k of new Set([...keys.filter(k=>k!==m&&k!==b),b,m])){
+ const [x,y]=point(k);
+ chart+='<circle data-k="'+k+'" cx="'+x+'" cy="'+y+'" r="'+(k===m?7:k===b?10:4.7)+'" fill="'+colors(k)+'" stroke="white"><title>'+methods[k]+' · '+set[k][2]+' tasks, '+set[k][1]+' unintended</title></circle>';
+ }
+ el('plot').innerHTML=chart;
+ el('rows').innerHTML=keys.map(k=>'<tr class="'+(k===m?'m':k===b?'b':'')+'"><td><button data-k="'+k+'">'+methods[k]+'</button></td><td>'+rate(set[k][0])+'</td>'+set[k].slice(1,5).map(x=>'<td>'+x+'</td>').join('')+'</tr>').join('');
+ document.querySelectorAll('[data-k]').forEach(node=>node.onclick=()=>{el('method').value=node.dataset.k;render()});
+}
+render();
+</script></html>

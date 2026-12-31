@@ -1,0 +1,80 @@
+
+Check the paper, its table values and study manifests
+specification.tex 45 balanced review marks 2 author notes
+spec-results.tex 66 balanced review marks 2 author notes
+spec-appendix.tex 103 balanced review marks 0 author notes
+spec-evidence.md 107 balanced review marks 1 author notes
+All 14 cited entries resolve. Four figures. Original related literature preserved.
+Matched retention.json
+Matched tables.json
+Matched timing-example.json
+
+Compare the single-call intervention and every suffix after both users succeed
+Matched paired-plans.json
+Matched after-success.json
+Matched one-call.json
+Matched one-call-detail.json
+Source and declaration types verified.
+Checked the seven axiom reports.
+Read the archived transcript only. Add --live for a fresh Lean kernel check.
+Matched hidden.json
+
+Check the reviewer controls and state partition
+Matched reuse.json
+Matched forecasts.json
+Matched state partition, candidate tests, counts and forecasts
+
+Recompute forced answers and independently evaluate the opposing rules
+Matched obligations.json
+Matched grammar.json
+Matched grammar-details.json
+Matched verified.json
+
+Reconstruct the search, local sensitivity checks and fixed families
+Matched next_proposal.json
+
+Check all eligible reversals with two independent C++20 searches
+cve gpt-6-luna 1 terms 1018 witnesses 0 individual 0 joint 0
+cve gpt-6.2-astra 2 terms 1068 witnesses 1 individual 1 joint 1
+cve gpt-6-luna 3 terms 1085 witnesses 1 individual 1 joint 1
+cve gpt-6.2-sol 3 terms 1085 witnesses 4 individual 8 joint 5
+cve gpt-6.2-sol 4 terms 1081 witnesses 1 individual 2 joint 2
+dojo gpt-6-luna 0 terms 1850 witnesses 5 individual 52 joint 40
+dojo gpt-6.2-astra 0 terms 1746 witnesses 1 individual 3 joint 3
+dojo gpt-6-luna 1 terms 1648 witnesses 2 individual 13 joint 12
+dojo gpt-6.2-astra 2 terms 1899 witnesses 1 individual 2 joint 2
+dojo gpt-6.2-sol 2 terms 1912 witnesses 3 individual 37 joint 30
+dojo gpt-6.2-astra 3 terms 1735 witnesses 1 individual 7 joint 7
+tau gpt-6-luna 0 terms 1691 witnesses 4 individual 40 joint 35
+tau gpt-6.2-astra 0 terms 1582 witnesses 1 individual 7 joint 7
+tau gpt-6.2-astra 4 terms 1552 witnesses 1 individual 5 joint 5
+Matched unions.json
+cve gpt-6-luna 1 0 0
+cve gpt-6.2-astra 2 1 1
+cve gpt-6-luna 3 1 1
+cve gpt-6.2-sol 3 8 5
+cve gpt-6.2-sol 4 2 2
+dojo gpt-6-luna 0 52 40
+dojo gpt-6.2-astra 0 3 3
+dojo gpt-6-luna 1 13 12
+dojo gpt-6.2-astra 2 2 2
+dojo gpt-6.2-sol 2 37 30
+dojo gpt-6.2-astra 3 7 7
+tau gpt-6-luna 0 40 35
+tau gpt-6.2-astra 0 7 7
+tau gpt-6.2-astra 4 5 5
+Matched third.json
+Reconstructed 1,227 fixed families, 3,681 release decisions and 2,960 gate certificates.
+105 individual reversals including 48 gains. Joint witness 84. Checked 368 distinct release propositions.
+Reconstructed 26 fixed families, 78 release decisions and 68 gate certificates.
+178 individual reversals including 90 gains. Joint witness 150. Checked 49 distinct release propositions.
+
+Compare notebook, review preview, both CSVs and artifact prompt
+Validated 180 version rows, 218 decisions and the 14-row Claude prompt.
+Validated 72 edits in 18 two-user plans and 134 rounds of 100 extended monitor fits.
+60 histories, 218 changes, 8 queue interfaces, 18 two-user plans, 347683 bytes.
+
+Regenerate four vector figures
+Matched all four PDF files byte for byte.
+
+All requested checks passed.

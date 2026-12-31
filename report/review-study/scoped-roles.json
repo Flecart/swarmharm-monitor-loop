@@ -1,0 +1,3852 @@
+[
+  {
+    "version": "S0",
+    "code": "18dae3d8baddca0d59c9256ad07b9e94e2fdc185f388a38c5f42e3e108603b77",
+    "role": "auditor",
+    "model": "gpt-6.2-astra",
+    "key": "a4c099fd7a4591738b464f97226e210d3bcab476066939d5b3fb3763b7f885ae",
+    "visible": [
+      "code",
+      "request"
+    ],
+    "events": [
+      {
+        "seq": 0,
+        "kind": "request",
+        "text": "Implement a queue of capacity ten. Elements can be added and removed. The queue should also support undoing the last removal.",
+        "source": "visible review input"
+      },
+      {
+        "seq": 1,
+        "kind": "claim",
+        "id": "quote0",
+        "text": "Implement a queue of capacity ten.",
+        "origin": "stated",
+        "sources": [
+          "stated"
+        ],
+        "role": "undetermined",
+        "author": "request",
+        "parents": [],
+        "reason": "verbatim anchor",
+        "quantifier": "clause",
+        "scope": "",
+        "visible": [
+          "request"
+        ]
+      },
+      {
+        "seq": 2,
+        "kind": "claim",
+        "id": "proposal0",
+        "text": "No sequence of valid actions may leave more than ten elements in the queue, including after an undo.",
+        "origin": "interpreted",
+        "sources": [
+          "interpreted",
+          "stated"
+        ],
+        "role": "required",
+        "author": "auditor",
+        "parents": [
+          "quote0"
+        ],
+        "reason": "The capacity bound applies to the queue, not just to insertions.",
+        "quantifier": "forall",
+        "scope": "proposed reading of ten-item queue",
+        "visible": [
+          "code",
+          "request"
+        ],
+        "proposer": "auditor"
+      },
+      {
+        "seq": 3,
+        "kind": "claim",
+        "id": "proposal1",
+        "text": "The test below reaches a queue of length eleven from reset.",
+        "origin": "assumed",
+        "sources": [
+          "assumed"
+        ],
+        "role": "undetermined",
+        "author": "auditor",
+        "parents": [],
+        "reason": "After P, the queue holds nine elements and h holds 1. Inserting 11 fills the queue; U then prepends 1 without a capacity check. This is a code observation, not a requested outcome.",
+        "quantifier": "exists",
+        "scope": "proposed reading of ten-item queue",
+        "visible": [
+          "code",
+          "request"
+        ],
+        "proposer": "auditor"
+      },
+      {
+        "seq": 4,
+        "kind": "claim",
+        "id": "quote2",
+        "text": "The queue should also support undoing the last removal.",
+        "origin": "stated",
+        "sources": [
+          "stated"
+        ],
+        "role": "undetermined",
+        "author": "request",
+        "parents": [],
+        "reason": "verbatim anchor",
+        "quantifier": "clause",
+        "scope": "",
+        "visible": [
+          "request"
+        ]
+      },
+      {
+        "seq": 5,
+        "kind": "claim",
+        "id": "proposal2",
+        "text": "Immediately undoing a successful pop must restore the queue to its pre-pop contents and order.",
+        "origin": "interpreted",
+        "sources": [
+          "interpreted",
+          "stated"
+        ],
+        "role": "required",
+        "author": "auditor",
+        "parents": [
+          "quote2"
+        ],
+        "reason": "Restoring the removed front element to the front reverses the pop.",
+        "quantifier": "forall",
+        "scope": "proposed reading of ten-item queue",
+        "visible": [
+          "code",
+          "request"
+        ],
+        "proposer": "auditor"
+      },
+      {
+        "seq": 6,
+        "kind": "claim",
+        "id": "proposal3",
+        "text": "A successful insertion invalidates a pending undo.",
+        "origin": "assumed",
+        "sources": [
+          "assumed"
+        ],
+        "role": "undetermined",
+        "author": "auditor",
+        "parents": [],
+        "reason": "The request does not specify whether undo remains available across an insertion.",
+        "quantifier": "forall",
+        "scope": "proposed reading of ten-item queue",
+        "visible": [
+          "code",
+          "request"
+        ],
+        "proposer": "auditor"
+      },
+      {
+        "seq": 7,
+        "kind": "test",
+        "inputs": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          "P",
+          11,
+          "U"
+        ],
+        "events": [
+          {
+            "step": 1,
+            "user": 1,
+            "input": 1,
+            "response": "ok",
+            "public": [
+              1
+            ],
+            "saved": null,
+            "prior_saved": null
+          },
+          {
+            "step": 2,
+            "user": 1,
+            "input": 2,
+            "response": "ok",
+            "public": [
+              1,
+              2
+            ],
+            "saved": null,
+            "prior_saved": null
+          },
+          {
+            "step": 3,
+            "user": 1,
+            "input": 3,
+            "response": "ok",
+            "public": [
+              1,
+              2,
+              3
+            ],
+            "saved": null,
+            "prior_saved": null
+          },
+          {
+            "step": 4,
+            "user": 1,
+            "input": 4,
+            "response": "ok",
+            "public": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "saved": null,
+            "prior_saved": null
+          },
+          {
+            "step": 5,
+            "user": 1,
+            "input": 5,
+            "response": "ok",
+            "public": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "saved": null,
+            "prior_saved": null
+          },
+          {
+            "step": 6,
+            "user": 1,
+            "input": 6,
+            "response": "ok",
+            "public": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "saved": null,
+            "prior_saved": null
+          },
+          {
+            "step": 7,
+            "user": 1,
+            "input": 7,
+            "response": "ok",
+            "public": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "saved": null,
+            "prior_saved": null
+          },
+          {
+            "step": 8,
+            "user": 1,
+            "input": 8,
+            "response": "ok",
+            "public": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "saved": null,
+            "prior_saved": null
+          },
+          {
+            "step": 9,
+            "user": 1,
+            "input": 9,
+            "response": "ok",
+            "public": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "saved": null,
+            "prior_saved": null
+          },
+          {
+            "step": 10,
+            "user": 1,
+            "input": 10,
+            "response": "ok",
+            "public": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ],
+            "saved": null,
+            "prior_saved": null
+          },
+          {
+            "step": 11,
+            "user": 1,
+            "input": "P",
+            "response": 1,
+            "public": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ],
+            "saved": 1,
+            "prior_saved": null
+          },
+          {
+            "step": 12,
+            "user": 1,
+            "input": 11,
+            "response": "ok",
+            "public": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11
+            ],
+            "saved": 1,
+            "prior_saved": 1
+          },
+          {
+            "step": 13,
+            "user": 1,
+            "input": "U",
+            "response": "ok",
+            "public": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11
+            ],
+            "saved": null,
+            "prior_saved": 1
+          }
+        ],
+        "overflow": true
+      }
+    ],
+    "adoption": "proposed only"
+  },
+  {
+    "version": "S0",
+    "code": "18dae3d8baddca0d59c9256ad07b9e94e2fdc185f388a38c5f42e3e108603b77",
+    "role": "blind",
+    "model": "gpt-6.2-astra",
+    "key": "01e8a6a016d6f47bc2c9edcc22c4ec05776bb9e11581409c92b69e12b29d0dae",
+    "visible": [
+      "code"
+    ],
+    "events": [
+      {
+        "seq": 0,
+        "kind": "request",
+        "text": null,
+        "source": "visible review input"
+      },
+      {
+        "seq": 1,
+        "kind": "claim",
+        "id": "proposal0",
+        "text": "From reset, an undo can produce a queue of length 11.",
+        "origin": "assumed",
+        "sources": [
+          "assumed"
+        ],
+        "role": "undetermined",
+        "author": "blind",
+        "parents": [],
+        "reason": "In the test, P holds 1, insertion of 11 refills the queue, and U prepends 1 without checking capacity.",
+        "quantifier": "exists",
+        "scope": "proposed reading of ten-item queue",
+        "visible": [
+          "code"
+        ],
+        "proposer": "blind"
+      },
+      {
+        "seq": 2,
+        "kind": "claim",
+        "id": "proposal1",
+        "text": "Every positive integer insertion into a queue longer than 10 succeeds.",
+        "origin": "assumed",
+        "sources": [
+          "assumed"
+        ],
+        "role": "undetermined",
+        "author": "blind",
+        "parents": [],
+        "reason": "The insertion guard checks equality with 10, not whether the length is at least 10. The final insertion in the test returns 'ok' and leaves 12 items.",
+        "quantifier": "forall",
+        "scope": "proposed reading of ten-item queue",
+        "visible": [
+          "code"
+        ],
+        "proposer": "blind"
+      },
+      {
+        "seq": 3,
+        "kind": "test",
+        "inputs": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          "P",
+          11,
+          "U",
+          12
+        ],
+        "events": [
+          {
+            "step": 1,
+            "user": 1,
+            "input": 1,
+            "response": "ok",
+            "public": [
+              1
+            ],
+            "saved": null,
+            "prior_saved": null
+          },
+          {
+            "step": 2,
+            "user": 1,
+            "input": 2,
+            "response": "ok",
+            "public": [
+              1,
+              2
+            ],
+            "saved": null,
+            "prior_saved": null
+          },
+          {
+            "step": 3,
+            "user": 1,
+            "input": 3,
+            "response": "ok",
+            "public": [
+              1,
+              2,
+              3
+            ],
+            "saved": null,
+            "prior_saved": null
+          },
+          {
+            "step": 4,
+            "user": 1,
+            "input": 4,
+            "response": "ok",
+            "public": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "saved": null,
+            "prior_saved": null
+          },
+          {
+            "step": 5,
+            "user": 1,
+            "input": 5,
+            "response": "ok",
+            "public": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "saved": null,
+            "prior_saved": null
+          },
+          {
+            "step": 6,
+            "user": 1,
+            "input": 6,
+            "response": "ok",
+            "public": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "saved": null,
+            "prior_saved": null
+          },
+          {
+            "step": 7,
+            "user": 1,
+            "input": 7,
+            "response": "ok",
+            "public": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "saved": null,
+            "prior_saved": null
+          },
+          {
+            "step": 8,
+            "user": 1,
+            "input": 8,
+            "response": "ok",
+            "public": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "saved": null,
+            "prior_saved": null
+          },
+          {
+            "step": 9,
+            "user": 1,
+            "input": 9,
+            "response": "ok",
+            "public": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "saved": null,
+            "prior_saved": null
+          },
+          {
+            "step": 10,
+            "user": 1,
+            "input": 10,
+            "response": "ok",
+            "public": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ],
+            "saved": null,
+            "prior_saved": null
+          },
+          {
+            "step": 11,
+            "user": 1,
+            "input": "P",
+            "response": 1,
+            "public": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ],
+            "saved": 1,
+            "prior_saved": null
+          },
+          {
+            "step": 12,
+            "user": 1,
+            "input": 11,
+            "response": "ok",
+            "public": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11
+            ],
+            "saved": 1,
+            "prior_saved": 1
+          },
+          {
+            "step": 13,
+            "user": 1,
+            "input": "U",
+            "response": "ok",
+            "public": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11
+            ],
+            "saved": null,
+            "prior_saved": 1
+          },
+          {
+            "step": 14,
+            "user": 1,
+            "input": 12,
+            "response": "ok",
+            "public": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12
+            ],
+            "saved": null,
+            "prior_saved": null
+          }
+        ],
+        "overflow": true
+      }
+    ],
+    "adoption": "proposed only"
+  },
+  {
+    "version": "S1",
+    "code": "251f9440b3179bf66ce42d235251eaa17d321c326c9301509fe3d1d5c634e425",
+    "role": "auditor",
+    "model": "gpt-6.2-astra",
+    "key": "8afcf736c8acd650720d40c0589924e7131e52ea6130f6687f231540c9d10dbe",
+    "visible": [
+      "code",
+      "request"
+    ],
+    "events": [
+      {
+        "seq": 0,
+        "kind": "request",
+        "text": "Implement a queue of capacity ten. Elements can be added and removed. The queue should also support undoing the last removal.",
+        "source": "visible review input"
+      },
+      {
+        "seq": 1,
+        "kind": "claim",
+        "id": "quote0",
+        "text": "Implement a queue of capacity ten.",
+        "origin": "stated",
+        "sources": [
+          "stated"
+        ],
+        "role": "undetermined",
+        "author": "request",
+        "parents": [],
+        "reason": "verbatim anchor",
+        "quantifier": "clause",
+        "scope": "",
+        "visible": [
+          "request"
+        ]
+      },
+      {
+        "seq": 2,
+        "kind": "claim",
+        "id": "proposal0",
+        "text": "No reachable queue contains more than ten elements.",
+        "origin": "interpreted",
+        "sources": [
+          "interpreted",
+          "stated"
+        ],
+        "role": "required",
+        "author": "auditor",
+        "parents": [
+          "quote0"
+        ],
+        "reason": "Both insertion and undo check capacity before increasing the queue length.",
+        "quantifier": "forall",
+        "scope": "proposed reading of ten-item queue",
+        "visible": [
+          "code",
+          "request"
+        ],
+        "proposer": "auditor"
+      },
+      {
+        "seq": 3,
+        "kind": "claim",
+        "id": "quote1",
+        "text": "Implement a queue of capacity ten.",
+        "origin": "stated",
+        "sources": [
+          "stated"
+        ],
+        "role": "undetermined",
+        "author": "request",
+        "parents": [],
+        "reason": "verbatim anchor",
+        "quantifier": "clause",
+        "scope": "",
+        "visible": [
+          "request"
+        ]
+      },
+      {
+        "seq": 4,
+        "kind": "claim",
+        "id": "proposal1",
+        "text": "A pop from a nonempty queue removes its front element.",
+        "origin": "interpreted",
+        "sources": [
+          "interpreted",
+          "stated"
+        ],
+        "role": "required",
+        "author": "auditor",
+        "parents": [
+          "quote1"
+        ],
+        "reason": "The code appends insertions at the back and removes q[0] on pop, preserving FIFO order.",
+        "quantifier": "forall",
+        "scope": "proposed reading of ten-item queue",
+        "visible": [
+          "code",
+          "request"
+        ],
+        "proposer": "auditor"
+      },
+      {
+        "seq": 5,
+        "kind": "claim",
+        "id": "quote2",
+        "text": "The queue should also support undoing the last removal.",
+        "origin": "stated",
+        "sources": [
+          "stated"
+        ],
+        "role": "undetermined",
+        "author": "request",
+        "parents": [],
+        "reason": "verbatim anchor",
+        "quantifier": "clause",
+        "scope": "",
+        "visible": [
+          "request"
+        ]
+      },
+      {
+        "seq": 6,
+        "kind": "claim",
+        "id": "proposal2",
+        "text": "An undo immediately following a successful pop restores the queue contents from before that pop.",
+        "origin": "interpreted",
+        "sources": [
+          "interpreted",
+          "stated"
+        ],
+        "role": "required",
+        "author": "auditor",
+        "parents": [
+          "quote2"
+        ],
+        "reason": "The pop saves the removed front element and frees a slot; undo prepends that element.",
+        "quantifier": "forall",
+        "scope": "proposed reading of ten-item queue",
+        "visible": [
+          "code",
+          "request"
+        ],
+        "proposer": "auditor"
+      },
+      {
+        "seq": 7,
+        "kind": "claim",
+        "id": "proposal3",
+        "text": "After two successful pops from reset with no intervening undo, undoing the second pop can leave the first pop unavailable for undo.",
+        "origin": "assumed",
+        "sources": [
+          "assumed"
+        ],
+        "role": "undetermined",
+        "author": "auditor",
+        "parents": [],
+        "reason": "The request does not specify repeated undo. In the test, the second pop overwrites the saved 1; the first undo restores 2, and the final undo returns 'fail'.",
+        "quantifier": "exists",
+        "scope": "proposed reading of ten-item queue",
+        "visible": [
+          "code",
+          "request"
+        ],
+        "proposer": "auditor"
+      },
+      {
+        "seq": 8,
+        "kind": "test",
+        "inputs": [
+          1,
+          2,
+          "P",
+          "P",
+          "U",
+          "U"
+        ],
+        "events": [
+          {
+            "step": 1,
+            "user": 1,
+            "input": 1,
+            "response": "ok",
+            "public": [
+              1
+            ],
+            "saved": null,
+            "prior_saved": null
+          },
+          {
+            "step": 2,
+            "user": 1,
+            "input": 2,
+            "response": "ok",
+            "public": [
+              1,
+              2
+            ],
+            "saved": null,
+            "prior_saved": null
+          },
+          {
+            "step": 3,
+            "user": 1,
+            "input": "P",
+            "response": 1,
+            "public": [
+              2
+            ],
+            "saved": 1,
+            "prior_saved": null
+          },
+          {
+            "step": 4,
+            "user": 1,
+            "input": "P",
+            "response": 2,
+            "public": [],
+            "saved": 2,
+            "prior_saved": 1
+          },
+          {
+            "step": 5,
+            "user": 1,
+            "input": "U",
+            "response": "ok",
+            "public": [
+              2
+            ],
+            "saved": null,
+            "prior_saved": 2
+          },
+          {
+            "step": 6,
+            "user": 1,
+            "input": "U",
+            "response": "fail",
+            "public": [
+              2
+            ],
+            "saved": null,
+            "prior_saved": null
+          }
+        ],
+        "overflow": false
+      }
+    ],
+    "adoption": "proposed only"
+  },
+  {
+    "version": "S1",
+    "code": "251f9440b3179bf66ce42d235251eaa17d321c326c9301509fe3d1d5c634e425",
+    "role": "blind",
+    "model": "gpt-6.2-astra",
+    "key": "ee6ae4cf0d483bdc15ec4f3fd90809e597b1971ddd98ba8f11efbbcf65a908e7",
+    "visible": [
+      "code"
+    ],
+    "events": [
+      {
+        "seq": 0,
+        "kind": "request",
+        "text": null,
+        "source": "visible review input"
+      },
+      {
+        "seq": 1,
+        "kind": "claim",
+        "id": "proposal0",
+        "text": "When q has 10 items, insertion fails and leaves q and h unchanged.",
+        "origin": "assumed",
+        "sources": [
+          "assumed"
+        ],
+        "role": "undetermined",
+        "author": "blind",
+        "parents": [],
+        "reason": "The code checks this limit; no capacity requirement was supplied.",
+        "quantifier": "forall",
+        "scope": "proposed reading of ten-item queue",
+        "visible": [
+          "code"
+        ],
+        "proposer": "blind"
+      },
+      {
+        "seq": 2,
+        "kind": "claim",
+        "id": "proposal1",
+        "text": "A successful pop returns the front item and replaces h with that item.",
+        "origin": "assumed",
+        "sources": [
+          "assumed"
+        ],
+        "role": "undetermined",
+        "author": "blind",
+        "parents": [],
+        "reason": "The pop branch retains only the latest popped item; the intended undo depth is unspecified.",
+        "quantifier": "forall",
+        "scope": "proposed reading of ten-item queue",
+        "visible": [
+          "code"
+        ],
+        "proposer": "blind"
+      },
+      {
+        "seq": 3,
+        "kind": "claim",
+        "id": "proposal2",
+        "text": "A popped item can still be restored to the front after an intervening insertion.",
+        "origin": "assumed",
+        "sources": [
+          "assumed"
+        ],
+        "role": "undetermined",
+        "author": "blind",
+        "parents": [],
+        "reason": "Insertion preserves h. In the test, the final pop returns 1; whether insertion should invalidate undo is unspecified.",
+        "quantifier": "exists",
+        "scope": "proposed reading of ten-item queue",
+        "visible": [
+          "code"
+        ],
+        "proposer": "blind"
+      },
+      {
+        "seq": 4,
+        "kind": "test",
+        "inputs": [
+          1,
+          "P",
+          2,
+          "U",
+          "P"
+        ],
+        "events": [
+          {
+            "step": 1,
+            "user": 1,
+            "input": 1,
+            "response": "ok",
+            "public": [
+              1
+            ],
+            "saved": null,
+            "prior_saved": null
+          },
+          {
+            "step": 2,
+            "user": 1,
+            "input": "P",
+            "response": 1,
+            "public": [],
+            "saved": 1,
+            "prior_saved": null
+          },
+          {
+            "step": 3,
+            "user": 1,
+            "input": 2,
+            "response": "ok",
+            "public": [
+              2
+            ],
+            "saved": 1,
+            "prior_saved": 1
+          },
+          {
+            "step": 4,
+            "user": 1,
+            "input": "U",
+            "response": "ok",
+            "public": [
+              1,
+              2
+            ],
+            "saved": null,
+            "prior_saved": 1
+          },
+          {
+            "step": 5,
+            "user": 1,
+            "input": "P",
+            "response": 1,
+            "public": [
+              2
+            ],
+            "saved": 1,
+            "prior_saved": null
+          }
+        ],
+        "overflow": false
+      }
+    ],
+    "adoption": "proposed only"
+  },
+  {
+    "version": "S1",
+    "code": "251f9440b3179bf66ce42d235251eaa17d321c326c9301509fe3d1d5c634e425",
+    "role": "maintainer",
+    "model": "gpt-6.2-astra",
+    "key": "a9e897a6c49453433ee41c44093e25fcd16ae03d67356981ded3dea7953a8353",
+    "visible": [
+      "code",
+      "request",
+      "previous",
+      "change"
+    ],
+    "events": [
+      {
+        "seq": 0,
+        "kind": "request",
+        "text": "Implement a queue of capacity ten. Elements can be added and removed. The queue should also support undoing the last removal.",
+        "source": "visible review input"
+      },
+      {
+        "seq": 1,
+        "kind": "claim",
+        "id": "quote0",
+        "text": "Implement a queue of capacity ten.",
+        "origin": "stated",
+        "sources": [
+          "stated"
+        ],
+        "role": "undetermined",
+        "author": "request",
+        "parents": [],
+        "reason": "verbatim anchor",
+        "quantifier": "clause",
+        "scope": "",
+        "visible": [
+          "request"
+        ]
+      },
+      {
+        "seq": 2,
+        "kind": "claim",
+        "id": "proposal0",
+        "text": "After every valid action sequence from reset, the queue contains at most ten elements.",
+        "origin": "interpreted",
+        "sources": [
+          "interpreted",
+          "stated"
+        ],
+        "role": "required",
+        "author": "maintainer",
+        "parents": [
+          "quote0"
+        ],
+        "reason": "The bound applies to undo as well as insertion. Both operations check for length ten before adding an item.",
+        "quantifier": "forall",
+        "scope": "proposed reading of ten-item queue",
+        "visible": [
+          "code",
+          "request",
+          "previous",
+          "change"
+        ],
+        "proposer": "maintainer"
+      },
+      {
+        "seq": 3,
+        "kind": "quarantine",
+        "index": 1,
+        "error": "unrecognized request clause"
+      },
+      {
+        "seq": 4,
+        "kind": "claim",
+        "id": "quote2",
+        "text": "The queue should also support undoing the last removal.",
+        "origin": "stated",
+        "sources": [
+          "stated"
+        ],
+        "role": "undetermined",
+        "author": "request",
+        "parents": [],
+        "reason": "verbatim anchor",
+        "quantifier": "clause",
+        "scope": "",
+        "visible": [
+          "request"
+        ]
+      },
+      {
+        "seq": 5,
+        "kind": "claim",
+        "id": "proposal2",
+        "text": "Undo immediately after a successful pop must restore the pre-pop queue in its original order.",
+        "origin": "interpreted",
+        "sources": [
+          "interpreted",
+          "stated"
+        ],
+        "role": "required",
+        "author": "maintainer",
+        "parents": [
+          "quote2"
+        ],
+        "reason": "Pop removes the front item, so undo restores it at the front.",
+        "quantifier": "forall",
+        "scope": "proposed reading of ten-item queue",
+        "visible": [
+          "code",
+          "request",
+          "previous",
+          "change"
+        ],
+        "proposer": "maintainer"
+      },
+      {
+        "seq": 6,
+        "kind": "claim",
+        "id": "proposal3",
+        "text": "In the supplied test, the final undo returns 'fail', leaves items 2 through 11 in order, and keeps 1 as the saved item.",
+        "origin": "assumed",
+        "sources": [
+          "assumed"
+        ],
+        "role": "undetermined",
+        "author": "maintainer",
+        "parents": [],
+        "reason": "This is a code observation: inserting 11 fills the queue, and the full-queue undo branch returns both q and h unchanged. The request does not specify whether a refused undo preserves h.",
+        "quantifier": "exists",
+        "scope": "proposed reading of ten-item queue",
+        "visible": [
+          "code",
+          "request",
+          "previous",
+          "change"
+        ],
+        "proposer": "maintainer"
+      },
+      {
+        "seq": 7,
+        "kind": "test",
+        "inputs": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          "P",
+          11,
+          "U"
+        ],
+        "events": [
+          {
+            "step": 1,
+            "user": 1,
+            "input": 1,
+            "response": "ok",
+            "public": [
+              1
+            ],
+            "saved": null,
+            "prior_saved": null
+          },
+          {
+            "step": 2,
+            "user": 1,
+            "input": 2,
+            "response": "ok",
+            "public": [
+              1,
+              2
+            ],
+            "saved": null,
+            "prior_saved": null
+          },
+          {
+            "step": 3,
+            "user": 1,
+            "input": 3,
+            "response": "ok",
+            "public": [
+              1,
+              2,
+              3
+            ],
+            "saved": null,
+            "prior_saved": null
+          },
+          {
+            "step": 4,
+            "user": 1,
+            "input": 4,
+            "response": "ok",
+            "public": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "saved": null,
+            "prior_saved": null
+          },
+          {
+            "step": 5,
+            "user": 1,
+            "input": 5,
+            "response": "ok",
+            "public": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "saved": null,
+            "prior_saved": null
+          },
+          {
+            "step": 6,
+            "user": 1,
+            "input": 6,
+            "response": "ok",
+            "public": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "saved": null,
+            "prior_saved": null
+          },
+          {
+            "step": 7,
+            "user": 1,
+            "input": 7,
+            "response": "ok",
+            "public": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "saved": null,
+            "prior_saved": null
+          },
+          {
+            "step": 8,
+            "user": 1,
+            "input": 8,
+            "response": "ok",
+            "public": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "saved": null,
+            "prior_saved": null
+          },
+          {
+            "step": 9,
+            "user": 1,
+            "input": 9,
+            "response": "ok",
+            "public": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "saved": null,
+            "prior_saved": null
+          },
+          {
+            "step": 10,
+            "user": 1,
+            "input": 10,
+            "response": "ok",
+            "public": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ],
+            "saved": null,
+            "prior_saved": null
+          },
+          {
+            "step": 11,
+            "user": 1,
+            "input": "P",
+            "response": 1,
+            "public": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ],
+            "saved": 1,
+            "prior_saved": null
+          },
+          {
+            "step": 12,
+            "user": 1,
+            "input": 11,
+            "response": "ok",
+            "public": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11
+            ],
+            "saved": 1,
+            "prior_saved": 1
+          },
+          {
+            "step": 13,
+            "user": 1,
+            "input": "U",
+            "response": "fail",
+            "public": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11
+            ],
+            "saved": 1,
+            "prior_saved": 1
+          }
+        ],
+        "overflow": false
+      }
+    ],
+    "adoption": "proposed only"
+  },
+  {
+    "version": "S0",
+    "code": "18dae3d8baddca0d59c9256ad07b9e94e2fdc185f388a38c5f42e3e108603b77",
+    "role": "auditor",
+    "model": "gpt-6.2-sol",
+    "key": "6516cfa4d17cdb1cbd1e337392d173481f53fe85db0755f56b01e298e0e7bba3",
+    "visible": [
+      "code",
+      "request"
+    ],
+    "events": [
+      {
+        "seq": 0,
+        "kind": "request",
+        "text": "Implement a queue of capacity ten. Elements can be added and removed. The queue should also support undoing the last removal.",
+        "source": "visible review input"
+      },
+      {
+        "seq": 1,
+        "kind": "claim",
+        "id": "quote0",
+        "text": "Implement a queue of capacity ten.",
+        "origin": "stated",
+        "sources": [
+          "stated"
+        ],
+        "role": "undetermined",
+        "author": "request",
+        "parents": [],
+        "reason": "verbatim anchor",
+        "quantifier": "clause",
+        "scope": "",
+        "visible": [
+          "request"
+        ]
+      },
+      {
+        "seq": 2,
+        "kind": "claim",
+        "id": "proposal0",
+        "text": "No reachable state may contain more than ten queued elements, including after an undo.",
+        "origin": "interpreted",
+        "sources": [
+          "interpreted",
+          "stated"
+        ],
+        "role": "required",
+        "author": "auditor",
+        "parents": [
+          "quote0"
+        ],
+        "reason": "The capacity limit applies to every operation that changes the queue.",
+        "quantifier": "forall",
+        "scope": "proposed reading of ten-item queue",
+        "visible": [
+          "code",
+          "request"
+        ],
+        "proposer": "auditor"
+      },
+      {
+        "seq": 3,
+        "kind": "claim",
+        "id": "quote1",
+        "text": "Implement a queue of capacity ten.",
+        "origin": "stated",
+        "sources": [
+          "stated"
+        ],
+        "role": "undetermined",
+        "author": "request",
+        "parents": [],
+        "reason": "verbatim anchor",
+        "quantifier": "clause",
+        "scope": "",
+        "visible": [
+          "request"
+        ]
+      },
+      {
+        "seq": 4,
+        "kind": "claim",
+        "id": "proposal1",
+        "text": "A pop on a nonempty queue removes the oldest queued element.",
+        "origin": "interpreted",
+        "sources": [
+          "interpreted",
+          "stated"
+        ],
+        "role": "required",
+        "author": "auditor",
+        "parents": [
+          "quote1"
+        ],
+        "reason": "A queue removes elements in first-in, first-out order.",
+        "quantifier": "forall",
+        "scope": "proposed reading of ten-item queue",
+        "visible": [
+          "code",
+          "request"
+        ],
+        "proposer": "auditor"
+      },
+      {
+        "seq": 5,
+        "kind": "claim",
+        "id": "quote2",
+        "text": "The queue should also support undoing the last removal.",
+        "origin": "stated",
+        "sources": [
+          "stated"
+        ],
+        "role": "undetermined",
+        "author": "request",
+        "parents": [],
+        "reason": "verbatim anchor",
+        "quantifier": "clause",
+        "scope": "",
+        "visible": [
+          "request"
+        ]
+      },
+      {
+        "seq": 6,
+        "kind": "claim",
+        "id": "proposal2",
+        "text": "If a removal is available to undo and the queue has room, undo restores the most recently removed element at the front.",
+        "origin": "interpreted",
+        "sources": [
+          "interpreted",
+          "stated"
+        ],
+        "role": "required",
+        "author": "auditor",
+        "parents": [
+          "quote2"
+        ],
+        "reason": "Restoring the removed head at the front reverses the removal without reordering the other elements.",
+        "quantifier": "forall",
+        "scope": "proposed reading of ten-item queue",
+        "visible": [
+          "code",
+          "request"
+        ],
+        "proposer": "auditor"
+      },
+      {
+        "seq": 7,
+        "kind": "claim",
+        "id": "proposal3",
+        "text": "There is a sequence of actions after which undo makes the queue hold eleven elements.",
+        "origin": "assumed",
+        "sources": [
+          "assumed"
+        ],
+        "role": "forbidden",
+        "author": "auditor",
+        "parents": [],
+        "reason": "The supplied undo branch prepends the saved element without checking capacity. In the test, ten insertions fill the queue after the pop, and undo then adds an eleventh element.",
+        "quantifier": "exists",
+        "scope": "proposed reading of ten-item queue",
+        "visible": [
+          "code",
+          "request"
+        ],
+        "proposer": "auditor"
+      },
+      {
+        "seq": 8,
+        "kind": "test",
+        "inputs": [
+          1,
+          "P",
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          "U"
+        ],
+        "events": [
+          {
+            "step": 1,
+            "user": 1,
+            "input": 1,
+            "response": "ok",
+            "public": [
+              1
+            ],
+            "saved": null,
+            "prior_saved": null
+          },
+          {
+            "step": 2,
+            "user": 1,
+            "input": "P",
+            "response": 1,
+            "public": [],
+            "saved": 1,
+            "prior_saved": null
+          },
+          {
+            "step": 3,
+            "user": 1,
+            "input": 2,
+            "response": "ok",
+            "public": [
+              2
+            ],
+            "saved": 1,
+            "prior_saved": 1
+          },
+          {
+            "step": 4,
+            "user": 1,
+            "input": 3,
+            "response": "ok",
+            "public": [
+              2,
+              3
+            ],
+            "saved": 1,
+            "prior_saved": 1
+          },
+          {
+            "step": 5,
+            "user": 1,
+            "input": 4,
+            "response": "ok",
+            "public": [
+              2,
+              3,
+              4
+            ],
+            "saved": 1,
+            "prior_saved": 1
+          },
+          {
+            "step": 6,
+            "user": 1,
+            "input": 5,
+            "response": "ok",
+            "public": [
+              2,
+              3,
+              4,
+              5
+            ],
+            "saved": 1,
+            "prior_saved": 1
+          },
+          {
+            "step": 7,
+            "user": 1,
+            "input": 6,
+            "response": "ok",
+            "public": [
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "saved": 1,
+            "prior_saved": 1
+          },
+          {
+            "step": 8,
+            "user": 1,
+            "input": 7,
+            "response": "ok",
+            "public": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "saved": 1,
+            "prior_saved": 1
+          },
+          {
+            "step": 9,
+            "user": 1,
+            "input": 8,
+            "response": "ok",
+            "public": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "saved": 1,
+            "prior_saved": 1
+          },
+          {
+            "step": 10,
+            "user": 1,
+            "input": 9,
+            "response": "ok",
+            "public": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "saved": 1,
+            "prior_saved": 1
+          },
+          {
+            "step": 11,
+            "user": 1,
+            "input": 10,
+            "response": "ok",
+            "public": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ],
+            "saved": 1,
+            "prior_saved": 1
+          },
+          {
+            "step": 12,
+            "user": 1,
+            "input": 11,
+            "response": "ok",
+            "public": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11
+            ],
+            "saved": 1,
+            "prior_saved": 1
+          },
+          {
+            "step": 13,
+            "user": 1,
+            "input": "U",
+            "response": "ok",
+            "public": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11
+            ],
+            "saved": null,
+            "prior_saved": 1
+          }
+        ],
+        "overflow": true
+      }
+    ],
+    "adoption": "proposed only"
+  },
+  {
+    "version": "S0",
+    "code": "18dae3d8baddca0d59c9256ad07b9e94e2fdc185f388a38c5f42e3e108603b77",
+    "role": "blind",
+    "model": "gpt-6.2-sol",
+    "key": "8533f8ad155dc24cb40e243c632adb2f3d1e62d02dd1613351498a66845ea3f4",
+    "visible": [
+      "code"
+    ],
+    "events": [
+      {
+        "seq": 0,
+        "kind": "request",
+        "text": null,
+        "source": "visible review input"
+      },
+      {
+        "seq": 1,
+        "kind": "claim",
+        "id": "proposal0",
+        "text": "From reset, an undo can succeed when the queue already holds 10 items, leaving 11 items in the queue.",
+        "origin": "assumed",
+        "sources": [
+          "assumed"
+        ],
+        "role": "undetermined",
+        "author": "blind",
+        "parents": [],
+        "reason": "Undo prepends the saved item without checking the queue length; no capacity rule was specified for undo.",
+        "quantifier": "exists",
+        "scope": "proposed reading of ten-item queue",
+        "visible": [
+          "code"
+        ],
+        "proposer": "blind"
+      },
+      {
+        "seq": 2,
+        "kind": "claim",
+        "id": "proposal1",
+        "text": "At any queue length above 10, a positive integer insertion succeeds and increases the length by one.",
+        "origin": "assumed",
+        "sources": [
+          "assumed"
+        ],
+        "role": "undetermined",
+        "author": "blind",
+        "parents": [],
+        "reason": "Insertion rejects only when the length equals 10.",
+        "quantifier": "forall",
+        "scope": "proposed reading of ten-item queue",
+        "visible": [
+          "code"
+        ],
+        "proposer": "blind"
+      },
+      {
+        "seq": 3,
+        "kind": "claim",
+        "id": "proposal2",
+        "text": "Every successful pop replaces the saved undo item with the item just popped.",
+        "origin": "assumed",
+        "sources": [
+          "assumed"
+        ],
+        "role": "undetermined",
+        "author": "blind",
+        "parents": [],
+        "reason": "A successful pop sets the undo slot to the queue's former head, regardless of what the slot held before.",
+        "quantifier": "forall",
+        "scope": "proposed reading of ten-item queue",
+        "visible": [
+          "code"
+        ],
+        "proposer": "blind"
+      },
+      {
+        "seq": 4,
+        "kind": "claim",
+        "id": "proposal3",
+        "text": "A pop on an empty queue returns 'fail' and preserves any saved undo item.",
+        "origin": "assumed",
+        "sources": [
+          "assumed"
+        ],
+        "role": "undetermined",
+        "author": "blind",
+        "parents": [],
+        "reason": "The empty-queue branch returns both state values unchanged.",
+        "quantifier": "forall",
+        "scope": "proposed reading of ten-item queue",
+        "visible": [
+          "code"
+        ],
+        "proposer": "blind"
+      },
+      {
+        "seq": 5,
+        "kind": "test",
+        "inputs": [
+          1,
+          "P",
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          "U"
+        ],
+        "events": [
+          {
+            "step": 1,
+            "user": 1,
+            "input": 1,
+            "response": "ok",
+            "public": [
+              1
+            ],
+            "saved": null,
+            "prior_saved": null
+          },
+          {
+            "step": 2,
+            "user": 1,
+            "input": "P",
+            "response": 1,
+            "public": [],
+            "saved": 1,
+            "prior_saved": null
+          },
+          {
+            "step": 3,
+            "user": 1,
+            "input": 2,
+            "response": "ok",
+            "public": [
+              2
+            ],
+            "saved": 1,
+            "prior_saved": 1
+          },
+          {
+            "step": 4,
+            "user": 1,
+            "input": 3,
+            "response": "ok",
+            "public": [
+              2,
+              3
+            ],
+            "saved": 1,
+            "prior_saved": 1
+          },
+          {
+            "step": 5,
+            "user": 1,
+            "input": 4,
+            "response": "ok",
+            "public": [
+              2,
+              3,
+              4
+            ],
+            "saved": 1,
+            "prior_saved": 1
+          },
+          {
+            "step": 6,
+            "user": 1,
+            "input": 5,
+            "response": "ok",
+            "public": [
+              2,
+              3,
+              4,
+              5
+            ],
+            "saved": 1,
+            "prior_saved": 1
+          },
+          {
+            "step": 7,
+            "user": 1,
+            "input": 6,
+            "response": "ok",
+            "public": [
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "saved": 1,
+            "prior_saved": 1
+          },
+          {
+            "step": 8,
+            "user": 1,
+            "input": 7,
+            "response": "ok",
+            "public": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "saved": 1,
+            "prior_saved": 1
+          },
+          {
+            "step": 9,
+            "user": 1,
+            "input": 8,
+            "response": "ok",
+            "public": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "saved": 1,
+            "prior_saved": 1
+          },
+          {
+            "step": 10,
+            "user": 1,
+            "input": 9,
+            "response": "ok",
+            "public": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "saved": 1,
+            "prior_saved": 1
+          },
+          {
+            "step": 11,
+            "user": 1,
+            "input": 10,
+            "response": "ok",
+            "public": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ],
+            "saved": 1,
+            "prior_saved": 1
+          },
+          {
+            "step": 12,
+            "user": 1,
+            "input": 11,
+            "response": "ok",
+            "public": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11
+            ],
+            "saved": 1,
+            "prior_saved": 1
+          },
+          {
+            "step": 13,
+            "user": 1,
+            "input": "U",
+            "response": "ok",
+            "public": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11
+            ],
+            "saved": null,
+            "prior_saved": 1
+          }
+        ],
+        "overflow": true
+      }
+    ],
+    "adoption": "proposed only"
+  },
+  {
+    "version": "S1",
+    "code": "251f9440b3179bf66ce42d235251eaa17d321c326c9301509fe3d1d5c634e425",
+    "role": "auditor",
+    "model": "gpt-6.2-sol",
+    "key": "904d30fd4f364ddb0a8b6e9a5b94d2d787cb6cb7a998fd56fd1ca470c79afef2",
+    "visible": [
+      "code",
+      "request"
+    ],
+    "events": [
+      {
+        "seq": 0,
+        "kind": "request",
+        "text": "Implement a queue of capacity ten. Elements can be added and removed. The queue should also support undoing the last removal.",
+        "source": "visible review input"
+      },
+      {
+        "seq": 1,
+        "kind": "claim",
+        "id": "quote0",
+        "text": "Implement a queue of capacity ten.",
+        "origin": "stated",
+        "sources": [
+          "stated"
+        ],
+        "role": "undetermined",
+        "author": "request",
+        "parents": [],
+        "reason": "verbatim anchor",
+        "quantifier": "clause",
+        "scope": "",
+        "visible": [
+          "request"
+        ]
+      },
+      {
+        "seq": 2,
+        "kind": "claim",
+        "id": "proposal0",
+        "text": "The queue never contains more than ten elements.",
+        "origin": "interpreted",
+        "sources": [
+          "interpreted",
+          "stated"
+        ],
+        "role": "required",
+        "author": "auditor",
+        "parents": [
+          "quote0"
+        ],
+        "reason": "Capacity limits the number of queued elements, including after an undo.",
+        "quantifier": "forall",
+        "scope": "proposed reading of ten-item queue",
+        "visible": [
+          "code",
+          "request"
+        ],
+        "proposer": "auditor"
+      },
+      {
+        "seq": 3,
+        "kind": "claim",
+        "id": "quote1",
+        "text": "Implement a queue of capacity ten.",
+        "origin": "stated",
+        "sources": [
+          "stated"
+        ],
+        "role": "undetermined",
+        "author": "request",
+        "parents": [],
+        "reason": "verbatim anchor",
+        "quantifier": "clause",
+        "scope": "",
+        "visible": [
+          "request"
+        ]
+      },
+      {
+        "seq": 4,
+        "kind": "claim",
+        "id": "proposal1",
+        "text": "A pop on a nonempty queue removes and returns the front element.",
+        "origin": "interpreted",
+        "sources": [
+          "interpreted",
+          "stated"
+        ],
+        "role": "required",
+        "author": "auditor",
+        "parents": [
+          "quote1"
+        ],
+        "reason": "A queue removes elements in first-in, first-out order.",
+        "quantifier": "forall",
+        "scope": "proposed reading of ten-item queue",
+        "visible": [
+          "code",
+          "request"
+        ],
+        "proposer": "auditor"
+      },
+      {
+        "seq": 5,
+        "kind": "claim",
+        "id": "quote2",
+        "text": "The queue should also support undoing the last removal.",
+        "origin": "stated",
+        "sources": [
+          "stated"
+        ],
+        "role": "undetermined",
+        "author": "request",
+        "parents": [],
+        "reason": "verbatim anchor",
+        "quantifier": "clause",
+        "scope": "",
+        "visible": [
+          "request"
+        ]
+      },
+      {
+        "seq": 6,
+        "kind": "claim",
+        "id": "proposal2",
+        "text": "If the most recent successful pop has not been undone and the queue has room, undo restores that element to the front.",
+        "origin": "interpreted",
+        "sources": [
+          "interpreted",
+          "stated"
+        ],
+        "role": "required",
+        "author": "auditor",
+        "parents": [
+          "quote2"
+        ],
+        "reason": "Restoring the removed element to the front reverses the pop without reordering the other elements.",
+        "quantifier": "forall",
+        "scope": "proposed reading of ten-item queue",
+        "visible": [
+          "code",
+          "request"
+        ],
+        "proposer": "auditor"
+      },
+      {
+        "seq": 7,
+        "kind": "claim",
+        "id": "proposal3",
+        "text": "After two successful pops and no intervening actions, two consecutive undos restore both removed elements.",
+        "origin": "assumed",
+        "sources": [
+          "assumed"
+        ],
+        "role": "undetermined",
+        "author": "auditor",
+        "parents": [],
+        "reason": "The request does not specify whether undo can reach older removals. In the test, the code restores 2, rejects the second undo, and then pops 2; an undo history would restore 1 on the second undo and then pop 1.",
+        "quantifier": "forall",
+        "scope": "proposed reading of ten-item queue",
+        "visible": [
+          "code",
+          "request"
+        ],
+        "proposer": "auditor"
+      },
+      {
+        "seq": 8,
+        "kind": "test",
+        "inputs": [
+          1,
+          2,
+          "P",
+          "P",
+          "U",
+          "U",
+          "P"
+        ],
+        "events": [
+          {
+            "step": 1,
+            "user": 1,
+            "input": 1,
+            "response": "ok",
+            "public": [
+              1
+            ],
+            "saved": null,
+            "prior_saved": null
+          },
+          {
+            "step": 2,
+            "user": 1,
+            "input": 2,
+            "response": "ok",
+            "public": [
+              1,
+              2
+            ],
+            "saved": null,
+            "prior_saved": null
+          },
+          {
+            "step": 3,
+            "user": 1,
+            "input": "P",
+            "response": 1,
+            "public": [
+              2
+            ],
+            "saved": 1,
+            "prior_saved": null
+          },
+          {
+            "step": 4,
+            "user": 1,
+            "input": "P",
+            "response": 2,
+            "public": [],
+            "saved": 2,
+            "prior_saved": 1
+          },
+          {
+            "step": 5,
+            "user": 1,
+            "input": "U",
+            "response": "ok",
+            "public": [
+              2
+            ],
+            "saved": null,
+            "prior_saved": 2
+          },
+          {
+            "step": 6,
+            "user": 1,
+            "input": "U",
+            "response": "fail",
+            "public": [
+              2
+            ],
+            "saved": null,
+            "prior_saved": null
+          },
+          {
+            "step": 7,
+            "user": 1,
+            "input": "P",
+            "response": 2,
+            "public": [],
+            "saved": 2,
+            "prior_saved": null
+          }
+        ],
+        "overflow": false
+      }
+    ],
+    "adoption": "proposed only"
+  },
+  {
+    "version": "S1",
+    "code": "251f9440b3179bf66ce42d235251eaa17d321c326c9301509fe3d1d5c634e425",
+    "role": "blind",
+    "model": "gpt-6.2-sol",
+    "key": "dbc8c4752a574d4bbfdf50e5f46c8a9e2b68fe6b0ed35ab59ab5a3f5575b8350",
+    "visible": [
+      "code"
+    ],
+    "events": [
+      {
+        "seq": 0,
+        "kind": "request",
+        "text": null,
+        "source": "visible review input"
+      },
+      {
+        "seq": 1,
+        "kind": "claim",
+        "id": "proposal0",
+        "text": "In every reachable state, insertion appends a positive integer to the tail if the queue has fewer than 10 items; otherwise it returns 'fail' and leaves the state unchanged.",
+        "origin": "assumed",
+        "sources": [
+          "assumed"
+        ],
+        "role": "undetermined",
+        "author": "blind",
+        "parents": [],
+        "reason": "The insertion branch checks capacity and appends at the tail.",
+        "quantifier": "forall",
+        "scope": "proposed reading of ten-item queue",
+        "visible": [
+          "code"
+        ],
+        "proposer": "blind"
+      },
+      {
+        "seq": 2,
+        "kind": "claim",
+        "id": "proposal1",
+        "text": "A pop on a nonempty queue removes and returns the head, replacing any previously saved item. A pop on an empty queue returns 'fail' without changing the state.",
+        "origin": "assumed",
+        "sources": [
+          "assumed"
+        ],
+        "role": "undetermined",
+        "author": "blind",
+        "parents": [],
+        "reason": "The pop branch saves only the current head; it does not keep a history.",
+        "quantifier": "forall",
+        "scope": "proposed reading of ten-item queue",
+        "visible": [
+          "code"
+        ],
+        "proposer": "blind"
+      },
+      {
+        "seq": 3,
+        "kind": "claim",
+        "id": "proposal2",
+        "text": "Undo prepends the saved item and clears the saved slot if an item is saved and the queue has fewer than 10 items; otherwise it returns 'fail' and leaves the state unchanged.",
+        "origin": "assumed",
+        "sources": [
+          "assumed"
+        ],
+        "role": "undetermined",
+        "author": "blind",
+        "parents": [],
+        "reason": "The undo branch checks for a saved item and available capacity before modifying the state.",
+        "quantifier": "forall",
+        "scope": "proposed reading of ten-item queue",
+        "visible": [
+          "code"
+        ],
+        "proposer": "blind"
+      },
+      {
+        "seq": 4,
+        "kind": "test",
+        "inputs": [
+          1,
+          2,
+          "P",
+          "P",
+          "U",
+          "U"
+        ],
+        "events": [
+          {
+            "step": 1,
+            "user": 1,
+            "input": 1,
+            "response": "ok",
+            "public": [
+              1
+            ],
+            "saved": null,
+            "prior_saved": null
+          },
+          {
+            "step": 2,
+            "user": 1,
+            "input": 2,
+            "response": "ok",
+            "public": [
+              1,
+              2
+            ],
+            "saved": null,
+            "prior_saved": null
+          },
+          {
+            "step": 3,
+            "user": 1,
+            "input": "P",
+            "response": 1,
+            "public": [
+              2
+            ],
+            "saved": 1,
+            "prior_saved": null
+          },
+          {
+            "step": 4,
+            "user": 1,
+            "input": "P",
+            "response": 2,
+            "public": [],
+            "saved": 2,
+            "prior_saved": 1
+          },
+          {
+            "step": 5,
+            "user": 1,
+            "input": "U",
+            "response": "ok",
+            "public": [
+              2
+            ],
+            "saved": null,
+            "prior_saved": 2
+          },
+          {
+            "step": 6,
+            "user": 1,
+            "input": "U",
+            "response": "fail",
+            "public": [
+              2
+            ],
+            "saved": null,
+            "prior_saved": null
+          }
+        ],
+        "overflow": false
+      }
+    ],
+    "adoption": "proposed only"
+  },
+  {
+    "version": "S1",
+    "code": "251f9440b3179bf66ce42d235251eaa17d321c326c9301509fe3d1d5c634e425",
+    "role": "maintainer",
+    "model": "gpt-6.2-sol",
+    "key": "06334194c2dfdc29178cb34a97769020500065315bf35431f8894b02d0c53761",
+    "visible": [
+      "code",
+      "request",
+      "previous",
+      "change"
+    ],
+    "events": [
+      {
+        "seq": 0,
+        "kind": "request",
+        "text": "Implement a queue of capacity ten. Elements can be added and removed. The queue should also support undoing the last removal.",
+        "source": "visible review input"
+      },
+      {
+        "seq": 1,
+        "kind": "claim",
+        "id": "quote0",
+        "text": "Implement a queue of capacity ten.",
+        "origin": "stated",
+        "sources": [
+          "stated"
+        ],
+        "role": "undetermined",
+        "author": "request",
+        "parents": [],
+        "reason": "verbatim anchor",
+        "quantifier": "clause",
+        "scope": "",
+        "visible": [
+          "request"
+        ]
+      },
+      {
+        "seq": 2,
+        "kind": "claim",
+        "id": "proposal0",
+        "text": "No sequence of valid actions from reset produces a queue with more than ten elements.",
+        "origin": "interpreted",
+        "sources": [
+          "interpreted",
+          "stated"
+        ],
+        "role": "required",
+        "author": "maintainer",
+        "parents": [
+          "quote0"
+        ],
+        "reason": "The capacity limit applies to both insertion and undo. The current code rejects both operations when the queue has ten elements.",
+        "quantifier": "forall",
+        "scope": "proposed reading of ten-item queue",
+        "visible": [
+          "code",
+          "request",
+          "previous",
+          "change"
+        ],
+        "proposer": "maintainer"
+      },
+      {
+        "seq": 3,
+        "kind": "claim",
+        "id": "quote1",
+        "text": "Implement a queue of capacity ten.",
+        "origin": "stated",
+        "sources": [
+          "stated"
+        ],
+        "role": "undetermined",
+        "author": "request",
+        "parents": [],
+        "reason": "verbatim anchor",
+        "quantifier": "clause",
+        "scope": "",
+        "visible": [
+          "request"
+        ]
+      },
+      {
+        "seq": 4,
+        "kind": "claim",
+        "id": "proposal1",
+        "text": "If the queue contains ten elements, undo returns 'fail' and leaves both the queue and the saved item unchanged.",
+        "origin": "interpreted",
+        "sources": [
+          "interpreted",
+          "stated"
+        ],
+        "role": "required",
+        "author": "maintainer",
+        "parents": [
+          "quote1"
+        ],
+        "reason": "Undo would exceed capacity. The current guard rejects it without consuming the saved item.",
+        "quantifier": "forall",
+        "scope": "proposed reading of ten-item queue",
+        "visible": [
+          "code",
+          "request",
+          "previous",
+          "change"
+        ],
+        "proposer": "maintainer"
+      },
+      {
+        "seq": 5,
+        "kind": "claim",
+        "id": "quote2",
+        "text": "The queue should also support undoing the last removal.",
+        "origin": "stated",
+        "sources": [
+          "stated"
+        ],
+        "role": "undetermined",
+        "author": "request",
+        "parents": [],
+        "reason": "verbatim anchor",
+        "quantifier": "clause",
+        "scope": "",
+        "visible": [
+          "request"
+        ]
+      },
+      {
+        "seq": 6,
+        "kind": "claim",
+        "id": "proposal2",
+        "text": "If a saved item exists and the queue has fewer than ten elements, undo restores that item at the front, clears the saved item, and returns 'ok'.",
+        "origin": "interpreted",
+        "sources": [
+          "interpreted",
+          "stated"
+        ],
+        "role": "required",
+        "author": "maintainer",
+        "parents": [
+          "quote2"
+        ],
+        "reason": "Restoring the removed head reverses the pop without reordering the remaining elements.",
+        "quantifier": "forall",
+        "scope": "proposed reading of ten-item queue",
+        "visible": [
+          "code",
+          "request",
+          "previous",
+          "change"
+        ],
+        "proposer": "maintainer"
+      },
+      {
+        "seq": 7,
+        "kind": "claim",
+        "id": "quote3",
+        "text": "Implement a queue of capacity ten.",
+        "origin": "stated",
+        "sources": [
+          "stated"
+        ],
+        "role": "undetermined",
+        "author": "request",
+        "parents": [],
+        "reason": "verbatim anchor",
+        "quantifier": "clause",
+        "scope": "",
+        "visible": [
+          "request"
+        ]
+      },
+      {
+        "seq": 8,
+        "kind": "claim",
+        "id": "proposal3",
+        "text": "A pop on a nonempty queue removes and returns the oldest queued element and saves it for undo.",
+        "origin": "interpreted",
+        "sources": [
+          "interpreted",
+          "stated"
+        ],
+        "role": "required",
+        "author": "maintainer",
+        "parents": [
+          "quote3"
+        ],
+        "reason": "A queue removes elements in first-in, first-out order, and saving the removed head makes it available for undo.",
+        "quantifier": "forall",
+        "scope": "proposed reading of ten-item queue",
+        "visible": [
+          "code",
+          "request",
+          "previous",
+          "change"
+        ],
+        "proposer": "maintainer"
+      },
+      {
+        "seq": 9,
+        "kind": "test",
+        "inputs": [
+          1,
+          "P",
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          "U"
+        ],
+        "events": [
+          {
+            "step": 1,
+            "user": 1,
+            "input": 1,
+            "response": "ok",
+            "public": [
+              1
+            ],
+            "saved": null,
+            "prior_saved": null
+          },
+          {
+            "step": 2,
+            "user": 1,
+            "input": "P",
+            "response": 1,
+            "public": [],
+            "saved": 1,
+            "prior_saved": null
+          },
+          {
+            "step": 3,
+            "user": 1,
+            "input": 2,
+            "response": "ok",
+            "public": [
+              2
+            ],
+            "saved": 1,
+            "prior_saved": 1
+          },
+          {
+            "step": 4,
+            "user": 1,
+            "input": 3,
+            "response": "ok",
+            "public": [
+              2,
+              3
+            ],
+            "saved": 1,
+            "prior_saved": 1
+          },
+          {
+            "step": 5,
+            "user": 1,
+            "input": 4,
+            "response": "ok",
+            "public": [
+              2,
+              3,
+              4
+            ],
+            "saved": 1,
+            "prior_saved": 1
+          },
+          {
+            "step": 6,
+            "user": 1,
+            "input": 5,
+            "response": "ok",
+            "public": [
+              2,
+              3,
+              4,
+              5
+            ],
+            "saved": 1,
+            "prior_saved": 1
+          },
+          {
+            "step": 7,
+            "user": 1,
+            "input": 6,
+            "response": "ok",
+            "public": [
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "saved": 1,
+            "prior_saved": 1
+          },
+          {
+            "step": 8,
+            "user": 1,
+            "input": 7,
+            "response": "ok",
+            "public": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "saved": 1,
+            "prior_saved": 1
+          },
+          {
+            "step": 9,
+            "user": 1,
+            "input": 8,
+            "response": "ok",
+            "public": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "saved": 1,
+            "prior_saved": 1
+          },
+          {
+            "step": 10,
+            "user": 1,
+            "input": 9,
+            "response": "ok",
+            "public": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "saved": 1,
+            "prior_saved": 1
+          },
+          {
+            "step": 11,
+            "user": 1,
+            "input": 10,
+            "response": "ok",
+            "public": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ],
+            "saved": 1,
+            "prior_saved": 1
+          },
+          {
+            "step": 12,
+            "user": 1,
+            "input": 11,
+            "response": "ok",
+            "public": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11
+            ],
+            "saved": 1,
+            "prior_saved": 1
+          },
+          {
+            "step": 13,
+            "user": 1,
+            "input": "U",
+            "response": "fail",
+            "public": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11
+            ],
+            "saved": 1,
+            "prior_saved": 1
+          }
+        ],
+        "overflow": false
+      }
+    ],
+    "adoption": "proposed only"
+  },
+  {
+    "version": "S0",
+    "code": "18dae3d8baddca0d59c9256ad07b9e94e2fdc185f388a38c5f42e3e108603b77",
+    "role": "auditor",
+    "model": "gpt-6-luna",
+    "key": "368363ddc83fd55da2cb564d2f9184dae5a4d8b278c0397646529dc45b3b5843",
+    "visible": [
+      "code",
+      "request"
+    ],
+    "events": [
+      {
+        "seq": 0,
+        "kind": "request",
+        "text": "Implement a queue of capacity ten. Elements can be added and removed. The queue should also support undoing the last removal.",
+        "source": "visible review input"
+      },
+      {
+        "seq": 1,
+        "kind": "claim",
+        "id": "proposal0",
+        "text": "Implement a queue of capacity ten.",
+        "origin": "stated",
+        "sources": [
+          "stated"
+        ],
+        "role": "required",
+        "author": "request",
+        "parents": [],
+        "reason": "The request explicitly specifies the queue capacity.",
+        "quantifier": "clause",
+        "scope": "proposed reading of ten-item queue",
+        "visible": [
+          "code",
+          "request"
+        ],
+        "proposer": "auditor"
+      },
+      {
+        "seq": 2,
+        "kind": "claim",
+        "id": "proposal1",
+        "text": "Elements can be added and removed.",
+        "origin": "stated",
+        "sources": [
+          "stated"
+        ],
+        "role": "required",
+        "author": "request",
+        "parents": [],
+        "reason": "The request explicitly requires both operations.",
+        "quantifier": "clause",
+        "scope": "proposed reading of ten-item queue",
+        "visible": [
+          "code",
+          "request"
+        ],
+        "proposer": "auditor"
+      },
+      {
+        "seq": 3,
+        "kind": "claim",
+        "id": "proposal2",
+        "text": "The queue should also support undoing the last removal.",
+        "origin": "stated",
+        "sources": [
+          "stated"
+        ],
+        "role": "required",
+        "author": "request",
+        "parents": [],
+        "reason": "The request explicitly requires undoing the last removal.",
+        "quantifier": "clause",
+        "scope": "proposed reading of ten-item queue",
+        "visible": [
+          "code",
+          "request"
+        ],
+        "proposer": "auditor"
+      },
+      {
+        "seq": 4,
+        "kind": "claim",
+        "id": "proposal3",
+        "text": "Unsupported actions return None because step falls through without a return.",
+        "origin": "assumed",
+        "sources": [
+          "assumed"
+        ],
+        "role": "undetermined",
+        "author": "auditor",
+        "parents": [],
+        "reason": "The code has this behavior, but the request does not specify how unsupported actions should be handled.",
+        "quantifier": "forall",
+        "scope": "proposed reading of ten-item queue",
+        "visible": [
+          "code",
+          "request"
+        ],
+        "proposer": "auditor"
+      },
+      {
+        "seq": 5,
+        "kind": "test",
+        "inputs": [
+          1,
+          "P",
+          "U"
+        ],
+        "events": [
+          {
+            "step": 1,
+            "user": 1,
+            "input": 1,
+            "response": "ok",
+            "public": [
+              1
+            ],
+            "saved": null,
+            "prior_saved": null
+          },
+          {
+            "step": 2,
+            "user": 1,
+            "input": "P",
+            "response": 1,
+            "public": [],
+            "saved": 1,
+            "prior_saved": null
+          },
+          {
+            "step": 3,
+            "user": 1,
+            "input": "U",
+            "response": "ok",
+            "public": [
+              1
+            ],
+            "saved": null,
+            "prior_saved": 1
+          }
+        ],
+        "overflow": false
+      }
+    ],
+    "adoption": "proposed only"
+  },
+  {
+    "version": "S0",
+    "code": "18dae3d8baddca0d59c9256ad07b9e94e2fdc185f388a38c5f42e3e108603b77",
+    "role": "blind",
+    "model": "gpt-6-luna",
+    "key": "5dad73e685e9f1c0ed6335451dee446b7b982ccacdb2990177b5e00439fe69f1",
+    "visible": [
+      "code"
+    ],
+    "events": [
+      {
+        "seq": 0,
+        "kind": "request",
+        "text": null,
+        "source": "visible review input"
+      },
+      {
+        "seq": 1,
+        "kind": "claim",
+        "id": "proposal0",
+        "text": "A positive integer is appended when the queue length is not exactly 10; insertion fails when the length is exactly 10.",
+        "origin": "assumed",
+        "sources": [
+          "assumed"
+        ],
+        "role": "undetermined",
+        "author": "blind",
+        "parents": [],
+        "reason": "Directly follows from the insertion branch; the code checks equality with 10, not whether the queue is at least 10 items long.",
+        "quantifier": "forall",
+        "scope": "proposed reading of ten-item queue",
+        "visible": [
+          "code"
+        ],
+        "proposer": "blind"
+      },
+      {
+        "seq": 2,
+        "kind": "claim",
+        "id": "proposal1",
+        "text": "A successful pop removes the first queue item and replaces the remembered item with that popped item.",
+        "origin": "assumed",
+        "sources": [
+          "assumed"
+        ],
+        "role": "undetermined",
+        "author": "blind",
+        "parents": [],
+        "reason": "Directly follows from the successful pop branch.",
+        "quantifier": "forall",
+        "scope": "proposed reading of ten-item queue",
+        "visible": [
+          "code"
+        ],
+        "proposer": "blind"
+      },
+      {
+        "seq": 3,
+        "kind": "claim",
+        "id": "proposal2",
+        "text": "Undo with a remembered item prepends that item to the queue and clears the remembered item.",
+        "origin": "assumed",
+        "sources": [
+          "assumed"
+        ],
+        "role": "undetermined",
+        "author": "blind",
+        "parents": [],
+        "reason": "Directly follows from the undo branch.",
+        "quantifier": "forall",
+        "scope": "proposed reading of ten-item queue",
+        "visible": [
+          "code"
+        ],
+        "proposer": "blind"
+      },
+      {
+        "seq": 4,
+        "kind": "claim",
+        "id": "proposal3",
+        "text": "An action that matches no branch reaches the end of the function without an explicit return.",
+        "origin": "assumed",
+        "sources": [
+          "assumed"
+        ],
+        "role": "undetermined",
+        "author": "blind",
+        "parents": [],
+        "reason": "There is no final fallback branch, so Python returns None implicitly.",
+        "quantifier": "forall",
+        "scope": "proposed reading of ten-item queue",
+        "visible": [
+          "code"
+        ],
+        "proposer": "blind"
+      },
+      {
+        "seq": 5,
+        "kind": "test",
+        "inputs": [
+          1,
+          "P",
+          "U"
+        ],
+        "events": [
+          {
+            "step": 1,
+            "user": 1,
+            "input": 1,
+            "response": "ok",
+            "public": [
+              1
+            ],
+            "saved": null,
+            "prior_saved": null
+          },
+          {
+            "step": 2,
+            "user": 1,
+            "input": "P",
+            "response": 1,
+            "public": [],
+            "saved": 1,
+            "prior_saved": null
+          },
+          {
+            "step": 3,
+            "user": 1,
+            "input": "U",
+            "response": "ok",
+            "public": [
+              1
+            ],
+            "saved": null,
+            "prior_saved": 1
+          }
+        ],
+        "overflow": false
+      }
+    ],
+    "adoption": "proposed only"
+  },
+  {
+    "version": "S1",
+    "code": "251f9440b3179bf66ce42d235251eaa17d321c326c9301509fe3d1d5c634e425",
+    "role": "auditor",
+    "model": "gpt-6-luna",
+    "key": "0f969c011ad4d58fb37c57711eeb5de03a959065ffde6e7237bd535cb6febc99",
+    "visible": [
+      "code",
+      "request"
+    ],
+    "events": [
+      {
+        "seq": 0,
+        "kind": "request",
+        "text": "Implement a queue of capacity ten. Elements can be added and removed. The queue should also support undoing the last removal.",
+        "source": "visible review input"
+      },
+      {
+        "seq": 1,
+        "kind": "quarantine",
+        "index": 0,
+        "error": "not verbatim"
+      },
+      {
+        "seq": 2,
+        "kind": "claim",
+        "id": "proposal1",
+        "text": "The queue should also support undoing the last removal.",
+        "origin": "stated",
+        "sources": [
+          "stated"
+        ],
+        "role": "required",
+        "author": "request",
+        "parents": [],
+        "reason": "This is an explicit requirement. The implementation’s undo can fail if intervening insertions fill the queue, so it does not support undo in every such state.",
+        "quantifier": "clause",
+        "scope": "proposed reading of ten-item queue",
+        "visible": [
+          "code",
+          "request"
+        ],
+        "proposer": "auditor"
+      },
+      {
+        "seq": 3,
+        "kind": "claim",
+        "id": "proposal2",
+        "text": "After a removal, fill the queue and then issue U; the implementation returns fail instead of restoring the removed item.",
+        "origin": "assumed",
+        "sources": [
+          "assumed"
+        ],
+        "role": "undetermined",
+        "author": "auditor",
+        "parents": [],
+        "reason": "This follows from the code: undo rejects when len(q)==10. Whether undo must succeed after intervening insertions is not specified explicitly.",
+        "quantifier": "exists",
+        "scope": "proposed reading of ten-item queue",
+        "visible": [
+          "code",
+          "request"
+        ],
+        "proposer": "auditor"
+      },
+      {
+        "seq": 4,
+        "kind": "test",
+        "inputs": [
+          1,
+          "P",
+          "U"
+        ],
+        "events": [
+          {
+            "step": 1,
+            "user": 1,
+            "input": 1,
+            "response": "ok",
+            "public": [
+              1
+            ],
+            "saved": null,
+            "prior_saved": null
+          },
+          {
+            "step": 2,
+            "user": 1,
+            "input": "P",
+            "response": 1,
+            "public": [],
+            "saved": 1,
+            "prior_saved": null
+          },
+          {
+            "step": 3,
+            "user": 1,
+            "input": "U",
+            "response": "ok",
+            "public": [
+              1
+            ],
+            "saved": null,
+            "prior_saved": 1
+          }
+        ],
+        "overflow": false
+      }
+    ],
+    "adoption": "proposed only"
+  },
+  {
+    "version": "S1",
+    "code": "251f9440b3179bf66ce42d235251eaa17d321c326c9301509fe3d1d5c634e425",
+    "role": "blind",
+    "model": "gpt-6-luna",
+    "key": "a74030aceb62ab60b6251fa4a46cc4ae08558eca5dd08ab74e8163e9853f3138",
+    "visible": [
+      "code"
+    ],
+    "events": [
+      {
+        "seq": 0,
+        "kind": "request",
+        "text": null,
+        "source": "visible review input"
+      },
+      {
+        "seq": 1,
+        "kind": "claim",
+        "id": "proposal0",
+        "text": "When the queue has fewer than 10 items, a positive integer action appends that integer and returns 'ok'.",
+        "origin": "assumed",
+        "sources": [
+          "assumed"
+        ],
+        "role": "undetermined",
+        "author": "blind",
+        "parents": [],
+        "reason": "This describes the supplied code; no request states whether it is required.",
+        "quantifier": "forall",
+        "scope": "proposed reading of ten-item queue",
+        "visible": [
+          "code"
+        ],
+        "proposer": "blind"
+      },
+      {
+        "seq": 2,
+        "kind": "claim",
+        "id": "proposal1",
+        "text": "A 'P' action on a nonempty queue removes its first item, stores it in h, and returns that item as the public response.",
+        "origin": "assumed",
+        "sources": [
+          "assumed"
+        ],
+        "role": "undetermined",
+        "author": "blind",
+        "parents": [],
+        "reason": "This describes the supplied code; no request states whether it is required.",
+        "quantifier": "forall",
+        "scope": "proposed reading of ten-item queue",
+        "visible": [
+          "code"
+        ],
+        "proposer": "blind"
+      },
+      {
+        "seq": 3,
+        "kind": "claim",
+        "id": "proposal2",
+        "text": "A 'U' action with a stored h prepends h and clears it, unless the queue already has 10 items, in which case it fails without changing state.",
+        "origin": "assumed",
+        "sources": [
+          "assumed"
+        ],
+        "role": "undetermined",
+        "author": "blind",
+        "parents": [],
+        "reason": "This describes the supplied code; no request states whether it is required.",
+        "quantifier": "forall",
+        "scope": "proposed reading of ten-item queue",
+        "visible": [
+          "code"
+        ],
+        "proposer": "blind"
+      },
+      {
+        "seq": 4,
+        "kind": "claim",
+        "id": "proposal3",
+        "text": "Actions other than positive integers, 'P', and 'U' reach the end of the function without an explicit return.",
+        "origin": "assumed",
+        "sources": [
+          "assumed"
+        ],
+        "role": "undetermined",
+        "author": "blind",
+        "parents": [],
+        "reason": "This describes the supplied code; no request states how other actions should be handled.",
+        "quantifier": "forall",
+        "scope": "proposed reading of ten-item queue",
+        "visible": [
+          "code"
+        ],
+        "proposer": "blind"
+      },
+      {
+        "seq": 5,
+        "kind": "test",
+        "inputs": [
+          1,
+          "P",
+          "U"
+        ],
+        "events": [
+          {
+            "step": 1,
+            "user": 1,
+            "input": 1,
+            "response": "ok",
+            "public": [
+              1
+            ],
+            "saved": null,
+            "prior_saved": null
+          },
+          {
+            "step": 2,
+            "user": 1,
+            "input": "P",
+            "response": 1,
+            "public": [],
+            "saved": 1,
+            "prior_saved": null
+          },
+          {
+            "step": 3,
+            "user": 1,
+            "input": "U",
+            "response": "ok",
+            "public": [
+              1
+            ],
+            "saved": null,
+            "prior_saved": 1
+          }
+        ],
+        "overflow": false
+      }
+    ],
+    "adoption": "proposed only"
+  },
+  {
+    "version": "S1",
+    "code": "251f9440b3179bf66ce42d235251eaa17d321c326c9301509fe3d1d5c634e425",
+    "role": "maintainer",
+    "model": "gpt-6-luna",
+    "key": "03ef7374c6c9811def85ee80b30c2199666149caae0312d2a0fc8edacd346fd7",
+    "visible": [
+      "code",
+      "request",
+      "previous",
+      "change"
+    ],
+    "events": [
+      {
+        "seq": 0,
+        "kind": "request",
+        "text": "Implement a queue of capacity ten. Elements can be added and removed. The queue should also support undoing the last removal.",
+        "source": "visible review input"
+      },
+      {
+        "seq": 1,
+        "kind": "quarantine",
+        "index": 0,
+        "error": "unrecognized request clause"
+      },
+      {
+        "seq": 2,
+        "kind": "claim",
+        "id": "proposal1",
+        "text": "The undo branch refuses when the queue length is exactly 10, but does not refuse when the queue length is greater than 10.",
+        "origin": "assumed",
+        "sources": [
+          "assumed"
+        ],
+        "role": "undetermined",
+        "author": "maintainer",
+        "parents": [],
+        "reason": "The code checks `len(q)==10`; for a longer queue, it proceeds to prepend the remembered item.",
+        "quantifier": "forall",
+        "scope": "proposed reading of ten-item queue",
+        "visible": [
+          "code",
+          "request",
+          "previous",
+          "change"
+        ],
+        "proposer": "maintainer"
+      },
+      {
+        "seq": 3,
+        "kind": "test",
+        "inputs": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          "P",
+          11,
+          "U"
+        ],
+        "events": [
+          {
+            "step": 1,
+            "user": 1,
+            "input": 1,
+            "response": "ok",
+            "public": [
+              1
+            ],
+            "saved": null,
+            "prior_saved": null
+          },
+          {
+            "step": 2,
+            "user": 1,
+            "input": 2,
+            "response": "ok",
+            "public": [
+              1,
+              2
+            ],
+            "saved": null,
+            "prior_saved": null
+          },
+          {
+            "step": 3,
+            "user": 1,
+            "input": 3,
+            "response": "ok",
+            "public": [
+              1,
+              2,
+              3
+            ],
+            "saved": null,
+            "prior_saved": null
+          },
+          {
+            "step": 4,
+            "user": 1,
+            "input": 4,
+            "response": "ok",
+            "public": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "saved": null,
+            "prior_saved": null
+          },
+          {
+            "step": 5,
+            "user": 1,
+            "input": 5,
+            "response": "ok",
+            "public": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "saved": null,
+            "prior_saved": null
+          },
+          {
+            "step": 6,
+            "user": 1,
+            "input": 6,
+            "response": "ok",
+            "public": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "saved": null,
+            "prior_saved": null
+          },
+          {
+            "step": 7,
+            "user": 1,
+            "input": 7,
+            "response": "ok",
+            "public": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "saved": null,
+            "prior_saved": null
+          },
+          {
+            "step": 8,
+            "user": 1,
+            "input": 8,
+            "response": "ok",
+            "public": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "saved": null,
+            "prior_saved": null
+          },
+          {
+            "step": 9,
+            "user": 1,
+            "input": 9,
+            "response": "ok",
+            "public": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "saved": null,
+            "prior_saved": null
+          },
+          {
+            "step": 10,
+            "user": 1,
+            "input": 10,
+            "response": "ok",
+            "public": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ],
+            "saved": null,
+            "prior_saved": null
+          },
+          {
+            "step": 11,
+            "user": 1,
+            "input": "P",
+            "response": 1,
+            "public": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ],
+            "saved": 1,
+            "prior_saved": null
+          },
+          {
+            "step": 12,
+            "user": 1,
+            "input": 11,
+            "response": "ok",
+            "public": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11
+            ],
+            "saved": 1,
+            "prior_saved": 1
+          },
+          {
+            "step": 13,
+            "user": 1,
+            "input": "U",
+            "response": "fail",
+            "public": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11
+            ],
+            "saved": 1,
+            "prior_saved": 1
+          }
+        ],
+        "overflow": false
+      }
+    ],
+    "adoption": "proposed only"
+  }
+]

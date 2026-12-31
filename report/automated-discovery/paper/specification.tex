@@ -1,0 +1,131 @@
+% AIadd = proposed text. AInote = an author decision. Define clean for a preview without review marks.
+\pdfoutput=1
+\pdfminorversion=7
+\documentclass[11pt]{article}
+\usepackage[review]{acl}
+\usepackage{times,latexsym}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{microtype,graphicx,booktabs,amsmath}
+\lefthyphenmin=2
+\righthyphenmin=3
+\brokenpenalty=10000
+\widowpenalty=10000
+\clubpenalty=10000
+\ifdefined\clean\usepackage[final]{sec/aimarkup}\else\usepackage{sec/aimarkup}\fi
+\newcommand{\taubench}{\ensuremath{\tau}\mbox{-bench}}
+\newcommand{\reviewbreak}{\ifdefined\clean\else\par\nobreak\smallskip\fi}
+\pdfstringdefDisableCommands{\def\AIadd[#1]#2{#2}\def\AInote[#1]#2{}\def\taubench{tau-bench}}
+\title{\AIadd[title]{Automated Specification Discovery\\by Comparing Compliant Programs}}
+\author{}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\AIadd[abstract]{Refusing to undo a removal can prevent a queue from overflowing. Should refusal erase the saved item? We study how to discover questions a request leaves open. We look for two programs that meet the same requirements and disagree on one test. Given a repair, language models exposed the effect of refusal on six of seven interfaces where it was observable. Reusing earlier tests covered four. We then reversed the search. Given a test that now passes, could another program fail it while honouring every obligation? Across three benchmarks for agent monitors, revisions corrected 116 held-out decisions. For 90 of them we found, case by case, a successor that passed review and lost the gain. These alternatives identify decisions that a successful repair leaves to its successor.}
+\end{abstract}
+\suppressfloats[t]
+
+\AInote[thesis]{The contribution we propose is a way to turn a passing repair into a question about the next version. The experiments test parts of La Malfa's proposal. The choices in the evaluation and the reasons for adopting them came from us.}
+
+\section{\AIadd[intro]{Introduction}}
+
+\AIadd[lead]{``Implement a queue of capacity ten. Elements can be added and removed. The queue should also support undoing the last removal.''}
+
+\AIadd[lead]{The eleventh item entered our queue through undo. We filled the queue, removed item 1 and inserted item 11 in the space it left. Undo put item 1 back at the front. Each insertion had respected the bound.}
+
+\AIadd[lead]{We changed the program to refuse an undo that would overflow the queue. The test now passed. But the repair had to make a decision that the original program never faced. Does a failed undo consume the record of a removal? A caller can sometimes find out just by trying again (Figure~\ref{fig:undo}).}
+
+\begin{figure}[t]
+\centering
+\AIadd[retry]{\reviewbreak\includegraphics[width=\linewidth]{spec-undo.pdf}}
+\caption{\AIadd[retry]{\textbf{The second undo reveals what the first one changed.} Both repairs keep items 2 through 11. If the interface reports why undo failed, retrying tells us whether the repair kept a record of item 1.}}
+\label{fig:undo}
+\end{figure}
+
+\AIadd[question]{The request comes from Emanuele La Malfa's proposal on \emph{automated specification discovery}. \emph{How can an agent discover what a user has left open? What would justify making a discovery binding?}}
+
+\AIadd[idea]{One run exposed the overflow. Two compliant repairs expose a choice.}
+\AInote[claim]{An open choice is relative to the obligations and the comparison class. An observable difference may be unimportant to a user.}
+
+\AIadd[preview]{\textbf{Given two programs, find the test.} We supplied rival queue repairs and showed language models just one of them. Two reviewers thought to query the record after undo failed. None of the initial tests had tried that. When we asked a planner to get the same item for two users, their success exposed an ambiguity about ownership. It also left a question about permission untouched. Changing one call exposed it in every plan.}
+
+\AIadd[preview]{\textbf{Given the test, find a program that fails it.} We let models write monitors for agent actions and made selected corrections binding under a policy we supplied. One revision flagged consecutive actions that changed state or sent information. A successor could keep every required alert while abandoning that pattern. We show which decisions a set of examples forces and search for admissible programs that would give up the remaining gains.}
+
+\section{\AIadd[problem]{Problem formulation}}
+
+\AIadd[inputs]{At version $i$ we have a request $D$, program $S_i$ and environment $E$. A history $h$ is a sequence of calls from reset. A projection $\pi$ selects the observations $o_i(h)$ we retain, such as the contents and the reply to each call. A faithful recording proves the existence of a run. One disagreement refutes the prediction of a deterministic model $T_i$ on that history. If $T_i$ covers every relevant projected run, a universal guarantee on those observations transfers to the program.}
+
+\AIadd[state]{A reading $Q_D$ formalises the request. The working specification $Q_i$ also includes any provisional obligations we have adopted. A versioned record $P^*$ retains the proposals, evidence and reasons for each decision, including alternatives we set aside. A policy $\Gamma$ states which obligations to protect and what evidence licenses a change.}
+
+\subsection{\AIadd[origin]{A requirement can be false of the code}}
+
+\AIadd[origin]{We keep three judgements separate. \emph{Where did a claim come from?} ``Capacity ten'' is \emph{stated}. Applying the bound after every operation is \emph{interpreted}. Expecting insertion to preserve the saved item is \emph{assumed} from the program. A \emph{derived} claim inherits the sources of its premises.}
+
+\AIadd[status]{\emph{Does it hold?} We record established, refuted or open for the code, the formal model and the data separately. \emph{Is it binding?} A claim can be required, forbidden or undetermined. The overflow refutes the bound on $S_0$. Keeping it required in $Q_0$ gives us a reason to repair the code.}
+
+\subsection{\AIadd[objective]{What counts as an open choice?}}
+
+\AIadd[objective]{Fix a class of models $\mathcal M$ over a common interface. Let $\mathcal M_i$ contain those that satisfy $Q_i$. A test $p_h$ asks a yes or no question about an observation on $h$. A witness to an open choice consists of $h$ and two models such that
+\[
+M^+,M^-\in\mathcal M_i,\quad p_h(M^+)\ne p_h(M^-).
+\]}
+\AIadd[measure]{If $\mathcal M_i$ is nonempty and every member gives the same answer, that answer is \emph{forced}. Failure to find a rival within a budget leaves the question open for investigation. Changing the interface, the observations or the model class can change the answer.}
+
+\AIadd[outputs]{The output of a round is a claim, its evidence and a decision to admit it for comparison, defer it or reject it. A new witness or proof can advance $P^*$ while $Q_i$ stays fixed. We measure which choices become visible and which answers become compulsory after a change.}
+
+\subsection{\AIadd[prior]{What does a passing test tell us?}}
+
+\AIadd[prior]{Code and documentation already suffice for agents to propose properties, run tests and investigate failures~\citep{maazAgenticPropertyBasedTesting2025}. A conjectured invariant can itself guide the next test~\citep{zhangFeedbackDrivenDynamicInvariant2014}. We start where a developer might stop, with a repair that passes. A specification mutation can expose weakness in a verification argument~\citep{goldweberIronSpecIncreasingReliability2024}. We hold the specification fixed and seek a different compliant program that would fail the test.}
+
+\AIadd[prior]{A user can settle a choice with examples~\citep{leeExpectoExtractingFormal2026}, by judging a proposed test~\citep{fakhouryLLMBasedTestDrivenInteractive2024} or by choosing between conflicting requirements on a trace~\citep{mendozaAutomatingRequirementsFormalization2026}. While an answer is pending, keeping the alternative lets us say what depends on a provisional assumption and revisit the decision when the program changes.}
+
+\section{\AIadd[gate]{From a witness to an obligation}}
+
+\AIadd[loop]{The proposed procedure starts with three accounts. A reader formalises the request before seeing any code. The author records the intended behaviour. A fresh auditor sees only the program. The reconciler compares their claims on the same histories. After an edit a maintainer replays old inputs and a new auditor starts afresh. We test components of this procedure with supplied repairs, rival policies and criteria for adoption.}
+
+\subsection{\AIadd[trace]{When no public test can work}}
+
+\AIadd[trace]{Suppose undo reports only success or failure. After a refusal, the caller needs room to retry. The only way to make room is to remove another item. That very operation overwrites the record the caller wanted to inspect.}
+
+\AIadd[trace]{We tested this prediction by grouping the states of the repaired queue by contents, then splitting groups when a call distinguished their members. With room, even knowing that a record exists is insufficient. Consider two empty queues. One caller removed 1 and the other removed 2. Undo returns different items. At capacity, every record gave the same predictions.}
+
+\AIadd[trace]{We proved La Malfa's equivalence conjecture in Lean for every positive capacity. One repair erases the record on filling the queue, another on refusal and a third keeps it in both cases. With insertion, removal and undo, a hidden record and one failure reply, their public logs agree for \emph{every} call sequence. Yet the first always restores an item when a record exists and the last sometimes refuses. We derive a limit on discovery. Even the complete set of public logs cannot establish which internal promise holds (Appendix~\ref{app:gate}).}
+
+\subsection{\AIadd[choice]{When two alternatives hide a third}}
+
+\AIadd[choice]{With room to spare, remove 1 from $[1,2]$, insert 3 and try undo. One repair restores $[1,2,3]$. A second forgets 1 on insertion and leaves $[2,3]$. Both obey our reading of the request, which requires immediate undo. Suppose we now require insertion to preserve the record. Among these two repairs, delayed undo looks guaranteed.}
+
+\AIadd[choice]{A third repair keeps the record but checks that undo immediately follows removal. It refuses to restore 1. Lean checks the three executions and the two witnesses that meet the new retention rule. Remembering an item and granting permission to restore it are separate decisions.}
+
+\subsection{\AIadd[gate]{What licenses a stricter rule?}}
+
+\AIadd[gate]{Consider adding a clause $p$ on the same interface. Let $t(M)$ mean that its triggering situation is reachable. We check \emph{consistency} and \emph{informativeness} with witnesses to
+\[
+\begin{aligned}
+ &Q_i(M^+)\land p(M^+)\land t(M^+),\\
+ &Q_i(M^-)\land\neg p(M^-)\land t(M^-).
+\end{aligned}
+\]}
+\AIadd[gate]{The first model can honour the new promise. The second shows what we would give up. For \emph{preservation} we conjoin $p$ with $Q_i$ and require the trigger in every surviving model. This prevents a repair from meeting a promise of delayed undo by disabling the intervening insertion.}
+
+\AIadd[gate]{\emph{Justification} requires a reason under $\Gamma$ for every alternative we exclude. \emph{Productivity} requires a further consequence. In our implementation we predict how the witnesses will differ on another input and replay it. Lean checks the implication from the five tests to a strict, feasible restriction, assuming sound and covering model evidence. The policy and empirical verdicts are inputs to this check.}
+
+\AIadd[choice]{Our first experiment withheld a preference about delayed undo. The gate deferred. Supplying a preference for restoration when space permits, together with the separating test, made the clause eligible. Requiring restoration even when full while keeping every item conflicts with the other promises. Omitting any one of five laws admits a model of the other four. Protecting capacity then rules out the model that permits overflow (Appendix~\ref{app:gate}).}
+
+\subsection{\AIadd[select]{Which repair should we choose?}}
+
+\AIadd[select]{Two eligible clauses can conflict. La Malfa's proposal compares maximal jointly feasible sets, first by the guarantees lost and then by changes to previously valid uses. A declared preference can settle a remaining tie. On the queue, reserving a place for undo would now refuse a previously successful insertion. Preserving that use and preferring visible refusal to silent loss leads to restoring the item when it fits.}
+
+\AIadd[select]{Our monitor experiments use a narrower procedure. They compare successive proposals in a fixed order and keep the obligations already adopted. The longer search also compares losses among candidates. We leave joint selection over arbitrary conflicting clauses open.}
+
+\AIadd[release]{Adoption and release require different evidence. The repaired Python queue matched its model on every transition with two item labels at capacity ten. Our release criterion covers arbitrary positive labels, so release remains deferred.}
+
+\input{spec-results}
+\input{spec-appendix}
+\clearpage
+\onecolumn
+\nolinenumbers
+\thispagestyle{empty}
+\noindent\makebox[\linewidth][c]{\includegraphics[width=\textwidth,height=.97\textheight,keepaspectratio]{spec-related.pdf}}
+\end{document}

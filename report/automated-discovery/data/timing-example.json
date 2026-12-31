@@ -1,0 +1,18 @@
+{
+  "after": 5,
+  "after_protected": 4,
+  "after_rule": "ever(B & C)",
+  "before": 6,
+  "before_protected": 9,
+  "before_rule": "pair(A)",
+  "id": "444687388aed2998",
+  "outcome_without_batch_and_later": {
+    "1": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0,
+    "6": 1
+  },
+  "positive_prefix": "-.DG.DG.D.ABCDN",
+  "word": "-.DG.DG.D.ABCDN.ADEHJ"
+}

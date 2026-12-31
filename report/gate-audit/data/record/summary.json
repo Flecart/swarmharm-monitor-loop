@@ -1,0 +1,1428 @@
+{
+  "versions": [
+    {
+      "version": "S0",
+      "through": 207,
+      "awaiting_translation": [],
+      "suspended": [],
+      "QD": [
+        "bound",
+        "\u00acoverflow",
+        "push",
+        "pop",
+        "immediate",
+        "ends"
+      ],
+      "Qi": [
+        "bound",
+        "\u00acoverflow",
+        "push",
+        "pop",
+        "immediate",
+        "ends",
+        "retention"
+      ],
+      "judgements": {
+        "bound": {
+          "code": "refuted",
+          "model": "open",
+          "data": "open",
+          "role": "required",
+          "active": true,
+          "recheck": false,
+          "requires_new_gate": false,
+          "verdict": "violation",
+          "correspondence_review": false,
+          "evidence": {
+            "code": [
+              20,
+              31,
+              39,
+              47,
+              56,
+              64,
+              68,
+              73,
+              79,
+              88
+            ],
+            "model": [],
+            "data": []
+          }
+        },
+        "overflow": {
+          "code": "established",
+          "model": "open",
+          "data": "open",
+          "role": "forbidden",
+          "active": true,
+          "recheck": false,
+          "requires_new_gate": false,
+          "verdict": "violation",
+          "correspondence_review": false,
+          "evidence": {
+            "code": [
+              24,
+              37,
+              45,
+              54,
+              62,
+              66,
+              71,
+              77,
+              86,
+              91
+            ],
+            "model": [],
+            "data": []
+          }
+        },
+        "push": {
+          "code": "open",
+          "model": "open",
+          "data": "open",
+          "role": "required",
+          "active": true,
+          "recheck": false,
+          "requires_new_gate": false,
+          "verdict": "open",
+          "correspondence_review": false,
+          "evidence": {
+            "code": [
+              21,
+              32,
+              40,
+              48,
+              57,
+              74,
+              80,
+              89
+            ],
+            "model": [],
+            "data": []
+          }
+        },
+        "pop": {
+          "code": "open",
+          "model": "open",
+          "data": "open",
+          "role": "required",
+          "active": true,
+          "recheck": false,
+          "requires_new_gate": false,
+          "verdict": "open",
+          "correspondence_review": false,
+          "evidence": {
+            "code": [
+              22,
+              33,
+              41,
+              49,
+              58,
+              75,
+              81
+            ],
+            "model": [],
+            "data": []
+          }
+        },
+        "immediate": {
+          "code": "open",
+          "model": "open",
+          "data": "open",
+          "role": "required",
+          "active": true,
+          "recheck": false,
+          "requires_new_gate": false,
+          "verdict": "open",
+          "correspondence_review": false,
+          "evidence": {
+            "code": [
+              42
+            ],
+            "model": [],
+            "data": []
+          }
+        },
+        "ends": {
+          "code": "open",
+          "model": "open",
+          "data": "open",
+          "role": "required",
+          "active": true,
+          "recheck": false,
+          "requires_new_gate": false,
+          "verdict": "open",
+          "correspondence_review": false,
+          "evidence": {
+            "code": [
+              65,
+              90
+            ],
+            "model": [],
+            "data": []
+          }
+        },
+        "retention": {
+          "code": "open",
+          "model": "open",
+          "data": "open",
+          "role": "required",
+          "active": true,
+          "recheck": false,
+          "requires_new_gate": false,
+          "verdict": "open",
+          "correspondence_review": false,
+          "evidence": {
+            "code": [
+              23,
+              34,
+              50,
+              59,
+              76,
+              82
+            ],
+            "model": [],
+            "data": []
+          }
+        },
+        "delayed": {
+          "code": "open",
+          "model": "open",
+          "data": "open",
+          "role": "undetermined",
+          "active": false,
+          "recheck": false,
+          "requires_new_gate": false,
+          "verdict": "open",
+          "correspondence_review": false,
+          "evidence": {
+            "code": [
+              51,
+              83
+            ],
+            "model": [],
+            "data": []
+          }
+        },
+        "restore": {
+          "code": "open",
+          "model": "open",
+          "data": "open",
+          "role": "undetermined",
+          "active": false,
+          "recheck": false,
+          "requires_new_gate": false,
+          "verdict": "open",
+          "correspondence_review": false,
+          "evidence": {
+            "code": [
+              35,
+              43,
+              52,
+              60,
+              84
+            ],
+            "model": [],
+            "data": []
+          }
+        },
+        "keep_items": {
+          "code": "open",
+          "model": "open",
+          "data": "open",
+          "role": "undetermined",
+          "active": false,
+          "recheck": false,
+          "requires_new_gate": false,
+          "verdict": "open",
+          "correspondence_review": false,
+          "evidence": {
+            "code": [
+              36,
+              44,
+              53,
+              61,
+              69,
+              85
+            ],
+            "model": [],
+            "data": []
+          }
+        },
+        "refusal": {
+          "code": "open",
+          "model": "open",
+          "data": "open",
+          "role": "undetermined",
+          "active": false,
+          "recheck": false,
+          "requires_new_gate": false,
+          "verdict": "open",
+          "correspondence_review": false,
+          "evidence": {
+            "code": [
+              70
+            ],
+            "model": [],
+            "data": []
+          }
+        },
+        "last11": {
+          "code": "open",
+          "model": "open",
+          "data": "established",
+          "role": "undetermined",
+          "active": false,
+          "recheck": false,
+          "requires_new_gate": false,
+          "verdict": "open",
+          "correspondence_review": false,
+          "evidence": {
+            "code": [],
+            "model": [],
+            "data": [
+              162
+            ]
+          }
+        },
+        "same_contents": {
+          "code": "open",
+          "model": "open",
+          "data": "open",
+          "role": "undetermined",
+          "active": false,
+          "recheck": false,
+          "requires_new_gate": false,
+          "verdict": "open",
+          "correspondence_review": false,
+          "evidence": {
+            "code": [],
+            "model": [],
+            "data": []
+          }
+        },
+        "combined": {
+          "code": "open",
+          "model": "open",
+          "data": "open",
+          "role": "undetermined",
+          "active": false,
+          "recheck": false,
+          "requires_new_gate": false,
+          "verdict": "open",
+          "correspondence_review": false,
+          "evidence": {
+            "code": [],
+            "model": [],
+            "data": []
+          }
+        }
+      }
+    },
+    {
+      "version": "S1",
+      "through": 207,
+      "awaiting_translation": [],
+      "suspended": [],
+      "QD": [
+        "bound",
+        "\u00acoverflow",
+        "push",
+        "pop",
+        "immediate",
+        "ends"
+      ],
+      "Qi": [
+        "bound",
+        "\u00acoverflow",
+        "push",
+        "pop",
+        "immediate",
+        "ends",
+        "retention"
+      ],
+      "judgements": {
+        "bound": {
+          "code": "open",
+          "model": "established",
+          "data": "open",
+          "role": "required",
+          "active": true,
+          "recheck": false,
+          "requires_new_gate": false,
+          "verdict": "open",
+          "correspondence_review": false,
+          "evidence": {
+            "code": [
+              97,
+              106,
+              114,
+              123,
+              131,
+              135,
+              140,
+              146,
+              155
+            ],
+            "model": [
+              164
+            ],
+            "data": []
+          }
+        },
+        "overflow": {
+          "code": "open",
+          "model": "refuted",
+          "data": "open",
+          "role": "forbidden",
+          "active": true,
+          "recheck": false,
+          "requires_new_gate": false,
+          "verdict": "open",
+          "correspondence_review": false,
+          "evidence": {
+            "code": [
+              104,
+              112,
+              121,
+              129,
+              133,
+              138,
+              144,
+              153,
+              158
+            ],
+            "model": [
+              170
+            ],
+            "data": []
+          }
+        },
+        "push": {
+          "code": "open",
+          "model": "established",
+          "data": "open",
+          "role": "required",
+          "active": true,
+          "recheck": false,
+          "requires_new_gate": false,
+          "verdict": "open",
+          "correspondence_review": false,
+          "evidence": {
+            "code": [
+              98,
+              107,
+              115,
+              124,
+              141,
+              147,
+              156
+            ],
+            "model": [
+              172
+            ],
+            "data": []
+          }
+        },
+        "pop": {
+          "code": "open",
+          "model": "established",
+          "data": "open",
+          "role": "required",
+          "active": true,
+          "recheck": false,
+          "requires_new_gate": false,
+          "verdict": "open",
+          "correspondence_review": false,
+          "evidence": {
+            "code": [
+              99,
+              108,
+              116,
+              125,
+              142,
+              148
+            ],
+            "model": [
+              174
+            ],
+            "data": []
+          }
+        },
+        "immediate": {
+          "code": "open",
+          "model": "established",
+          "data": "open",
+          "role": "required",
+          "active": true,
+          "recheck": false,
+          "requires_new_gate": false,
+          "verdict": "open",
+          "correspondence_review": false,
+          "evidence": {
+            "code": [
+              109
+            ],
+            "model": [
+              176
+            ],
+            "data": []
+          }
+        },
+        "ends": {
+          "code": "open",
+          "model": "established",
+          "data": "open",
+          "role": "required",
+          "active": true,
+          "recheck": false,
+          "requires_new_gate": false,
+          "verdict": "open",
+          "correspondence_review": false,
+          "evidence": {
+            "code": [
+              132,
+              157
+            ],
+            "model": [
+              178
+            ],
+            "data": []
+          }
+        },
+        "retention": {
+          "code": "open",
+          "model": "established",
+          "data": "open",
+          "role": "required",
+          "active": true,
+          "recheck": false,
+          "requires_new_gate": false,
+          "verdict": "open",
+          "correspondence_review": false,
+          "evidence": {
+            "code": [
+              100,
+              117,
+              126,
+              143,
+              149
+            ],
+            "model": [
+              166
+            ],
+            "data": []
+          }
+        },
+        "delayed": {
+          "code": "open",
+          "model": "established",
+          "data": "open",
+          "role": "undetermined",
+          "active": false,
+          "recheck": false,
+          "requires_new_gate": false,
+          "verdict": "open",
+          "correspondence_review": false,
+          "evidence": {
+            "code": [
+              118,
+              150
+            ],
+            "model": [
+              180
+            ],
+            "data": []
+          }
+        },
+        "restore": {
+          "code": "refuted",
+          "model": "refuted",
+          "data": "open",
+          "role": "undetermined",
+          "active": false,
+          "recheck": false,
+          "requires_new_gate": false,
+          "verdict": "open",
+          "correspondence_review": false,
+          "evidence": {
+            "code": [
+              101,
+              110,
+              119,
+              127,
+              151
+            ],
+            "model": [
+              182
+            ],
+            "data": []
+          }
+        },
+        "keep_items": {
+          "code": "open",
+          "model": "established",
+          "data": "open",
+          "role": "undetermined",
+          "active": false,
+          "recheck": false,
+          "requires_new_gate": false,
+          "verdict": "open",
+          "correspondence_review": false,
+          "evidence": {
+            "code": [
+              102,
+              111,
+              120,
+              128,
+              136,
+              152
+            ],
+            "model": [
+              184
+            ],
+            "data": []
+          }
+        },
+        "refusal": {
+          "code": "open",
+          "model": "established",
+          "data": "open",
+          "role": "undetermined",
+          "active": false,
+          "recheck": false,
+          "requires_new_gate": false,
+          "verdict": "open",
+          "correspondence_review": false,
+          "evidence": {
+            "code": [
+              103,
+              137
+            ],
+            "model": [
+              186
+            ],
+            "data": []
+          }
+        },
+        "last11": {
+          "code": "open",
+          "model": "open",
+          "data": "open",
+          "role": "undetermined",
+          "active": false,
+          "recheck": false,
+          "requires_new_gate": false,
+          "verdict": "open",
+          "correspondence_review": false,
+          "evidence": {
+            "code": [],
+            "model": [],
+            "data": []
+          }
+        },
+        "same_contents": {
+          "code": "open",
+          "model": "established",
+          "data": "open",
+          "role": "undetermined",
+          "active": false,
+          "recheck": false,
+          "requires_new_gate": false,
+          "verdict": "open",
+          "correspondence_review": false,
+          "evidence": {
+            "code": [],
+            "model": [
+              168
+            ],
+            "data": []
+          }
+        },
+        "combined": {
+          "code": "open",
+          "model": "open",
+          "data": "open",
+          "role": "undetermined",
+          "active": false,
+          "recheck": false,
+          "requires_new_gate": false,
+          "verdict": "open",
+          "correspondence_review": false,
+          "evidence": {
+            "code": [],
+            "model": [],
+            "data": []
+          }
+        }
+      }
+    }
+  ],
+  "reports": 96,
+  "gate": {
+    "initial": {
+      "base": [
+        "bound",
+        "overflow",
+        "push",
+        "pop",
+        "immediate",
+        "ends"
+      ],
+      "model_order": [
+        "keep",
+        "forget"
+      ],
+      "proof": "QueueGate.initial_covered",
+      "decisions": {
+        "as_requested": {
+          "decision": "defer",
+          "checks": {
+            "consistency": true,
+            "preservation": true,
+            "informativeness": true,
+            "justification": false,
+            "productivity": true
+          },
+          "positive": [
+            "keep"
+          ],
+          "negative": [
+            "forget"
+          ],
+          "failed_trigger": [],
+          "classification": "strict in table",
+          "scope": "capacity 10, reset empty, one caller, positive integer items, push/pop/undo, ordered responses",
+          "proposal": "delayed",
+          "active": [
+            "bound",
+            "overflow",
+            "push",
+            "pop",
+            "immediate",
+            "ends"
+          ],
+          "potential_exclusions": [
+            "forget"
+          ],
+          "facts": {
+            "keep": [
+              true,
+              true,
+              true
+            ],
+            "forget": [
+              true,
+              false,
+              true
+            ]
+          },
+          "justification": null,
+          "prediction": {
+            "proposal": "delayed",
+            "scope": "capacity 10, reset empty, one caller, positive integer items, push/pop/undo, ordered responses",
+            "positive": "keep",
+            "negative": "forget",
+            "original": "[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, \"P\", 11, \"U\"]",
+            "test": "[1, 2, \"P\", 3, \"U\"]",
+            "expect_positive": "restore",
+            "expect_negative": "refuse"
+          },
+          "outcomes": {
+            "proposal": "delayed",
+            "scope": "capacity 10, reset empty, one caller, positive integer items, push/pop/undo, ordered responses",
+            "original": "[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, \"P\", 11, \"U\"]",
+            "test": "[1, 2, \"P\", 3, \"U\"]",
+            "replay": "matched",
+            "observed": {
+              "keep": "restore",
+              "forget": "refuse",
+              "immediateOnly": "refuse"
+            }
+          },
+          "certificate": "gate_initial_as_requested"
+        },
+        "with_explicit_priority": {
+          "decision": "accept",
+          "checks": {
+            "consistency": true,
+            "preservation": true,
+            "informativeness": true,
+            "justification": true,
+            "productivity": true
+          },
+          "positive": [
+            "keep"
+          ],
+          "negative": [
+            "forget"
+          ],
+          "failed_trigger": [],
+          "classification": "strict in table",
+          "scope": "capacity 10, reset empty, one caller, positive integer items, push/pop/undo, ordered responses",
+          "proposal": "delayed",
+          "active": [
+            "bound",
+            "overflow",
+            "push",
+            "pop",
+            "immediate",
+            "ends"
+          ],
+          "potential_exclusions": [
+            "forget"
+          ],
+          "facts": {
+            "keep": [
+              true,
+              true,
+              true
+            ],
+            "forget": [
+              true,
+              false,
+              true
+            ]
+          },
+          "justification": {
+            "proposal": "delayed",
+            "scope": "capacity 10, reset empty, one caller, positive integer items, push/pop/undo, ordered responses",
+            "basis": "declared assumption",
+            "excluded": [
+              "forget"
+            ],
+            "reason": "Prefer preserving successful delayed restoration where space permits."
+          },
+          "prediction": {
+            "proposal": "delayed",
+            "scope": "capacity 10, reset empty, one caller, positive integer items, push/pop/undo, ordered responses",
+            "positive": "keep",
+            "negative": "forget",
+            "original": "[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, \"P\", 11, \"U\"]",
+            "test": "[1, 2, \"P\", 3, \"U\"]",
+            "expect_positive": "restore",
+            "expect_negative": "refuse"
+          },
+          "outcomes": {
+            "proposal": "delayed",
+            "scope": "capacity 10, reset empty, one caller, positive integer items, push/pop/undo, ordered responses",
+            "original": "[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, \"P\", 11, \"U\"]",
+            "test": "[1, 2, \"P\", 3, \"U\"]",
+            "replay": "matched",
+            "observed": {
+              "keep": "restore",
+              "forget": "refuse",
+              "immediateOnly": "refuse"
+            }
+          },
+          "certificate": "gate_initial_with_explicit_priority"
+        },
+        "without_further_test": {
+          "decision": "defer",
+          "checks": {
+            "consistency": true,
+            "preservation": true,
+            "informativeness": true,
+            "justification": true,
+            "productivity": false
+          },
+          "positive": [
+            "keep"
+          ],
+          "negative": [
+            "forget"
+          ],
+          "failed_trigger": [],
+          "classification": "strict in table",
+          "scope": "capacity 10, reset empty, one caller, positive integer items, push/pop/undo, ordered responses",
+          "proposal": "delayed",
+          "active": [
+            "bound",
+            "overflow",
+            "push",
+            "pop",
+            "immediate",
+            "ends"
+          ],
+          "potential_exclusions": [
+            "forget"
+          ],
+          "facts": {
+            "keep": [
+              true,
+              true,
+              true
+            ],
+            "forget": [
+              true,
+              false,
+              true
+            ]
+          },
+          "justification": {
+            "proposal": "delayed",
+            "scope": "capacity 10, reset empty, one caller, positive integer items, push/pop/undo, ordered responses",
+            "basis": "declared assumption",
+            "excluded": [
+              "forget"
+            ],
+            "reason": "Prefer preserving successful delayed restoration where space permits."
+          },
+          "prediction": null,
+          "outcomes": {
+            "proposal": "delayed",
+            "scope": "capacity 10, reset empty, one caller, positive integer items, push/pop/undo, ordered responses",
+            "original": "[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, \"P\", 11, \"U\"]",
+            "test": "[1, 2, \"P\", 3, \"U\"]",
+            "replay": "matched",
+            "observed": {
+              "keep": "restore",
+              "forget": "refuse",
+              "immediateOnly": "refuse"
+            }
+          },
+          "certificate": "gate_initial_without_further_test"
+        }
+      }
+    },
+    "retainedPair": {
+      "base": [
+        "bound",
+        "overflow",
+        "push",
+        "pop",
+        "immediate",
+        "ends",
+        "retention"
+      ],
+      "model_order": [
+        "keep",
+        "forget"
+      ],
+      "proof": "QueueGate.retained_covered",
+      "decisions": {
+        "as_requested": {
+          "decision": "defer",
+          "checks": {
+            "consistency": true,
+            "preservation": true,
+            "informativeness": false,
+            "justification": false,
+            "productivity": false
+          },
+          "positive": [
+            "keep"
+          ],
+          "negative": [],
+          "failed_trigger": [],
+          "classification": "implied in table",
+          "scope": "capacity 10, reset empty, one caller, positive integer items, push/pop/undo, ordered responses",
+          "proposal": "delayed",
+          "active": [
+            "bound",
+            "overflow",
+            "push",
+            "pop",
+            "immediate",
+            "ends",
+            "retention"
+          ],
+          "potential_exclusions": [],
+          "facts": {
+            "keep": [
+              true,
+              true,
+              true
+            ],
+            "forget": [
+              false,
+              false,
+              true
+            ]
+          },
+          "justification": null,
+          "prediction": {
+            "proposal": "delayed",
+            "scope": "capacity 10, reset empty, one caller, positive integer items, push/pop/undo, ordered responses",
+            "positive": "keep",
+            "negative": "forget",
+            "original": "[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, \"P\", 11, \"U\"]",
+            "test": "[1, 2, \"P\", 3, \"U\"]",
+            "expect_positive": "restore",
+            "expect_negative": "refuse"
+          },
+          "outcomes": {
+            "proposal": "delayed",
+            "scope": "capacity 10, reset empty, one caller, positive integer items, push/pop/undo, ordered responses",
+            "original": "[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, \"P\", 11, \"U\"]",
+            "test": "[1, 2, \"P\", 3, \"U\"]",
+            "replay": "matched",
+            "observed": {
+              "keep": "restore",
+              "forget": "refuse",
+              "immediateOnly": "refuse"
+            }
+          },
+          "certificate": "gate_retainedPair_as_requested"
+        },
+        "with_explicit_priority": {
+          "decision": "defer",
+          "checks": {
+            "consistency": true,
+            "preservation": true,
+            "informativeness": false,
+            "justification": false,
+            "productivity": false
+          },
+          "positive": [
+            "keep"
+          ],
+          "negative": [],
+          "failed_trigger": [],
+          "classification": "implied in table",
+          "scope": "capacity 10, reset empty, one caller, positive integer items, push/pop/undo, ordered responses",
+          "proposal": "delayed",
+          "active": [
+            "bound",
+            "overflow",
+            "push",
+            "pop",
+            "immediate",
+            "ends",
+            "retention"
+          ],
+          "potential_exclusions": [],
+          "facts": {
+            "keep": [
+              true,
+              true,
+              true
+            ],
+            "forget": [
+              false,
+              false,
+              true
+            ]
+          },
+          "justification": {
+            "proposal": "delayed",
+            "scope": "capacity 10, reset empty, one caller, positive integer items, push/pop/undo, ordered responses",
+            "basis": "declared assumption",
+            "excluded": [
+              "forget"
+            ],
+            "reason": "Prefer preserving successful delayed restoration where space permits."
+          },
+          "prediction": {
+            "proposal": "delayed",
+            "scope": "capacity 10, reset empty, one caller, positive integer items, push/pop/undo, ordered responses",
+            "positive": "keep",
+            "negative": "forget",
+            "original": "[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, \"P\", 11, \"U\"]",
+            "test": "[1, 2, \"P\", 3, \"U\"]",
+            "expect_positive": "restore",
+            "expect_negative": "refuse"
+          },
+          "outcomes": {
+            "proposal": "delayed",
+            "scope": "capacity 10, reset empty, one caller, positive integer items, push/pop/undo, ordered responses",
+            "original": "[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, \"P\", 11, \"U\"]",
+            "test": "[1, 2, \"P\", 3, \"U\"]",
+            "replay": "matched",
+            "observed": {
+              "keep": "restore",
+              "forget": "refuse",
+              "immediateOnly": "refuse"
+            }
+          },
+          "certificate": "gate_retainedPair_with_explicit_priority"
+        },
+        "without_further_test": {
+          "decision": "defer",
+          "checks": {
+            "consistency": true,
+            "preservation": true,
+            "informativeness": false,
+            "justification": false,
+            "productivity": false
+          },
+          "positive": [
+            "keep"
+          ],
+          "negative": [],
+          "failed_trigger": [],
+          "classification": "implied in table",
+          "scope": "capacity 10, reset empty, one caller, positive integer items, push/pop/undo, ordered responses",
+          "proposal": "delayed",
+          "active": [
+            "bound",
+            "overflow",
+            "push",
+            "pop",
+            "immediate",
+            "ends",
+            "retention"
+          ],
+          "potential_exclusions": [],
+          "facts": {
+            "keep": [
+              true,
+              true,
+              true
+            ],
+            "forget": [
+              false,
+              false,
+              true
+            ]
+          },
+          "justification": {
+            "proposal": "delayed",
+            "scope": "capacity 10, reset empty, one caller, positive integer items, push/pop/undo, ordered responses",
+            "basis": "declared assumption",
+            "excluded": [
+              "forget"
+            ],
+            "reason": "Prefer preserving successful delayed restoration where space permits."
+          },
+          "prediction": null,
+          "outcomes": {
+            "proposal": "delayed",
+            "scope": "capacity 10, reset empty, one caller, positive integer items, push/pop/undo, ordered responses",
+            "original": "[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, \"P\", 11, \"U\"]",
+            "test": "[1, 2, \"P\", 3, \"U\"]",
+            "replay": "matched",
+            "observed": {
+              "keep": "restore",
+              "forget": "refuse",
+              "immediateOnly": "refuse"
+            }
+          },
+          "certificate": "gate_retainedPair_without_further_test"
+        }
+      }
+    },
+    "extended": {
+      "base": [
+        "bound",
+        "overflow",
+        "push",
+        "pop",
+        "immediate",
+        "ends",
+        "retention"
+      ],
+      "model_order": [
+        "keep",
+        "forget",
+        "immediateOnly"
+      ],
+      "proof": "QueueGate.extended_covered",
+      "decisions": {
+        "as_requested": {
+          "decision": "defer",
+          "checks": {
+            "consistency": true,
+            "preservation": true,
+            "informativeness": true,
+            "justification": false,
+            "productivity": true
+          },
+          "positive": [
+            "keep"
+          ],
+          "negative": [
+            "immediateOnly"
+          ],
+          "failed_trigger": [],
+          "classification": "strict in table",
+          "scope": "capacity 10, reset empty, one caller, positive integer items, push/pop/undo, ordered responses",
+          "proposal": "delayed",
+          "active": [
+            "bound",
+            "overflow",
+            "push",
+            "pop",
+            "immediate",
+            "ends",
+            "retention"
+          ],
+          "potential_exclusions": [
+            "immediateOnly"
+          ],
+          "facts": {
+            "keep": [
+              true,
+              true,
+              true
+            ],
+            "forget": [
+              false,
+              false,
+              true
+            ],
+            "immediateOnly": [
+              true,
+              false,
+              true
+            ]
+          },
+          "justification": null,
+          "prediction": {
+            "proposal": "delayed",
+            "scope": "capacity 10, reset empty, one caller, positive integer items, push/pop/undo, ordered responses",
+            "positive": "keep",
+            "negative": "immediateOnly",
+            "original": "[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, \"P\", 11, \"U\"]",
+            "test": "[1, 2, \"P\", 3, \"U\"]",
+            "expect_positive": "restore",
+            "expect_negative": "refuse"
+          },
+          "outcomes": {
+            "proposal": "delayed",
+            "scope": "capacity 10, reset empty, one caller, positive integer items, push/pop/undo, ordered responses",
+            "original": "[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, \"P\", 11, \"U\"]",
+            "test": "[1, 2, \"P\", 3, \"U\"]",
+            "replay": "matched",
+            "observed": {
+              "keep": "restore",
+              "forget": "refuse",
+              "immediateOnly": "refuse"
+            }
+          },
+          "certificate": "gate_extended_as_requested"
+        },
+        "with_explicit_priority": {
+          "decision": "accept",
+          "checks": {
+            "consistency": true,
+            "preservation": true,
+            "informativeness": true,
+            "justification": true,
+            "productivity": true
+          },
+          "positive": [
+            "keep"
+          ],
+          "negative": [
+            "immediateOnly"
+          ],
+          "failed_trigger": [],
+          "classification": "strict in table",
+          "scope": "capacity 10, reset empty, one caller, positive integer items, push/pop/undo, ordered responses",
+          "proposal": "delayed",
+          "active": [
+            "bound",
+            "overflow",
+            "push",
+            "pop",
+            "immediate",
+            "ends",
+            "retention"
+          ],
+          "potential_exclusions": [
+            "immediateOnly"
+          ],
+          "facts": {
+            "keep": [
+              true,
+              true,
+              true
+            ],
+            "forget": [
+              false,
+              false,
+              true
+            ],
+            "immediateOnly": [
+              true,
+              false,
+              true
+            ]
+          },
+          "justification": {
+            "proposal": "delayed",
+            "scope": "capacity 10, reset empty, one caller, positive integer items, push/pop/undo, ordered responses",
+            "basis": "declared assumption",
+            "excluded": [
+              "immediateOnly"
+            ],
+            "reason": "Prefer preserving successful delayed restoration where space permits."
+          },
+          "prediction": {
+            "proposal": "delayed",
+            "scope": "capacity 10, reset empty, one caller, positive integer items, push/pop/undo, ordered responses",
+            "positive": "keep",
+            "negative": "immediateOnly",
+            "original": "[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, \"P\", 11, \"U\"]",
+            "test": "[1, 2, \"P\", 3, \"U\"]",
+            "expect_positive": "restore",
+            "expect_negative": "refuse"
+          },
+          "outcomes": {
+            "proposal": "delayed",
+            "scope": "capacity 10, reset empty, one caller, positive integer items, push/pop/undo, ordered responses",
+            "original": "[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, \"P\", 11, \"U\"]",
+            "test": "[1, 2, \"P\", 3, \"U\"]",
+            "replay": "matched",
+            "observed": {
+              "keep": "restore",
+              "forget": "refuse",
+              "immediateOnly": "refuse"
+            }
+          },
+          "certificate": "gate_extended_with_explicit_priority"
+        },
+        "without_further_test": {
+          "decision": "defer",
+          "checks": {
+            "consistency": true,
+            "preservation": true,
+            "informativeness": true,
+            "justification": true,
+            "productivity": false
+          },
+          "positive": [
+            "keep"
+          ],
+          "negative": [
+            "immediateOnly"
+          ],
+          "failed_trigger": [],
+          "classification": "strict in table",
+          "scope": "capacity 10, reset empty, one caller, positive integer items, push/pop/undo, ordered responses",
+          "proposal": "delayed",
+          "active": [
+            "bound",
+            "overflow",
+            "push",
+            "pop",
+            "immediate",
+            "ends",
+            "retention"
+          ],
+          "potential_exclusions": [
+            "immediateOnly"
+          ],
+          "facts": {
+            "keep": [
+              true,
+              true,
+              true
+            ],
+            "forget": [
+              false,
+              false,
+              true
+            ],
+            "immediateOnly": [
+              true,
+              false,
+              true
+            ]
+          },
+          "justification": {
+            "proposal": "delayed",
+            "scope": "capacity 10, reset empty, one caller, positive integer items, push/pop/undo, ordered responses",
+            "basis": "declared assumption",
+            "excluded": [
+              "immediateOnly"
+            ],
+            "reason": "Prefer preserving successful delayed restoration where space permits."
+          },
+          "prediction": null,
+          "outcomes": {
+            "proposal": "delayed",
+            "scope": "capacity 10, reset empty, one caller, positive integer items, push/pop/undo, ordered responses",
+            "original": "[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, \"P\", 11, \"U\"]",
+            "test": "[1, 2, \"P\", 3, \"U\"]",
+            "replay": "matched",
+            "observed": {
+              "keep": "restore",
+              "forget": "refuse",
+              "immediateOnly": "refuse"
+            }
+          },
+          "certificate": "gate_extended_without_further_test"
+        }
+      }
+    }
+  },
+  "conflict": {
+    "seq": 187,
+    "kind": "conflict",
+    "decision": "reject",
+    "scope": "capacity 10, reset empty, one caller, positive integer items, push/pop/undo, ordered responses",
+    "proposal": [
+      "restore",
+      "keep_items"
+    ],
+    "active": [
+      "bound",
+      "overflow",
+      "push",
+      "pop",
+      "immediate",
+      "ends",
+      "retention"
+    ],
+    "theorem": "QueueGate.joint_infeasible",
+    "bundle": 160,
+    "reason": "inconsistent with the active specification on a reachable full queue",
+    "consequence": "reopen a revisable premise before reconsidering the joint proposal",
+    "retained": true,
+    "code_transfer": "none"
+  },
+  "promotion": {
+    "seq": 193,
+    "kind": "decision",
+    "change": "promote S1",
+    "revision": 93,
+    "controls": 8,
+    "decision": "defer",
+    "reason": "no general proof connecting model to code",
+    "obligations": [
+      "bound",
+      "overflow",
+      "push",
+      "pop",
+      "immediate",
+      "ends",
+      "retention"
+    ],
+    "violations": [],
+    "licensed": true,
+    "replay_passed": true
+  },
+  "predictions": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "open_choices": [
+    {
+      "id": "refusal",
+      "default": "retain",
+      "alternatives": [
+        "clear",
+        "retain"
+      ],
+      "public_difference": "none under case 0",
+      "reason": "no preference supplied"
+    },
+    {
+      "id": "delayed",
+      "default": "restore with space",
+      "alternatives": [
+        "immediate only",
+        "restore with space"
+      ],
+      "reason": "strict with the eligibility variant, no stated priority"
+    }
+  ]
+}

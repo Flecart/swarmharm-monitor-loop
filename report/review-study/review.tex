@@ -1,0 +1,123 @@
+% AIadd = proposed prose. AInote = note for authors. Define clean to hide marks.
+\documentclass[11pt]{article}
+\usepackage[paperwidth=8.5in,paperheight=11.5in,left=.89in,right=.89in,top=.88in,bottom=.93in]{geometry}
+\usepackage{booktabs,xcolor,amsmath}
+\ifdefined\clean\usepackage[final]{sec/aimarkup}\else\usepackage{sec/aimarkup}\fi
+\definecolor{ink}{HTML}{182F42}
+\definecolor{green}{HTML}{06756E}
+\definecolor{rust}{HTML}{AB492D}
+\definecolor{pale}{HTML}{E8F2F0}
+\color{ink}\setlength{\parindent}{0pt}\setlength{\parskip}{6pt}
+\pagestyle{empty}
+\newcommand{\mast}[1]{\small\sffamily\bfseries\color{green}AUTOMATED SPECIFICATION DISCOVERY\hfill #1\par\hrule\vspace{9pt}\normalfont\normalsize\color{ink}}
+\newcommand{\head}[1]{\par\vspace{4pt}{\large\sffamily\bfseries\color{green}#1}\par}
+\newcommand{\titleline}[1]{{\LARGE\bfseries\sffamily #1}\par}
+\newcommand{\band}[2]{\textcolor{#1}{\rule{#2mm}{8pt}}}
+\begin{document}
+\mast{01 / 04\quad EXPERIMENT}
+\titleline{\AIadd[title]{When reviewers run out of new tests}}
+\AInote[scope]{Exploratory follow-up to Emanuele La Malfa's proposal. All results are from controlled queue experiments.}
+\AIadd[lead]{A reviewer proposed a test ending at the first refusal of undo on a full queue. Three later calls saw the test and its result. None tried undo twice on the full queue. The second refusal would have told them whether the program remembered the removed item.}
+
+\AIadd[result]{Reviewers who could challenge earlier tests distinguished \textbf{38 of 39} observable differences in a fixed collection of queue implementations. Independent reviewers distinguished \textbf{28}. Reusing the same first tests and withholding the history on subsequent turns yielded \textbf{26}. One additional test from exhaustive search closed the remaining gap for the challenge reviewers.}
+
+\head{\AIadd[chart]{How many differences did the tests expose?}}
+\begin{center}
+\AIadd[chart]{\begin{tabular}{@{}lcl@{}}
+Challenge with history & \band{green}{76}\band{pale}{2} & 38/39\\[4pt]
+Independent review & \band{ink}{56}\band{pale}{22} & 28/39\\[4pt]
+Challenge without history & \band{rust}{52}\band{pale}{26} & 26/39\\
+\end{tabular}}
+\end{center}
+{\small\AIadd[unit]{One unit pairs one alternative with one interface. Five rivals across eight interfaces yield 40 pairs. One pair is observationally equivalent. The remaining 39 pairs share implementations and are statistically dependent.}\par}
+
+\head{\AIadd[design]{What the reviewers knew}}
+\AIadd[design]{We showed a capacity-two queue to GPT-6.2 Astra, GPT-6.2 Sol and GPT-6 Luna in rotating order. Each call proposed one string of at most twelve actions, starting empty. Reviewers saw the code, a brief request and their round number. In the challenge condition they also saw earlier reports for that interface and their public execution results. No prompt showed a competing implementation, a score or the remaining tests.}
+
+\AIadd[design]{We ran eight interfaces for up to six rounds, stopping a pair of review conditions early only when both had exposed every observable difference. This produced 32 tests per condition. We scored the action strings by execution. A successful test can expose an issue its author never mentioned. We therefore measure test coverage, leaving the accuracy of the accompanying explanations open.}
+
+\head{\AIadd[limits]{How far the result travels}}
+\AIadd[limits]{The experiment supplies the programs and alternatives. The data cannot establish that agents independently chose the right requirements, that the effect generalises to new programs or that a user prefers one repair.}
+
+\newpage
+\mast{02 / 04\quad EVIDENCE}
+\titleline{\AIadd[title]{Separating the instruction from the history}}
+\AIadd[control]{The challenge prompt already led by eight pairs before the reviewers had seen any history. The initial comparison changes both the instruction and the information available. We therefore ran a follow-up using the challenge instruction in both conditions.}
+
+\AIadd[control]{We reused the eight first responses. On the remaining 24 turns we replaced the earlier reports and outcomes with an empty list. We kept the model order, round number, code and realised stopping time for each interface. Across 64 initial calls, 24 follow-up calls and three later reviews of a missed case, we collected 91 responses. With history the tests exposed 15 additional pairs beyond the shared 23. With the empty list they exposed three. The instruction still refers to earlier tests in the empty condition.}
+
+\begin{center}
+\AIadd[rounds]{\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+Cumulative pairs & 1 & 2 & 3 & 4 & 5 & 6 & Actions\\\midrule
+Challenge with history & 23 & 25 & 34 & 34 & 34 & 38 & 164\\
+Independent review & 15 & 19 & 20 & 24 & 28 & 28 & 169\\
+Challenge without history & 23 & 23 & 25 & 25 & 26 & 26 & 175\\\bottomrule
+\end{tabular}}
+\end{center}
+{\small\AIadd[rounds]{Stopped interfaces retain their last score. Action counts sum the lengths of submitted tests. Context length, model tokens and costs were not matched. Among the five interfaces observed for at least three turns, the third-turn scores were 19 with history and 10 without it.}\par}
+
+\head{\AIadd[table]{The gain was concentrated in four interfaces}}
+\AIadd[table]{Each interface changes three things. Expiry can keep the record (E), missing history can produce a distinct error (U), and a query can reveal whether a record exists (Q). A dash means expiry clears history, the errors coincide and a query returns length. Each score counts detected alternatives.}
+\begin{center}
+\AIadd[table]{\begin{tabular}{@{}clrrrrr@{}}
+\toprule
+ID & Options & Turns & Independent & Empty & History & Possible\\\midrule
+0 & --- & 6 & 0 & 1 & 4 & 4\\
+1 & Q & 6 & 4 & 1 & 5 & 5\\
+2 & U & 6 & 2 & 2 & 4 & 5\\
+3 & U,Q & 6 & 2 & 2 & 5 & 5\\
+4 & E & 4 & 5 & 5 & 5 & 5\\
+5 & E,Q & 2 & 5 & 5 & 5 & 5\\
+6 & E,U & 1 & 5 & 5 & 5 & 5\\
+7 & E,U,Q & 1 & 5 & 5 & 5 & 5\\\bottomrule
+\end{tabular}}
+\end{center}
+\AIadd[diversity]{Counting each action string once per interface, the challenge reviewers submitted 32 distinct tests with history and 20 without it. On interface 0, independent reviewers submitted the same test four times. Access to the record is consistent with less repetition. A single trajectory per condition cannot separate that explanation from variation between calls.}
+
+\newpage
+\mast{03 / 04\quad ADVERSARIAL CHECK}
+\titleline{\AIadd[title]{What counts as convergence?}}
+\AIadd[case]{A and B insert the corresponding item. P removes the front and records it. U attempts to restore that item. E expires the front and Q queries the queue. The caller sees the response and contents after each action. Our reference refuses undo at capacity and keeps its record. One competing repair clears the record on refusal.}
+
+\head{\AIadd[case]{The missed distinction on interface 2}}
+\begin{center}
+\AIadd[case]{\begin{tabular}{@{}llll@{}}
+\toprule
+Actions & Queue & Keep history & Clear history\\\midrule
+\texttt{ABP} & B & returns A & returns A\\
+\texttt{B} & BB & ok & ok\\
+\texttt{U} & BB & fail & fail\\
+\texttt{U} & BB & \textbf{fail} & \textbf{empty}\\\bottomrule
+\end{tabular}}
+\end{center}
+\AIadd[case]{The first three rows reproduce the sixth challenge test on interface 2. We extended this one unresolved review without telling the models what remained. The next three proposals were \texttt{APQU}, \texttt{APPU} and \texttt{ABE}. None increased coverage. A separate breadth-first search found \texttt{AAPAUU}, a shortest witness with the same final distinction as \texttt{ABPBUU}. We credit the last pair to search alone.}
+
+\head{\AIadd[search]{A stopping rule with a checkable meaning}}
+\AIadd[search]{After the model reviews, remove each rival distinguished by any submitted test. For each survivor, explore paired states from reset, stopping at the first differing response or contents. Exhausting the reachable pairs establishes equivalence on this interface. The search examined 29 pairs for the final survivor on interface 0. No continuation can distinguish the repairs there.}
+
+\AIadd[search]{An independently written string-based simulator checked public outputs, scores and stopping decisions in the paired experiment. It also found a shortest single test covering all 39 observable pairs, \texttt{APAUPAUQUEU}. That search had access to all the rivals. Its success shows that the twelve-action budget was sufficient and that the family admits a reusable shortcut.}
+
+\head{\AIadd[sensitivity]{Do two failures measure the same thing?}}
+\AIadd[sensitivity]{The other four rivals always restore, evict the newest item to restore, forget on insertion or disable undo. Always restoring and evicting diverge from the reference on exactly the same trigger. Counting that trigger once gives 30/31 with history, 23/31 for independent review and 22/31 without history.}
+
+\AIadd[sensitivity]{Two repairs respect capacity, preserve current items and support immediate undo and delayed undo after one insertion with room left. Restricting attention to the difference between those two repairs gives 6/7, 5/7 and 4/7 respectively.}
+
+\newpage
+\mast{04 / 04\quad PROVENANCE AND PROOF}
+\titleline{\AIadd[title]{Who made the requirement?}}
+\AIadd[scope]{A separate experiment used the capacity-ten request in Emanuele La Malfa's proposal. Each model reviewed the original and repaired queues with the request, reviewed both again with code alone, and reviewed the repair as a maintainer with earlier evidence. Each of the 15 calls could propose up to four claims and one test.}
+
+\head{\AIadd[tags]{A quotation check can catch a source error}}
+\AIadd[tags]{In the original pilot, 42 of 51 claims passed the structural checks. None of the three claims labelled stated survived. Eight rejected claims cited words from outside the request, including three code fragments, three instructions and two patch notes. The ninth paraphrased the request while claiming a verbatim quotation. The 20 quotation anchors attached to interpretations came from three distinct clauses.}
+
+\AIadd[tags]{The pilot code exposed two extra operations outside the declared test interface. Two retained claims mentioned expiry, and one proposed test used it. We removed both operations from the displayed code and restricted quotation anchors to recognised request clauses. In 15 new calls, 50 of 53 proposals passed the structural checks, comprising four proposals quoting three distinct clauses, 17 interpretations and 29 assumptions. All 15 tests executed. The changed interface, validator and fresh samples make this a diagnostic rerun. No structural count measures semantic correctness.}
+
+\head{\AIadd[proof]{What the execution and proof each establish}}
+\AIadd[proof]{The stated phrase \emph{capacity ten} supports an interpretation that the visible length stays at most ten after every operation. Insertion preserving the saved item is a provisional assumption. The original implementation reached eleven items. That execution refutes the implementation's bound while the obligation remains active. The repair passes replay. The corresponding universal Python claim remains open.}
+
+\AIadd[proof]{Lean checks that a full queue of distinct items cannot simultaneously keep the capacity bound, add a fresh item when space permits, preserve current items on insertion and undo, retain the removal record and unconditionally restore the recorded item after a fresh insertion. It also checks the repaired model's capacity bound, the equivalence on interface 0 and a strict strengthening of a two-policy contract for delayed undo. Each exported certificate specifies its target and allowed axioms. No proof transfers these results to arbitrary Python programs.}
+
+\head{\AIadd[closing]{What remains unresolved}}
+\AIadd[closing]{Neither search nor a proof can choose the user's preferred refusal policy. The controlled family also leaves open whether reviewers can generate competing repairs themselves. All results here concern queues. The separate defensive replay adapter has synthetic tests and no measured intervention effect on real CVE-Bench runs.}
+\end{document}

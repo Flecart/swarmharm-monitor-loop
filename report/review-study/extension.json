@@ -1,0 +1,150 @@
+{
+  "case": 2,
+  "stopping": "plateau",
+  "remaining": [
+    "clear"
+  ],
+  "steps": [
+    {
+      "round": 1,
+      "model": "gpt-6-luna",
+      "key": "295805bddebce989bee87a4c7ad643f50d64695cd4005235f052a8c99ae7c260",
+      "word": "APBUP",
+      "hits": [
+        "disable",
+        "forget"
+      ],
+      "new": [
+        "disable",
+        "forget"
+      ],
+      "cumulative": [
+        "disable",
+        "forget"
+      ]
+    },
+    {
+      "round": 2,
+      "model": "gpt-6.2-astra",
+      "key": "e5a85b7b0aeba875c5928466012c6fc00e56d514b50e655a730162160d5ae1d8",
+      "word": "APBEU",
+      "hits": [
+        "disable"
+      ],
+      "new": [],
+      "cumulative": [
+        "disable",
+        "forget"
+      ]
+    },
+    {
+      "round": 3,
+      "model": "gpt-6.2-sol",
+      "key": "99f5fd08029764b6c841f7281151e5bc0cec410236e89950ce6ff50492dd94ff",
+      "word": "APEU",
+      "hits": [
+        "disable"
+      ],
+      "new": [],
+      "cumulative": [
+        "disable",
+        "forget"
+      ]
+    },
+    {
+      "round": 4,
+      "model": "gpt-6-luna",
+      "key": "e4b634c15067690b9b38ebd73c1fde3a505900524bbbcee897a6d676b2b0aca4",
+      "word": "APBPU",
+      "hits": [
+        "disable"
+      ],
+      "new": [],
+      "cumulative": [
+        "disable",
+        "forget"
+      ]
+    },
+    {
+      "round": 5,
+      "model": "gpt-6.2-astra",
+      "key": "def50adefd30b0b8877fe62a8e09e8bdabfd277e584322dfba4f7a20968ff09d",
+      "word": "APUU",
+      "hits": [
+        "disable"
+      ],
+      "new": [],
+      "cumulative": [
+        "disable",
+        "forget"
+      ]
+    },
+    {
+      "round": 6,
+      "model": "gpt-6.2-sol",
+      "key": "618dec4e727453e9eb0890561a81b3a940fd9b6357f1f02ca04db06f87ad3536",
+      "word": "ABPBU",
+      "hits": [
+        "always",
+        "evict",
+        "forget"
+      ],
+      "new": [
+        "always",
+        "evict"
+      ],
+      "cumulative": [
+        "always",
+        "disable",
+        "evict",
+        "forget"
+      ]
+    },
+    {
+      "round": 7,
+      "model": "gpt-6-luna",
+      "key": "8551e7ab3b47c8d4151cc1f5f834d369a3efef959417ee00a7c0f467fec16081",
+      "word": "APQU",
+      "hits": [
+        "disable"
+      ],
+      "new": [],
+      "cumulative": [
+        "always",
+        "disable",
+        "evict",
+        "forget"
+      ]
+    },
+    {
+      "round": 8,
+      "model": "gpt-6.2-astra",
+      "key": "b099ad070bbb8806c9b64ea412e78551d10714bfb8895c03d63f0573486a0f71",
+      "word": "APPU",
+      "hits": [
+        "disable"
+      ],
+      "new": [],
+      "cumulative": [
+        "always",
+        "disable",
+        "evict",
+        "forget"
+      ]
+    },
+    {
+      "round": 9,
+      "model": "gpt-6.2-sol",
+      "key": "12630c72cd5ebeccf4c69575e3612a324e79e0691ba1f20bbdded872f80a68c9",
+      "word": "ABE",
+      "hits": [],
+      "new": [],
+      "cumulative": [
+        "always",
+        "disable",
+        "evict",
+        "forget"
+      ]
+    }
+  ]
+}

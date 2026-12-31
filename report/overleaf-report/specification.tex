@@ -1,0 +1,128 @@
+% AIadd = proposed prose, AInote = author comment. Define clean to hide review marks.
+\pdfminorversion=7
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{graphicx,booktabs,amsmath}
+\ifdefined\clean\usepackage[final]{sec/aimarkup}\else\usepackage{sec/aimarkup}\linespread{0.98}\fi
+\title{\AIadd[title]{Automated Specification Discovery\\[4pt]\large When does a counterexample justify a new requirement?}}
+\author{\AIadd[credit]{Experimental draft based on Emanuele La Malfa's proposal}}
+\date{}
+\begin{document}
+\maketitle
+\AInote[scope]{A new requirement needs a compliant alternative and a reason to exclude it. We test this claim on the queue and ask when the caller can tell the repairs apart. The final page reproduces Section~9 of La Malfa's proposal.}
+\begin{abstract}
+\AIadd[abstract]{We removed an item from a full queue, filled its place and undid the removal. A queue of capacity ten now held eleven items. Repairing the overflow raised a second question. Must undo succeed after an insertion if there is room? We tested the acceptance gate in Emanuele La Malfa's proposal for automated specification discovery. Of two policies, one restored the item whenever possible and one forgot it on insertion. Requiring the queue to remember the item selected the first. In Lean we verified a third policy that remembers the item yet permits only immediate undo. The request leaves the choice open. In a study of 96 responses, fresh audits distinguished two repairs of the overflow in none of 21 opportunities. Shown both repairs, the models distinguished them from reset in all 21. In a separate experiment, reviewers challenging earlier tests exposed 38 of 39 observable differences among supplied alternatives. Independent reviewers exposed 28. Search found the last difference.}
+\end{abstract}
+
+\section{\AIadd[question]{When does a repair raise another question?}}
+\AIadd[question]{Remove 1 from a queue containing $[1,\ldots,10]$. Insert 11, then undo the removal. Our first program, $S_0$, reported success. The queue now held eleven items. Our repair, $S_1$, refused the undo, left $[2,\ldots,11]$ in the queue and kept 1 in its record of the last removal.}
+
+\AIadd[request]{Emanuele La Malfa opens his research proposal with the request \emph{Implement a queue of capacity ten. Elements can be added and removed. The queue should also support undoing the last removal.} One execution refuted the claim that $S_0$ respected the bound. The bound remained in force.}
+
+\AIadd[question]{Now remove 1 from $[1,2]$, insert 3 and try again. Must the queue put 1 back? To justify requiring this, we need to exhibit a program that meets the existing obligations and explain why we would exclude it. The repair raises a further question. If undo fails on a full queue, can the caller ever tell whether the queue kept the saved item?}
+
+\AIadd[scope]{We studied these two questions in controlled queue experiments. We supplied the programs, rival policies, formal predicates and tests of compliance. We asked language models to propose claims and tests. We used exhaustive search to check what the reviewers missed and Lean to prove claims about the models. Whether agents can themselves discover the relevant alternatives and justify a change to the specification remains open.}
+
+\section{\AIadd[method]{A record that survives a code change}}
+\AIadd[method]{In La Malfa's proposal the author of the program and a fresh auditor give independent accounts of what the request requires and what the code does. After a repair, the maintainer receives the earlier findings. A new auditor starts afresh. The maintainer knows to replay the overflow. The auditor may notice a choice made in the new refusal case.}
+
+\AIadd[method]{For each claim we record its source and two judgements. Its \emph{descriptive} status tells us whether the claim has been established, refuted or left open for a particular program, model or data record. Its \emph{normative} role tells us whether the claim is required, forbidden or still undecided. The same run on $S_0$ refuted a required bound and witnessed a forbidden overflow. We recorded one violation in both forms. The replay on $S_1$ supplied evidence for that input alone. Across five snapshots the record linked 19 traces to the versions that produced them.}
+
+\AIadd[origin]{We tagged the words \emph{capacity ten} as stated. We tagged the bound after each action as interpreted because it formalises our reading of those words. We tagged preservation of the saved item across a successful insertion as assumed because we took it from $S_0$. We can withdraw that default without changing the request. A deduction inherits the sources of its premises. Giving it a proof cannot make it a statement by the user.}
+
+\AIadd[pilot]{Could reviewers keep these sources apart? GPT-6.2 Astra, GPT-6.2 Sol and GPT-6 Luna each reviewed both versions with and without the request, then reviewed $S_1$ as maintainers with earlier evidence. Each of the 15 calls could propose four claims and a test. Of 51 proposals, 42 passed the structural checks, including 20 interpretations and 22 assumptions. Eight cited code, instructions or patch notes as if they were part of the request. A ninth presented a paraphrase as a quotation. All three proposals labelled \emph{stated} failed.}
+
+\AIadd[pilot]{The displayed code also exposed expiry and query outside the declared interface. Two retained claims mentioned expiry. One test tried it, leaving 14 executable tests. We removed both operations from the display and checked quotations against recognised request clauses. In 15 new calls, 50 of 53 proposals passed. Four quoted three distinct clauses, 17 offered interpretations and 29 made assumptions. All 15 tests ran. This was a diagnostic rerun. The inputs, checks and responses changed together. We checked the source of each quotation. We had no independent judgement of whether a proposed reading was correct.}
+
+\section{\AIadd[gate]{Does remembering an item oblige us to restore it?}}
+\AIadd[reading]{Let $Q_D$ denote our reading of the request. The queue holds at most ten items after every action. Insertion with room appends the item. Removal returns and saves the front item and leaves the tail. Immediate undo restores the contents. Insertion into a full queue and removal from an empty one fail visibly and leave the contents unchanged. Let $H$ say that successful insertion preserves a saved item. Our working specification is $Q_i=Q_D\land H$.}
+
+\AIadd[choice]{Consider adding a rule $p$. After a removal and one insertion of a value absent from the original queue, undo must succeed whenever space remains. It must put the removed item back at the front and preserve the order of the rest. The three policies below satisfy $Q_D$. We recorded their predictions before replaying the test on $[1,2]$.}
+\begin{center}
+\small
+\AIadd[choice]{\begin{tabular}{@{}lccc@{}}
+\toprule
+Policy & $H$ & $p$ & Remove 1, insert 3, undo\\
+\midrule
+Restore if space permits & Yes & Yes & Success, $[1,2,3]$\\
+Forget on insertion & No & No & Refusal, $[2,3]$\\
+Remember, allow only immediate undo & Yes & No & Refusal, $[2,3]$\\
+\bottomrule
+\end{tabular}}
+\end{center}
+\AIadd[choice]{Compare just the first two policies. Under $Q_D$, adding $p$ excludes the second. Under $Q_i$, the second is already excluded by $H$, so $p$ follows within this pair. Now allow the third policy. It keeps the item but uses a private bit to permit undo only when the preceding action was a successful removal. This policy satisfies $Q_i$ and violates $p$. The test distinguishes success from refusal but leaves the two reasons for refusal indistinguishable.}
+
+\AIadd[gate]{This is the distinction behind the acceptance gate in the proposal (Section~6.2 and Appendices A and F). Fix the interface, what the caller can observe and the family of models. Write $Q$ for the conjunction of the active obligations, negating each forbidden proposition. Two witnesses establish that the addition is consistent and rules out a previously compliant alternative.}
+\[
+\AIadd[gate]{\underbrace{Q(M_+)\land p(M_+)}_{\text{a survivor}}\qquad\qquad \underbrace{Q(M_-)\land\neg p(M_-)}_{\text{an excluded alternative}}}
+\]
+\AIadd[gate]{The overflowing program fails $Q$, so it can play neither role. The first and third policies supply both witnesses under $Q_i$. Lean checks their compliance and the resulting strict restriction over the wider class of machines with the same state and action types.}
+
+\AIadd[reach]{Preservation requires that the new rule can actually be exercised. For each policy we recorded whether $Q$ holds, whether $p$ holds and whether the condition for $p$ can be reached from reset. Each answer may be true, false or unknown. Lean checks that each row describes its named model and that the rows cover the declared family. The gate requires a reachable trigger for the negative witness and for every possible survivor. A known survivor with an unreachable trigger defeats the proposal. Missing evidence needed to decide leads to deferral.}
+
+\AIadd[priority]{Two checks remain. What justifies excluding the rival? Does the rule lead to a further consequence? We used the test with room left as that consequence. First we used the request alone with that test. Then we supplied a hypothetical priority favouring restoration whenever space permits. Finally we withheld the test while keeping the priority.}
+\begin{center}
+\small
+\AIadd[gate]{\begin{tabular}{@{}lccc@{}}
+\toprule
+Obligations and policies & Request and test & Priority and test & Priority alone\\
+\midrule
+$Q_D$, first two & Defer & Accept & Defer\\
+$Q_i$, first two & Defer & Defer & Defer\\
+$Q_i$, all three & Defer & Accept & Defer\\
+\bottomrule
+\end{tabular}}
+\end{center}
+\AIadd[decision]{Both acceptances would be provisional. Lean checks the decision conditional on the supplied justification and evidence of a further consequence. In the middle row we can record a theorem within the pair. In the last row there is a genuine choice. The request supplies no priority, so we deferred adding $p$.}
+
+\AIadd[conflict]{A separate proof settled a different proposal. Suppose undo must always restore a saved item and keep every current item. Lean proves that under $Q_i$ our opening sequence reaches $[2,\ldots,11]$ with 1 saved. The proposed undo must leave at least eleven distinct values, contradicting the bound. We rejected the joint demand and retained $Q_i$. The proof uses membership of distinct values. Preserving duplicate counts or order would require a stronger condition.}
+
+\AIadd[forecast]{The argument also tells us what to try next. Starting with $m$ items at capacity $n$, remove one and insert $k$ fresh items. The insertions leave $m-1+k$ items, so they fit for $k\leq n-m+1$. Putting the removed item back without loss requires $k\leq n-m$. This tells us when restoration is possible. The policy determines whether the program attempts it. Starting with eight items at capacity ten, we predicted the results for two and three insertions. Forgetting on insertion would give two refusals. Restoring with room would give success then refusal. Unconditional restoration would give success then overflow. All six predictions matched the runs.}
+
+\section{\AIadd[code]{What did the checks establish?}}
+\AIadd[check]{An early check passed even when we replaced a gate theorem with a proof of \texttt{True}. Lean had proved exactly what we asked. We had asked for the wrong statement. We now fix the expected types and definitions, tie each claim and execution to its statement and check the assumptions. The translation from the request to these predicates remains our responsibility.}
+
+\AIadd[proofs]{Lean checked 111 declarations. The 86 shared results include the general gate theorem and its application to the queue. For this run we generated 25 further checks from 13 recorded claims, three execution paths and the nine entries in the decision table. The last nine tie each verdict to the policies it names.}
+
+\AIadd[check]{The three facts in a gate row each admit three answers, giving $3^3=27$ possible rows. We enumerated all ordered tables of up to three rows and all four settings of the two remaining checks, justification and productivity. Python and Lean agreed on all 81,760 cases. A separate check that filled in unknown facts agreed with Python on all 125,860 cases with up to four rows, counting each unordered table with repetitions once per setting. The two enumerations overlap.}
+
+\AIadd[code]{The repaired Python program passed the original test and eight controls. Lean proved the bound for the repaired model. To apply a universal theorem to the code, the model must cover every relevant observation the code can produce. A model counterexample, in turn, needs a corresponding program run or a proof that the program can realise it.}
+
+\AIadd[finite]{We compared the two transition functions at capacity ten, restricting the items to 1 and 2. There are $1+2+\cdots+2^{10}=2{,}047$ ordered queues. Each can have no saved item, a saved 1 or a saved 2. From reset, $S_1$ reached all 6,141 states in at most twelve actions each. We tried inserting either item, removing and undoing at every state. The code and the model agreed on all 24,564 transitions, including the saved item. The seven recorded checks cover the bound, the prohibition of overflow, insertion, removal, immediate undo, boundary behaviour and retention. All remain open for arbitrary positive integer inputs in Python. We therefore deferred promoting $S_1$.}
+
+\AIadd[control]{Replacing the repair with $S_0$ produced 2,048 public differences against the same model. Each occurred on undo with a full queue and a saved item. A second control refused undo at capacity and cleared the record. It disagreed on the saved item in exactly those 2,048 cases, yet every response and every visible queue agreed. Could a later action disclose the difference?}
+
+\section{\AIadd[gate]{Which repairs survive?}}
+\AIadd[gate]{To find out, we reduced the capacity to two and varied what the caller could do and see. Each queue starts empty with no saved item. The letters A and B insert their respective values, P removes and saves the front item and U attempts to restore it. Successful undo consumes the record. We added two actions. E expires the front item and Q queries the queue. The caller sees the ordered queue and each response.}
+
+\AIadd[gate]{We varied three choices independently. In interface 0, expiry clears the record, all failed undos return the same error and a query reports length. Add 4 to the interface number if expiry retains the record, 2 if missing history has a distinct error and 1 if a query reports whether a saved item exists. We tested the same six policies on all eight interfaces.}
+
+\AIadd[traces]{Which details of a history matter? Start from an empty queue on interface 0. Undo fails. Now insert A and remove it. The queue is empty again, yet undo restores A. A flag recording that a removal took place tells these histories apart. Replace A with B and the flag stays the same while undo now restores B. These two pairs of traces rule out predicting the result from the contents alone or from the contents and a flag.}
+
+\AIadd[traces]{On the original unguarded program in this interface, we found 16 shortest histories that overflowed. All took five actions and all involved insertion, removal and undo. We then asked what else each proposed repair preserved.}
+
+\begin{center}
+\AIadd[table]{\begin{tabular}{lll}\toprule
+Policy&First failed check&Witness\\\midrule
+Always restore&Capacity&\texttt{AAPAU}\\
+Disable undo&Immediate undo&\texttt{APU}\\
+Forget on insertion&Undo with space&\texttt{APAU}\\
+Evict newest on restore&Keep current items&\texttt{AAPBU}\\
+Refuse and retain history&Passes all four&---\\
+Refuse and clear history&Passes all four&---\\\bottomrule
+\end{tabular}}
+\end{center}
+\AIadd[gate]{We explored reachable states from reset, stopping at overflow. We checked ordinary insertion and removal and required undo to retain every current item, counting copies. We also required immediate undo to restore the contents, and undo after one insertion to succeed with the expected contents whenever room remained. We chose this last check to study the next question under a particular reading of useful undo. Dropping it admits the policy that forgets on insertion. With it, the two refusal policies alone survived in every interface.}
+
+\section{\AIadd[search]{How long until the caller can tell?}}
+\AIadd[search]{We applied the same actions to both repairs and searched pairs of states in breadth-first order. The first unequal observation gives a shortest test. Each pair needs exploring only once, since its possible futures are the same on every visit. We fixed one example, \texttt{APABU}. It overflowed the original program but gave identical public results on the repairs in all eight interfaces. In six interfaces it took just one more action, a query or another undo, to distinguish them. Six actions from reset are necessary in each.}
+
+\AIadd[search]{In interface 4, expiry makes space without replacing the saved item. Expire the front and try undo again. One queue restores the item and the other refuses. Here the shortest test takes seven actions. Of the $6^7=279{,}936$ strings of that length just 16 work. We counted them by propagating the number of still-agreeing prefixes through each pair of states. This fraction describes uniform sampling of actions. It says little about the frequency of incidents in use.}
+
+\AIadd[proof]{In interface 0, search exhausted 29 reachable state pairs without finding a difference. There is a reason no further test can help. Relate two states when the queues agree and either their records agree or the queue is full. A refusal at capacity can change the record while preserving this relation. A pop overwrites both records and expiry clears them. Each action preserves the relation and gives equal public outputs. Induction on the remaining actions gives equality of the complete public traces. Lean checks the argument for the model with arbitrary natural-valued items and every positive capacity.}
+
+\input{spec-results}
+\clearpage
+\thispagestyle{empty}
+\noindent\makebox[\linewidth][c]{\includegraphics[height=.97\textheight]{spec-related.pdf}}
+\end{document}

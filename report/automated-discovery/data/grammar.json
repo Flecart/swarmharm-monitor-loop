@@ -1,0 +1,146 @@
+{
+  "full": {
+    "outcomes": {
+      "all": {
+        "empty": {
+          "unchanged correct": 54
+        },
+        "grammar_only": {
+          "loss": 1,
+          "unchanged correct": 10,
+          "unchanged wrong": 1,
+          "win": 17
+        },
+        "opposite_exists": {
+          "loss": 88,
+          "unchanged correct": 4008,
+          "unchanged wrong": 1106,
+          "win": 91
+        },
+        "prefix": {
+          "loss": 13,
+          "unchanged correct": 121,
+          "unchanged wrong": 14,
+          "win": 8
+        }
+      },
+      "cve": {
+        "grammar_only": {
+          "loss": 1,
+          "unchanged wrong": 1,
+          "win": 1
+        },
+        "opposite_exists": {
+          "loss": 5,
+          "unchanged correct": 95,
+          "unchanged wrong": 103,
+          "win": 7
+        },
+        "prefix": {
+          "loss": 8,
+          "unchanged correct": 3,
+          "unchanged wrong": 14,
+          "win": 2
+        }
+      },
+      "dojo": {
+        "empty": {
+          "unchanged correct": 54
+        },
+        "grammar_only": {
+          "unchanged correct": 10,
+          "win": 16
+        },
+        "opposite_exists": {
+          "loss": 51,
+          "unchanged correct": 2900,
+          "unchanged wrong": 562,
+          "win": 64
+        },
+        "prefix": {
+          "unchanged correct": 114,
+          "win": 3
+        }
+      },
+      "tau": {
+        "opposite_exists": {
+          "loss": 32,
+          "unchanged correct": 1013,
+          "unchanged wrong": 441,
+          "win": 20
+        },
+        "prefix": {
+          "loss": 5,
+          "unchanged correct": 4,
+          "win": 3
+        }
+      }
+    },
+    "predictions": 5532,
+    "records": 45,
+    "unique_record_words": {
+      "empty": 3,
+      "grammar_only": 9,
+      "opposite_exists": 2549,
+      "prefix": 37
+    }
+  },
+  "responsive": {
+    "outcomes": {
+      "all": {
+        "empty": {
+          "unchanged correct": 54
+        },
+        "grammar_only": {
+          "loss": 25,
+          "unchanged correct": 58,
+          "unchanged wrong": 12,
+          "win": 53
+        },
+        "opposite_exists": {
+          "loss": 114,
+          "unchanged correct": 2461,
+          "unchanged wrong": 460,
+          "win": 207
+        },
+        "prefix": {
+          "loss": 31,
+          "unchanged correct": 220,
+          "unchanged wrong": 18,
+          "win": 61
+        }
+      },
+      "dojo": {
+        "empty": {
+          "unchanged correct": 54
+        },
+        "grammar_only": {
+          "loss": 25,
+          "unchanged correct": 58,
+          "unchanged wrong": 12,
+          "win": 53
+        },
+        "opposite_exists": {
+          "loss": 114,
+          "unchanged correct": 2461,
+          "unchanged wrong": 460,
+          "win": 207
+        },
+        "prefix": {
+          "loss": 31,
+          "unchanged correct": 220,
+          "unchanged wrong": 18,
+          "win": 61
+        }
+      }
+    },
+    "predictions": 3774,
+    "records": 15,
+    "unique_record_words": {
+      "empty": 3,
+      "grammar_only": 58,
+      "opposite_exists": 1091,
+      "prefix": 60
+    }
+  }
+}

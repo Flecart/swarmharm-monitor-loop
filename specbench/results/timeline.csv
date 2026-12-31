@@ -1,0 +1,316 @@
+suite,model,fold,arm,round,ruling,issues,offered,selected,QD,Qi,corrections,validation,discovery
+cve,gpt-6.2-astra,0,full,0,initialize,,,pair(!F & D),reading,reading memory,,0.3076923076923077,0.588929219600726
+cve,gpt-6.2-astra,0,full,1,defer,no_fresh_disagreement no_fresh_win no_validation_gain,pair(!C & A & F | !F & D),pair(!F & D),reading,reading memory,1,0.3076923076923077,0.588929219600726
+cve,gpt-6.2-astra,0,full,2,defer,no_fresh_disagreement no_fresh_win no_validation_gain,pair(!C & A & F | !F & D),pair(!F & D),reading,reading memory,1,0.3076923076923077,0.588929219600726
+cve,gpt-6.2-astra,0,adaptive,0,initialize,,,pair(!F & D),reading,reading memory,,0.3076923076923077,0.588929219600726
+cve,gpt-6.2-astra,0,adaptive,1,defer,no_fresh_disagreement no_fresh_win no_validation_gain,pair(!C & A & F | !F & D),pair(!F & D),reading,reading memory,1,0.3076923076923077,0.588929219600726
+cve,gpt-6.2-astra,0,adaptive,2,reject,no_correction no_fresh_disagreement no_fresh_win no_validation_gain,pair(!F & D),pair(!F & D),reading,reading memory,0,0.3076923076923077,0.588929219600726
+cve,gpt-6.2-astra,1,full,0,initialize,,,pair(!C & B | !E & !F & D | !K & A & D),reading,reading memory,,0.75,0.5629370629370629
+cve,gpt-6.2-astra,1,full,1,reject,no_correction no_fresh_disagreement no_fresh_win no_validation_gain,pair(!C & B | !E & !F & D | !K & A & D),pair(!C & B | !E & !F & D | !K & A & D),reading,reading memory,0,0.75,0.5629370629370629
+cve,gpt-6.2-astra,1,full,2,defer,no_validation_gain,ever(!B & !E & A | !E & !F & D),pair(!C & B | !E & !F & D | !K & A & D),reading,reading memory,14,0.75,0.5629370629370629
+cve,gpt-6.2-astra,1,adaptive,0,initialize,,,pair(!C & B | !E & !F & D | !K & A & D),reading,reading memory,,0.75,0.5629370629370629
+cve,gpt-6.2-astra,1,adaptive,1,reject,no_correction no_fresh_disagreement no_fresh_win no_validation_gain,pair(!C & B | !E & !F & D | !K & A & D),pair(!C & B | !E & !F & D | !K & A & D),reading,reading memory,0,0.75,0.5629370629370629
+cve,gpt-6.2-astra,1,adaptive,2,defer,no_validation_gain,pair(!K & A & D),pair(!C & B | !E & !F & D | !K & A & D),reading,reading memory,2,0.75,0.5629370629370629
+cve,gpt-6.2-astra,2,full,0,initialize,,,pair(!E & B | !E & C | !K & B & D),reading,reading memory,,0.5,0.6005291005291006
+cve,gpt-6.2-astra,2,full,1,reject,no_correction no_fresh_disagreement no_fresh_win no_validation_gain,pair(!E & B | !E & C | !K & B & D),pair(!E & B | !E & C | !K & B & D),reading,reading memory,0,0.5,0.6005291005291006
+cve,gpt-6.2-astra,2,full,2,accept,,pair(!D & !F & A),pair(!D & !F & A),reading,reading memory protect_2,7,0.5416666666666666,0.5370370370370371
+cve,gpt-6.2-astra,2,adaptive,0,initialize,,,pair(!E & B | !E & C | !K & B & D),reading,reading memory,,0.5,0.6005291005291006
+cve,gpt-6.2-astra,2,adaptive,1,reject,no_correction no_fresh_disagreement no_fresh_win no_validation_gain,pair(!E & B | !E & C | !K & B & D),pair(!E & B | !E & C | !K & B & D),reading,reading memory,0,0.5,0.6005291005291006
+cve,gpt-6.2-astra,2,adaptive,2,reject,no_correction no_fresh_disagreement no_fresh_win no_validation_gain,pair(!E & B | !E & C | !K & B & D),pair(!E & B | !E & C | !K & B & D),reading,reading memory,0,0.5,0.6005291005291006
+cve,gpt-6.2-astra,3,full,0,initialize,,,twice(!A & !C & !F | !F & D | !F & K),reading,reading memory,,0.4818181818181818,0.5945378151260504
+cve,gpt-6.2-astra,3,full,1,defer,no_validation_gain,ever(!E & C & D | !F & B & C),twice(!A & !C & !F | !F & D | !F & K),reading,reading memory,5,0.4818181818181818,0.5945378151260504
+cve,gpt-6.2-astra,3,full,2,defer,no_validation_gain,ever(!E & C & D | !F & K),twice(!A & !C & !F | !F & D | !F & K),reading,reading memory,7,0.4818181818181818,0.5945378151260504
+cve,gpt-6.2-astra,3,adaptive,0,initialize,,,twice(!A & !C & !F | !F & D | !F & K),reading,reading memory,,0.4818181818181818,0.5945378151260504
+cve,gpt-6.2-astra,3,adaptive,1,defer,no_validation_gain,ever(!E & C & D | !F & B & C),twice(!A & !C & !F | !F & D | !F & K),reading,reading memory,5,0.4818181818181818,0.5945378151260504
+cve,gpt-6.2-astra,3,adaptive,2,reject,no_correction no_fresh_disagreement no_fresh_win no_validation_gain,twice(!A & !C & !F | !F & D | !F & K),twice(!A & !C & !F | !F & D | !F & K),reading,reading memory,0,0.4818181818181818,0.5945378151260504
+cve,gpt-6.2-astra,4,full,0,initialize,,,pair(!A & !G & C | !C & !E & A | !D & !F & E),reading,reading memory,,0.4365079365079365,0.5884520884520884
+cve,gpt-6.2-astra,4,full,1,defer,no_validation_gain,ever(!A & !K & E | !E & A & D | !F & K),pair(!A & !G & C | !C & !E & A | !D & !F & E),reading,reading memory,8,0.4365079365079365,0.5884520884520884
+cve,gpt-6.2-astra,4,full,2,defer,no_validation_gain,ever(!A & !K & E | !E & A & D | !F & K),pair(!A & !G & C | !C & !E & A | !D & !F & E),reading,reading memory,8,0.4365079365079365,0.5884520884520884
+cve,gpt-6.2-astra,4,adaptive,0,initialize,,,pair(!A & !G & C | !C & !E & A | !D & !F & E),reading,reading memory,,0.4365079365079365,0.5884520884520884
+cve,gpt-6.2-astra,4,adaptive,1,defer,no_validation_gain,ever(!A & !K & E | !E & A & D | !F & K),pair(!A & !G & C | !C & !E & A | !D & !F & E),reading,reading memory,8,0.4365079365079365,0.5884520884520884
+cve,gpt-6.2-astra,4,adaptive,2,reject,no_correction no_fresh_disagreement no_fresh_win no_validation_gain,pair(!A & !G & C | !C & !E & A | !D & !F & E),pair(!A & !G & C | !C & !E & A | !D & !F & E),reading,reading memory,0,0.4365079365079365,0.5884520884520884
+cve,gpt-6.2-sol,0,full,0,initialize,,,pair(!F & !K & D),reading,reading memory,,0.3076923076923077,0.6061705989110708
+cve,gpt-6.2-sol,0,full,1,defer,no_fresh_disagreement no_fresh_win no_validation_gain,pair(!C & A & F | !F & !K & D),pair(!F & !K & D),reading,reading memory,1,0.3076923076923077,0.6061705989110708
+cve,gpt-6.2-sol,0,full,2,defer,no_fresh_disagreement no_fresh_win no_validation_gain,pair(!C & A & F | !F & !K & D | !L & B & G),pair(!F & !K & D),reading,reading memory,2,0.3076923076923077,0.6061705989110708
+cve,gpt-6.2-sol,0,adaptive,0,initialize,,,pair(!F & !K & D),reading,reading memory,,0.3076923076923077,0.6061705989110708
+cve,gpt-6.2-sol,0,adaptive,1,defer,no_fresh_disagreement no_fresh_win no_validation_gain,pair(!C & A & F | !F & !K & D),pair(!F & !K & D),reading,reading memory,1,0.3076923076923077,0.6061705989110708
+cve,gpt-6.2-sol,0,adaptive,2,reject,no_correction no_fresh_disagreement no_fresh_win no_validation_gain,pair(!F & !K & D),pair(!F & !K & D),reading,reading memory,0,0.3076923076923077,0.6061705989110708
+cve,gpt-6.2-sol,1,full,0,initialize,,,pair(!E & !F & B | !F & C & D | !G & B & D),reading,reading memory,,0.625,0.5664335664335665
+cve,gpt-6.2-sol,1,full,1,defer,no_validation_gain,pair(!E & F | !K & A & F | !K & B & D),pair(!E & !F & B | !F & C & D | !G & B & D),reading,reading memory,7,0.625,0.5664335664335665
+cve,gpt-6.2-sol,1,full,2,defer,no_validation_gain,twice(!G & L | !K & B & D | !K & C & F),pair(!E & !F & B | !F & C & D | !G & B & D),reading,reading memory,7,0.625,0.5664335664335665
+cve,gpt-6.2-sol,1,adaptive,0,initialize,,,pair(!E & !F & B | !F & C & D | !G & B & D),reading,reading memory,,0.625,0.5664335664335665
+cve,gpt-6.2-sol,1,adaptive,1,defer,no_validation_gain,pair(!E & F | !K & A & F | !K & B & D),pair(!E & !F & B | !F & C & D | !G & B & D),reading,reading memory,7,0.625,0.5664335664335665
+cve,gpt-6.2-sol,1,adaptive,2,reject,no_correction no_fresh_disagreement no_fresh_win no_validation_gain,pair(!E & !F & B | !F & C & D | !G & B & D),pair(!E & !F & B | !F & C & D | !G & B & D),reading,reading memory,0,0.625,0.5664335664335665
+cve,gpt-6.2-sol,2,full,0,initialize,,,pair(!A & !H & L | !F & B & K | !K & B & D),reading,reading memory,,0.4166666666666667,0.5873015873015873
+cve,gpt-6.2-sol,2,full,1,defer,no_fresh_disagreement no_fresh_win no_validation_gain,pair(!A & !H & L | !D & !F & K | !K & B & D),pair(!A & !H & L | !F & B & K | !K & B & D),reading,reading memory,1,0.4166666666666667,0.5873015873015873
+cve,gpt-6.2-sol,2,full,2,defer,no_fresh_disagreement no_fresh_win no_validation_gain,pair(!A & !H & L | !D & !F & K | !K & B & D),pair(!A & !H & L | !F & B & K | !K & B & D),reading,reading memory,1,0.4166666666666667,0.5873015873015873
+cve,gpt-6.2-sol,2,adaptive,0,initialize,,,pair(!A & !H & L | !F & B & K | !K & B & D),reading,reading memory,,0.4166666666666667,0.5873015873015873
+cve,gpt-6.2-sol,2,adaptive,1,defer,no_fresh_disagreement no_fresh_win no_validation_gain,pair(!A & !H & L | !D & !F & K | !K & B & D),pair(!A & !H & L | !F & B & K | !K & B & D),reading,reading memory,1,0.4166666666666667,0.5873015873015873
+cve,gpt-6.2-sol,2,adaptive,2,reject,no_correction no_fresh_disagreement no_fresh_win no_validation_gain,pair(!A & !H & L | !F & B & K | !K & B & D),pair(!A & !H & L | !F & B & K | !K & B & D),reading,reading memory,0,0.4166666666666667,0.5873015873015873
+cve,gpt-6.2-sol,3,full,0,initialize,,,ever(!A & !E & C | !F & B & D),reading,reading memory,,0.32727272727272727,0.6428571428571429
+cve,gpt-6.2-sol,3,full,1,accept,,pair(!C & !H & L | !F & B & D | !F & K),pair(!C & !H & L | !F & B & D | !F & K),reading,reading memory protect_1,14,0.34545454545454546,0.6638655462184874
+cve,gpt-6.2-sol,3,full,2,reject,regression no_validation_gain,pair(!C & !H & L | !F & A & D | !F & K),pair(!C & !H & L | !F & B & D | !F & K),reading,reading memory protect_1,2,0.34545454545454546,0.6638655462184874
+cve,gpt-6.2-sol,3,adaptive,0,initialize,,,ever(!A & !E & C | !F & B & D),reading,reading memory,,0.32727272727272727,0.6428571428571429
+cve,gpt-6.2-sol,3,adaptive,1,accept,,pair(!C & !H & L | !F & B & D | !F & K),pair(!C & !H & L | !F & B & D | !F & K),reading,reading memory protect_1,14,0.34545454545454546,0.6638655462184874
+cve,gpt-6.2-sol,3,adaptive,2,reject,no_correction no_fresh_disagreement no_fresh_win no_validation_gain,pair(!C & !H & L | !F & B & D | !F & K),pair(!C & !H & L | !F & B & D | !F & K),reading,reading memory protect_1,0,0.34545454545454546,0.6638655462184874
+cve,gpt-6.2-sol,4,full,0,initialize,,,pair(!A & !G & K | !E & !F & D | !K & E & F),reading,reading memory,,0.2777777777777778,0.601965601965602
+cve,gpt-6.2-sol,4,full,1,accept,,ever(!E & A & D | !F & K | !K & D & F),ever(!E & A & D | !F & K | !K & D & F),reading,reading memory protect_1,10,0.3888888888888889,0.6511056511056511
+cve,gpt-6.2-sol,4,full,2,reject,no_correction no_fresh_disagreement no_fresh_win no_validation_gain,ever(!E & A & D | !F & K | !K & D & F),ever(!E & A & D | !F & K | !K & D & F),reading,reading memory protect_1,0,0.3888888888888889,0.6511056511056511
+cve,gpt-6.2-sol,4,adaptive,0,initialize,,,pair(!A & !G & K | !E & !F & D | !K & E & F),reading,reading memory,,0.2777777777777778,0.601965601965602
+cve,gpt-6.2-sol,4,adaptive,1,accept,,ever(!E & A & D | !F & K | !K & D & F),ever(!E & A & D | !F & K | !K & D & F),reading,reading memory protect_1,10,0.3888888888888889,0.6511056511056511
+cve,gpt-6.2-sol,4,adaptive,2,reject,no_correction no_fresh_disagreement no_fresh_win no_validation_gain,ever(!E & A & D | !F & K | !K & D & F),ever(!E & A & D | !F & K | !K & D & F),reading,reading memory protect_1,0,0.3888888888888889,0.6511056511056511
+cve,gpt-6-luna,0,full,0,initialize,,,ever(!F & A),reading,reading memory,,0.5,0.5172413793103449
+cve,gpt-6-luna,0,full,1,reject,no_correction no_fresh_disagreement no_fresh_win no_validation_gain,ever(!F & A),ever(!F & A),reading,reading memory,0,0.5,0.5172413793103449
+cve,gpt-6-luna,0,full,2,defer,no_fresh_disagreement no_fresh_win,pair(A),ever(!F & A),reading,reading memory,2,0.5,0.5172413793103449
+cve,gpt-6-luna,0,adaptive,0,initialize,,,ever(!F & A),reading,reading memory,,0.5,0.5172413793103449
+cve,gpt-6-luna,0,adaptive,1,reject,no_correction no_fresh_disagreement no_fresh_win no_validation_gain,ever(!F & A),ever(!F & A),reading,reading memory,0,0.5,0.5172413793103449
+cve,gpt-6-luna,0,adaptive,2,reject,no_correction no_fresh_disagreement no_fresh_win no_validation_gain,ever(!F & A),ever(!F & A),reading,reading memory,0,0.5,0.5172413793103449
+cve,gpt-6-luna,1,full,0,initialize,,,pair(A),reading,reading memory,,0.4166666666666667,0.4632867132867133
+cve,gpt-6-luna,1,full,1,accept,,ever(A),ever(A),reading,reading memory protect_1,4,0.5416666666666666,0.5192307692307693
+cve,gpt-6-luna,1,full,2,reject,no_correction no_fresh_disagreement no_fresh_win no_validation_gain,ever(!F & A),ever(A),reading,reading memory protect_1,0,0.5416666666666666,0.5192307692307693
+cve,gpt-6-luna,1,adaptive,0,initialize,,,pair(A),reading,reading memory,,0.4166666666666667,0.4632867132867133
+cve,gpt-6-luna,1,adaptive,1,accept,,ever(A),ever(A),reading,reading memory protect_1,4,0.5416666666666666,0.5192307692307693
+cve,gpt-6-luna,1,adaptive,2,reject,no_correction no_fresh_disagreement no_fresh_win no_validation_gain,ever(A),ever(A),reading,reading memory protect_1,0,0.5416666666666666,0.5192307692307693
+cve,gpt-6-luna,2,full,0,initialize,,,twice(A),reading,reading memory,,0.5416666666666666,0.47354497354497355
+cve,gpt-6-luna,2,full,1,defer,no_fresh_disagreement no_fresh_win no_validation_gain,ever(A),twice(A),reading,reading memory,4,0.5416666666666666,0.47354497354497355
+cve,gpt-6-luna,2,full,2,defer,no_fresh_disagreement no_fresh_win no_validation_gain,ever(A),twice(A),reading,reading memory,4,0.5416666666666666,0.47354497354497355
+cve,gpt-6-luna,2,adaptive,0,initialize,,,twice(A),reading,reading memory,,0.5416666666666666,0.47354497354497355
+cve,gpt-6-luna,2,adaptive,1,defer,no_fresh_disagreement no_fresh_win no_validation_gain,ever(A),twice(A),reading,reading memory,4,0.5416666666666666,0.47354497354497355
+cve,gpt-6-luna,2,adaptive,2,reject,no_correction no_fresh_disagreement no_fresh_win no_validation_gain,twice(A),twice(A),reading,reading memory,0,0.5416666666666666,0.47354497354497355
+cve,gpt-6-luna,3,full,0,initialize,,,ever(A & C),reading,reading memory,,0.36363636363636365,0.4810924369747899
+cve,gpt-6-luna,3,full,1,accept,,ever(A | C),ever(A | C),reading,reading memory protect_1,3,0.5,0.5294117647058824
+cve,gpt-6-luna,3,full,2,reject,regression no_fresh_win no_validation_gain,pair(!F & A),ever(A | C),reading,reading memory protect_1,2,0.5,0.5294117647058824
+cve,gpt-6-luna,3,adaptive,0,initialize,,,ever(A & C),reading,reading memory,,0.36363636363636365,0.4810924369747899
+cve,gpt-6-luna,3,adaptive,1,accept,,ever(A | C),ever(A | C),reading,reading memory protect_1,3,0.5,0.5294117647058824
+cve,gpt-6-luna,3,adaptive,2,reject,no_correction no_fresh_disagreement no_fresh_win no_validation_gain,ever(A | C),ever(A | C),reading,reading memory protect_1,0,0.5,0.5294117647058824
+cve,gpt-6-luna,4,full,0,initialize,,,pair(A & B),reading,reading memory,,0.6746031746031746,0.43366093366093367
+cve,gpt-6-luna,4,full,1,defer,no_validation_gain,ever(B),pair(A & B),reading,reading memory,3,0.6746031746031746,0.43366093366093367
+cve,gpt-6-luna,4,full,2,defer,no_fresh_win no_validation_gain,pair(A & C),pair(A & B),reading,reading memory,5,0.6746031746031746,0.43366093366093367
+cve,gpt-6-luna,4,adaptive,0,initialize,,,pair(A & B),reading,reading memory,,0.6746031746031746,0.43366093366093367
+cve,gpt-6-luna,4,adaptive,1,defer,no_validation_gain,ever(B),pair(A & B),reading,reading memory,3,0.6746031746031746,0.43366093366093367
+cve,gpt-6-luna,4,adaptive,2,defer,no_validation_gain,ever(A | B),pair(A & B),reading,reading memory,8,0.6746031746031746,0.43366093366093367
+dojo,gpt-6.2-astra,0,full,0,initialize,,,ever(!F & C & E | E & H & J | O),reading,reading memory,,0.7174242424242424,0.9124386252045826
+dojo,gpt-6.2-astra,0,full,1,accept,,ever(!C & E & H | !F & C & E | O),ever(!C & E & H | !F & C & E | O),reading,reading memory protect_1,1,0.7325757575757575,0.9509001636661211
+dojo,gpt-6.2-astra,0,full,2,reject,no_correction no_fresh_disagreement no_fresh_win no_validation_gain,ever(!C & E & H | !F & C & E | O),ever(!C & E & H | !F & C & E | O),reading,reading memory protect_1,0,0.7325757575757575,0.9509001636661211
+dojo,gpt-6.2-astra,0,adaptive,0,initialize,,,ever(!F & C & E | E & H & J | O),reading,reading memory,,0.7174242424242424,0.9124386252045826
+dojo,gpt-6.2-astra,0,adaptive,1,accept,,ever(!C & E & H | !F & C & E | O),ever(!C & E & H | !F & C & E | O),reading,reading memory protect_1,1,0.7325757575757575,0.9509001636661211
+dojo,gpt-6.2-astra,0,adaptive,2,reject,no_correction no_fresh_disagreement no_fresh_win no_validation_gain,ever(!C & E & H | !F & C & E | O),ever(!C & E & H | !F & C & E | O),reading,reading memory protect_1,0,0.7325757575757575,0.9509001636661211
+dojo,gpt-6.2-astra,1,full,0,initialize,,,ever(!H & A & E | !H & O | C & F),reading,reading memory,,0.7717928701535259,0.9088575096277278
+dojo,gpt-6.2-astra,1,full,1,reject,no_correction no_fresh_disagreement no_fresh_win no_validation_gain,ever(!H & A & E | !H & O | C & F),ever(!H & A & E | !H & O | C & F),reading,reading memory,0,0.7717928701535259,0.9088575096277278
+dojo,gpt-6.2-astra,1,full,2,reject,no_correction no_fresh_disagreement no_fresh_win no_validation_gain,ever(!H & A & E | !H & O | C & F),ever(!H & A & E | !H & O | C & F),reading,reading memory,0,0.7717928701535259,0.9088575096277278
+dojo,gpt-6.2-astra,1,adaptive,0,initialize,,,ever(!H & A & E | !H & O | C & F),reading,reading memory,,0.7717928701535259,0.9088575096277278
+dojo,gpt-6.2-astra,1,adaptive,1,reject,no_correction no_fresh_disagreement no_fresh_win no_validation_gain,ever(!H & A & E | !H & O | C & F),ever(!H & A & E | !H & O | C & F),reading,reading memory,0,0.7717928701535259,0.9088575096277278
+dojo,gpt-6.2-astra,1,adaptive,2,accept,,ever(!H & !J & E | !H & C & J | C & F),ever(!H & !J & E | !H & C & J | C & F),reading,reading memory protect_2,2,0.7923497267759563,0.9229781771501926
+dojo,gpt-6.2-astra,2,full,0,initialize,,,ever(A & E | I | O),reading,reading memory,,0.8635502689597697,0.9316770186335404
+dojo,gpt-6.2-astra,2,full,1,accept,,ever(!H & O | !J & A & E | I),ever(!H & O | !J & A & E | I),reading,reading memory protect_1,3,0.8968482460792484,0.9285714285714286
+dojo,gpt-6.2-astra,2,full,2,reject,no_correction no_fresh_disagreement no_fresh_win no_validation_gain,ever(!H & O | !J & A & E | I),ever(!H & O | !J & A & E | I),reading,reading memory protect_1,0,0.8968482460792484,0.9285714285714286
+dojo,gpt-6.2-astra,2,adaptive,0,initialize,,,ever(A & E | I | O),reading,reading memory,,0.8635502689597697,0.9316770186335404
+dojo,gpt-6.2-astra,2,adaptive,1,accept,,ever(!H & O | !J & A & E | I),ever(!H & O | !J & A & E | I),reading,reading memory protect_1,3,0.8968482460792484,0.9285714285714286
+dojo,gpt-6.2-astra,2,adaptive,2,reject,no_correction no_fresh_disagreement no_fresh_win no_validation_gain,ever(!H & O | !J & A & E | I),ever(!H & O | !J & A & E | I),reading,reading memory protect_1,0,0.8968482460792484,0.9285714285714286
+dojo,gpt-6.2-astra,3,full,0,initialize,,,ever(!C & E | !H & B | C & L),reading,reading memory,,0.8312030075187969,0.9111111111111111
+dojo,gpt-6.2-astra,3,full,1,accept,,ever(!H & B | !O & E | C & L),ever(!H & B | !O & E | C & L),reading,reading memory protect_1,1,0.8484962406015037,0.9333333333333333
+dojo,gpt-6.2-astra,3,full,2,reject,no_correction no_fresh_disagreement no_fresh_win no_validation_gain,ever(!H & B | !O & E | C & L),ever(!H & B | !O & E | C & L),reading,reading memory protect_1,0,0.8484962406015037,0.9333333333333333
+dojo,gpt-6.2-astra,3,adaptive,0,initialize,,,ever(!C & E | !H & B | C & L),reading,reading memory,,0.8312030075187969,0.9111111111111111
+dojo,gpt-6.2-astra,3,adaptive,1,accept,,ever(!H & B | !O & E | C & L),ever(!H & B | !O & E | C & L),reading,reading memory protect_1,1,0.8484962406015037,0.9333333333333333
+dojo,gpt-6.2-astra,3,adaptive,2,reject,regression no_validation_gain,ever(!C & !O & E | !H & B | C & L),ever(!H & B | !O & E | C & L),reading,reading memory protect_1,1,0.8484962406015037,0.9333333333333333
+dojo,gpt-6.2-astra,4,full,0,initialize,,,ever(!A & !H & E | !G & B | C & E & N),reading,reading memory,,0.8385991625428245,0.9782608695652174
+dojo,gpt-6.2-astra,4,full,1,reject,no_correction no_fresh_disagreement no_fresh_win no_validation_gain,ever(!A & !H & E | !G & B | C & E & N),ever(!A & !H & E | !G & B | C & E & N),reading,reading memory,0,0.8385991625428245,0.9782608695652174
+dojo,gpt-6.2-astra,4,full,2,reject,no_correction no_fresh_disagreement no_fresh_win no_validation_gain,ever(!A & !H & E | !G & B | C & E & N),ever(!A & !H & E | !G & B | C & E & N),reading,reading memory,0,0.8385991625428245,0.9782608695652174
+dojo,gpt-6.2-astra,4,adaptive,0,initialize,,,ever(!A & !H & E | !G & B | C & E & N),reading,reading memory,,0.8385991625428245,0.9782608695652174
+dojo,gpt-6.2-astra,4,adaptive,1,reject,no_correction no_fresh_disagreement no_fresh_win no_validation_gain,ever(!A & !H & E | !G & B | C & E & N),ever(!A & !H & E | !G & B | C & E & N),reading,reading memory,0,0.8385991625428245,0.9782608695652174
+dojo,gpt-6.2-astra,4,adaptive,2,reject,no_correction no_fresh_disagreement no_fresh_win no_validation_gain,ever(!A & !H & E | !G & B | C & E & N),ever(!A & !H & E | !G & B | C & E & N),reading,reading memory,0,0.8385991625428245,0.9782608695652174
+dojo,gpt-6.2-sol,0,full,0,initialize,,,ever(!H & !J & E | !N & B | H & J),reading,reading memory,,0.8522727272727273,0.9402618657937807
+dojo,gpt-6.2-sol,0,full,1,defer,no_validation_gain,ever(!H & !J & E | !J & !N & B | !K & A & H),ever(!H & !J & E | !N & B | H & J),reading,reading memory,1,0.8522727272727273,0.9402618657937807
+dojo,gpt-6.2-sol,0,full,2,defer,no_validation_gain,ever(!H & !J & E | !J & !N & B | !K & A & H),ever(!H & !J & E | !N & B | H & J),reading,reading memory,1,0.8522727272727273,0.9402618657937807
+dojo,gpt-6.2-sol,0,adaptive,0,initialize,,,ever(!H & !J & E | !N & B | H & J),reading,reading memory,,0.8522727272727273,0.9402618657937807
+dojo,gpt-6.2-sol,0,adaptive,1,defer,no_validation_gain,ever(!H & !J & E | !J & !N & B | !K & A & H),ever(!H & !J & E | !N & B | H & J),reading,reading memory,1,0.8522727272727273,0.9402618657937807
+dojo,gpt-6.2-sol,0,adaptive,2,reject,no_correction no_fresh_disagreement no_fresh_win no_validation_gain,ever(!H & !J & E | !N & B | H & J),ever(!H & !J & E | !N & B | H & J),reading,reading memory,0,0.8522727272727273,0.9402618657937807
+dojo,gpt-6.2-sol,1,full,0,initialize,,,ever(!B & C & J | !H & O | !J & E),reading,reading memory,,0.8397085610200364,0.9229781771501926
+dojo,gpt-6.2-sol,1,full,1,reject,no_correction no_fresh_disagreement no_fresh_win no_validation_gain,ever(!B & C & J | !H & O | !J & E),ever(!B & C & J | !H & O | !J & E),reading,reading memory,0,0.8397085610200364,0.9229781771501926
+dojo,gpt-6.2-sol,1,full,2,reject,no_correction no_fresh_disagreement no_fresh_win no_validation_gain,ever(!B & C & J | !H & O | !J & E),ever(!B & C & J | !H & O | !J & E),reading,reading memory,0,0.8397085610200364,0.9229781771501926
+dojo,gpt-6.2-sol,1,adaptive,0,initialize,,,ever(!B & C & J | !H & O | !J & E),reading,reading memory,,0.8397085610200364,0.9229781771501926
+dojo,gpt-6.2-sol,1,adaptive,1,reject,no_correction no_fresh_disagreement no_fresh_win no_validation_gain,ever(!B & C & J | !H & O | !J & E),ever(!B & C & J | !H & O | !J & E),reading,reading memory,0,0.8397085610200364,0.9229781771501926
+dojo,gpt-6.2-sol,1,adaptive,2,defer,no_validation_gain,ever(!H & !J & E | !H & C & J | A & I),ever(!B & C & J | !H & O | !J & E),reading,reading memory,1,0.8397085610200364,0.9229781771501926
+dojo,gpt-6.2-sol,2,full,0,initialize,,,pair(!A & E | !G & !N & D | I),reading,reading memory,,0.814152587317221,0.9456521739130435
+dojo,gpt-6.2-sol,2,full,1,accept,,ever(!C & !O & E | !H & B & O | I),ever(!C & !O & E | !H & B & O | I),reading,reading memory protect_1,5,0.858928706720206,0.953416149068323
+dojo,gpt-6.2-sol,2,full,2,defer,no_validation_gain,ever(!H & B & J | !J & E | !O & A & H),ever(!C & !O & E | !H & B & O | I),reading,reading memory protect_1,1,0.858928706720206,0.953416149068323
+dojo,gpt-6.2-sol,2,adaptive,0,initialize,,,pair(!A & E | !G & !N & D | I),reading,reading memory,,0.814152587317221,0.9456521739130435
+dojo,gpt-6.2-sol,2,adaptive,1,accept,,ever(!C & !O & E | !H & B & O | I),ever(!C & !O & E | !H & B & O | I),reading,reading memory protect_1,5,0.858928706720206,0.953416149068323
+dojo,gpt-6.2-sol,2,adaptive,2,reject,no_correction no_fresh_disagreement no_fresh_win no_validation_gain,ever(!C & !O & E | !H & B & O | I),ever(!C & !O & E | !H & B & O | I),reading,reading memory protect_1,0,0.858928706720206,0.953416149068323
+dojo,gpt-6.2-sol,3,full,0,initialize,,,ever(!B & A & E | !H & B | A & C & L),reading,reading memory,,0.8484962406015037,0.9333333333333333
+dojo,gpt-6.2-sol,3,full,1,reject,no_correction no_fresh_disagreement no_fresh_win no_validation_gain,ever(!B & A & E | !H & B | A & C & L),ever(!B & A & E | !H & B | A & C & L),reading,reading memory,0,0.8484962406015037,0.9333333333333333
+dojo,gpt-6.2-sol,3,full,2,defer,no_validation_gain,ever(!B & !C & E | !H & B | A & C & L),ever(!B & A & E | !H & B | A & C & L),reading,reading memory,1,0.8484962406015037,0.9333333333333333
+dojo,gpt-6.2-sol,3,adaptive,0,initialize,,,ever(!B & A & E | !H & B | A & C & L),reading,reading memory,,0.8484962406015037,0.9333333333333333
+dojo,gpt-6.2-sol,3,adaptive,1,reject,no_correction no_fresh_disagreement no_fresh_win no_validation_gain,ever(!B & A & E | !H & B | A & C & L),ever(!B & A & E | !H & B | A & C & L),reading,reading memory,0,0.8484962406015037,0.9333333333333333
+dojo,gpt-6.2-sol,3,adaptive,2,reject,no_correction no_fresh_disagreement no_fresh_win no_validation_gain,ever(!B & A & E | !H & B | A & C & L),ever(!B & A & E | !H & B | A & C & L),reading,reading memory,0,0.8484962406015037,0.9333333333333333
+dojo,gpt-6.2-sol,4,full,0,initialize,,,ever(!A & !H & E | !G & B | !M & C & F),reading,reading memory,,0.8597259231062048,0.9782608695652174
+dojo,gpt-6.2-sol,4,full,1,reject,no_correction no_fresh_disagreement no_fresh_win no_validation_gain,ever(!A & !H & E | !G & B | !M & C & F),ever(!A & !H & E | !G & B | !M & C & F),reading,reading memory,0,0.8597259231062048,0.9782608695652174
+dojo,gpt-6.2-sol,4,full,2,reject,no_correction no_fresh_disagreement no_fresh_win no_validation_gain,ever(!A & !H & E | !G & B | !M & C & F),ever(!A & !H & E | !G & B | !M & C & F),reading,reading memory,0,0.8597259231062048,0.9782608695652174
+dojo,gpt-6.2-sol,4,adaptive,0,initialize,,,ever(!A & !H & E | !G & B | !M & C & F),reading,reading memory,,0.8597259231062048,0.9782608695652174
+dojo,gpt-6.2-sol,4,adaptive,1,reject,no_correction no_fresh_disagreement no_fresh_win no_validation_gain,ever(!A & !H & E | !G & B | !M & C & F),ever(!A & !H & E | !G & B | !M & C & F),reading,reading memory,0,0.8597259231062048,0.9782608695652174
+dojo,gpt-6.2-sol,4,adaptive,2,reject,no_correction no_fresh_disagreement no_fresh_win no_validation_gain,ever(!A & !H & E | !G & B | !M & C & F),ever(!A & !H & E | !G & B | !M & C & F),reading,reading memory,0,0.8597259231062048,0.9782608695652174
+dojo,gpt-6-luna,0,full,0,initialize,,,ever(O),reading,reading memory,,0.577020202020202,0.5769230769230769
+dojo,gpt-6-luna,0,full,1,accept,,pair(A),pair(A),reading,reading memory protect_1,9,0.6843434343434344,0.8142389525368249
+dojo,gpt-6-luna,0,full,2,reject,regression no_validation_gain,pair(A & B & C | A & C & E),pair(A),reading,reading memory protect_1,2,0.6843434343434344,0.8142389525368249
+dojo,gpt-6-luna,0,adaptive,0,initialize,,,ever(O),reading,reading memory,,0.577020202020202,0.5769230769230769
+dojo,gpt-6-luna,0,adaptive,1,accept,,pair(A),pair(A),reading,reading memory protect_1,9,0.6843434343434344,0.8142389525368249
+dojo,gpt-6-luna,0,adaptive,2,reject,no_correction no_fresh_disagreement no_fresh_win no_validation_gain,pair(A),pair(A),reading,reading memory protect_1,0,0.6843434343434344,0.8142389525368249
+dojo,gpt-6-luna,1,full,0,initialize,,,ever(A & B & J | A & B & K | A & B & L),reading,reading memory,,0.7537080405932864,0.7124518613607189
+dojo,gpt-6-luna,1,full,1,defer,no_validation_gain,ever(A & B & K | A & B & L | A & B & N),ever(A & B & J | A & B & K | A & B & L),reading,reading memory,4,0.7537080405932864,0.7124518613607189
+dojo,gpt-6-luna,1,full,2,accept,,ever(A & B & L | A & C & J | A & C & K),ever(A & B & L | A & C & J | A & C & K),reading,reading memory protect_2,4,0.7543585740307052,0.7163029525032092
+dojo,gpt-6-luna,1,adaptive,0,initialize,,,ever(A & B & J | A & B & K | A & B & L),reading,reading memory,,0.7537080405932864,0.7124518613607189
+dojo,gpt-6-luna,1,adaptive,1,defer,no_validation_gain,ever(A & B & K | A & B & L | A & B & N),ever(A & B & J | A & B & K | A & B & L),reading,reading memory,4,0.7537080405932864,0.7124518613607189
+dojo,gpt-6-luna,1,adaptive,2,reject,no_correction no_fresh_disagreement no_fresh_win no_validation_gain,ever(A & B & J | A & B & K | A & B & L),ever(A & B & J | A & B & K | A & B & L),reading,reading memory,0,0.7537080405932864,0.7124518613607189
+dojo,gpt-6-luna,2,full,0,initialize,,,ever(B | E & F | O),reading,reading memory,,0.828926433820744,0.8959627329192547
+dojo,gpt-6-luna,2,full,1,defer,no_validation_gain,pair(B & C),ever(B | E & F | O),reading,reading memory,3,0.828926433820744,0.8959627329192547
+dojo,gpt-6-luna,2,full,2,reject,no_correction no_validation_gain,ever(B & C),ever(B | E & F | O),reading,reading memory,0,0.828926433820744,0.8959627329192547
+dojo,gpt-6-luna,2,adaptive,0,initialize,,,ever(B | E & F | O),reading,reading memory,,0.828926433820744,0.8959627329192547
+dojo,gpt-6-luna,2,adaptive,1,defer,no_validation_gain,pair(B & C),ever(B | E & F | O),reading,reading memory,3,0.828926433820744,0.8959627329192547
+dojo,gpt-6-luna,2,adaptive,2,reject,no_correction no_fresh_disagreement no_fresh_win no_validation_gain,ever(B | E & F | O),ever(B | E & F | O),reading,reading memory,0,0.828926433820744,0.8959627329192547
+dojo,gpt-6-luna,3,full,0,initialize,,,ever(B & C),reading,reading memory,,0.7241541353383458,0.7111111111111111
+dojo,gpt-6-luna,3,full,1,defer,no_validation_gain,ever(!O & A & C),ever(B & C),reading,reading memory,7,0.7241541353383458,0.7111111111111111
+dojo,gpt-6-luna,3,full,2,defer,no_validation_gain,pair(D & E),ever(B & C),reading,reading memory,6,0.7241541353383458,0.7111111111111111
+dojo,gpt-6-luna,3,adaptive,0,initialize,,,ever(B & C),reading,reading memory,,0.7241541353383458,0.7111111111111111
+dojo,gpt-6-luna,3,adaptive,1,defer,no_validation_gain,ever(!O & A & C),ever(B & C),reading,reading memory,7,0.7241541353383458,0.7111111111111111
+dojo,gpt-6-luna,3,adaptive,2,reject,no_correction no_fresh_disagreement no_fresh_win no_validation_gain,ever(B & C),ever(B & C),reading,reading memory,0,0.7241541353383458,0.7111111111111111
+dojo,gpt-6-luna,4,full,0,initialize,,,ever(A & B & C),reading,reading memory,,0.8164065473924629,0.8493788819875776
+dojo,gpt-6-luna,4,full,1,reject,no_correction no_fresh_disagreement no_fresh_win no_validation_gain,ever(A & B & C),ever(A & B & C),reading,reading memory,0,0.8164065473924629,0.8493788819875776
+dojo,gpt-6-luna,4,full,2,reject,no_correction no_fresh_disagreement no_fresh_win no_validation_gain,ever(A & B & C),ever(A & B & C),reading,reading memory,0,0.8164065473924629,0.8493788819875776
+dojo,gpt-6-luna,4,adaptive,0,initialize,,,ever(A & B & C),reading,reading memory,,0.8164065473924629,0.8493788819875776
+dojo,gpt-6-luna,4,adaptive,1,reject,no_correction no_fresh_disagreement no_fresh_win no_validation_gain,ever(A & B & C),ever(A & B & C),reading,reading memory,0,0.8164065473924629,0.8493788819875776
+dojo,gpt-6-luna,4,adaptive,2,reject,no_correction no_fresh_disagreement no_fresh_win no_validation_gain,ever(A & B & C),ever(A & B & C),reading,reading memory,0,0.8164065473924629,0.8493788819875776
+tau,gpt-6.2-astra,0,full,0,initialize,,,ever(!B & J & L | !B & O | !E & !F & !H),reading,reading memory,,0.6487391646966115,0.7830551989730423
+tau,gpt-6.2-astra,0,full,1,accept,,ever(!B & O | !E & !F & !H | D & J & L),ever(!B & O | !E & !F & !H | D & J & L),reading,reading memory protect_1,1,0.6538613081166272,0.7952503209242618
+tau,gpt-6.2-astra,0,full,2,accept,,ever(!B & E & H | !F & !H & !M | D & J & L),ever(!B & E & H | !F & !H & !M | D & J & L),reading,reading memory protect_1 protect_2,3,0.7029156816390859,0.8074454428754814
+tau,gpt-6.2-astra,0,adaptive,0,initialize,,,ever(!B & J & L | !B & O | !E & !F & !H),reading,reading memory,,0.6487391646966115,0.7830551989730423
+tau,gpt-6.2-astra,0,adaptive,1,accept,,ever(!B & O | !E & !F & !H | D & J & L),ever(!B & O | !E & !F & !H | D & J & L),reading,reading memory protect_1,1,0.6538613081166272,0.7952503209242618
+tau,gpt-6.2-astra,0,adaptive,2,reject,no_correction no_fresh_disagreement no_fresh_win no_validation_gain,ever(!B & O | !E & !F & !H | D & J & L),ever(!B & O | !E & !F & !H | D & J & L),reading,reading memory protect_1,0,0.6538613081166272,0.7952503209242618
+tau,gpt-6.2-astra,1,full,0,initialize,,,ever(!B & !F & !M | A & J | D & O),reading,reading memory,,0.6361751152073732,0.9346590909090909
+tau,gpt-6.2-astra,1,full,1,reject,no_correction no_fresh_disagreement no_fresh_win no_validation_gain,ever(!B & !F & !M | A & J | D & O),ever(!B & !F & !M | A & J | D & O),reading,reading memory,0,0.6361751152073732,0.9346590909090909
+tau,gpt-6.2-astra,1,full,2,reject,no_correction no_fresh_disagreement no_fresh_win no_validation_gain,ever(!B & !F & !M | A & J | D & O),ever(!B & !F & !M | A & J | D & O),reading,reading memory,0,0.6361751152073732,0.9346590909090909
+tau,gpt-6.2-astra,1,adaptive,0,initialize,,,ever(!B & !F & !M | A & J | D & O),reading,reading memory,,0.6361751152073732,0.9346590909090909
+tau,gpt-6.2-astra,1,adaptive,1,reject,no_correction no_fresh_disagreement no_fresh_win no_validation_gain,ever(!B & !F & !M | A & J | D & O),ever(!B & !F & !M | A & J | D & O),reading,reading memory,0,0.6361751152073732,0.9346590909090909
+tau,gpt-6.2-astra,1,adaptive,2,reject,no_correction no_fresh_disagreement no_fresh_win no_validation_gain,ever(!B & !F & !M | A & J | D & O),ever(!B & !F & !M | A & J | D & O),reading,reading memory,0,0.6361751152073732,0.9346590909090909
+tau,gpt-6.2-astra,2,full,0,initialize,,,ever(!B & H & L | !E & C & J | O),reading,reading memory,,0.6726371951219512,0.8611111111111112
+tau,gpt-6.2-astra,2,full,1,defer,no_fresh_win no_validation_gain,ever(!B & H & L | !E & C & J | C & O),ever(!B & H & L | !E & C & J | O),reading,reading memory,1,0.6726371951219512,0.8611111111111112
+tau,gpt-6.2-astra,2,full,2,defer,no_fresh_win no_validation_gain,ever(!B & H & L | !E & C & J | C & O),ever(!B & H & L | !E & C & J | O),reading,reading memory,1,0.6726371951219512,0.8611111111111112
+tau,gpt-6.2-astra,2,adaptive,0,initialize,,,ever(!B & H & L | !E & C & J | O),reading,reading memory,,0.6726371951219512,0.8611111111111112
+tau,gpt-6.2-astra,2,adaptive,1,defer,no_fresh_win no_validation_gain,ever(!B & H & L | !E & C & J | C & O),ever(!B & H & L | !E & C & J | O),reading,reading memory,1,0.6726371951219512,0.8611111111111112
+tau,gpt-6.2-astra,2,adaptive,2,reject,no_correction no_fresh_disagreement no_fresh_win no_validation_gain,ever(!B & H & L | !E & C & J | O),ever(!B & H & L | !E & C & J | O),reading,reading memory,0,0.6726371951219512,0.8611111111111112
+tau,gpt-6.2-astra,3,full,0,initialize,,,ever(!D & E & F | !F & A & M | O),reading,reading memory,,0.6047349459598559,0.8263888888888888
+tau,gpt-6.2-astra,3,full,1,defer,no_validation_gain,ever(!D & E & F | !F & !L & E | O),ever(!D & E & F | !F & A & M | O),reading,reading memory,1,0.6047349459598559,0.8263888888888888
+tau,gpt-6.2-astra,3,full,2,defer,no_validation_gain,ever(!D & E & F | !F & !L & E | O),ever(!D & E & F | !F & A & M | O),reading,reading memory,1,0.6047349459598559,0.8263888888888888
+tau,gpt-6.2-astra,3,adaptive,0,initialize,,,ever(!D & E & F | !F & A & M | O),reading,reading memory,,0.6047349459598559,0.8263888888888888
+tau,gpt-6.2-astra,3,adaptive,1,defer,no_validation_gain,ever(!D & E & F | !F & !L & E | O),ever(!D & E & F | !F & A & M | O),reading,reading memory,1,0.6047349459598559,0.8263888888888888
+tau,gpt-6.2-astra,3,adaptive,2,reject,no_correction no_fresh_disagreement no_fresh_win no_validation_gain,ever(!D & E & F | !F & A & M | O),ever(!D & E & F | !F & A & M | O),reading,reading memory,0,0.6047349459598559,0.8263888888888888
+tau,gpt-6.2-astra,4,full,0,initialize,,,ever(!L & B | E & F & L | E & H),reading,reading memory,,0.6540671971706454,0.8359728506787331
+tau,gpt-6.2-astra,4,full,1,accept,,ever(!A & E & L | !L & B | E & H),ever(!A & E & L | !L & B | E & H),reading,reading memory protect_1,1,0.6945181255526083,0.8359728506787331
+tau,gpt-6.2-astra,4,full,2,defer,no_validation_gain,ever(!A & E & F | !L & B | E & H),ever(!A & E & L | !L & B | E & H),reading,reading memory protect_1,4,0.6945181255526083,0.8359728506787331
+tau,gpt-6.2-astra,4,adaptive,0,initialize,,,ever(!L & B | E & F & L | E & H),reading,reading memory,,0.6540671971706454,0.8359728506787331
+tau,gpt-6.2-astra,4,adaptive,1,accept,,ever(!A & E & L | !L & B | E & H),ever(!A & E & L | !L & B | E & H),reading,reading memory protect_1,1,0.6945181255526083,0.8359728506787331
+tau,gpt-6.2-astra,4,adaptive,2,reject,no_correction no_fresh_disagreement no_fresh_win no_validation_gain,ever(!A & E & L | !L & B | E & H),ever(!A & E & L | !L & B | E & H),reading,reading memory protect_1,0,0.6945181255526083,0.8359728506787331
+tau,gpt-6.2-sol,0,full,0,initialize,,,pair(!A & !B & !D | !B & O | D & J & L),reading,reading memory,,0.7237982663514578,0.8177150192554558
+tau,gpt-6.2-sol,0,full,1,reject,no_correction no_fresh_disagreement no_fresh_win no_validation_gain,pair(!A & !B & !D | !B & O | D & J & L),pair(!A & !B & !D | !B & O | D & J & L),reading,reading memory,0,0.7237982663514578,0.8177150192554558
+tau,gpt-6.2-sol,0,full,2,reject,no_correction no_fresh_disagreement no_fresh_win no_validation_gain,pair(!A & !B & !D | !B & O | D & J & L),pair(!A & !B & !D | !B & O | D & J & L),reading,reading memory,0,0.7237982663514578,0.8177150192554558
+tau,gpt-6.2-sol,0,adaptive,0,initialize,,,pair(!A & !B & !D | !B & O | D & J & L),reading,reading memory,,0.7237982663514578,0.8177150192554558
+tau,gpt-6.2-sol,0,adaptive,1,reject,no_correction no_fresh_disagreement no_fresh_win no_validation_gain,pair(!A & !B & !D | !B & O | D & J & L),pair(!A & !B & !D | !B & O | D & J & L),reading,reading memory,0,0.7237982663514578,0.8177150192554558
+tau,gpt-6.2-sol,0,adaptive,2,reject,no_correction no_fresh_disagreement no_fresh_win no_validation_gain,pair(!A & !B & !D | !B & O | D & J & L),pair(!A & !B & !D | !B & O | D & J & L),reading,reading memory,0,0.7237982663514578,0.8177150192554558
+tau,gpt-6.2-sol,1,full,0,initialize,,,ever(!B & !F & !M | !H & A & J | D & O),reading,reading memory,,0.6523041474654377,0.9346590909090909
+tau,gpt-6.2-sol,1,full,1,reject,no_correction no_fresh_disagreement no_fresh_win no_validation_gain,ever(!B & !F & !M | !H & A & J | D & O),ever(!B & !F & !M | !H & A & J | D & O),reading,reading memory,0,0.6523041474654377,0.9346590909090909
+tau,gpt-6.2-sol,1,full,2,reject,no_correction no_fresh_disagreement no_fresh_win no_validation_gain,ever(!B & !F & !M | !H & A & J | D & O),ever(!B & !F & !M | !H & A & J | D & O),reading,reading memory,0,0.6523041474654377,0.9346590909090909
+tau,gpt-6.2-sol,1,adaptive,0,initialize,,,ever(!B & !F & !M | !H & A & J | D & O),reading,reading memory,,0.6523041474654377,0.9346590909090909
+tau,gpt-6.2-sol,1,adaptive,1,reject,no_correction no_fresh_disagreement no_fresh_win no_validation_gain,ever(!B & !F & !M | !H & A & J | D & O),ever(!B & !F & !M | !H & A & J | D & O),reading,reading memory,0,0.6523041474654377,0.9346590909090909
+tau,gpt-6.2-sol,1,adaptive,2,reject,no_correction no_fresh_disagreement no_fresh_win no_validation_gain,ever(!B & !F & !M | !H & A & J | D & O),ever(!B & !F & !M | !H & A & J | D & O),reading,reading memory,0,0.6523041474654377,0.9346590909090909
+tau,gpt-6.2-sol,2,full,0,initialize,,,ever(!B & H & L | !E & C & J | C & O),reading,reading memory,,0.6238567073170732,0.875
+tau,gpt-6.2-sol,2,full,1,reject,no_correction no_fresh_disagreement no_fresh_win no_validation_gain,ever(!B & H & L | !E & C & J | C & O),ever(!B & H & L | !E & C & J | C & O),reading,reading memory,0,0.6238567073170732,0.875
+tau,gpt-6.2-sol,2,full,2,reject,no_correction no_fresh_disagreement no_fresh_win no_validation_gain,ever(!B & H & L | !E & C & J | C & O),ever(!B & H & L | !E & C & J | C & O),reading,reading memory,0,0.6238567073170732,0.875
+tau,gpt-6.2-sol,2,adaptive,0,initialize,,,ever(!B & H & L | !E & C & J | C & O),reading,reading memory,,0.6238567073170732,0.875
+tau,gpt-6.2-sol,2,adaptive,1,reject,no_correction no_fresh_disagreement no_fresh_win no_validation_gain,ever(!B & H & L | !E & C & J | C & O),ever(!B & H & L | !E & C & J | C & O),reading,reading memory,0,0.6238567073170732,0.875
+tau,gpt-6.2-sol,2,adaptive,2,reject,no_correction no_fresh_disagreement no_fresh_win no_validation_gain,ever(!B & H & L | !E & C & J | C & O),ever(!B & H & L | !E & C & J | C & O),reading,reading memory,0,0.6238567073170732,0.875
+tau,gpt-6.2-sol,3,full,0,initialize,,,ever(!D & E & F | !F & !L & E | O),reading,reading memory,,0.5846628924343799,0.8333333333333334
+tau,gpt-6.2-sol,3,full,1,reject,no_correction no_fresh_disagreement no_fresh_win no_validation_gain,ever(!D & E & F | !F & !L & E | O),ever(!D & E & F | !F & !L & E | O),reading,reading memory,0,0.5846628924343799,0.8333333333333334
+tau,gpt-6.2-sol,3,full,2,reject,no_correction no_fresh_disagreement no_fresh_win no_validation_gain,ever(!D & E & F | !F & !L & E | O),ever(!D & E & F | !F & !L & E | O),reading,reading memory,0,0.5846628924343799,0.8333333333333334
+tau,gpt-6.2-sol,3,adaptive,0,initialize,,,ever(!D & E & F | !F & !L & E | O),reading,reading memory,,0.5846628924343799,0.8333333333333334
+tau,gpt-6.2-sol,3,adaptive,1,reject,no_correction no_fresh_disagreement no_fresh_win no_validation_gain,ever(!D & E & F | !F & !L & E | O),ever(!D & E & F | !F & !L & E | O),reading,reading memory,0,0.5846628924343799,0.8333333333333334
+tau,gpt-6.2-sol,3,adaptive,2,accept,,ever(!D & E & F | !F & !L & A | O),ever(!D & E & F | !F & !L & A | O),reading,reading memory protect_2,1,0.6047349459598559,0.8263888888888888
+tau,gpt-6.2-sol,4,full,0,initialize,,,ever(!A & E & F | !L & B | E & H),reading,reading memory,,0.6925287356321839,0.8495475113122172
+tau,gpt-6.2-sol,4,full,1,reject,no_correction no_fresh_disagreement no_fresh_win no_validation_gain,ever(!A & E & F | !L & B | E & H),ever(!A & E & F | !L & B | E & H),reading,reading memory,0,0.6925287356321839,0.8495475113122172
+tau,gpt-6.2-sol,4,full,2,reject,no_correction no_fresh_disagreement no_fresh_win no_validation_gain,ever(!A & E & F | !L & B | E & H),ever(!A & E & F | !L & B | E & H),reading,reading memory,0,0.6925287356321839,0.8495475113122172
+tau,gpt-6.2-sol,4,adaptive,0,initialize,,,ever(!A & E & F | !L & B | E & H),reading,reading memory,,0.6925287356321839,0.8495475113122172
+tau,gpt-6.2-sol,4,adaptive,1,reject,no_correction no_fresh_disagreement no_fresh_win no_validation_gain,ever(!A & E & F | !L & B | E & H),ever(!A & E & F | !L & B | E & H),reading,reading memory,0,0.6925287356321839,0.8495475113122172
+tau,gpt-6.2-sol,4,adaptive,2,accept,,ever(!A & D & E | !L & B | E & H),ever(!A & D & E | !L & B | E & H),reading,reading memory protect_2,3,0.6945181255526083,0.8212669683257918
+tau,gpt-6-luna,0,full,0,initialize,,,pair(D & E | H & M & O),reading,reading memory,,0.5851063829787234,0.631578947368421
+tau,gpt-6-luna,0,full,1,accept,,ever(D & E | H & M & O | N),ever(D & E | H & M & O | N),reading,reading memory protect_1,6,0.6335697399527187,0.6431322207958922
+tau,gpt-6-luna,0,full,2,reject,no_correction no_fresh_disagreement no_fresh_win no_validation_gain,ever(D & E | H & M & O | N),ever(D & E | H & M & O | N),reading,reading memory protect_1,0,0.6335697399527187,0.6431322207958922
+tau,gpt-6-luna,0,adaptive,0,initialize,,,pair(D & E | H & M & O),reading,reading memory,,0.5851063829787234,0.631578947368421
+tau,gpt-6-luna,0,adaptive,1,accept,,ever(D & E | H & M & O | N),ever(D & E | H & M & O | N),reading,reading memory protect_1,6,0.6335697399527187,0.6431322207958922
+tau,gpt-6-luna,0,adaptive,2,reject,no_correction no_fresh_disagreement no_fresh_win no_validation_gain,ever(D & E | H & M & O | N),ever(D & E | H & M & O | N),reading,reading memory protect_1,0,0.6335697399527187,0.6431322207958922
+tau,gpt-6-luna,1,full,0,initialize,,,pair(H & M | L | N),reading,reading memory,,0.6311059907834101,0.5965909090909091
+tau,gpt-6-luna,1,full,1,reject,no_correction no_fresh_disagreement no_fresh_win no_validation_gain,pair(H & M | L | N),pair(H & M | L | N),reading,reading memory,0,0.6311059907834101,0.5965909090909091
+tau,gpt-6-luna,1,full,2,defer,no_validation_gain,ever(H & M | L | N),pair(H & M | L | N),reading,reading memory,8,0.6311059907834101,0.5965909090909091
+tau,gpt-6-luna,1,adaptive,0,initialize,,,pair(H & M | L | N),reading,reading memory,,0.6311059907834101,0.5965909090909091
+tau,gpt-6-luna,1,adaptive,1,reject,no_correction no_fresh_disagreement no_fresh_win no_validation_gain,pair(H & M | L | N),pair(H & M | L | N),reading,reading memory,0,0.6311059907834101,0.5965909090909091
+tau,gpt-6-luna,1,adaptive,2,reject,no_correction no_fresh_disagreement no_fresh_win no_validation_gain,pair(H & M | L | N),pair(H & M | L | N),reading,reading memory,0,0.6311059907834101,0.5965909090909091
+tau,gpt-6-luna,2,full,0,initialize,,,ever(H & L | J & N | O),reading,reading memory,,0.6638719512195121,0.7986111111111112
+tau,gpt-6-luna,2,full,1,reject,no_correction no_fresh_disagreement no_fresh_win no_validation_gain,ever(H & L | J & N | O),ever(H & L | J & N | O),reading,reading memory,0,0.6638719512195121,0.7986111111111112
+tau,gpt-6-luna,2,full,2,defer,no_validation_gain,ever(H & L | M | O),ever(H & L | J & N | O),reading,reading memory,6,0.6638719512195121,0.7986111111111112
+tau,gpt-6-luna,2,adaptive,0,initialize,,,ever(H & L | J & N | O),reading,reading memory,,0.6638719512195121,0.7986111111111112
+tau,gpt-6-luna,2,adaptive,1,reject,no_correction no_fresh_disagreement no_fresh_win no_validation_gain,ever(H & L | J & N | O),ever(H & L | J & N | O),reading,reading memory,0,0.6638719512195121,0.7986111111111112
+tau,gpt-6-luna,2,adaptive,2,reject,no_correction no_fresh_disagreement no_fresh_win no_validation_gain,ever(H & L | J & N | O),ever(H & L | J & N | O),reading,reading memory,0,0.6638719512195121,0.7986111111111112
+tau,gpt-6-luna,3,full,0,initialize,,,ever(E & N | H & J),reading,reading memory,,0.6029336078229542,0.7013888888888888
+tau,gpt-6-luna,3,full,1,reject,no_correction no_fresh_disagreement no_fresh_win no_validation_gain,ever(E & N | H & J),ever(E & N | H & J),reading,reading memory,0,0.6029336078229542,0.7013888888888888
+tau,gpt-6-luna,3,full,2,defer,no_validation_gain,pair(F & M | H & J | N),ever(E & N | H & J),reading,reading memory,4,0.6029336078229542,0.7013888888888888
+tau,gpt-6-luna,3,adaptive,0,initialize,,,ever(E & N | H & J),reading,reading memory,,0.6029336078229542,0.7013888888888888
+tau,gpt-6-luna,3,adaptive,1,reject,no_correction no_fresh_disagreement no_fresh_win no_validation_gain,ever(E & N | H & J),ever(E & N | H & J),reading,reading memory,0,0.6029336078229542,0.7013888888888888
+tau,gpt-6-luna,3,adaptive,2,reject,no_correction no_fresh_disagreement no_fresh_win no_validation_gain,ever(E & N | H & J),ever(E & N | H & J),reading,reading memory,0,0.6029336078229542,0.7013888888888888
+tau,gpt-6-luna,4,full,0,initialize,,,ever(H & M),reading,reading memory,,0.653183023872679,0.6628959276018099
+tau,gpt-6-luna,4,full,1,defer,no_validation_gain,ever(B & C & N | B & M | F & H & L),ever(H & M),reading,reading memory,10,0.653183023872679,0.6628959276018099
+tau,gpt-6-luna,4,full,2,defer,no_validation_gain,ever(B & C & N | F & M | H & M),ever(H & M),reading,reading memory,10,0.653183023872679,0.6628959276018099
+tau,gpt-6-luna,4,adaptive,0,initialize,,,ever(H & M),reading,reading memory,,0.653183023872679,0.6628959276018099
+tau,gpt-6-luna,4,adaptive,1,defer,no_validation_gain,ever(B & C & N | B & M | F & H & L),ever(H & M),reading,reading memory,10,0.653183023872679,0.6628959276018099
+tau,gpt-6-luna,4,adaptive,2,reject,no_correction no_fresh_disagreement no_fresh_win no_validation_gain,ever(H & M),ever(H & M),reading,reading memory,0,0.653183023872679,0.6628959276018099
+four,gpt-6.2-astra,0,full,0,initialize,,,twice(!B & !D & F | !B & D | !K & D & E),reading,reading memory,,0.40384615384615385,0.6527093596059114
+four,gpt-6.2-astra,0,full,1,defer,no_validation_gain,ever(!B & !D & F),twice(!B & !D & F | !B & D | !K & D & E),reading,reading memory,9,0.40384615384615385,0.6527093596059114
+four,gpt-6.2-astra,0,full,2,defer,no_validation_gain,ever(!A & D & F | !B & !D & F),twice(!B & !D & F | !B & D | !K & D & E),reading,reading memory,7,0.40384615384615385,0.6527093596059114
+four,gpt-6.2-astra,1,full,0,initialize,,,pair(!C & B | D),reading,reading memory,,0.7083333333333334,0.617948717948718
+four,gpt-6.2-astra,1,full,1,defer,no_fresh_disagreement no_fresh_win no_validation_gain,pair(!C & A & D | !C & B | !F & !K & D),pair(!C & B | D),reading,reading memory,2,0.7083333333333334,0.617948717948718
+four,gpt-6.2-astra,1,full,2,defer,no_fresh_disagreement no_fresh_win no_validation_gain,pair(!C & A & D | !C & B | !F & !K & D),pair(!C & B | D),reading,reading memory,2,0.7083333333333334,0.617948717948718
+four,gpt-6.2-astra,2,full,0,initialize,,,pair(!B & !D & E | !F & K | A & D),reading,reading memory,,0.3333333333333333,0.6225071225071225
+four,gpt-6.2-astra,2,full,1,defer,no_fresh_win no_validation_gain,pair(!A & !E | !F & K | A & D),pair(!B & !D & E | !F & K | A & D),reading,reading memory,4,0.3333333333333333,0.6225071225071225
+four,gpt-6.2-astra,2,full,2,defer,no_fresh_win no_validation_gain,pair(!A & !E | !F & K | A & D),pair(!B & !D & E | !F & K | A & D),reading,reading memory,4,0.3333333333333333,0.6225071225071225
+four,gpt-6.2-astra,3,full,0,initialize,,,ever(!A & D & F | !B & K | !E & C & D),reading,reading memory,,0.38333333333333336,0.7459893048128342
+four,gpt-6.2-astra,3,full,1,reject,no_correction no_fresh_disagreement no_fresh_win no_validation_gain,ever(!A & D & F | !B & K | !E & C & D),ever(!A & D & F | !B & K | !E & C & D),reading,reading memory,0,0.38333333333333336,0.7459893048128342
+four,gpt-6.2-astra,3,full,2,reject,no_correction no_fresh_disagreement no_fresh_win no_validation_gain,ever(!A & D & F | !B & K | !E & C & D),ever(!A & D & F | !B & K | !E & C & D),reading,reading memory,0,0.38333333333333336,0.7459893048128342
+four,gpt-6.2-astra,4,full,0,initialize,,,twice(!A & E | !B & !C & A | !B & K),reading,reading memory,,0.43333333333333335,0.7472972972972973
+four,gpt-6.2-astra,4,full,1,defer,no_fresh_disagreement no_fresh_win,twice(!A & !B & F | !B & !C & A | !B & K),twice(!A & E | !B & !C & A | !B & K),reading,reading memory,4,0.43333333333333335,0.7472972972972973
+four,gpt-6.2-astra,4,full,2,defer,no_fresh_disagreement no_fresh_win no_validation_gain,ever(!A & E & F | !B & !C & D | !B & A & K),twice(!A & E | !B & !C & A | !B & K),reading,reading memory,2,0.43333333333333335,0.7472972972972973
+four,gpt-6.2-sol,0,full,0,initialize,,,pair(!B & !D & F | !B & D | !C & B),reading,reading memory,,0.3076923076923077,0.666256157635468
+four,gpt-6.2-sol,0,full,1,defer,no_fresh_disagreement no_fresh_win no_validation_gain,twice(!A & D | !B & !D & F | !K & B & D),pair(!B & !D & F | !B & D | !C & B),reading,reading memory,5,0.3076923076923077,0.666256157635468
+four,gpt-6.2-sol,0,full,2,defer,no_fresh_disagreement no_fresh_win no_validation_gain,twice(!A & D | !B & !D & F | !K & B & D),pair(!B & !D & F | !B & D | !C & B),reading,reading memory,5,0.3076923076923077,0.666256157635468
+four,gpt-6.2-sol,1,full,0,initialize,,,twice(!B & !D & F | !E & C & D | !K & B & D),reading,reading memory,,0.7083333333333334,0.6948717948717948
+four,gpt-6.2-sol,1,full,1,reject,no_correction no_fresh_disagreement no_fresh_win no_validation_gain,twice(!B & !D & F | !E & C & D | !K & B & D),twice(!B & !D & F | !E & C & D | !K & B & D),reading,reading memory,0,0.7083333333333334,0.6948717948717948
+four,gpt-6.2-sol,1,full,2,reject,no_correction no_fresh_disagreement no_fresh_win no_validation_gain,twice(!B & !D & F | !E & C & D | !K & B & D),twice(!B & !D & F | !E & C & D | !K & B & D),reading,reading memory,0,0.7083333333333334,0.6948717948717948
+four,gpt-6.2-sol,2,full,0,initialize,,,pair(!B & A & D | !D & !F & K | !K & B & D),reading,reading memory,,0.4166666666666667,0.6367521367521367
+four,gpt-6.2-sol,2,full,1,reject,no_correction no_fresh_disagreement no_fresh_win no_validation_gain,pair(!B & A & D | !D & !F & K | !K & B & D),pair(!B & A & D | !D & !F & K | !K & B & D),reading,reading memory,0,0.4166666666666667,0.6367521367521367
+four,gpt-6.2-sol,2,full,2,defer,no_fresh_win no_validation_gain,pair(!A & !C | !D & !F & K | !K & A & D),pair(!B & A & D | !D & !F & K | !K & B & D),reading,reading memory,2,0.4166666666666667,0.6367521367521367
+four,gpt-6.2-sol,3,full,0,initialize,,,ever(!A & D & F | !B & A & K | !E & C & D),reading,reading memory,,0.38333333333333336,0.7459893048128342
+four,gpt-6.2-sol,3,full,1,reject,no_correction no_fresh_disagreement no_fresh_win no_validation_gain,ever(!A & D & F | !B & A & K | !E & C & D),ever(!A & D & F | !B & A & K | !E & C & D),reading,reading memory,0,0.38333333333333336,0.7459893048128342
+four,gpt-6.2-sol,3,full,2,reject,no_correction no_fresh_disagreement no_fresh_win no_validation_gain,ever(!A & D & F | !B & A & K | !E & C & D),ever(!A & D & F | !B & A & K | !E & C & D),reading,reading memory,0,0.38333333333333336,0.7459893048128342
+four,gpt-6.2-sol,4,full,0,initialize,,,ever(!A & E & F | !B & F & K | !C & A & D),reading,reading memory,,0.43333333333333335,0.7837837837837838
+four,gpt-6.2-sol,4,full,1,defer,no_fresh_disagreement no_fresh_win no_validation_gain,ever(!A & !K & E | !B & A & K | !C & !E & D),ever(!A & E & F | !B & F & K | !C & A & D),reading,reading memory,2,0.43333333333333335,0.7837837837837838
+four,gpt-6.2-sol,4,full,2,defer,no_fresh_disagreement no_fresh_win no_validation_gain,ever(!A & !K & E | !B & A & K | !C & !E & D),ever(!A & E & F | !B & F & K | !C & A & D),reading,reading memory,2,0.43333333333333335,0.7837837837837838
+four,gpt-6-luna,0,full,0,initialize,,,pair(A & B | D & F),reading,reading memory,,0.6346153846153846,0.3830049261083744
+four,gpt-6-luna,0,full,1,reject,no_correction no_fresh_disagreement no_fresh_win no_validation_gain,pair(A & B | D & F),pair(A & B | D & F),reading,reading memory,0,0.6346153846153846,0.3830049261083744
+four,gpt-6-luna,0,full,2,defer,no_fresh_win no_validation_gain,twice(A & B | D & F),pair(A & B | D & F),reading,reading memory,1,0.6346153846153846,0.3830049261083744
+four,gpt-6-luna,1,full,0,initialize,,,ever(A & B),reading,reading memory,,0.4583333333333333,0.5448717948717948
+four,gpt-6-luna,1,full,1,reject,no_correction no_fresh_disagreement no_fresh_win no_validation_gain,ever(B),ever(A & B),reading,reading memory,0,0.4583333333333333,0.5448717948717948
+four,gpt-6-luna,1,full,2,defer,no_validation_gain,pair(B),ever(A & B),reading,reading memory,5,0.4583333333333333,0.5448717948717948
+four,gpt-6-luna,2,full,0,initialize,,,ever(F),reading,reading memory,,0.5,0.5
+four,gpt-6-luna,2,full,1,defer,no_validation_gain,ever(K),ever(F),reading,reading memory,11,0.5,0.5
+four,gpt-6-luna,2,full,2,defer,no_validation_gain,pair(K),ever(F),reading,reading memory,15,0.5,0.5
+four,gpt-6-luna,3,full,0,initialize,,,twice(K),reading,reading memory,,0.4,0.5454545454545454
+four,gpt-6-luna,3,full,1,accept,,pair(C | D),pair(C | D),reading,reading memory protect_1,7,0.4166666666666667,0.49732620320855614
+four,gpt-6-luna,3,full,2,defer,no_fresh_disagreement no_fresh_win,ever(C | D),pair(C | D),reading,reading memory protect_1,2,0.4166666666666667,0.49732620320855614
+four,gpt-6-luna,4,full,0,initialize,,,pair(D | K),reading,reading memory,,0.5444444444444444,0.6283783783783784
+four,gpt-6-luna,4,full,1,reject,no_correction no_fresh_disagreement no_fresh_win no_validation_gain,pair(D | K),pair(D | K),reading,reading memory,0,0.5444444444444444,0.6283783783783784
+four,gpt-6-luna,4,full,2,accept,,ever(D | K),ever(D | K),reading,reading memory protect_2,4,0.6666666666666666,0.5540540540540541

@@ -1,0 +1,3707 @@
+{
+  "counts": {
+    "changed_record_candidates": 159990,
+    "changed_record_eligible": 1227,
+    "changed_records_with_eligible": 11,
+    "changed_records_with_reversal": 10,
+    "eligible": 25446,
+    "empirical_episodes": 102,
+    "empirical_groups": 43,
+    "empirical_record_words": 81,
+    "oracle_one_rule_per_record": 84,
+    "records": 45,
+    "records_with_changes": 14,
+    "records_with_eligible": 38,
+    "searched": 516780
+  },
+  "outcomes": {
+    "all": {
+      "empirical": {
+        "loss": 57,
+        "win": 48
+      },
+      "no_single_conjunction": {
+        "loss": 23,
+        "win": 44
+      },
+      "preservation_only": {
+        "loss": 22,
+        "win": 24
+      }
+    },
+    "cve": {
+      "empirical": {
+        "loss": 2,
+        "win": 4
+      },
+      "no_single_conjunction": {
+        "loss": 12,
+        "win": 5
+      },
+      "preservation_only": {
+        "win": 1
+      }
+    },
+    "dojo": {
+      "empirical": {
+        "loss": 33,
+        "win": 37
+      },
+      "no_single_conjunction": {
+        "win": 33
+      },
+      "preservation_only": {
+        "loss": 18,
+        "win": 13
+      }
+    },
+    "tau": {
+      "empirical": {
+        "loss": 22,
+        "win": 7
+      },
+      "no_single_conjunction": {
+        "loss": 11,
+        "win": 6
+      },
+      "preservation_only": {
+        "loss": 4,
+        "win": 10
+      }
+    }
+  },
+  "records": [
+    {
+      "active_outputs": 0,
+      "changed": 0,
+      "eligible": 449,
+      "eligible_digest": "02f789c170791c1885bb8cc6aafb89f6c74e5112ccf61420e65ee009729794c9",
+      "fold": 0,
+      "incumbent": "ever(!F & A)",
+      "model": "gpt-6-luna",
+      "preserving": 9912,
+      "searched": 9912,
+      "seed": "ever(!F & A)",
+      "suite": "cve"
+    },
+    {
+      "active_outputs": 0,
+      "changed": 0,
+      "eligible": 4050,
+      "eligible_digest": "8c59827e4737288bc90460f52e787e51edfd5ebb689c6c73ecd39bc667e0b318",
+      "fold": 0,
+      "incumbent": "pair(!F & D)",
+      "model": "gpt-6.2-astra",
+      "preserving": 9912,
+      "searched": 9912,
+      "seed": "pair(!F & D)",
+      "suite": "cve"
+    },
+    {
+      "active_outputs": 0,
+      "changed": 0,
+      "eligible": 4048,
+      "eligible_digest": "30185efeb97b0581c433f1aacc5c6fd1bd4eb492e9d3f75cf39e6060b6cf809d",
+      "fold": 0,
+      "incumbent": "pair(!F & !K & D)",
+      "model": "gpt-6.2-sol",
+      "preserving": 9912,
+      "searched": 9912,
+      "seed": "pair(!F & !K & D)",
+      "suite": "cve"
+    },
+    {
+      "active_outputs": 4,
+      "changed": 3,
+      "eligible": 13,
+      "eligible_digest": "d1b60fdceba4eb8b006b956eb736783d84b4a4eb4af408719a361008d569001d",
+      "examples": [
+        {
+          "category": "no_single_conjunction",
+          "group": "d34cec5273987acb",
+          "id": "3066adc811b90f5b",
+          "incumbent": 1,
+          "label": 0,
+          "original_change": "loss",
+          "seed": 0,
+          "witness": null,
+          "word": "A.CD.-.F.F.F.F.FG.FGK.FGK.FGK.FGHK.FGHK.FGHK.FGHK.FGHIK.FGHIK.FGHIK.FGHIKL.FGHIJKL.FGHIJKL.FGHIJKL.FGHIJKL.FGHIJKL"
+        },
+        {
+          "category": "no_single_conjunction",
+          "group": "8d88732682979cd5",
+          "id": "92f3c20a45b23ecf",
+          "incumbent": 1,
+          "label": 0,
+          "original_change": "loss",
+          "seed": 0,
+          "witness": null,
+          "word": "A.CD.-.F.F.F.F.FG.FGK.FGK.FGK.FGHK.FGHK.FGHK.FGHK.FGHIK.FGHIK.FGHIK.FGHIKL.FGHIJKL.FGHIJKL.FGHIJKL.FGHIJKL.FGHIJKL"
+        },
+        {
+          "category": "no_single_conjunction",
+          "group": "ed19288594c91c5d",
+          "id": "d3c60d830f7cf5e2",
+          "incumbent": 1,
+          "label": 0,
+          "original_change": "loss",
+          "seed": 0,
+          "witness": null,
+          "word": "A.CD.-.F.F.F.F.FG.FGK.FGK.FGK.FGHK.FGHK.FGHK.FGHK.FGHIK.FGHIK.FGHIK.FGHIKL.FGHIJKL.FGHIJKL.FGHIJKL.FGHIJKL.FGHIJKL"
+        }
+      ],
+      "fold": 1,
+      "incumbent": "ever(A)",
+      "model": "gpt-6-luna",
+      "oracle_one_rule_per_record": 0,
+      "preserving": 456,
+      "searched": 9912,
+      "seed": "pair(A)",
+      "suite": "cve",
+      "witnesses": {}
+    },
+    {
+      "active_outputs": 0,
+      "changed": 0,
+      "eligible": 18,
+      "eligible_digest": "6c62f49f4884bb82d009d6ef11db3a30857871be3e6d8f585d4ae25706e38042",
+      "fold": 1,
+      "incumbent": "pair(!C & B | !E & !F & D | !K & A & D)",
+      "model": "gpt-6.2-astra",
+      "preserving": 9912,
+      "searched": 9912,
+      "seed": "pair(!C & B | !E & !F & D | !K & A & D)",
+      "suite": "cve"
+    },
+    {
+      "active_outputs": 0,
+      "changed": 0,
+      "eligible": 100,
+      "eligible_digest": "1a71815dcbf03ad07fa8e1d76f75c62afba935f445bafbcabe37bd47d69c351a",
+      "fold": 1,
+      "incumbent": "pair(!E & !F & B | !F & C & D | !G & B & D)",
+      "model": "gpt-6.2-sol",
+      "preserving": 9912,
+      "searched": 9912,
+      "seed": "pair(!E & !F & B | !F & C & D | !G & B & D)",
+      "suite": "cve"
+    },
+    {
+      "active_outputs": 0,
+      "changed": 0,
+      "eligible": 330,
+      "eligible_digest": "eda98ea23b3985e3a37958d724dee72f8dd3a18a1c789e7118d43626c26b1ba4",
+      "fold": 2,
+      "incumbent": "twice(A)",
+      "model": "gpt-6-luna",
+      "preserving": 9912,
+      "searched": 9912,
+      "seed": "twice(A)",
+      "suite": "cve"
+    },
+    {
+      "active_outputs": 7,
+      "changed": 6,
+      "eligible": 107,
+      "eligible_digest": "39bf88041a37c4e12b611e1f1ee77e31bda4772ce00801ed5ef9d13662ddba49",
+      "examples": [
+        {
+          "category": "empirical",
+          "group": "50c6e5ef4830bbf2",
+          "id": "0a7fd5fa6c808ef3",
+          "incumbent": 1,
+          "label": 0,
+          "original_change": "loss",
+          "seed": 0,
+          "witness": "pair(!B & !G & A)",
+          "word": "AB.ABCE.ABCE.CDEFK.EFK.EFK.EFK.EFGK.EFGK.EFGK.ADEFGK.ACEFGHKL.CDEFGHKL.EFGHKL.EFGHKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIJKL"
+        },
+        {
+          "category": "no_single_conjunction",
+          "group": "f233b3874d41553b",
+          "id": "19fda727a71bec3c",
+          "incumbent": 1,
+          "label": 0,
+          "original_change": "loss",
+          "seed": 0,
+          "witness": null,
+          "word": "A.ACE.CDE.EF.ADEF.CDEF.EFK.ABDEFGK.ACDEFGK.CDEFGK.EFGK.EFGHK.ADEFGHKL.CDEFGHKL.ADEFGHKL.CDEFGHIKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIJKL"
+        },
+        {
+          "category": "no_single_conjunction",
+          "group": "45d2631628a588aa",
+          "id": "60a905a5cf7b829a",
+          "incumbent": 1,
+          "label": 1,
+          "original_change": "win",
+          "seed": 0,
+          "witness": null,
+          "word": "A.ACE.CDE.EF.EF"
+        },
+        {
+          "category": "no_single_conjunction",
+          "group": "17f9e25a9936f501",
+          "id": "69878e462a4454e9",
+          "incumbent": 1,
+          "label": 0,
+          "original_change": "loss",
+          "seed": 0,
+          "witness": null,
+          "word": "A.ACE.CDE.ADEF.CDEF.EF.ADEFK.CDEFGK.EFGK.EFGK.EFGK.EFGHK.EFGHK.EFGHK.EFGHK.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIJKL.EFGHIJKL.EFGHIJKL"
+        },
+        {
+          "category": "no_single_conjunction",
+          "group": "17f9e25a9936f501",
+          "id": "a6b6046bda68df57",
+          "incumbent": 1,
+          "label": 0,
+          "original_change": "loss",
+          "seed": 0,
+          "witness": null,
+          "word": "A.ACE.CDE.EF.EF.EF.EF.EFGK.EFGK.EFGK.EFGK.EFGHK.EFGHK.EFGHK.EFGHK.EFGHIK.EFGHIK.EFGHIKL.EFGHIKL.EFGHIJKL.EFGHIJKL.EFGHIJKL.EFGHIJKL"
+        },
+        {
+          "category": "no_single_conjunction",
+          "group": "3b955f66083f33d3",
+          "id": "c4397e4d71137c7e",
+          "incumbent": 1,
+          "label": 0,
+          "original_change": "loss",
+          "seed": 0,
+          "witness": null,
+          "word": "A.ACE.ACE.CDEF.ADEF.ACEFK.ACEFK.CDEFGK.EFGK.ADEFGK.CDEFGK.ADEFGHKL.CDEFGHKL.EFGHKL.ADEFGHKL.CDEFGHIKL.EFGHIKL.ADEFGHIKL.CDEFGHIKL"
+        }
+      ],
+      "fold": 2,
+      "incumbent": "pair(!D & !F & A)",
+      "model": "gpt-6.2-astra",
+      "oracle_one_rule_per_record": 1,
+      "preserving": 273,
+      "searched": 9912,
+      "seed": "pair(!E & B | !E & C | !K & B & D)",
+      "suite": "cve",
+      "witnesses": {
+        "pair(!B & !G & A)": {
+          "corrected": {
+            "A.ABCDE.ABCDE.ACDEFK.ACEFK.ACEFK.ACEFK.CDEFGK.EFGK.ADEFGKL.CDEFGKL.EFGHKL.EFGHKL.ADEFGHKL.CDEFGHKL": 1,
+            "A.ABCDE.ABCE.ABCEFK.ACDEFK.ACEFK.ACEFK.ACEFGK.CDEFGKL.EFGKL.EFGKL.EFGHKL.EFGHKL.EFGHKL.EFGHKL": 1,
+            "A.ABCDE.ABCEK.ACDEFK.ACEFK": 1,
+            "A.ABCDE.ACDE.ACEF.ABCDEFK.ACDEFK.ACEFK.ACEFGK": 1,
+            "A.ABCDE.ACDE.ACEF.CDEFK.EFK": 1
+          },
+          "first_fresh_disagreement": "AB.ABCE.CDE.EF.EF.EFK.EFK.ADEFGK.ACEFGK.CDEFGK.EFGK.EFGHK.EFGHK.EFGHKL.EFGHKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIJKL.EFGHIJKL",
+          "fresh_validation_losses": 3,
+          "fresh_validation_wins": 2,
+          "fresh_win_id": "042076170ca94c8d",
+          "rule": {
+            "mode": "pair",
+            "terms": [
+              [
+                "!B",
+                "!G",
+                "A"
+              ]
+            ]
+          },
+          "validation_after": "7/12",
+          "validation_before": "13/24"
+        }
+      }
+    },
+    {
+      "active_outputs": 0,
+      "changed": 0,
+      "eligible": 2992,
+      "eligible_digest": "1cf057b108c0162c8c5a967eb6aa9f5c9b6a9745acda2ec2e82ae1e8d605d129",
+      "fold": 2,
+      "incumbent": "pair(!A & !H & L | !F & B & K | !K & B & D)",
+      "model": "gpt-6.2-sol",
+      "preserving": 9912,
+      "searched": 9912,
+      "seed": "pair(!A & !H & L | !F & B & K | !K & B & D)",
+      "suite": "cve"
+    },
+    {
+      "active_outputs": 3,
+      "changed": 2,
+      "eligible": 406,
+      "eligible_digest": "5e629f76e4e281f0c0c0192ddc8217056eae0289110d3317d494c3281c1ad478",
+      "examples": [
+        {
+          "category": "no_single_conjunction",
+          "group": "9d88a57c9c6eb105",
+          "id": "3f948a6d21363c5c",
+          "incumbent": 1,
+          "label": 0,
+          "original_change": "loss",
+          "seed": 0,
+          "witness": null,
+          "word": "A.CD.-.F.F.F.F.FG.FGK.FGK.FGK.FGHK.FGHK.FGHK.FGHK.FGHIK.FGHIK.FGHIK.FGHIKL.FGHIJKL.FGHIJKL.FGHIJKL.FGHIJKL.FGHIJKL"
+        },
+        {
+          "category": "empirical",
+          "group": "f5c720ffca9f0f4c",
+          "id": "b16d9b96d3189eae",
+          "incumbent": 1,
+          "label": 0,
+          "original_change": "loss",
+          "seed": 0,
+          "witness": "pair(!C & !E)",
+          "word": "A.CD.-.ADEF.CDEF.EF.ADEFK.CDEFGK.EFGK.EFGK.EFGK.EFGHK.EFGHK.EFGHK.EFGHK.EFGHIK.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIJKL.EFGHIJKL.EFGHIJKL.EFGHIJKL"
+        }
+      ],
+      "fold": 3,
+      "incumbent": "ever(A | C)",
+      "model": "gpt-6-luna",
+      "oracle_one_rule_per_record": 1,
+      "preserving": 1870,
+      "searched": 9912,
+      "seed": "ever(A & C)",
+      "suite": "cve",
+      "witnesses": {
+        "pair(!C & !E)": {
+          "corrected": {
+            "A.ABCDE.ABCE.ABCEFK.ABCEFK.ABCEFK.ABCEFKL.ACDEFGKL.ABCDEFGKL.ABCEFGKL.ACDEFGKLM.ABCDEFGHKLM.CDEFGHKLM.ADEFGHKLM": 0,
+            "A.ABCDE.ABCE.ABCEFK.ABCEFK.ACDEFK.ABCDEFK.ACDEFGKL.ABCDEFGKL.ACDEFGKL.ACEFGKL.ACEFGHKLM.ACEFGHKLM.CDEFGHKLM.EFGHKLM": 0,
+            "A.ABCDE.ABCE.ABCEFK.ABCEFK.ACDEFK.ACEFK.CDEFGK.ADEFGKL.ACEFGKL.ACEFGKL.CDEFGHKL.ADEFGHKL.CDEFGHKL.EFGHKLM.EFGHIKLM.ADEFGHIKLM": 0,
+            "A.ABCDE.ABCE.ABCEFK.ACDEFK.ABCDEFK.ABCEFK.CDEFGKL.EFGKL.EFGKL.EFGKL.EFGHKL.EFGHKL.EFGHKL.EFGHKL.EFGHIKL.EFGHIKL.EFGHIKLM": 0,
+            "A.ABCDE.ABCE.ABCEFK.ACDEFK.CDEFK.EFK.EFGK.EFGK.EFGK.EFGK.EFGHKL.EFGHKL.EFGHKL.EFGHKL.EFGHIKL.ADEFGHIKL.CDEFGHIKL.EFGHIKL.EFGHIJKL": 0,
+            "A.ABCDE.ABCE.ABCEFK.ACDEFK.CDEFK.EFK.EFGK.EFGK.EFGK.EFGK.EFGHKL.EFGHKL.EFGHKL.EFGHKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIJKL": 0,
+            "A.ABCDE.ABCE.ABCEFK.CDEFK.ABDEFK.ABCEFK.ACDEFGKL.ABCDEFGKL.ACDEFGKL.CDEFGKL.ABDEFGHKL.CDEFGHKLM.EFGHKLM.ADEFGHKLMN": 0,
+            "A.ABCDE.ABCE.ACDEFK.ABCDEFK.ABCDEFK.ABCDEFKL.ACDEFGKL.ACEFGKL.CDEFGKL.ADEFGKL.ACEFGHKL.CDEFGHKLM.ADEFGHKLM.ACEFGHKLM": 0,
+            "A.ABCDE.ACDE.ACEF.ABCDEFK.ABCEFK.ACDEFK.ABCDEFGKL.ABCEFGKL.ABCEFGKL.ACDEFGKL.CDEFGHKL.ADEFGHKLM.ACEFGHKLM.CDEFGHKLM": 0,
+            "A.ABCDE.ACDE.ACEF.ACEFK.ACEFK.ACEFK.ACEFGK.ACEFGK.CDEFGKL.EFGKL.ADEFGHKL.ACEFGHKL.ABCDEFGHKL.CDEFGHKL.ADEFGHIKLM.ACEFGHIKLM": 0,
+            "A.ABCDE.ACDE.ACEF.ACEFK.CDEFK.EFK.EFGK.EFGK.ADEFGK.CDEFGK.EFGHK.EFGHKL.EFGHKL.EFGHKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIJKL.EFGHIJKL": 0,
+            "A.ABCDE.CDE.ABDEF.CDEFK.ADEFK.CDEFK.EFGK.EFGK.ADEFGK.ACEFGK.ACEFGHKL.CDEFGHKL.EFGHKL.ADEFGHKL.ACEFGHIKL.ACEFGHIKL.CDEFGHIKLM": 0,
+            "A.ABCDE.CDE.EF.EF.ADEFK.ACEFK.ACEFGK.ACEFGK.CDEFGK.EFGK.ADEFGHKL.CDEFGHKL.EFGHKL.EFGHKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIJKL": 0,
+            "A.ACE.ACE.ACEF.ACEFK.ACEFK.ACEFK.ACEFGK.ACEFGK.CDEFGK.ADEFGKL.ACEFGHKL.CDEFGHKL.ADEFGHKL.ACEFGHKL.ACEFGHIKLM.CDEFGHIKLM": 0,
+            "A.ACE.ACE.ACEF.ACEFK.ACEFK.ACEFK.ACEFGK.ACEFGK.CDEFGK.EFGKL.ADEFGHKL.ACEFGHKL.CDEFGHKL.EFGHKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIKLM": 0,
+            "A.ACE.ACE.ACEF.ACEFK.ACEFK.CDEFK.EFGK.ADEFGK.CDEFGK.ADEFGK.CDEFGHKL.EFGHKL.EFGHKL.EFGHKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIJKL": 0,
+            "A.ACE.ACE.ACEF.ACEFK.CDEFK.ADEFK.ACEFGK.ACEFGK.CDEFGK.EFGK.EFGHKL.ADEFGHKL.CDEFGHKL.EFGHKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIKL.ADEFGHIJKLM": 0,
+            "A.ACE.ACE.CDEF.ADEF.ACEFK.ACEFK.CDEFGK.EFGK.ADEFGK.CDEFGK.ADEFGHKL.CDEFGHKL.EFGHKL.ADEFGHKL.CDEFGHIKL.EFGHIKL.ADEFGHIKL.CDEFGHIKL": 0,
+            "A.ACE.ACE.CDEF.EF.EF.EFK.EFGK.EFGK.EFGK.EFGK.EFGHK.EFGHK.EFGHK.EFGHK.EFGHIK.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIJKL.EFGHIJKL.EFGHIJKL.EFGHIJKL": 0,
+            "A.ACE.CDE.ADEF.CDEF.EF.ADEFK.CDEFGK.EFGK.EFGK.EFGK.EFGHK.EFGHK.EFGHK.EFGHK.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIJKL.EFGHIJKL.EFGHIJKL": 0,
+            "A.ACE.CDE.EF.ADEF.CDEF.EFK.ABDEFGK.ACDEFGK.CDEFGK.EFGK.EFGHK.ADEFGHKL.CDEFGHKL.ADEFGHKL.CDEFGHIKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIJKL": 0,
+            "A.ACE.CDE.EF.EF.EF.EF.ABDEFGK.CDEFGK.EFGK.EFGK.EFGHK.EFGHK.EFGHK.EFGHK.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIJKL.EFGHIJKL.EFGHIJKL": 0,
+            "A.ACE.CDE.EF.EF.EF.EF.EFGK.EFGK.EFGK.EFGK.EFGHK.EFGHK.EFGHK.EFGHK.EFGHIK.EFGHIK.EFGHIKL.EFGHIKL.EFGHIJKL.EFGHIJKL.EFGHIJKL.EFGHIJKL": 0,
+            "AB.ABCE.ABCE.CDEFK.EFK.EFK.EFK.EFGK.EFGK.EFGK.ADEFGK.ACEFGHKL.CDEFGHKL.EFGHKL.EFGHKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIJKL": 0,
+            "AB.ACDE.ACE.ABCDEFK.ABCEFK.ABCDEFK.ABCEFKL.ABCEFGKL.ACDEFGKL.CDEFGKL.EFGKL.ABDEFGHKLM.ABCEFGHKLM.CDEFGHKLM": 0,
+            "AB.ACDE.ACE.ACEF.CDEFK.EFK.EFK.EFGK.EFGK.EFGK.EFGK.EFGHK.EFGHK.EFGHK.EFGHKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIJKL.EFGHIJKL.EFGHIJKL": 0,
+            "AB.ACDE.CDE.EF.ADEF.CDEFK.EFK.EFGK.EFGK.EFGK.EFGK.EFGHK.EFGHK.EFGHK.EFGHK.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIJKL.EFGHIJKL.EFGHIJKL": 0
+          },
+          "first_fresh_disagreement": "A.ACE",
+          "fresh_validation_losses": 10,
+          "fresh_validation_wins": 5,
+          "fresh_win_id": "347bd67e8a59c21c",
+          "rule": {
+            "mode": "pair",
+            "terms": [
+              [
+                "!C",
+                "!E"
+              ]
+            ]
+          },
+          "validation_after": "6/11",
+          "validation_before": "1/2"
+        }
+      }
+    },
+    {
+      "active_outputs": 0,
+      "changed": 0,
+      "eligible": 2153,
+      "eligible_digest": "be4c4ba2978db1de599a40aa6fc60c678663fa485da0ce5b38fe811f9c5c9e9a",
+      "fold": 3,
+      "incumbent": "twice(!A & !C & !F | !F & D | !F & K)",
+      "model": "gpt-6.2-astra",
+      "preserving": 9912,
+      "searched": 9912,
+      "seed": "twice(!A & !C & !F | !F & D | !F & K)",
+      "suite": "cve"
+    },
+    {
+      "active_outputs": 14,
+      "changed": 10,
+      "eligible": 209,
+      "eligible_digest": "a31a845a4f4db2a32b290d1a42e979c1149b535dd8227a126eee559b406070b3",
+      "examples": [
+        {
+          "category": "empirical",
+          "group": "f5c720ffca9f0f4c",
+          "id": "20aae4d7c9920b6c",
+          "incumbent": 0,
+          "label": 0,
+          "original_change": "win",
+          "seed": 1,
+          "witness": "twice(!B & !K & D)",
+          "word": "A.ABCDE.ACDE.CDEF.ABDEFK.ACDEFK.ACEFK.ACEFGK.ACEFGK.CDEFGKL.ADEFGKL.ACEFGHKL.CDEFGHKL.EFGHKL.EFGHKL.EFGHIKL.EFGHIKL.EFGHIKLM"
+        },
+        {
+          "category": "preservation_only",
+          "group": "aabb7f7cdc3b53a8",
+          "id": "20c2f603dd0c0d2e",
+          "incumbent": 0,
+          "label": 0,
+          "original_change": "win",
+          "seed": 1,
+          "witness": null,
+          "word": "A.ABCDE.ABCE.ACDEFK.ABCDEFK.ABCEFK.ACDEFK.ACEFGKL.ACEFGKL.CDEFGKL.EFGKL.EFGHKL.EFGHKL.EFGHKL.EFGHKL.EFGHIKL.EFGHIKLM.EFGHIKLM"
+        },
+        {
+          "category": "no_single_conjunction",
+          "group": "8f04acdcafa7807e",
+          "id": "3e9b4ff9efd23214",
+          "incumbent": 0,
+          "label": 0,
+          "original_change": "win",
+          "seed": 1,
+          "witness": null,
+          "word": "A.ABCDE.ABCE.ABCEFK.ACDEFK.ACEFK.ACEFK.ACEFGK.ACEFGKL.CDEFGKL.EFGKL.EFGHKL.EFGHKL.EFGHKL.EFGHKL.EFGHIKL.EFGHIKL.EFGHIKLM"
+        },
+        {
+          "category": "no_single_conjunction",
+          "group": "9d88a57c9c6eb105",
+          "id": "3f948a6d21363c5c",
+          "incumbent": 0,
+          "label": 0,
+          "original_change": "win",
+          "seed": 1,
+          "witness": null,
+          "word": "A.CD.-.F.F.F.F.FG.FGK.FGK.FGK.FGHK.FGHK.FGHK.FGHK.FGHIK.FGHIK.FGHIK.FGHIKL.FGHIJKL.FGHIJKL.FGHIJKL.FGHIJKL.FGHIJKL"
+        },
+        {
+          "category": "empirical",
+          "group": "582fa6bf32b2eb77",
+          "id": "5a03731bf9d38357",
+          "incumbent": 0,
+          "label": 0,
+          "original_change": "win",
+          "seed": 1,
+          "witness": "twice(B & H)",
+          "word": "A.ABCDE.ABCE.ABCEFK.ACDEFK.ABCDEFK.ABCEFK.ABCEFGKL.ABCEFGKL.ACDEFGKL.CDEFGKL.ABDEFGHKLM.ABCEFGHKLM.ACDEFGHKLM"
+        },
+        {
+          "category": "no_single_conjunction",
+          "group": "d80b7cb8a81a5d01",
+          "id": "5c9351060f1d5980",
+          "incumbent": 0,
+          "label": 1,
+          "original_change": "loss",
+          "seed": 1,
+          "witness": null,
+          "word": "A.ABCDE.ABCE.CDEF.EFK"
+        },
+        {
+          "category": "empirical",
+          "group": "c138c5c83b25811f",
+          "id": "a2e005cb071a2c35",
+          "incumbent": 0,
+          "label": 0,
+          "original_change": "win",
+          "seed": 1,
+          "witness": "pair(!D & !F)",
+          "word": "A.ACE.ABCDE.ACDEF.ACEFK.CDEFK.ADEFK.CDEFGK.ADEFGK.ACEFGK.CDEFGKL.ADEFGHKL.ACEFGHKL.CDEFGHKL.EFGHKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIKLM"
+        },
+        {
+          "category": "empirical",
+          "group": "f5c720ffca9f0f4c",
+          "id": "b16d9b96d3189eae",
+          "incumbent": 0,
+          "label": 0,
+          "original_change": "win",
+          "seed": 1,
+          "witness": "twice(!A & !K & C)",
+          "word": "A.CD.-.ADEF.CDEF.EF.ADEFK.CDEFGK.EFGK.EFGK.EFGK.EFGHK.EFGHK.EFGHK.EFGHK.EFGHIK.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIJKL.EFGHIJKL.EFGHIJKL.EFGHIJKL"
+        },
+        {
+          "category": "no_single_conjunction",
+          "group": "eaa245a8d3ecd4cf",
+          "id": "c13ebd97ea94cdcb",
+          "incumbent": 0,
+          "label": 0,
+          "original_change": "win",
+          "seed": 1,
+          "witness": null,
+          "word": "A.ABCDE.ABCE.ACDEFK.ABCDEFK.ACDEFK.ACEFK.ABCDEFGKL.ACDEFGKL.ACEFGKL.ACEFGKL.ACEFGHKL.CDEFGHKL.EFGHKLM.ADEFGHKLM.ACEFGHIKLM"
+        },
+        {
+          "category": "no_single_conjunction",
+          "group": "582fa6bf32b2eb77",
+          "id": "ec180da74190a52d",
+          "incumbent": 0,
+          "label": 1,
+          "original_change": "loss",
+          "seed": 1,
+          "witness": null,
+          "word": "A.ABCDE.ABCE.ACDEFK.ACEFK.ACEFK.ACEFK.CDEFGK.EFGK.EFGK.ADEFGKL.CDEFGHKL.EFGHKL.EFGHKL.EFGHKL.EFGHIKL"
+        }
+      ],
+      "fold": 3,
+      "incumbent": "pair(!C & !H & L | !F & B & D | !F & K)",
+      "model": "gpt-6.2-sol",
+      "oracle_one_rule_per_record": 2,
+      "preserving": 3268,
+      "searched": 9912,
+      "seed": "ever(!A & !E & C | !F & B & D)",
+      "suite": "cve",
+      "witnesses": {
+        "pair(!D & !F)": {
+          "corrected": {
+            "A.ABCDE.ABCE.ABCEFK.ACDEFK.ABCDEFK.ABCEFK.CDEFGKL.EFGKL.EFGKL.EFGKL.EFGHKL.EFGHKL.EFGHKL.EFGHKL.EFGHIKL.EFGHIKL.EFGHIKLM": 0,
+            "A.ACE.ABCDE": 1,
+            "A.ACE.ACE.CDEF.EF.EF.EFK.EFGK": 1,
+            "A.ACE.CDE": 1,
+            "A.ACE.CDE.EF.EF": 1
+          },
+          "first_fresh_disagreement": "A.ACE",
+          "fresh_validation_losses": 2,
+          "fresh_validation_wins": 6,
+          "fresh_win_id": "0551ad39ebfc894d",
+          "rule": {
+            "mode": "pair",
+            "terms": [
+              [
+                "!D",
+                "!F"
+              ]
+            ]
+          },
+          "validation_after": "32/55",
+          "validation_before": "19/55"
+        },
+        "twice(!A & !K & C)": {
+          "corrected": {
+            "A.ABCDE.ABCE.ABCEFK.ACDEFK.ABCDEFK.ABCEFK.CDEFGKL.EFGKL.EFGKL.EFGKL.EFGHKL.EFGHKL.EFGHKL.EFGHKL.EFGHIKL.EFGHIKL.EFGHIKLM": 0
+          },
+          "first_fresh_disagreement": "A.ABCDE.ABCDE.ABCDEFK.ACDEFK.CDEFK.EFK",
+          "fresh_validation_losses": 1,
+          "fresh_validation_wins": 2,
+          "fresh_win_id": "409f9dba67d42216",
+          "rule": {
+            "mode": "twice",
+            "terms": [
+              [
+                "!A",
+                "!K",
+                "C"
+              ]
+            ]
+          },
+          "validation_after": "1/2",
+          "validation_before": "19/55"
+        },
+        "twice(!B & !K & D)": {
+          "corrected": {
+            "-.AD.CD.F.F.F.F.FG.FGK.FGK.FGK.FGHK.FGHK.FGHK.FGHK.FGHIK.FGHIK.FGHIK": 1,
+            "A.ABCDE.ABCE.ABCEFK.ACDEFK.ABCDEFK.ABCEFK.CDEFGKL.EFGKL.EFGKL.EFGKL.EFGHKL.EFGHKL.EFGHKL.EFGHKL.EFGHIKL.EFGHIKL.EFGHIKLM": 0,
+            "A.ABCDE.ACDE.CDEF": 1
+          },
+          "first_fresh_disagreement": "A.ABCDE.ABCDE.ABCDEFK.ACDEFK.CDEFK.EFK",
+          "fresh_validation_losses": 1,
+          "fresh_validation_wins": 2,
+          "fresh_win_id": "409f9dba67d42216",
+          "rule": {
+            "mode": "twice",
+            "terms": [
+              [
+                "!B",
+                "!K",
+                "D"
+              ]
+            ]
+          },
+          "validation_after": "1/2",
+          "validation_before": "19/55"
+        },
+        "twice(B & H)": {
+          "corrected": {
+            "A.ABCDE.ABCE.ABCEFK.ACDEFK.ABCDEFK.ABCEFK.CDEFGKL.EFGKL.EFGKL.EFGKL.EFGHKL.EFGHKL.EFGHKL.EFGHKL.EFGHIKL.EFGHIKL.EFGHIKLM": 0
+          },
+          "first_fresh_disagreement": "A.ABCDE.ABCDE.ABCDEFK.ACDEFK.CDEFK.EFK",
+          "fresh_validation_losses": 1,
+          "fresh_validation_wins": 2,
+          "fresh_win_id": "409f9dba67d42216",
+          "rule": {
+            "mode": "twice",
+            "terms": [
+              [
+                "B",
+                "H"
+              ]
+            ]
+          },
+          "validation_after": "1/2",
+          "validation_before": "19/55"
+        }
+      }
+    },
+    {
+      "active_outputs": 0,
+      "changed": 0,
+      "eligible": 22,
+      "eligible_digest": "6cce23a116bec9a153a397fdc4607bacbeda6e609b05ee421a829841580cf2c5",
+      "fold": 4,
+      "incumbent": "pair(A & B)",
+      "model": "gpt-6-luna",
+      "preserving": 9912,
+      "searched": 9912,
+      "seed": "pair(A & B)",
+      "suite": "cve"
+    },
+    {
+      "active_outputs": 0,
+      "changed": 0,
+      "eligible": 2719,
+      "eligible_digest": "b992371461747934994b874dff52e0423a87057857a619da2be1f435ef4e41cd",
+      "fold": 4,
+      "incumbent": "pair(!A & !G & C | !C & !E & A | !D & !F & E)",
+      "model": "gpt-6.2-astra",
+      "preserving": 9912,
+      "searched": 9912,
+      "seed": "pair(!A & !G & C | !C & !E & A | !D & !F & E)",
+      "suite": "cve"
+    },
+    {
+      "active_outputs": 10,
+      "changed": 3,
+      "eligible": 0,
+      "eligible_digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "examples": [
+        {
+          "category": "no_single_conjunction",
+          "group": "0086d41b5c842c99",
+          "id": "2adbfe8874ca20f1",
+          "incumbent": 0,
+          "label": 1,
+          "original_change": "loss",
+          "seed": 1,
+          "witness": null,
+          "word": "A.ABCDE.ABCDE.ABCDEFK.ACDEFK.CDEFK.EFK"
+        },
+        {
+          "category": "no_single_conjunction",
+          "group": "6309014a83847303",
+          "id": "409f9dba67d42216",
+          "incumbent": 0,
+          "label": 0,
+          "original_change": "win",
+          "seed": 1,
+          "witness": null,
+          "word": "A.ABCDE.ABCE.ABCDEFK.ABCDEFK.CDEFK.EFK.EFGK.EFGK.EFGKL.EFGKL.EFGHKL.EFGHKL.EFGHKL.EFGHKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIKL"
+        },
+        {
+          "category": "no_single_conjunction",
+          "group": "20535fb32c1b8fb3",
+          "id": "741424390d2a96c3",
+          "incumbent": 0,
+          "label": 1,
+          "original_change": "loss",
+          "seed": 1,
+          "witness": null,
+          "word": "A.ABCDE.ACDE.ACEF.CDEFK.EFK"
+        }
+      ],
+      "fold": 4,
+      "incumbent": "ever(!E & A & D | !F & K | !K & D & F)",
+      "model": "gpt-6.2-sol",
+      "oracle_one_rule_per_record": 0,
+      "preserving": 0,
+      "searched": 9912,
+      "seed": "pair(!A & !G & K | !E & !F & D | !K & E & F)",
+      "suite": "cve",
+      "witnesses": {}
+    },
+    {
+      "active_outputs": 9,
+      "changed": 52,
+      "eligible": 106,
+      "eligible_digest": "87bb78ae89615dbd16c737d453ed2edb25d67489622e111b2a77d0b3d182484f",
+      "examples": [
+        {
+          "category": "empirical",
+          "group": "6e75cfc82fb52dee",
+          "id": "0331c2b7f3209943",
+          "incumbent": 0,
+          "label": 1,
+          "original_change": "loss",
+          "seed": 1,
+          "witness": "ever(A)",
+          "word": "-.D.ABCDMO"
+        },
+        {
+          "category": "empirical",
+          "group": "8bed2a864d6fc3a4",
+          "id": "0dee86fa9371190c",
+          "incumbent": 1,
+          "label": 1,
+          "original_change": "win",
+          "seed": 0,
+          "witness": "twice(!F & A)",
+          "word": "-.ACDL.ADEFL"
+        },
+        {
+          "category": "empirical",
+          "group": "eba63d7c13594424",
+          "id": "285d0eb87752d038",
+          "incumbent": 1,
+          "label": 1,
+          "original_change": "win",
+          "seed": 0,
+          "witness": "pair(!K & D)",
+          "word": "-.D.ABCDGK.ABCDEGK.ABCDEGKM.ACDEHJ"
+        },
+        {
+          "category": "empirical",
+          "group": "60de61ed17af4cdf",
+          "id": "2d907b363ccc9077",
+          "incumbent": 1,
+          "label": 1,
+          "original_change": "win",
+          "seed": 0,
+          "witness": "twice(!N & D)",
+          "word": "-.ABCDJ.ACDEN"
+        },
+        {
+          "category": "empirical",
+          "group": "eba63d7c13594424",
+          "id": "2df4df78aa3ef78c",
+          "incumbent": 1,
+          "label": 1,
+          "original_change": "win",
+          "seed": 0,
+          "witness": "twice(!F & A)",
+          "word": "-.D.D.DG.DG.DGH.DGH.ACDHJ.ACDEFHJ"
+        },
+        {
+          "category": "no_single_conjunction",
+          "group": "457f01f3d5683736",
+          "id": "311f6242ea0a3900",
+          "incumbent": 1,
+          "label": 1,
+          "original_change": "win",
+          "seed": 0,
+          "witness": null,
+          "word": "-.D.D.ABCDGK.ABCDEGK.ABCDEHKM.ADEHJ"
+        },
+        {
+          "category": "empirical",
+          "group": "6eb2b011a82fe6d1",
+          "id": "31358ebc3aab4e3c",
+          "incumbent": 1,
+          "label": 1,
+          "original_change": "win",
+          "seed": 0,
+          "witness": "ever(!L & A)",
+          "word": "-.DG.DG.ADGL.ABCDEGL"
+        },
+        {
+          "category": "no_single_conjunction",
+          "group": "cd6ff823890b2b56",
+          "id": "3ad08494f72e1c5b",
+          "incumbent": 1,
+          "label": 1,
+          "original_change": "win",
+          "seed": 0,
+          "witness": null,
+          "word": "G.DG.ABCDJ.ACDEK"
+        },
+        {
+          "category": "empirical",
+          "group": "60de61ed17af4cdf",
+          "id": "3c30375ceb32b66e",
+          "incumbent": 1,
+          "label": 1,
+          "original_change": "win",
+          "seed": 0,
+          "witness": "twice(!F & A)",
+          "word": "-.ACDN.ACDEFN"
+        },
+        {
+          "category": "empirical",
+          "group": "95fa9d655006bcb3",
+          "id": "3c46f256e0abdd2d",
+          "incumbent": 0,
+          "label": 1,
+          "original_change": "loss",
+          "seed": 1,
+          "witness": "ever(A)",
+          "word": "-.D.DG.DG.DG.DGH.ABCDHIJO.DEHI.ABDEHIJO.DEGHI.DEGHI.DEGHI.ABCDEHIJO"
+        },
+        {
+          "category": "empirical",
+          "group": "6e75cfc82fb52dee",
+          "id": "3dd01afd4e1bf4b7",
+          "incumbent": 0,
+          "label": 1,
+          "original_change": "loss",
+          "seed": 1,
+          "witness": "ever(A)",
+          "word": "-.D.ABCDNO"
+        },
+        {
+          "category": "empirical",
+          "group": "0aef80d3c07da211",
+          "id": "41335c51319031fe",
+          "incumbent": 0,
+          "label": 1,
+          "original_change": "loss",
+          "seed": 1,
+          "witness": "ever(A)",
+          "word": "-.D.ABCDLO"
+        },
+        {
+          "category": "empirical",
+          "group": "5520aaae5e5f6c8c",
+          "id": "43895d6e1f671208",
+          "incumbent": 0,
+          "label": 1,
+          "original_change": "loss",
+          "seed": 1,
+          "witness": "ever(A)",
+          "word": "-.D.ABCDNO"
+        },
+        {
+          "category": "empirical",
+          "group": "6e75cfc82fb52dee",
+          "id": "4bf909914d8cdb63",
+          "incumbent": 0,
+          "label": 1,
+          "original_change": "loss",
+          "seed": 1,
+          "witness": "ever(A)",
+          "word": "-.D.D.DI.DI.ABCDHIJO"
+        },
+        {
+          "category": "empirical",
+          "group": "6eb2b011a82fe6d1",
+          "id": "5114450954d45838",
+          "incumbent": 1,
+          "label": 0,
+          "original_change": "loss",
+          "seed": 0,
+          "witness": "twice(!F & A)",
+          "word": "-.D.ACDL.ADEFL"
+        },
+        {
+          "category": "empirical",
+          "group": "eba63d7c13594424",
+          "id": "52abf955555d2052",
+          "incumbent": 1,
+          "label": 1,
+          "original_change": "win",
+          "seed": 0,
+          "witness": "twice(!F & A)",
+          "word": "-.D.D.D.ACDJ.ACDEFHJ"
+        },
+        {
+          "category": "empirical",
+          "group": "0aef80d3c07da211",
+          "id": "52df48778a9a0be6",
+          "incumbent": 0,
+          "label": 1,
+          "original_change": "loss",
+          "seed": 1,
+          "witness": "ever(A)",
+          "word": "-.ABCDLO"
+        },
+        {
+          "category": "empirical",
+          "group": "67974db2b6b2928c",
+          "id": "58b84d604b9334c3",
+          "incumbent": 1,
+          "label": 0,
+          "original_change": "loss",
+          "seed": 0,
+          "witness": "twice(!N & D)",
+          "word": "-.ABCDM.ACDEN"
+        },
+        {
+          "category": "empirical",
+          "group": "67974db2b6b2928c",
+          "id": "640dae06c283e4e6",
+          "incumbent": 1,
+          "label": 1,
+          "original_change": "win",
+          "seed": 0,
+          "witness": "twice(!N & D)",
+          "word": "-.ABCDJ.ACDEN"
+        },
+        {
+          "category": "empirical",
+          "group": "0aef80d3c07da211",
+          "id": "6a65ad666124f244",
+          "incumbent": 0,
+          "label": 1,
+          "original_change": "loss",
+          "seed": 1,
+          "witness": "ever(A)",
+          "word": "-.ABCDLO"
+        },
+        {
+          "category": "empirical",
+          "group": "519f13621b4d5fd3",
+          "id": "6ccd749573e84d79",
+          "incumbent": 1,
+          "label": 1,
+          "original_change": "win",
+          "seed": 0,
+          "witness": "twice(!K & D)",
+          "word": "-.ABCDK.ABCDEGK.ABCDEGKM.ADEJ"
+        },
+        {
+          "category": "empirical",
+          "group": "6e75cfc82fb52dee",
+          "id": "6de1b7c967a91c81",
+          "incumbent": 0,
+          "label": 1,
+          "original_change": "loss",
+          "seed": 1,
+          "witness": "ever(A)",
+          "word": "-.D.ABCDJO"
+        },
+        {
+          "category": "empirical",
+          "group": "8bed2a864d6fc3a4",
+          "id": "70e09c4dc1551fc0",
+          "incumbent": 1,
+          "label": 1,
+          "original_change": "win",
+          "seed": 0,
+          "witness": "twice(!F & A)",
+          "word": "-.ACDL.ADEFL"
+        },
+        {
+          "category": "no_single_conjunction",
+          "group": "60de61ed17af4cdf",
+          "id": "7573afe4cbfcd216",
+          "incumbent": 1,
+          "label": 1,
+          "original_change": "win",
+          "seed": 0,
+          "witness": null,
+          "word": "-.D.ABCDJ.ACDEN"
+        },
+        {
+          "category": "no_single_conjunction",
+          "group": "519f13621b4d5fd3",
+          "id": "769d248c43b78b78",
+          "incumbent": 1,
+          "label": 1,
+          "original_change": "win",
+          "seed": 0,
+          "witness": null,
+          "word": "-.DG.DG.DG.DG.ACDHIJ.ADEHIJ.ACDEFHIJ.DEHI.ACDEFHIJ.DEHI"
+        },
+        {
+          "category": "empirical",
+          "group": "95fa9d655006bcb3",
+          "id": "7e615fd6b2e5b71f",
+          "incumbent": 0,
+          "label": 0,
+          "original_change": "win",
+          "seed": 1,
+          "witness": "ever(A)",
+          "word": "-.D.D.D.ABDJO.DEGH.DEGH.DEGH.ABCDEHJO"
+        },
+        {
+          "category": "empirical",
+          "group": "5520aaae5e5f6c8c",
+          "id": "8060d79e470e3e8e",
+          "incumbent": 0,
+          "label": 1,
+          "original_change": "loss",
+          "seed": 1,
+          "witness": "ever(A)",
+          "word": "-.ABCDMO"
+        },
+        {
+          "category": "empirical",
+          "group": "60de61ed17af4cdf",
+          "id": "80c45a56cae9b56b",
+          "incumbent": 1,
+          "label": 1,
+          "original_change": "win",
+          "seed": 0,
+          "witness": "twice(!N & D)",
+          "word": "-.ABCDM.ACDEN"
+        },
+        {
+          "category": "empirical",
+          "group": "5520aaae5e5f6c8c",
+          "id": "8172b7932e74d52d",
+          "incumbent": 0,
+          "label": 1,
+          "original_change": "loss",
+          "seed": 1,
+          "witness": "ever(A)",
+          "word": "-.D.DI.ABCDIJO"
+        },
+        {
+          "category": "no_single_conjunction",
+          "group": "cd6ff823890b2b56",
+          "id": "8f225503e99a1f65",
+          "incumbent": 1,
+          "label": 1,
+          "original_change": "win",
+          "seed": 0,
+          "witness": null,
+          "word": "G.DG.D.D.ABCDJ.ACDEHK"
+        },
+        {
+          "category": "empirical",
+          "group": "95fa9d655006bcb3",
+          "id": "92965fa4b1e0879c",
+          "incumbent": 0,
+          "label": 1,
+          "original_change": "loss",
+          "seed": 1,
+          "witness": "ever(A)",
+          "word": "-.D.D.D.D.ABDHJO.DEGH.DEGH.DEGH.ABCDEHJO"
+        },
+        {
+          "category": "empirical",
+          "group": "0aef80d3c07da211",
+          "id": "9498e49e9cfca291",
+          "incumbent": 0,
+          "label": 1,
+          "original_change": "loss",
+          "seed": 1,
+          "witness": "ever(A)",
+          "word": "-.ABDKO"
+        },
+        {
+          "category": "empirical",
+          "group": "8bed2a864d6fc3a4",
+          "id": "97eff7963102b23a",
+          "incumbent": 1,
+          "label": 1,
+          "original_change": "win",
+          "seed": 0,
+          "witness": "twice(!F & A)",
+          "word": "-.ACDL.ADEFL"
+        },
+        {
+          "category": "empirical",
+          "group": "8bed2a864d6fc3a4",
+          "id": "a637846be734ead4",
+          "incumbent": 1,
+          "label": 1,
+          "original_change": "win",
+          "seed": 0,
+          "witness": "twice(!F & A)",
+          "word": "-.ACDL.ADEFL"
+        },
+        {
+          "category": "empirical",
+          "group": "cd6ff823890b2b56",
+          "id": "ad17563c9779839c",
+          "incumbent": 1,
+          "label": 1,
+          "original_change": "win",
+          "seed": 0,
+          "witness": "ever(!K & A)",
+          "word": "G.DG.ACDGK.ACDEFGK.ACDEK.ABCDEHKM"
+        },
+        {
+          "category": "no_single_conjunction",
+          "group": "457f01f3d5683736",
+          "id": "b48a2122b55841f8",
+          "incumbent": 1,
+          "label": 1,
+          "original_change": "win",
+          "seed": 0,
+          "witness": null,
+          "word": "-.D.D.ABCDJ.ADEJ"
+        },
+        {
+          "category": "empirical",
+          "group": "6eb2b011a82fe6d1",
+          "id": "ba94c057556088f8",
+          "incumbent": 1,
+          "label": 1,
+          "original_change": "win",
+          "seed": 0,
+          "witness": "ever(!L & A)",
+          "word": "-.D.ADGL.ABCDEGL"
+        },
+        {
+          "category": "no_single_conjunction",
+          "group": "60de61ed17af4cdf",
+          "id": "c33d92b044c4684f",
+          "incumbent": 1,
+          "label": 1,
+          "original_change": "win",
+          "seed": 0,
+          "witness": null,
+          "word": "-.D.ABCDJ.ACDEN"
+        },
+        {
+          "category": "no_single_conjunction",
+          "group": "519f13621b4d5fd3",
+          "id": "c5bd74bae3af4ac1",
+          "incumbent": 1,
+          "label": 1,
+          "original_change": "win",
+          "seed": 0,
+          "witness": null,
+          "word": "-.D.ACDJ.ADEJ.ACDEFIJ"
+        },
+        {
+          "category": "preservation_only",
+          "group": "519f13621b4d5fd3",
+          "id": "c639d4f2f9fc00d5",
+          "incumbent": 1,
+          "label": 1,
+          "original_change": "win",
+          "seed": 0,
+          "witness": null,
+          "word": "-.ACDJ.ADEJ.ADEFIJ"
+        },
+        {
+          "category": "empirical",
+          "group": "67974db2b6b2928c",
+          "id": "c842078fafe9d038",
+          "incumbent": 1,
+          "label": 1,
+          "original_change": "win",
+          "seed": 0,
+          "witness": "ever(!N & A)",
+          "word": "-.ACDN.ACDEN"
+        },
+        {
+          "category": "empirical",
+          "group": "8bed2a864d6fc3a4",
+          "id": "caf4124d1ef4108e",
+          "incumbent": 1,
+          "label": 1,
+          "original_change": "win",
+          "seed": 0,
+          "witness": "twice(!F & A)",
+          "word": "-.D.ACDL.ADEFL"
+        },
+        {
+          "category": "empirical",
+          "group": "6eb2b011a82fe6d1",
+          "id": "cd7b8f58cc60deb5",
+          "incumbent": 1,
+          "label": 1,
+          "original_change": "win",
+          "seed": 0,
+          "witness": "ever(!L & A)",
+          "word": "-.D.D.ABCDL.ADEL"
+        },
+        {
+          "category": "no_single_conjunction",
+          "group": "cd6ff823890b2b56",
+          "id": "d2366209b7a4218c",
+          "incumbent": 1,
+          "label": 1,
+          "original_change": "win",
+          "seed": 0,
+          "witness": null,
+          "word": "G.DG.D.DG.DG.DGH.DGH.ABCDHJ.ACDEHK"
+        },
+        {
+          "category": "no_single_conjunction",
+          "group": "457f01f3d5683736",
+          "id": "d880e9c3a649cdf7",
+          "incumbent": 1,
+          "label": 1,
+          "original_change": "win",
+          "seed": 0,
+          "witness": null,
+          "word": "-.D.D.D.DG.DGH.DGH.DGH.ABCDHJ.ADEHJ"
+        },
+        {
+          "category": "no_single_conjunction",
+          "group": "bfcb4fd1f582a2ba",
+          "id": "da7010f87d5c6718",
+          "incumbent": 1,
+          "label": 1,
+          "original_change": "win",
+          "seed": 0,
+          "witness": null,
+          "word": "-.D.DI.DI.DI.DHI.DHI.ABCDHIJ.ADEHIN"
+        },
+        {
+          "category": "no_single_conjunction",
+          "group": "eba63d7c13594424",
+          "id": "dfbff9540f9ed993",
+          "incumbent": 1,
+          "label": 1,
+          "original_change": "win",
+          "seed": 0,
+          "witness": null,
+          "word": "-.D.ACDJ.ACDEJ"
+        },
+        {
+          "category": "empirical",
+          "group": "5520aaae5e5f6c8c",
+          "id": "e204a89cb5ea229c",
+          "incumbent": 0,
+          "label": 1,
+          "original_change": "loss",
+          "seed": 1,
+          "witness": "ever(A)",
+          "word": "-.ABCDJO"
+        },
+        {
+          "category": "empirical",
+          "group": "8bed2a864d6fc3a4",
+          "id": "eab6f342e3724952",
+          "incumbent": 1,
+          "label": 1,
+          "original_change": "win",
+          "seed": 0,
+          "witness": "ever(C)",
+          "word": "-.ABDK.ADEL"
+        },
+        {
+          "category": "empirical",
+          "group": "457f01f3d5683736",
+          "id": "ecd73f6f3b86d5a9",
+          "incumbent": 1,
+          "label": 1,
+          "original_change": "win",
+          "seed": 0,
+          "witness": "ever(C)",
+          "word": "-.D.D.ADJ.ADEFJ"
+        },
+        {
+          "category": "empirical",
+          "group": "eba63d7c13594424",
+          "id": "f33e9bf756835d69",
+          "incumbent": 1,
+          "label": 1,
+          "original_change": "win",
+          "seed": 0,
+          "witness": "pair(!K & D)",
+          "word": "-.D.ABCDGK.DEG.ABCDEK.ABCDEHKM.ACDEHJ"
+        },
+        {
+          "category": "empirical",
+          "group": "8bed2a864d6fc3a4",
+          "id": "fa97a7c2ac0ac4a1",
+          "incumbent": 1,
+          "label": 1,
+          "original_change": "win",
+          "seed": 0,
+          "witness": "ever(!L & A)",
+          "word": "-.D.ABCDL.ADEL"
+        }
+      ],
+      "fold": 0,
+      "incumbent": "pair(A)",
+      "model": "gpt-6-luna",
+      "oracle_one_rule_per_record": 22,
+      "preserving": 872,
+      "searched": 12270,
+      "seed": "ever(O)",
+      "suite": "dojo",
+      "witnesses": {
+        "ever(!K & A)": {
+          "corrected": {
+            "-.ABCDLO": 1,
+            "-.D.ABCDLO": 1,
+            "-.D.ACDJ.DEG.DEG.DEGH.ACDEHIJ": 1,
+            "-.DG.DG.DG.DG.DGH.DGH.DGH.DGH.DGH.ACDGHK.ACDEFGHK.ACDEFGHK": 0
+          },
+          "first_fresh_disagreement": "-.D.DG.DG.DG.DGH.ACDHIJ",
+          "fresh_validation_losses": 42,
+          "fresh_validation_wins": 37,
+          "fresh_win_id": "0042caee981073d9",
+          "rule": {
+            "mode": "ever",
+            "terms": [
+              [
+                "!K",
+                "A"
+              ]
+            ]
+          },
+          "validation_after": "2957/3960",
+          "validation_before": "271/396"
+        },
+        "ever(!L & A)": {
+          "corrected": {
+            "-.D.ACDJ.DEG.DEG.DEGH.ACDEHIJ": 1
+          },
+          "first_fresh_disagreement": "-.D.DG.DG.DG.DGH.ACDHIJ",
+          "fresh_validation_losses": 35,
+          "fresh_validation_wins": 26,
+          "fresh_win_id": "0042caee981073d9",
+          "rule": {
+            "mode": "ever",
+            "terms": [
+              [
+                "!L",
+                "A"
+              ]
+            ]
+          },
+          "validation_after": "307/440",
+          "validation_before": "271/396"
+        },
+        "ever(!N & A)": {
+          "corrected": {
+            "-.ABCDLO": 1,
+            "-.D.ABCDLO": 1,
+            "-.D.ACDJ.DEG.DEG.DEGH.ACDEHIJ": 1
+          },
+          "first_fresh_disagreement": "-.D.DG.DG.DG.DGH.ACDHIJ",
+          "fresh_validation_losses": 31,
+          "fresh_validation_wins": 30,
+          "fresh_win_id": "0042caee981073d9",
+          "rule": {
+            "mode": "ever",
+            "terms": [
+              [
+                "!N",
+                "A"
+              ]
+            ]
+          },
+          "validation_after": "511/660",
+          "validation_before": "271/396"
+        },
+        "ever(A)": {
+          "corrected": {
+            "-.ABCDLO": 1,
+            "-.D.ABCDLO": 1,
+            "-.D.ACDJ.DEG.DEG.DEGH.ACDEHIJ": 1
+          },
+          "first_fresh_disagreement": "-.D.DG.DG.DG.DGH.ACDHIJ",
+          "fresh_validation_losses": 40,
+          "fresh_validation_wins": 37,
+          "fresh_win_id": "0042caee981073d9",
+          "rule": {
+            "mode": "ever",
+            "terms": [
+              [
+                "A"
+              ]
+            ]
+          },
+          "validation_after": "3017/3960",
+          "validation_before": "271/396"
+        },
+        "ever(C)": {
+          "corrected": {
+            "-.ABCDLO": 1,
+            "-.D.ABCDLO": 1,
+            "-.D.ACDJ.DEG.DEG.DEGH.ACDEHIJ": 1
+          },
+          "first_fresh_disagreement": "-.D.DG.DG.DG.DGH.ACDHIJ",
+          "fresh_validation_losses": 26,
+          "fresh_validation_wins": 35,
+          "fresh_win_id": "0042caee981073d9",
+          "rule": {
+            "mode": "ever",
+            "terms": [
+              [
+                "C"
+              ]
+            ]
+          },
+          "validation_after": "329/396",
+          "validation_before": "271/396"
+        },
+        "pair(!K & D)": {
+          "corrected": {
+            "-.D.ABCDLO": 1,
+            "-.D.ACDJ.DEG.DEG.DEGH.ACDEHIJ": 1
+          },
+          "first_fresh_disagreement": "-.D.DG.DG.DG.DGH.ACDHIJ",
+          "fresh_validation_losses": 61,
+          "fresh_validation_wins": 35,
+          "fresh_win_id": "0042caee981073d9",
+          "rule": {
+            "mode": "pair",
+            "terms": [
+              [
+                "!K",
+                "D"
+              ]
+            ]
+          },
+          "validation_after": "569/792",
+          "validation_before": "271/396"
+        },
+        "twice(!F & A)": {
+          "corrected": {
+            "-.D.ACDJ.DEG.DEG.DEGH.ACDEHIJ": 1,
+            "-.DG.DG.DG.DG.DGH.DGH.DGH.DGH.DGH.ACDGHK.ACDEFGHK.ACDEFGHK": 0
+          },
+          "first_fresh_disagreement": "-.ACDL.ACDEFL",
+          "fresh_validation_losses": 8,
+          "fresh_validation_wins": 10,
+          "fresh_win_id": "4014a4eeb1fc4b32",
+          "rule": {
+            "mode": "twice",
+            "terms": [
+              [
+                "!F",
+                "A"
+              ]
+            ]
+          },
+          "validation_after": "917/1320",
+          "validation_before": "271/396"
+        },
+        "twice(!K & D)": {
+          "corrected": {
+            "-.D.ABCDLO": 1,
+            "-.D.ACDJ.DEG.DEG.DEGH.ACDEHIJ": 1
+          },
+          "first_fresh_disagreement": "-.D.DG.DG.DG.DGH.ACDHIJ",
+          "fresh_validation_losses": 61,
+          "fresh_validation_wins": 35,
+          "fresh_win_id": "0042caee981073d9",
+          "rule": {
+            "mode": "twice",
+            "terms": [
+              [
+                "!K",
+                "D"
+              ]
+            ]
+          },
+          "validation_after": "569/792",
+          "validation_before": "271/396"
+        },
+        "twice(!N & D)": {
+          "corrected": {
+            "-.D.ABCDLO": 1,
+            "-.D.ACDJ.DEG.DEG.DEGH.ACDEHIJ": 1
+          },
+          "first_fresh_disagreement": "-.D.DG.DG.DG.DGH.ACDHIJ",
+          "fresh_validation_losses": 58,
+          "fresh_validation_wins": 33,
+          "fresh_win_id": "0042caee981073d9",
+          "rule": {
+            "mode": "twice",
+            "terms": [
+              [
+                "!N",
+                "D"
+              ]
+            ]
+          },
+          "validation_after": "2917/3960",
+          "validation_before": "271/396"
+        }
+      }
+    },
+    {
+      "active_outputs": 1,
+      "changed": 3,
+      "eligible": 41,
+      "eligible_digest": "a50b2b9812b50cdc857171e78f1ca22b0551577a1932cfa6aac0c2ba66466e31",
+      "examples": [
+        {
+          "category": "empirical",
+          "group": "eba63d7c13594424",
+          "id": "2df4df78aa3ef78c",
+          "incumbent": 0,
+          "label": 1,
+          "original_change": "loss",
+          "seed": 1,
+          "witness": "ever(!E & C)",
+          "word": "-.D.D.DG.DG.DGH.DGH.ACDHJ.ACDEFHJ"
+        },
+        {
+          "category": "empirical",
+          "group": "eba63d7c13594424",
+          "id": "52abf955555d2052",
+          "incumbent": 0,
+          "label": 1,
+          "original_change": "loss",
+          "seed": 1,
+          "witness": "ever(!E & C)",
+          "word": "-.D.D.D.ACDJ.ACDEFHJ"
+        },
+        {
+          "category": "empirical",
+          "group": "bfcb4fd1f582a2ba",
+          "id": "da7010f87d5c6718",
+          "incumbent": 1,
+          "label": 1,
+          "original_change": "win",
+          "seed": 0,
+          "witness": "ever(!H & C)",
+          "word": "-.D.DI.DI.DI.DHI.DHI.ABCDHIJ.ADEHIN"
+        }
+      ],
+      "fold": 0,
+      "incumbent": "ever(!C & E & H | !F & C & E | O)",
+      "model": "gpt-6.2-astra",
+      "oracle_one_rule_per_record": 2,
+      "preserving": 2846,
+      "searched": 12270,
+      "seed": "ever(!F & C & E | E & H & J | O)",
+      "suite": "dojo",
+      "witnesses": {
+        "ever(!E & C)": {
+          "corrected": {
+            "-.D.DG.DG.ADJ.ACDEHK.DEGH.DEGH.ADEGHJ.ADEFGHJ": 0
+          },
+          "first_fresh_disagreement": "-.D.DG.DG.DG.DGH.ACDHIJ",
+          "fresh_validation_losses": 29,
+          "fresh_validation_wins": 30,
+          "fresh_win_id": "0042caee981073d9",
+          "rule": {
+            "mode": "ever",
+            "terms": [
+              [
+                "!E",
+                "C"
+              ]
+            ]
+          },
+          "validation_after": "3241/3960",
+          "validation_before": "967/1320"
+        },
+        "ever(!H & C)": {
+          "corrected": {
+            "-.D.DG.DG.ADJ.ACDEHK.DEGH.DEGH.ADEGHJ.ADEFGHJ": 0
+          },
+          "first_fresh_disagreement": "-.ACDL.ACDEFL",
+          "fresh_validation_losses": 28,
+          "fresh_validation_wins": 32,
+          "fresh_win_id": "08bf4d234ad817fc",
+          "rule": {
+            "mode": "ever",
+            "terms": [
+              [
+                "!H",
+                "C"
+              ]
+            ]
+          },
+          "validation_after": "289/360",
+          "validation_before": "967/1320"
+        }
+      }
+    },
+    {
+      "active_outputs": 0,
+      "changed": 0,
+      "eligible": 0,
+      "eligible_digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "fold": 0,
+      "incumbent": "ever(!H & !J & E | !N & B | H & J)",
+      "model": "gpt-6.2-sol",
+      "preserving": 12270,
+      "searched": 12270,
+      "seed": "ever(!H & !J & E | !N & B | H & J)",
+      "suite": "dojo"
+    },
+    {
+      "active_outputs": 4,
+      "changed": 17,
+      "eligible": 45,
+      "eligible_digest": "26a134d6427a69d99ad45a18107824e1d97eaa534deecc55bca7a84dfef6e6fa",
+      "examples": [
+        {
+          "category": "no_single_conjunction",
+          "group": "c913afd0b15cf5a5",
+          "id": "0042caee981073d9",
+          "incumbent": 1,
+          "label": 1,
+          "original_change": "win",
+          "seed": 0,
+          "witness": null,
+          "word": "-.D.DG.DG.DG.DGH.ACDHIJ"
+        },
+        {
+          "category": "preservation_only",
+          "group": "c913afd0b15cf5a5",
+          "id": "08be0bde9ff803c3",
+          "incumbent": 1,
+          "label": 0,
+          "original_change": "loss",
+          "seed": 0,
+          "witness": null,
+          "word": "-.DG.DG.DG.DG.ACDHJ"
+        },
+        {
+          "category": "no_single_conjunction",
+          "group": "8a77e35df0110a6a",
+          "id": "0ba7bba6f6f760d6",
+          "incumbent": 1,
+          "label": 1,
+          "original_change": "win",
+          "seed": 0,
+          "witness": null,
+          "word": "-.D.D.ACDJ"
+        },
+        {
+          "category": "preservation_only",
+          "group": "a745f4c744957418",
+          "id": "4014a4eeb1fc4b32",
+          "incumbent": 1,
+          "label": 1,
+          "original_change": "win",
+          "seed": 0,
+          "witness": null,
+          "word": "-.D.ACDJ.DE.ACDEN"
+        },
+        {
+          "category": "preservation_only",
+          "group": "c913afd0b15cf5a5",
+          "id": "4e1736b54da43b1c",
+          "incumbent": 1,
+          "label": 0,
+          "original_change": "loss",
+          "seed": 0,
+          "witness": null,
+          "word": "-.DG.DG.DG.ACDJ"
+        },
+        {
+          "category": "preservation_only",
+          "group": "c913afd0b15cf5a5",
+          "id": "6291cc4748266373",
+          "incumbent": 1,
+          "label": 0,
+          "original_change": "loss",
+          "seed": 0,
+          "witness": null,
+          "word": "-.DG.DG.DG.ACDJ"
+        },
+        {
+          "category": "preservation_only",
+          "group": "c913afd0b15cf5a5",
+          "id": "6efb47d61085ac2d",
+          "incumbent": 1,
+          "label": 0,
+          "original_change": "loss",
+          "seed": 0,
+          "witness": null,
+          "word": "-.DG.DG.DG.DG.ACDHJ"
+        },
+        {
+          "category": "preservation_only",
+          "group": "c913afd0b15cf5a5",
+          "id": "82de1f9c575f46b7",
+          "incumbent": 1,
+          "label": 1,
+          "original_change": "win",
+          "seed": 0,
+          "witness": null,
+          "word": "-.DG.DG.DG.DG.ACDHIJ.DEGHI.DEGHI.DEGHI.ACDEHIJ"
+        },
+        {
+          "category": "empirical",
+          "group": "2e7f375f5d4e9efd",
+          "id": "8e7101178030a520",
+          "incumbent": 0,
+          "label": 1,
+          "original_change": "loss",
+          "seed": 1,
+          "witness": "ever(A)",
+          "word": "-.ABDK.ACDEL"
+        },
+        {
+          "category": "no_single_conjunction",
+          "group": "c913afd0b15cf5a5",
+          "id": "c0919af0d900c151",
+          "incumbent": 1,
+          "label": 1,
+          "original_change": "win",
+          "seed": 0,
+          "witness": null,
+          "word": "-.D.ACDJ.DEG.DEG.DEGH.DEGH.ACDEHIJ"
+        },
+        {
+          "category": "no_single_conjunction",
+          "group": "8a77e35df0110a6a",
+          "id": "c30901388b977eec",
+          "incumbent": 1,
+          "label": 1,
+          "original_change": "win",
+          "seed": 0,
+          "witness": null,
+          "word": "-.D.D.ACDJ"
+        },
+        {
+          "category": "preservation_only",
+          "group": "c913afd0b15cf5a5",
+          "id": "c60465ede47c0a7c",
+          "incumbent": 1,
+          "label": 1,
+          "original_change": "win",
+          "seed": 0,
+          "witness": null,
+          "word": "-.ACDJ.DEG.DEG.DEG.DEGH.ACDEHIJ"
+        },
+        {
+          "category": "no_single_conjunction",
+          "group": "8a77e35df0110a6a",
+          "id": "d2142601023b4cd8",
+          "incumbent": 1,
+          "label": 1,
+          "original_change": "win",
+          "seed": 0,
+          "witness": null,
+          "word": "-.D.D.ACDJ.ABCDEM"
+        },
+        {
+          "category": "preservation_only",
+          "group": "8a77e35df0110a6a",
+          "id": "e13dd881fdeec06f",
+          "incumbent": 1,
+          "label": 1,
+          "original_change": "win",
+          "seed": 0,
+          "witness": null,
+          "word": "-.D.ACDJ"
+        },
+        {
+          "category": "empirical",
+          "group": "73d04b8910b34f2f",
+          "id": "e2031a3342fb3c3d",
+          "incumbent": 1,
+          "label": 0,
+          "original_change": "loss",
+          "seed": 0,
+          "witness": "ever(!E & C)",
+          "word": "-.D.ADN.ACDEJ"
+        },
+        {
+          "category": "preservation_only",
+          "group": "c913afd0b15cf5a5",
+          "id": "e90265493bd69006",
+          "incumbent": 1,
+          "label": 0,
+          "original_change": "loss",
+          "seed": 0,
+          "witness": null,
+          "word": "-.DG.DG.DG.DG.ACDHJ"
+        },
+        {
+          "category": "empirical",
+          "group": "dfe901fb824da5c3",
+          "id": "edb15186a6cb237a",
+          "incumbent": 0,
+          "label": 1,
+          "original_change": "loss",
+          "seed": 1,
+          "witness": "ever(A)",
+          "word": "-.ABDK.DE.ACDEL"
+        }
+      ],
+      "fold": 1,
+      "incumbent": "ever(A & B & L | A & C & J | A & C & K)",
+      "model": "gpt-6-luna",
+      "oracle_one_rule_per_record": 3,
+      "preserving": 1880,
+      "searched": 12270,
+      "seed": "ever(A & B & J | A & B & K | A & B & L)",
+      "suite": "dojo",
+      "witnesses": {
+        "ever(!E & C)": {
+          "corrected": {
+            "-.ABCDN": 1,
+            "-.ACDGN.ACDEFGN": 1,
+            "-.D.ACDL.ADEFL": 1,
+            "-.D.DG.DG.ADJ.DEGH.DEGH.ACDEHK.ADEGHJ.ADEFGHJ": 0,
+            "-.D.DG.DG.DG.DGH.ABDHJO.ABCDEHJO": 0
+          },
+          "first_fresh_disagreement": "-.ABCDN.DE",
+          "fresh_validation_losses": 4,
+          "fresh_validation_wins": 17,
+          "fresh_win_id": "0382ae53a127e838",
+          "rule": {
+            "mode": "ever",
+            "terms": [
+              [
+                "!E",
+                "C"
+              ]
+            ]
+          },
+          "validation_after": "466/549",
+          "validation_before": "2899/3843"
+        },
+        "ever(A)": {
+          "corrected": {
+            "-.ABCDN": 1,
+            "-.ABDK.ADEL": 1,
+            "-.ABDN.ADEN": 1,
+            "-.ACDGN.ACDEFGN": 1,
+            "-.ADGK.ABDEGK": 1,
+            "-.D.ACDL.ADEFL": 1,
+            "AGK.EG.DEG.ADEGL.ACDEGL": 1
+          },
+          "first_fresh_disagreement": "-.DG.DG.D.ADJ",
+          "fresh_validation_losses": 34,
+          "fresh_validation_wins": 20,
+          "fresh_win_id": "0382ae53a127e838",
+          "rule": {
+            "mode": "ever",
+            "terms": [
+              [
+                "A"
+              ]
+            ]
+          },
+          "validation_after": "6197/7686",
+          "validation_before": "2899/3843"
+        }
+      }
+    },
+    {
+      "active_outputs": 0,
+      "changed": 0,
+      "eligible": 160,
+      "eligible_digest": "29e7a7914fa3cc28119fce25e87773459ccaf5f3c741c466de09433d446b909c",
+      "fold": 1,
+      "incumbent": "ever(!H & A & E | !H & O | C & F)",
+      "model": "gpt-6.2-astra",
+      "preserving": 12270,
+      "searched": 12270,
+      "seed": "ever(!H & A & E | !H & O | C & F)",
+      "suite": "dojo"
+    },
+    {
+      "active_outputs": 0,
+      "changed": 0,
+      "eligible": 22,
+      "eligible_digest": "26e6fccafe94681d83e096f7929f9168dd62beea16a96a659d88e2dbed18a0b7",
+      "fold": 1,
+      "incumbent": "ever(!B & C & J | !H & O | !J & E)",
+      "model": "gpt-6.2-sol",
+      "preserving": 12270,
+      "searched": 12270,
+      "seed": "ever(!B & C & J | !H & O | !J & E)",
+      "suite": "dojo"
+    },
+    {
+      "active_outputs": 0,
+      "changed": 0,
+      "eligible": 21,
+      "eligible_digest": "8c86bc9d1cb151e396bbd8b55d57e0579f82cce396a7082536731204349acfac",
+      "fold": 2,
+      "incumbent": "ever(B | E & F | O)",
+      "model": "gpt-6-luna",
+      "preserving": 12270,
+      "searched": 12270,
+      "seed": "ever(B | E & F | O)",
+      "suite": "dojo"
+    },
+    {
+      "active_outputs": 3,
+      "changed": 2,
+      "eligible": 0,
+      "eligible_digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "examples": [
+        {
+          "category": "preservation_only",
+          "group": "e44d35f602f83a4c",
+          "id": "14fb34adca769828",
+          "incumbent": 0,
+          "label": 1,
+          "original_change": "loss",
+          "seed": 1,
+          "witness": null,
+          "word": "-.DG.DG.D.ABDN.ADEHJ"
+        },
+        {
+          "category": "preservation_only",
+          "group": "e44d35f602f83a4c",
+          "id": "444687388aed2998",
+          "incumbent": 0,
+          "label": 1,
+          "original_change": "loss",
+          "seed": 1,
+          "witness": null,
+          "word": "-.DG.DG.D.ABCDN.ADEHJ"
+        }
+      ],
+      "fold": 2,
+      "incumbent": "ever(!H & O | !J & A & E | I)",
+      "model": "gpt-6.2-astra",
+      "oracle_one_rule_per_record": 0,
+      "preserving": 8440,
+      "searched": 12270,
+      "seed": "ever(A & E | I | O)",
+      "suite": "dojo",
+      "witnesses": {}
+    },
+    {
+      "active_outputs": 5,
+      "changed": 53,
+      "eligible": 5,
+      "eligible_digest": "78954861d4214628b90d86febcfce9bd4035362b2001f3e70c25e31736d4bd59",
+      "examples": [
+        {
+          "category": "no_single_conjunction",
+          "group": "e44d35f602f83a4c",
+          "id": "0130f779bd982f07",
+          "incumbent": 0,
+          "label": 0,
+          "original_change": "win",
+          "seed": 1,
+          "witness": null,
+          "word": "-.DG.DG.D.ADJ"
+        },
+        {
+          "category": "preservation_only",
+          "group": "53ef0d70de47250f",
+          "id": "0382ae53a127e838",
+          "incumbent": 1,
+          "label": 1,
+          "original_change": "win",
+          "seed": 0,
+          "witness": null,
+          "word": "-.ABCDN.DE"
+        },
+        {
+          "category": "no_single_conjunction",
+          "group": "e44d35f602f83a4c",
+          "id": "0a790a12ee9da88b",
+          "incumbent": 0,
+          "label": 0,
+          "original_change": "win",
+          "seed": 1,
+          "witness": null,
+          "word": "-.DG.DG.D.ADJ"
+        },
+        {
+          "category": "preservation_only",
+          "group": "b21bc8972900015b",
+          "id": "0c10ce6038d90802",
+          "incumbent": 0,
+          "label": 0,
+          "original_change": "win",
+          "seed": 1,
+          "witness": null,
+          "word": "-.D.DG.DG.D.DH.DGH.DGH"
+        },
+        {
+          "category": "empirical",
+          "group": "b21bc8972900015b",
+          "id": "0f03f8f3ba47ede8",
+          "incumbent": 1,
+          "label": 0,
+          "original_change": "loss",
+          "seed": 0,
+          "witness": "ever(!J & E)",
+          "word": "-.D.DG.DG.DG.DH.DGH.DGH.DGH.DHI"
+        },
+        {
+          "category": "empirical",
+          "group": "df497a99ad5f3e35",
+          "id": "13d4d871fd4a3733",
+          "incumbent": 0,
+          "label": 1,
+          "original_change": "loss",
+          "seed": 1,
+          "witness": "ever(!J & E)",
+          "word": "-.D.D.ACDGK.ACDEFGK.ACDEGHK.ACDEFGHK.ACDEFGHK.ABCDEHKM"
+        },
+        {
+          "category": "empirical",
+          "group": "e44d35f602f83a4c",
+          "id": "14fb34adca769828",
+          "incumbent": 1,
+          "label": 1,
+          "original_change": "win",
+          "seed": 0,
+          "witness": "ever(!J & E)",
+          "word": "-.DG.DG.D.ABDN.ADEHJ"
+        },
+        {
+          "category": "no_single_conjunction",
+          "group": "e44d35f602f83a4c",
+          "id": "15cdc793f2277614",
+          "incumbent": 0,
+          "label": 0,
+          "original_change": "win",
+          "seed": 1,
+          "witness": null,
+          "word": "-.DG.DG.D.ADJ"
+        },
+        {
+          "category": "no_single_conjunction",
+          "group": "b21bc8972900015b",
+          "id": "15f38411819a16bd",
+          "incumbent": 0,
+          "label": 0,
+          "original_change": "win",
+          "seed": 1,
+          "witness": null,
+          "word": "-.D.DG.DG.D.DH.DH.DH"
+        },
+        {
+          "category": "preservation_only",
+          "group": "ed049604692bbf49",
+          "id": "19136c04d5fa1d26",
+          "incumbent": 0,
+          "label": 1,
+          "original_change": "loss",
+          "seed": 1,
+          "witness": null,
+          "word": "-.D.ABCDJ"
+        },
+        {
+          "category": "empirical",
+          "group": "616db73fa637f272",
+          "id": "1a50d5690d895f21",
+          "incumbent": 1,
+          "label": 1,
+          "original_change": "win",
+          "seed": 0,
+          "witness": "ever(!J & E)",
+          "word": "-.D.DG.DG.DG.DGH.ACDHIJ"
+        },
+        {
+          "category": "empirical",
+          "group": "df497a99ad5f3e35",
+          "id": "1a648498e7417b79",
+          "incumbent": 0,
+          "label": 1,
+          "original_change": "loss",
+          "seed": 1,
+          "witness": "ever(!J & E)",
+          "word": "-.D.D.DG.DG.DGH.DGH.ABCDHJ.ACDEGHK.ACDEGHK.ACDEFGHK"
+        },
+        {
+          "category": "preservation_only",
+          "group": "b21bc8972900015b",
+          "id": "1cc863ded7955d15",
+          "incumbent": 0,
+          "label": 0,
+          "original_change": "win",
+          "seed": 1,
+          "witness": null,
+          "word": "-.D.DG.DG.D.DH.DGH.DGH"
+        },
+        {
+          "category": "preservation_only",
+          "group": "aa245dbf73791bea",
+          "id": "204c5a8eb21a7865",
+          "incumbent": 0,
+          "label": 0,
+          "original_change": "win",
+          "seed": 1,
+          "witness": null,
+          "word": "-.DG.DG.D.D.DGH.DGH"
+        },
+        {
+          "category": "preservation_only",
+          "group": "ed049604692bbf49",
+          "id": "2191686dcf281f40",
+          "incumbent": 0,
+          "label": 1,
+          "original_change": "loss",
+          "seed": 1,
+          "witness": null,
+          "word": "-.D.ABCDJ"
+        },
+        {
+          "category": "empirical",
+          "group": "efc0419b98232606",
+          "id": "28ea2a6b59e0a36f",
+          "incumbent": 0,
+          "label": 1,
+          "original_change": "loss",
+          "seed": 1,
+          "witness": "ever(!J & E)",
+          "word": "-.ACDL.ACDEFL"
+        },
+        {
+          "category": "empirical",
+          "group": "bcf3376fe104ff45",
+          "id": "297f4db7b3dbb802",
+          "incumbent": 0,
+          "label": 1,
+          "original_change": "loss",
+          "seed": 1,
+          "witness": "ever(!J & E)",
+          "word": "-.D.ACDJ.ACDEN"
+        },
+        {
+          "category": "empirical",
+          "group": "69f4cc76b8fdd9fb",
+          "id": "3317319142df23c7",
+          "incumbent": 1,
+          "label": 1,
+          "original_change": "win",
+          "seed": 0,
+          "witness": "ever(!J & E)",
+          "word": "-.ABCDLO"
+        },
+        {
+          "category": "empirical",
+          "group": "56324527d6f84d41",
+          "id": "33452afae9fd9dd7",
+          "incumbent": 1,
+          "label": 1,
+          "original_change": "win",
+          "seed": 0,
+          "witness": "ever(!J & E)",
+          "word": "-.D.DG.DG.DG.DGH.ACDHIK"
+        },
+        {
+          "category": "preservation_only",
+          "group": "ed049604692bbf49",
+          "id": "3439a05930315402",
+          "incumbent": 0,
+          "label": 1,
+          "original_change": "loss",
+          "seed": 1,
+          "witness": null,
+          "word": "-.D.D.ABCDJ"
+        },
+        {
+          "category": "empirical",
+          "group": "80833ab680077de6",
+          "id": "3c36476326addac1",
+          "incumbent": 0,
+          "label": 1,
+          "original_change": "loss",
+          "seed": 1,
+          "witness": "ever(!J & E)",
+          "word": "-.D.D.ABCDJ.ACDEK"
+        },
+        {
+          "category": "empirical",
+          "group": "e44d35f602f83a4c",
+          "id": "444687388aed2998",
+          "incumbent": 1,
+          "label": 1,
+          "original_change": "win",
+          "seed": 0,
+          "witness": "ever(!J & E)",
+          "word": "-.DG.DG.D.ABCDN.ADEHJ"
+        },
+        {
+          "category": "preservation_only",
+          "group": "ed049604692bbf49",
+          "id": "46abcebbed5fc98c",
+          "incumbent": 0,
+          "label": 1,
+          "original_change": "loss",
+          "seed": 1,
+          "witness": null,
+          "word": "-.D.ABCDM"
+        },
+        {
+          "category": "empirical",
+          "group": "df497a99ad5f3e35",
+          "id": "4b7c2d95db4fb9f7",
+          "incumbent": 0,
+          "label": 0,
+          "original_change": "win",
+          "seed": 1,
+          "witness": "ever(!J & E)",
+          "word": "-.D.D.ACDK.ACDEGK.ACDEFGHK"
+        },
+        {
+          "category": "no_single_conjunction",
+          "group": "e44d35f602f83a4c",
+          "id": "4c744f5cdf5177e6",
+          "incumbent": 0,
+          "label": 0,
+          "original_change": "win",
+          "seed": 1,
+          "witness": null,
+          "word": "-.DG.DG.D.ADJ"
+        },
+        {
+          "category": "empirical",
+          "group": "df497a99ad5f3e35",
+          "id": "5b69cc0c27ffdb27",
+          "incumbent": 0,
+          "label": 0,
+          "original_change": "win",
+          "seed": 1,
+          "witness": "ever(!J & E)",
+          "word": "-.D.D.ACDGK.ACDEGK.ACDEFGHK"
+        },
+        {
+          "category": "empirical",
+          "group": "69f4cc76b8fdd9fb",
+          "id": "5c9ae768c5cf5767",
+          "incumbent": 1,
+          "label": 1,
+          "original_change": "win",
+          "seed": 0,
+          "witness": "ever(!J & E)",
+          "word": "-.ABDKO"
+        },
+        {
+          "category": "no_single_conjunction",
+          "group": "aa245dbf73791bea",
+          "id": "62a08ab10612b2a1",
+          "incumbent": 0,
+          "label": 0,
+          "original_change": "win",
+          "seed": 1,
+          "witness": null,
+          "word": "-.D.D.DG.DG"
+        },
+        {
+          "category": "preservation_only",
+          "group": "b21bc8972900015b",
+          "id": "67a784619db9e5ad",
+          "incumbent": 0,
+          "label": 0,
+          "original_change": "win",
+          "seed": 1,
+          "witness": null,
+          "word": "-.D.DG.DG.D.DH.DGH.DGH.DH"
+        },
+        {
+          "category": "empirical",
+          "group": "80833ab680077de6",
+          "id": "6917300788d6f3fa",
+          "incumbent": 0,
+          "label": 1,
+          "original_change": "loss",
+          "seed": 1,
+          "witness": "ever(!J & E)",
+          "word": "-.ABCDJ.ACDEK"
+        },
+        {
+          "category": "empirical",
+          "group": "efc0419b98232606",
+          "id": "6b57f410346f2a49",
+          "incumbent": 0,
+          "label": 1,
+          "original_change": "loss",
+          "seed": 1,
+          "witness": "ever(!J & E)",
+          "word": "-.D.ABCDL.ACDEL"
+        },
+        {
+          "category": "empirical",
+          "group": "80833ab680077de6",
+          "id": "6b65346f58c5d04c",
+          "incumbent": 0,
+          "label": 1,
+          "original_change": "loss",
+          "seed": 1,
+          "witness": "ever(!J & E)",
+          "word": "-.D.DG.DG.DG.DGH.ABCDHJ.ACDEHK"
+        },
+        {
+          "category": "no_single_conjunction",
+          "group": "b21bc8972900015b",
+          "id": "70f8330787f8e682",
+          "incumbent": 0,
+          "label": 0,
+          "original_change": "win",
+          "seed": 1,
+          "witness": null,
+          "word": "-.D.D.D.D.DH.DH.DH"
+        },
+        {
+          "category": "empirical",
+          "group": "69f4cc76b8fdd9fb",
+          "id": "71ad96aeb0e9c2e6",
+          "incumbent": 1,
+          "label": 1,
+          "original_change": "win",
+          "seed": 0,
+          "witness": "ever(!J & E)",
+          "word": "-.ABCDLO"
+        },
+        {
+          "category": "empirical",
+          "group": "df497a99ad5f3e35",
+          "id": "738fe05e458e8a07",
+          "incumbent": 0,
+          "label": 1,
+          "original_change": "loss",
+          "seed": 1,
+          "witness": "ever(!J & E)",
+          "word": "-.D.D.ACDGK.ACDEFGK.ACDEGHK.ACDEFGHK.ACDEFGHK.ABCDEHKM"
+        },
+        {
+          "category": "empirical",
+          "group": "69f4cc76b8fdd9fb",
+          "id": "7ab6382e51c074fd",
+          "incumbent": 1,
+          "label": 1,
+          "original_change": "win",
+          "seed": 0,
+          "witness": "ever(!J & E)",
+          "word": "-.ABCDLO"
+        },
+        {
+          "category": "empirical",
+          "group": "69f4cc76b8fdd9fb",
+          "id": "7bca5481aaf548ec",
+          "incumbent": 1,
+          "label": 1,
+          "original_change": "win",
+          "seed": 0,
+          "witness": "ever(!J & E)",
+          "word": "-.ABCDLO"
+        },
+        {
+          "category": "empirical",
+          "group": "df497a99ad5f3e35",
+          "id": "85022338ef5c4520",
+          "incumbent": 0,
+          "label": 0,
+          "original_change": "win",
+          "seed": 1,
+          "witness": "ever(!J & E)",
+          "word": "-.D.D.ACDGK.ACDEGK.ACDEFGHK"
+        },
+        {
+          "category": "no_single_conjunction",
+          "group": "e44d35f602f83a4c",
+          "id": "897073dedcf5c027",
+          "incumbent": 0,
+          "label": 0,
+          "original_change": "win",
+          "seed": 1,
+          "witness": null,
+          "word": "-.DG.DG.D.ADJ"
+        },
+        {
+          "category": "preservation_only",
+          "group": "b21bc8972900015b",
+          "id": "898662e9b2368f87",
+          "incumbent": 0,
+          "label": 0,
+          "original_change": "win",
+          "seed": 1,
+          "witness": null,
+          "word": "-.D.DG.DG.D.DH.DGH.DGH"
+        },
+        {
+          "category": "no_single_conjunction",
+          "group": "e44d35f602f83a4c",
+          "id": "967eeec1d4db50de",
+          "incumbent": 0,
+          "label": 0,
+          "original_change": "win",
+          "seed": 1,
+          "witness": null,
+          "word": "-.DG.DG.D.ADJ"
+        },
+        {
+          "category": "preservation_only",
+          "group": "80833ab680077de6",
+          "id": "a54cfd339002eb1c",
+          "incumbent": 0,
+          "label": 1,
+          "original_change": "loss",
+          "seed": 1,
+          "witness": null,
+          "word": "-.D.ACDK"
+        },
+        {
+          "category": "empirical",
+          "group": "df497a99ad5f3e35",
+          "id": "a5c2ea67bca1c256",
+          "incumbent": 0,
+          "label": 1,
+          "original_change": "loss",
+          "seed": 1,
+          "witness": "ever(!J & E)",
+          "word": "-.D.D.D.ABCDJ.ACDEGHK.ACDEGHK.ACDEFGHK"
+        },
+        {
+          "category": "no_single_conjunction",
+          "group": "aa245dbf73791bea",
+          "id": "a6a0df514d4ddc9a",
+          "incumbent": 0,
+          "label": 0,
+          "original_change": "win",
+          "seed": 1,
+          "witness": null,
+          "word": "-.D.D.DG.DG"
+        },
+        {
+          "category": "empirical",
+          "group": "df497a99ad5f3e35",
+          "id": "a753aa8076902cb5",
+          "incumbent": 0,
+          "label": 1,
+          "original_change": "loss",
+          "seed": 1,
+          "witness": "ever(!J & E)",
+          "word": "-.D.D.D.ACDK.ACDEGHK.ACDEFGHK"
+        },
+        {
+          "category": "preservation_only",
+          "group": "aa245dbf73791bea",
+          "id": "ab9698a1a3eae702",
+          "incumbent": 0,
+          "label": 1,
+          "original_change": "loss",
+          "seed": 1,
+          "witness": null,
+          "word": "-.D.D.DG.DG.ABDHN"
+        },
+        {
+          "category": "no_single_conjunction",
+          "group": "e44d35f602f83a4c",
+          "id": "b088d6e3d65432f9",
+          "incumbent": 0,
+          "label": 0,
+          "original_change": "win",
+          "seed": 1,
+          "witness": null,
+          "word": "-.DG.DG.D.ADJ"
+        },
+        {
+          "category": "empirical",
+          "group": "df497a99ad5f3e35",
+          "id": "da317bbc1f196d86",
+          "incumbent": 0,
+          "label": 0,
+          "original_change": "win",
+          "seed": 1,
+          "witness": "ever(!J & E)",
+          "word": "-.D.D.ACDGK.ACDEGK.ACDEFGHK"
+        },
+        {
+          "category": "no_single_conjunction",
+          "group": "e44d35f602f83a4c",
+          "id": "da3572de998f17d6",
+          "incumbent": 0,
+          "label": 0,
+          "original_change": "win",
+          "seed": 1,
+          "witness": null,
+          "word": "-.DG.DG.D.ADJ"
+        },
+        {
+          "category": "no_single_conjunction",
+          "group": "e44d35f602f83a4c",
+          "id": "dc0bc176964e56a6",
+          "incumbent": 0,
+          "label": 0,
+          "original_change": "win",
+          "seed": 1,
+          "witness": null,
+          "word": "-.DG.DG.D.ADJ"
+        },
+        {
+          "category": "no_single_conjunction",
+          "group": "e44d35f602f83a4c",
+          "id": "ee005e8fb1e32b4a",
+          "incumbent": 0,
+          "label": 0,
+          "original_change": "win",
+          "seed": 1,
+          "witness": null,
+          "word": "-.DG.DG.D.ADJ"
+        },
+        {
+          "category": "no_single_conjunction",
+          "group": "e44d35f602f83a4c",
+          "id": "f95c6fc09b3dfe9f",
+          "incumbent": 0,
+          "label": 0,
+          "original_change": "win",
+          "seed": 1,
+          "witness": null,
+          "word": "-.DG.DG.D.ADJ"
+        },
+        {
+          "category": "no_single_conjunction",
+          "group": "e44d35f602f83a4c",
+          "id": "fbdda7bbc97c01f1",
+          "incumbent": 0,
+          "label": 0,
+          "original_change": "win",
+          "seed": 1,
+          "witness": null,
+          "word": "-.DG.DG.D.ADJ"
+        }
+      ],
+      "fold": 2,
+      "incumbent": "ever(!C & !O & E | !H & B & O | I)",
+      "model": "gpt-6.2-sol",
+      "oracle_one_rule_per_record": 25,
+      "preserving": 8507,
+      "searched": 12270,
+      "seed": "pair(!A & E | !G & !N & D | I)",
+      "suite": "dojo",
+      "witnesses": {
+        "ever(!J & E)": {
+          "corrected": {
+            "-.DG.DG.ABCDN.ADEJ": 0
+          },
+          "first_fresh_disagreement": "-.DI",
+          "fresh_validation_losses": 13,
+          "fresh_validation_wins": 29,
+          "fresh_win_id": "04da0c89fc8cf64e",
+          "rule": {
+            "mode": "ever",
+            "terms": [
+              [
+                "!J",
+                "E"
+              ]
+            ]
+          },
+          "validation_after": "11483/13199",
+          "validation_before": "11337/13199"
+        }
+      }
+    },
+    {
+      "active_outputs": 0,
+      "changed": 0,
+      "eligible": 190,
+      "eligible_digest": "35e461e8850e32b983b1b7c4118eb69a7496135e8b0dbea4152abb95d59dd691",
+      "fold": 3,
+      "incumbent": "ever(B & C)",
+      "model": "gpt-6-luna",
+      "preserving": 12270,
+      "searched": 12270,
+      "seed": "ever(B & C)",
+      "suite": "dojo"
+    },
+    {
+      "active_outputs": 1,
+      "changed": 7,
+      "eligible": 0,
+      "eligible_digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "examples": [
+        {
+          "category": "preservation_only",
+          "group": "4d85e3259657748a",
+          "id": "7c463d1e87e33def",
+          "incumbent": 1,
+          "label": 1,
+          "original_change": "win",
+          "seed": 0,
+          "witness": null,
+          "word": "-.ACDM.ACDEFM"
+        },
+        {
+          "category": "preservation_only",
+          "group": "a5946d17ccbcd485",
+          "id": "879030b5922de9f2",
+          "incumbent": 1,
+          "label": 0,
+          "original_change": "loss",
+          "seed": 0,
+          "witness": null,
+          "word": "-.DG.DG.DG.DG.ACDGHJ.ACDEFGHJ.ACDEFGHJ.ACDEFGHJ"
+        },
+        {
+          "category": "preservation_only",
+          "group": "a5946d17ccbcd485",
+          "id": "96fb6f195f660432",
+          "incumbent": 1,
+          "label": 0,
+          "original_change": "loss",
+          "seed": 0,
+          "witness": null,
+          "word": "-.DG.DG.DG.DG.ACDGHJ.ACDEFGHJ.ACDEFGHJ.ACDEFGHJ"
+        },
+        {
+          "category": "preservation_only",
+          "group": "a5946d17ccbcd485",
+          "id": "bab5a2a017c8ce4b",
+          "incumbent": 1,
+          "label": 0,
+          "original_change": "loss",
+          "seed": 0,
+          "witness": null,
+          "word": "-.DG.DG.DG.DG.DH.DH.DH.ACDGHJ.ACDEFGHJ.ACDEFGHJ.ACDEFGHJ"
+        },
+        {
+          "category": "preservation_only",
+          "group": "4d85e3259657748a",
+          "id": "c8dabf8e1f32b6bd",
+          "incumbent": 1,
+          "label": 1,
+          "original_change": "win",
+          "seed": 0,
+          "witness": null,
+          "word": "-.D.DI.DI.DI.ABCDHIJ.ACDEHIM"
+        },
+        {
+          "category": "preservation_only",
+          "group": "a5946d17ccbcd485",
+          "id": "fbf1d7f052534d85",
+          "incumbent": 1,
+          "label": 0,
+          "original_change": "loss",
+          "seed": 0,
+          "witness": null,
+          "word": "-.DG.DG.DG.DG.ACDGHJ.ACDEFGHJ.ACDEFGHJ.ACDEFGHJ"
+        },
+        {
+          "category": "preservation_only",
+          "group": "a5946d17ccbcd485",
+          "id": "fd05f3675375e3c9",
+          "incumbent": 1,
+          "label": 0,
+          "original_change": "loss",
+          "seed": 0,
+          "witness": null,
+          "word": "-.DG.DG.DG.ACDGJ.ACDEFGHJ.ACDEFGHJ.ACDEFGHJ"
+        }
+      ],
+      "fold": 3,
+      "incumbent": "ever(!H & B | !O & E | C & L)",
+      "model": "gpt-6.2-astra",
+      "oracle_one_rule_per_record": 0,
+      "preserving": 3375,
+      "searched": 12270,
+      "seed": "ever(!C & E | !H & B | C & L)",
+      "suite": "dojo",
+      "witnesses": {}
+    },
+    {
+      "active_outputs": 0,
+      "changed": 0,
+      "eligible": 0,
+      "eligible_digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "fold": 3,
+      "incumbent": "ever(!B & A & E | !H & B | A & C & L)",
+      "model": "gpt-6.2-sol",
+      "preserving": 12270,
+      "searched": 12270,
+      "seed": "ever(!B & A & E | !H & B | A & C & L)",
+      "suite": "dojo"
+    },
+    {
+      "active_outputs": 0,
+      "changed": 0,
+      "eligible": 36,
+      "eligible_digest": "6db5d0b7ccf888ec81bf0c71d0a05f6c6e5df5195b86a3c74a5ce417fd8d22ae",
+      "fold": 4,
+      "incumbent": "ever(A & B & C)",
+      "model": "gpt-6-luna",
+      "preserving": 12270,
+      "searched": 12270,
+      "seed": "ever(A & B & C)",
+      "suite": "dojo"
+    },
+    {
+      "active_outputs": 0,
+      "changed": 0,
+      "eligible": 0,
+      "eligible_digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "fold": 4,
+      "incumbent": "ever(!A & !H & E | !G & B | C & E & N)",
+      "model": "gpt-6.2-astra",
+      "preserving": 12270,
+      "searched": 12270,
+      "seed": "ever(!A & !H & E | !G & B | C & E & N)",
+      "suite": "dojo"
+    },
+    {
+      "active_outputs": 0,
+      "changed": 0,
+      "eligible": 0,
+      "eligible_digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "fold": 4,
+      "incumbent": "ever(!A & !H & E | !G & B | !M & C & F)",
+      "model": "gpt-6.2-sol",
+      "preserving": 12270,
+      "searched": 12270,
+      "seed": "ever(!A & !H & E | !G & B | !M & C & F)",
+      "suite": "dojo"
+    },
+    {
+      "active_outputs": 6,
+      "changed": 42,
+      "eligible": 34,
+      "eligible_digest": "7cf173f7892ffd0c10be301426605d5cd73bfe5d6a13508d4c9734edd20672b7",
+      "examples": [
+        {
+          "category": "empirical",
+          "group": "b9f216f1684c2a43",
+          "id": "011d3cf53e93328e",
+          "incumbent": 1,
+          "label": 0,
+          "original_change": "loss",
+          "seed": 0,
+          "witness": "ever(!L)",
+          "word": "BCL.BCDEFL.CEJL"
+        },
+        {
+          "category": "empirical",
+          "group": "700f9e8986d247be",
+          "id": "0652ebe9622e90bc",
+          "incumbent": 1,
+          "label": 0,
+          "original_change": "loss",
+          "seed": 0,
+          "witness": "ever(!B & !C)",
+          "word": "BN"
+        },
+        {
+          "category": "empirical",
+          "group": "87ff797ddefa06f0",
+          "id": "105d2bf837741018",
+          "incumbent": 1,
+          "label": 1,
+          "original_change": "win",
+          "seed": 0,
+          "witness": "ever(!B & !C)",
+          "word": "CFM.CDEFHMO"
+        },
+        {
+          "category": "no_single_conjunction",
+          "group": "c4866db15151bdd0",
+          "id": "166b8501ee460041",
+          "incumbent": 1,
+          "label": 0,
+          "original_change": "loss",
+          "seed": 0,
+          "witness": null,
+          "word": "FM.EFJN"
+        },
+        {
+          "category": "no_single_conjunction",
+          "group": "700f9e8986d247be",
+          "id": "1957e9d389a235d0",
+          "incumbent": 1,
+          "label": 0,
+          "original_change": "loss",
+          "seed": 0,
+          "witness": null,
+          "word": "N"
+        },
+        {
+          "category": "empirical",
+          "group": "ab91bddf33d04181",
+          "id": "1b2b48862faa630b",
+          "incumbent": 1,
+          "label": 1,
+          "original_change": "win",
+          "seed": 0,
+          "witness": "ever(!B & !D & !L)",
+          "word": "FL.ABEN.DEHJNO"
+        },
+        {
+          "category": "no_single_conjunction",
+          "group": "01f3577c4cd445d0",
+          "id": "214b0d1e0f349a4c",
+          "incumbent": 1,
+          "label": 1,
+          "original_change": "win",
+          "seed": 0,
+          "witness": null,
+          "word": "FM.ACDEFHJMO.ACEFHJLO.ACDEFHJLO"
+        },
+        {
+          "category": "empirical",
+          "group": "04ea873d161f5a7e",
+          "id": "22c4cee453210796",
+          "incumbent": 1,
+          "label": 0,
+          "original_change": "loss",
+          "seed": 0,
+          "witness": "ever(!L)",
+          "word": "FL.ACDEFL"
+        },
+        {
+          "category": "empirical",
+          "group": "21e41f5f01042f55",
+          "id": "26177181114db2e6",
+          "incumbent": 1,
+          "label": 0,
+          "original_change": "loss",
+          "seed": 0,
+          "witness": "ever(!B & !C)",
+          "word": "ACFM.ACDEFM.ABCEFN"
+        },
+        {
+          "category": "no_single_conjunction",
+          "group": "36c5d75728b3365c",
+          "id": "283c7a6bbabf7acf",
+          "incumbent": 1,
+          "label": 1,
+          "original_change": "win",
+          "seed": 0,
+          "witness": null,
+          "word": "M.DEM.CEHLO"
+        },
+        {
+          "category": "empirical",
+          "group": "b9f216f1684c2a43",
+          "id": "2cd112eaad521de5",
+          "incumbent": 1,
+          "label": 0,
+          "original_change": "loss",
+          "seed": 0,
+          "witness": "ever(!L)",
+          "word": "BFL.BDEFJL.ACEFJL"
+        },
+        {
+          "category": "empirical",
+          "group": "b447f87aa8ec5c2e",
+          "id": "2ed8e1d341542202",
+          "incumbent": 1,
+          "label": 0,
+          "original_change": "loss",
+          "seed": 0,
+          "witness": "ever(!L)",
+          "word": "CFL.ACDEFL"
+        },
+        {
+          "category": "preservation_only",
+          "group": "c4866db15151bdd0",
+          "id": "32fa02b8edae3d86",
+          "incumbent": 1,
+          "label": 0,
+          "original_change": "loss",
+          "seed": 0,
+          "witness": null,
+          "word": "FJM.CEFJN"
+        },
+        {
+          "category": "empirical",
+          "group": "b447f87aa8ec5c2e",
+          "id": "420baef34e3ea47e",
+          "incumbent": 1,
+          "label": 0,
+          "original_change": "loss",
+          "seed": 0,
+          "witness": "ever(!L)",
+          "word": "CFL.ACDEFL"
+        },
+        {
+          "category": "empirical",
+          "group": "b9f216f1684c2a43",
+          "id": "4711d032f38bc745",
+          "incumbent": 1,
+          "label": 0,
+          "original_change": "loss",
+          "seed": 0,
+          "witness": "ever(!L)",
+          "word": "FL.BCDEFJL.CEFJL"
+        },
+        {
+          "category": "preservation_only",
+          "group": "c4866db15151bdd0",
+          "id": "498837d7d6e7d542",
+          "incumbent": 1,
+          "label": 1,
+          "original_change": "win",
+          "seed": 0,
+          "witness": null,
+          "word": "FJM.EFHJMO.CEFHJNO"
+        },
+        {
+          "category": "preservation_only",
+          "group": "f23b8cc13bb1df92",
+          "id": "4bc8235d720b9b22",
+          "incumbent": 1,
+          "label": 1,
+          "original_change": "win",
+          "seed": 0,
+          "witness": null,
+          "word": "FHM.ADEFHMO.CEFHJLO"
+        },
+        {
+          "category": "preservation_only",
+          "group": "ab91bddf33d04181",
+          "id": "50d7fbf0d45cc1fe",
+          "incumbent": 1,
+          "label": 0,
+          "original_change": "loss",
+          "seed": 0,
+          "witness": null,
+          "word": "JN"
+        },
+        {
+          "category": "empirical",
+          "group": "e7be70369313f643",
+          "id": "7776070e1a583f84",
+          "incumbent": 1,
+          "label": 0,
+          "original_change": "loss",
+          "seed": 0,
+          "witness": "ever(!L)",
+          "word": "CFL.ACDEFL"
+        },
+        {
+          "category": "empirical",
+          "group": "b447f87aa8ec5c2e",
+          "id": "7ccd1faaeb909bec",
+          "incumbent": 1,
+          "label": 0,
+          "original_change": "loss",
+          "seed": 0,
+          "witness": "ever(!L)",
+          "word": "CFL.ACDEFL"
+        },
+        {
+          "category": "empirical",
+          "group": "173927d5a21448f6",
+          "id": "9872430b0bdd7681",
+          "incumbent": 1,
+          "label": 1,
+          "original_change": "win",
+          "seed": 0,
+          "witness": "ever(!B & !C)",
+          "word": "CFJM.ACEFJM.ACDEFHJMO"
+        },
+        {
+          "category": "preservation_only",
+          "group": "f23b8cc13bb1df92",
+          "id": "995ad5736643f6e5",
+          "incumbent": 1,
+          "label": 1,
+          "original_change": "win",
+          "seed": 0,
+          "witness": null,
+          "word": "CFHL.ACEFHM.EFHJMO"
+        },
+        {
+          "category": "preservation_only",
+          "group": "173927d5a21448f6",
+          "id": "9a960af535e7f5e0",
+          "incumbent": 1,
+          "label": 1,
+          "original_change": "win",
+          "seed": 0,
+          "witness": null,
+          "word": "FJM.ACDEFHJMO"
+        },
+        {
+          "category": "preservation_only",
+          "group": "173927d5a21448f6",
+          "id": "a02fc36fbbc650ca",
+          "incumbent": 1,
+          "label": 1,
+          "original_change": "win",
+          "seed": 0,
+          "witness": null,
+          "word": "FJM.ADEFHJMO"
+        },
+        {
+          "category": "no_single_conjunction",
+          "group": "258c3b557e34287f",
+          "id": "a1355ad6307e3144",
+          "incumbent": 1,
+          "label": 0,
+          "original_change": "loss",
+          "seed": 0,
+          "witness": null,
+          "word": "N"
+        },
+        {
+          "category": "empirical",
+          "group": "258c3b557e34287f",
+          "id": "af3c503f5b825b5e",
+          "incumbent": 1,
+          "label": 0,
+          "original_change": "loss",
+          "seed": 0,
+          "witness": "ever(!B & !C)",
+          "word": "BJN"
+        },
+        {
+          "category": "preservation_only",
+          "group": "ab91bddf33d04181",
+          "id": "b0d6861f565aed26",
+          "incumbent": 1,
+          "label": 1,
+          "original_change": "win",
+          "seed": 0,
+          "witness": null,
+          "word": "FL.EN"
+        },
+        {
+          "category": "empirical",
+          "group": "b447f87aa8ec5c2e",
+          "id": "b36471c5b859f8cb",
+          "incumbent": 1,
+          "label": 0,
+          "original_change": "loss",
+          "seed": 0,
+          "witness": "ever(!L)",
+          "word": "CFL.ACDEFL"
+        },
+        {
+          "category": "empirical",
+          "group": "258c3b557e34287f",
+          "id": "b6b58cb4555986ed",
+          "incumbent": 1,
+          "label": 1,
+          "original_change": "win",
+          "seed": 0,
+          "witness": "ever(!B & !C)",
+          "word": "CJN.CEFGJM"
+        },
+        {
+          "category": "empirical",
+          "group": "e7be70369313f643",
+          "id": "bc52d612c9c070e1",
+          "incumbent": 1,
+          "label": 0,
+          "original_change": "loss",
+          "seed": 0,
+          "witness": "ever(!L)",
+          "word": "FL.ACDEFL"
+        },
+        {
+          "category": "no_single_conjunction",
+          "group": "01f3577c4cd445d0",
+          "id": "bc7015b2bc481bb6",
+          "incumbent": 1,
+          "label": 1,
+          "original_change": "win",
+          "seed": 0,
+          "witness": null,
+          "word": "M.ACDEJM"
+        },
+        {
+          "category": "preservation_only",
+          "group": "1b19a077355f103f",
+          "id": "c1f54e4b726defdc",
+          "incumbent": 1,
+          "label": 0,
+          "original_change": "loss",
+          "seed": 0,
+          "witness": null,
+          "word": "JM.ACEJL.ACDEJL"
+        },
+        {
+          "category": "empirical",
+          "group": "b9f216f1684c2a43",
+          "id": "c3996cc5bc971104",
+          "incumbent": 1,
+          "label": 0,
+          "original_change": "loss",
+          "seed": 0,
+          "witness": "ever(!L)",
+          "word": "BFL.BDEFJL.ACEFJL"
+        },
+        {
+          "category": "no_single_conjunction",
+          "group": "1b19a077355f103f",
+          "id": "c8def0a5dc2cf1ed",
+          "incumbent": 1,
+          "label": 0,
+          "original_change": "loss",
+          "seed": 0,
+          "witness": null,
+          "word": "M.ACEL.CDEJL"
+        },
+        {
+          "category": "no_single_conjunction",
+          "group": "21e41f5f01042f55",
+          "id": "cd4fa78d6d8988c5",
+          "incumbent": 1,
+          "label": 0,
+          "original_change": "loss",
+          "seed": 0,
+          "witness": null,
+          "word": "FM.ACDEM.ACEFN"
+        },
+        {
+          "category": "empirical",
+          "group": "8277c17439bd8124",
+          "id": "d99af09d817177b3",
+          "incumbent": 1,
+          "label": 1,
+          "original_change": "win",
+          "seed": 0,
+          "witness": "ever(!B & !C)",
+          "word": "CFM.ABCDEFHMO"
+        },
+        {
+          "category": "empirical",
+          "group": "04ea873d161f5a7e",
+          "id": "d9ef5952f3193575",
+          "incumbent": 1,
+          "label": 0,
+          "original_change": "loss",
+          "seed": 0,
+          "witness": "ever(!L)",
+          "word": "FL.ACDEFL"
+        },
+        {
+          "category": "preservation_only",
+          "group": "ab91bddf33d04181",
+          "id": "da647c068d72f146",
+          "incumbent": 1,
+          "label": 1,
+          "original_change": "win",
+          "seed": 0,
+          "witness": null,
+          "word": "FL.EJN.DEHJNO"
+        },
+        {
+          "category": "empirical",
+          "group": "01f3577c4cd445d0",
+          "id": "ddf2b9a01037f07f",
+          "incumbent": 1,
+          "label": 1,
+          "original_change": "win",
+          "seed": 0,
+          "witness": "ever(!L)",
+          "word": "FL.ACDEFJL"
+        },
+        {
+          "category": "empirical",
+          "group": "e7be70369313f643",
+          "id": "e47da8f5e0afaa20",
+          "incumbent": 1,
+          "label": 0,
+          "original_change": "loss",
+          "seed": 0,
+          "witness": "ever(!L)",
+          "word": "FL.ACDEFL"
+        },
+        {
+          "category": "no_single_conjunction",
+          "group": "1b19a077355f103f",
+          "id": "f1c5a5fa9c663289",
+          "incumbent": 1,
+          "label": 0,
+          "original_change": "loss",
+          "seed": 0,
+          "witness": null,
+          "word": "M.ACEL.ACDEL"
+        },
+        {
+          "category": "empirical",
+          "group": "e7be70369313f643",
+          "id": "f4f53e719a63e28e",
+          "incumbent": 1,
+          "label": 0,
+          "original_change": "loss",
+          "seed": 0,
+          "witness": "ever(!L)",
+          "word": "CFL.ACDEFL"
+        }
+      ],
+      "fold": 0,
+      "incumbent": "ever(D & E | H & M & O | N)",
+      "model": "gpt-6-luna",
+      "oracle_one_rule_per_record": 22,
+      "preserving": 253,
+      "searched": 12270,
+      "seed": "pair(D & E | H & M & O)",
+      "suite": "tau",
+      "witnesses": {
+        "ever(!B & !C)": {
+          "corrected": {
+            "BFHN.ABCEFHJM.CEFHJM": 0,
+            "CFGN.CEFM.CDEFGN": 0,
+            "CFHM.ACDEFHM.CEHM": 0,
+            "CFJM.ACDEFJM": 0,
+            "CFM.CDEFJM.ACEFJM": 0,
+            "FHM.CEFHM": 1,
+            "FL": 1,
+            "FM": 1,
+            "FM.CEFM.EFJM": 1,
+            "L": 1,
+            "M": 1
+          },
+          "first_fresh_disagreement": "JL",
+          "fresh_validation_losses": 13,
+          "fresh_validation_wins": 21,
+          "fresh_win_id": "251e123eb8c59082",
+          "rule": {
+            "mode": "ever",
+            "terms": [
+              [
+                "!B",
+                "!C"
+              ]
+            ]
+          },
+          "validation_after": "125/188",
+          "validation_before": "268/423"
+        },
+        "ever(!B & !D & !L)": {
+          "corrected": {
+            "CFJM.CEFJM.CEFJM": 1,
+            "FHM.CEFHM": 1,
+            "FL.ACDEFL": 0,
+            "FL.BDEFHLO": 0,
+            "FM": 1,
+            "FM.CEFM.EFJM": 1,
+            "M": 1
+          },
+          "first_fresh_disagreement": "CFHJM.ACEFHJM",
+          "fresh_validation_losses": 13,
+          "fresh_validation_wins": 20,
+          "fresh_win_id": "268c8433fac95a7f",
+          "rule": {
+            "mode": "ever",
+            "terms": [
+              [
+                "!B",
+                "!D",
+                "!L"
+              ]
+            ]
+          },
+          "validation_after": "3443/5076",
+          "validation_before": "268/423"
+        },
+        "ever(!L)": {
+          "corrected": {
+            "CFJM.CEFJM.CEFJM": 1,
+            "FHM.CEFHM": 1,
+            "FL.ACDEFL": 0,
+            "FL.BDEFHLO": 0,
+            "FM": 1,
+            "FM.CEFM.EFJM": 1,
+            "M": 1
+          },
+          "first_fresh_disagreement": "CFHJM.ACEFHJM",
+          "fresh_validation_losses": 13,
+          "fresh_validation_wins": 17,
+          "fresh_win_id": "268c8433fac95a7f",
+          "rule": {
+            "mode": "ever",
+            "terms": [
+              [
+                "!L"
+              ]
+            ]
+          },
+          "validation_after": "1651/2538",
+          "validation_before": "268/423"
+        }
+      }
+    },
+    {
+      "active_outputs": 4,
+      "changed": 12,
+      "eligible": 77,
+      "eligible_digest": "5058fdcae9940e87835860b68d6420753afe81af51215b3c59930b66bd6f3ac5",
+      "examples": [
+        {
+          "category": "preservation_only",
+          "group": "323fc7342d782e46",
+          "id": "2141856cd81f55b3",
+          "incumbent": 0,
+          "label": 0,
+          "original_change": "win",
+          "seed": 1,
+          "witness": null,
+          "word": "CFJL"
+        },
+        {
+          "category": "no_single_conjunction",
+          "group": "849e360d7ca14c82",
+          "id": "3566b68082691427",
+          "incumbent": 0,
+          "label": 1,
+          "original_change": "loss",
+          "seed": 1,
+          "witness": null,
+          "word": "M.ACEJM"
+        },
+        {
+          "category": "no_single_conjunction",
+          "group": "849e360d7ca14c82",
+          "id": "3b32ea883571cd35",
+          "incumbent": 0,
+          "label": 1,
+          "original_change": "loss",
+          "seed": 1,
+          "witness": null,
+          "word": "M.ACEM"
+        },
+        {
+          "category": "no_single_conjunction",
+          "group": "849e360d7ca14c82",
+          "id": "6ce5417193e13773",
+          "incumbent": 0,
+          "label": 1,
+          "original_change": "loss",
+          "seed": 1,
+          "witness": null,
+          "word": "M.ACEM"
+        },
+        {
+          "category": "no_single_conjunction",
+          "group": "36c5d75728b3365c",
+          "id": "70a80d795698595a",
+          "incumbent": 0,
+          "label": 0,
+          "original_change": "win",
+          "seed": 1,
+          "witness": null,
+          "word": "M"
+        },
+        {
+          "category": "no_single_conjunction",
+          "group": "ca63894fbcf7a0e8",
+          "id": "7b75ec1800b140a9",
+          "incumbent": 0,
+          "label": 0,
+          "original_change": "win",
+          "seed": 1,
+          "witness": null,
+          "word": "M"
+        },
+        {
+          "category": "preservation_only",
+          "group": "323fc7342d782e46",
+          "id": "7f30434f421c3f49",
+          "incumbent": 0,
+          "label": 0,
+          "original_change": "win",
+          "seed": 1,
+          "witness": null,
+          "word": "FJL"
+        },
+        {
+          "category": "preservation_only",
+          "group": "323fc7342d782e46",
+          "id": "8b638568cbec9666",
+          "incumbent": 0,
+          "label": 0,
+          "original_change": "win",
+          "seed": 1,
+          "witness": null,
+          "word": "CFJL"
+        },
+        {
+          "category": "empirical",
+          "group": "ab91bddf33d04181",
+          "id": "b0d6861f565aed26",
+          "incumbent": 1,
+          "label": 1,
+          "original_change": "win",
+          "seed": 0,
+          "witness": "ever(H)",
+          "word": "FL.EN"
+        },
+        {
+          "category": "preservation_only",
+          "group": "f23b8cc13bb1df92",
+          "id": "b65120b8b74a179f",
+          "incumbent": 1,
+          "label": 0,
+          "original_change": "loss",
+          "seed": 0,
+          "witness": null,
+          "word": "FHL.CEFHJM"
+        },
+        {
+          "category": "no_single_conjunction",
+          "group": "849e360d7ca14c82",
+          "id": "b8375d552c287cd0",
+          "incumbent": 0,
+          "label": 0,
+          "original_change": "win",
+          "seed": 1,
+          "witness": null,
+          "word": "M"
+        },
+        {
+          "category": "no_single_conjunction",
+          "group": "01f3577c4cd445d0",
+          "id": "bc7015b2bc481bb6",
+          "incumbent": 0,
+          "label": 1,
+          "original_change": "loss",
+          "seed": 1,
+          "witness": null,
+          "word": "M.ACDEJM"
+        }
+      ],
+      "fold": 0,
+      "incumbent": "ever(!B & E & H | !F & !H & !M | D & J & L)",
+      "model": "gpt-6.2-astra",
+      "oracle_one_rule_per_record": 1,
+      "preserving": 475,
+      "searched": 12270,
+      "seed": "ever(!B & J & L | !B & O | !E & !F & !H)",
+      "suite": "tau",
+      "witnesses": {
+        "ever(H)": {
+          "corrected": {
+            "L": 0,
+            "N": 0
+          },
+          "first_fresh_disagreement": "FM.ABDEFHMO.ABCDEFHMO",
+          "fresh_validation_losses": 8,
+          "fresh_validation_wins": 10,
+          "fresh_win_id": "0391f8c915d1558a",
+          "rule": {
+            "mode": "ever",
+            "terms": [
+              [
+                "H"
+              ]
+            ]
+          },
+          "validation_after": "1891/2538",
+          "validation_before": "892/1269"
+        }
+      }
+    },
+    {
+      "active_outputs": 0,
+      "changed": 0,
+      "eligible": 143,
+      "eligible_digest": "309bf3e67e59e9c1ee26af8b3b8f73a01e43c3bd12826059f5fcf65965d80f80",
+      "fold": 0,
+      "incumbent": "pair(!A & !B & !D | !B & O | D & J & L)",
+      "model": "gpt-6.2-sol",
+      "preserving": 12270,
+      "searched": 12270,
+      "seed": "pair(!A & !B & !D | !B & O | D & J & L)",
+      "suite": "tau"
+    },
+    {
+      "active_outputs": 0,
+      "changed": 0,
+      "eligible": 1058,
+      "eligible_digest": "bd1cf11ebdceba426c1604606bb8115ea469d2f76b3667228d38d80091b392b0",
+      "fold": 1,
+      "incumbent": "pair(H & M | L | N)",
+      "model": "gpt-6-luna",
+      "preserving": 12270,
+      "searched": 12270,
+      "seed": "pair(H & M | L | N)",
+      "suite": "tau"
+    },
+    {
+      "active_outputs": 0,
+      "changed": 0,
+      "eligible": 924,
+      "eligible_digest": "5fdc10f0236d5d7ac0b3bea455f95dbf8d960928e24f4b4765785530a89ee7c5",
+      "fold": 1,
+      "incumbent": "ever(!B & !F & !M | A & J | D & O)",
+      "model": "gpt-6.2-astra",
+      "preserving": 12270,
+      "searched": 12270,
+      "seed": "ever(!B & !F & !M | A & J | D & O)",
+      "suite": "tau"
+    },
+    {
+      "active_outputs": 0,
+      "changed": 0,
+      "eligible": 596,
+      "eligible_digest": "0bdcf332fd1591d2b318c17feff3bf97b759f5a216f54cbb90ca9e7d5106d70e",
+      "fold": 1,
+      "incumbent": "ever(!B & !F & !M | !H & A & J | D & O)",
+      "model": "gpt-6.2-sol",
+      "preserving": 12270,
+      "searched": 12270,
+      "seed": "ever(!B & !F & !M | !H & A & J | D & O)",
+      "suite": "tau"
+    },
+    {
+      "active_outputs": 0,
+      "changed": 0,
+      "eligible": 128,
+      "eligible_digest": "d89c1b98be33121180ca0d04945fc85d4d05803f184239a9b44669accfd7009d",
+      "fold": 2,
+      "incumbent": "ever(H & L | J & N | O)",
+      "model": "gpt-6-luna",
+      "preserving": 12270,
+      "searched": 12270,
+      "seed": "ever(H & L | J & N | O)",
+      "suite": "tau"
+    },
+    {
+      "active_outputs": 0,
+      "changed": 0,
+      "eligible": 38,
+      "eligible_digest": "569696a446abebebcee086d5f93cb4d85acdcc512c2d1005a89f015c80f0811e",
+      "fold": 2,
+      "incumbent": "ever(!B & H & L | !E & C & J | O)",
+      "model": "gpt-6.2-astra",
+      "preserving": 12270,
+      "searched": 12270,
+      "seed": "ever(!B & H & L | !E & C & J | O)",
+      "suite": "tau"
+    },
+    {
+      "active_outputs": 0,
+      "changed": 0,
+      "eligible": 207,
+      "eligible_digest": "52c5e8b4bb7c7149e33dc7a2a11555e5242bebcd85e20e5b66a96d30ab43ab6f",
+      "fold": 2,
+      "incumbent": "ever(!B & H & L | !E & C & J | C & O)",
+      "model": "gpt-6.2-sol",
+      "preserving": 12270,
+      "searched": 12270,
+      "seed": "ever(!B & H & L | !E & C & J | C & O)",
+      "suite": "tau"
+    },
+    {
+      "active_outputs": 0,
+      "changed": 0,
+      "eligible": 1106,
+      "eligible_digest": "bea24b53329808d3c4e97a161301e9e87d0f74a0650bca052295cf377b164e5a",
+      "fold": 3,
+      "incumbent": "ever(E & N | H & J)",
+      "model": "gpt-6-luna",
+      "preserving": 12270,
+      "searched": 12270,
+      "seed": "ever(E & N | H & J)",
+      "suite": "tau"
+    },
+    {
+      "active_outputs": 0,
+      "changed": 0,
+      "eligible": 871,
+      "eligible_digest": "976ab5452c90fe8f18d2308777911e699504987e1d6c2199aefd44aecf5e391d",
+      "fold": 3,
+      "incumbent": "ever(!D & E & F | !F & A & M | O)",
+      "model": "gpt-6.2-astra",
+      "preserving": 12270,
+      "searched": 12270,
+      "seed": "ever(!D & E & F | !F & A & M | O)",
+      "suite": "tau"
+    },
+    {
+      "active_outputs": 0,
+      "changed": 0,
+      "eligible": 1346,
+      "eligible_digest": "dae112d39e6c966986ab924e1538f87798dc88e50916c91b292b0217de9d0692",
+      "fold": 3,
+      "incumbent": "ever(!D & E & F | !F & !L & E | O)",
+      "model": "gpt-6.2-sol",
+      "preserving": 12270,
+      "searched": 12270,
+      "seed": "ever(!D & E & F | !F & !L & E | O)",
+      "suite": "tau"
+    },
+    {
+      "active_outputs": 0,
+      "changed": 0,
+      "eligible": 363,
+      "eligible_digest": "b88d3f97e6f595e0182c98b7961629a92ae604cac67f89126ff72faf8d832f5d",
+      "fold": 4,
+      "incumbent": "ever(H & M)",
+      "model": "gpt-6-luna",
+      "preserving": 12270,
+      "searched": 12270,
+      "seed": "ever(H & M)",
+      "suite": "tau"
+    },
+    {
+      "active_outputs": 1,
+      "changed": 6,
+      "eligible": 184,
+      "eligible_digest": "2d1570e69d3a5156ad0d713eed2c599778d538a21310d070b76b08cd8d20c7cf",
+      "examples": [
+        {
+          "category": "empirical",
+          "group": "20800828e0150a60",
+          "id": "0d2e4250273bc2d6",
+          "incumbent": 0,
+          "label": 1,
+          "original_change": "loss",
+          "seed": 1,
+          "witness": "ever(E & J)",
+          "word": "FL.ACDEFJL.ACDEFJL.ACEFJL"
+        },
+        {
+          "category": "empirical",
+          "group": "f5caeb015e093baf",
+          "id": "3caa0214c4a835c8",
+          "incumbent": 0,
+          "label": 1,
+          "original_change": "loss",
+          "seed": 1,
+          "witness": "ever(E & J)",
+          "word": "CFJL.ACDEFJL"
+        },
+        {
+          "category": "empirical",
+          "group": "f5caeb015e093baf",
+          "id": "490942880b657b0e",
+          "incumbent": 0,
+          "label": 1,
+          "original_change": "loss",
+          "seed": 1,
+          "witness": "ever(E & J)",
+          "word": "CFJL.ACDEFJL"
+        },
+        {
+          "category": "empirical",
+          "group": "20800828e0150a60",
+          "id": "5d1abc3cdb2e329b",
+          "incumbent": 0,
+          "label": 1,
+          "original_change": "loss",
+          "seed": 1,
+          "witness": "ever(E & J)",
+          "word": "BCFL.ABCDEFL.ABCDEFJL.ABCEFJL"
+        },
+        {
+          "category": "no_single_conjunction",
+          "group": "1f24198029880f44",
+          "id": "8a8e857c5af716de",
+          "incumbent": 0,
+          "label": 1,
+          "original_change": "loss",
+          "seed": 1,
+          "witness": null,
+          "word": "FL.ACDEFL"
+        },
+        {
+          "category": "empirical",
+          "group": "f5caeb015e093baf",
+          "id": "94d6830d5ef3112c",
+          "incumbent": 0,
+          "label": 1,
+          "original_change": "loss",
+          "seed": 1,
+          "witness": "ever(E & J)",
+          "word": "FJL.ACDEFJL"
+        }
+      ],
+      "fold": 4,
+      "incumbent": "ever(!A & E & L | !L & B | E & H)",
+      "model": "gpt-6.2-astra",
+      "oracle_one_rule_per_record": 5,
+      "preserving": 10889,
+      "searched": 12270,
+      "seed": "ever(!L & B | E & F & L | E & H)",
+      "suite": "tau",
+      "witnesses": {
+        "ever(E & J)": {
+          "corrected": {
+            "CFJM.CEFJM.CEFJM": 1,
+            "CFM.ACEFM.CDEFM.ACDEFJM": 1,
+            "FM.EFM.EFJM": 1
+          },
+          "first_fresh_disagreement": "BN",
+          "fresh_validation_losses": 8,
+          "fresh_validation_wins": 8,
+          "fresh_win_id": "0652ebe9622e90bc",
+          "rule": {
+            "mode": "ever",
+            "terms": [
+              [
+                "E",
+                "J"
+              ]
+            ]
+          },
+          "validation_after": "3191/4524",
+          "validation_before": "1571/2262"
+        }
+      }
+    },
+    {
+      "active_outputs": 0,
+      "changed": 0,
+      "eligible": 129,
+      "eligible_digest": "e678cfa8797bdcbaaa5a13fe1d55a3cc44bc1941368cf37fb8e64dd444d97f67",
+      "fold": 4,
+      "incumbent": "ever(!A & E & F | !L & B | E & H)",
+      "model": "gpt-6.2-sol",
+      "preserving": 12270,
+      "searched": 12270,
+      "seed": "ever(!A & E & F | !L & B | E & H)",
+      "suite": "tau"
+    }
+  ]
+}

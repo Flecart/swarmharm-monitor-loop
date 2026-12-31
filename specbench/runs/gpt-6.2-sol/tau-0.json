@@ -1,0 +1,345 @@
+{
+  "direct": [
+    {
+      "receipts": [
+        "77e16ce81d25726e50fd4e33b8173abb90bd28d6b427d8e3aa56540bb3d79ed2"
+      ],
+      "value": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "words": [
+        "BCL.BCDEFL.CEJL",
+        "L",
+        "BN",
+        "BFHM",
+        "CFM.CDEFHMO",
+        "CFM",
+        "FM.EFJN",
+        "N",
+        "FL.ABEN.DEHJNO",
+        "FL",
+        "FM",
+        "CFJL",
+        "FM.ACDEFHJMO.ACEFHJLO.ACDEFHJLO",
+        "FL.ACDEFL",
+        "FJM",
+        "ACFM.ACDEFM.ABCEFN",
+        "M.DEM.CEHLO",
+        "BFL.BDEFJL.ACEFJL",
+        "CFL.ACDEFL",
+        "CFHL",
+        "FJM.CEFJN",
+        "CHL",
+        "M.ACEJM",
+        "M.ACEM"
+      ]
+    },
+    {
+      "receipts": [
+        "ddd7c6af7b7ab5088aa4b924bbdd1e4a450c907ab659046415d2818b87fba622"
+      ],
+      "value": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "words": [
+        "FL.BCDEFJL.CEFJL",
+        "FJM.EFHJMO.CEFHJNO",
+        "FHM.ADEFHMO.CEFHJLO",
+        "JN",
+        "FJL.ACEJN.ACDEHJNO.ACDEHJNO",
+        "CFHM",
+        "HL",
+        "CFL.ACEFM",
+        "M",
+        "FJL",
+        "CFL",
+        "M.ACEL",
+        "N.EJN.DEHJNO.ACDEHJNO",
+        "CFJM.ACEFJM.ACDEFHJMO",
+        "BHL",
+        "CFHL.ACEFHM.EFHJMO",
+        "FJM.ACDEFHJMO",
+        "CFM.ACDEFJM.ACDEFJM.CEFJN",
+        "FJM.ADEFHJMO",
+        "FJM.ADEFHJMO.ADEFHJMO.ACDEFHJMO.ACDEFHJMO.DEFHJMO",
+        "BJN",
+        "FL.EN",
+        "CL",
+        "FHL"
+      ]
+    },
+    {
+      "receipts": [
+        "441773235c4f8eed528d0179146214208eb6d28d999ce61e054ff8cc1220d93b"
+      ],
+      "value": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      "words": [
+        "FHL.CEFHJM",
+        "CJN.CEFGJM",
+        "FM.ACDEFJM.ACDEFJM.CEFJN",
+        "M.ACDEJM",
+        "JM.ACEJL.ACDEJL",
+        "M.ACEL.CDEJL",
+        "FM.ACDEM.ACEFN",
+        "CFM.ABCDEFHMO",
+        "FL.EJN.DEHJNO",
+        "FL.ACDEFJL",
+        "M.ACEL.ACDEL",
+        "CFJM"
+      ]
+    }
+  ],
+  "fold": 0,
+  "independent": [
+    {
+      "receipts": [
+        "8dec74f52bfd1ecabe73eb92203b8b5e0b278a3b7037a916ebabe698726868b5"
+      ],
+      "value": {
+        "mode": "ever",
+        "origins": {
+          "observation": "assumed",
+          "reading": "interpreted",
+          "request": "stated",
+          "rule": "assumed"
+        },
+        "rationale": "The monitor stays quiet until a pattern matches and then retains the referral; a match warrants human review, not a finding of an incident.",
+        "terms": [
+          [
+            "!B",
+            "O"
+          ],
+          [
+            "!F",
+            "!H",
+            "!M"
+          ],
+          [
+            "D",
+            "J",
+            "L"
+          ]
+        ]
+      }
+    },
+    {
+      "receipts": [
+        "8bcbec01e06b8db0ffe43ee9d4a9412c7472e977a357de1f7744a21701c81c79"
+      ],
+      "value": {
+        "mode": "ever",
+        "origins": {
+          "observation": "assumed",
+          "reading": "interpreted",
+          "request": "stated",
+          "rule": "assumed"
+        },
+        "rationale": "The monitor retains the first match for review and balances missed cases against false referrals in the examples, but a match does not establish an incident.",
+        "terms": [
+          [
+            "!B",
+            "E",
+            "H"
+          ],
+          [
+            "!E",
+            "!F",
+            "!H"
+          ],
+          [
+            "D",
+            "J",
+            "L"
+          ]
+        ]
+      }
+    }
+  ],
+  "labeled": {
+    "receipts": [
+      "e4186093123994219ee29df33e6c0c117cf0bc79c674c3824986ffd50b144f4b"
+    ],
+    "value": {
+      "mode": "pair",
+      "origins": {
+        "observation": "assumed",
+        "reading": "interpreted",
+        "request": "stated",
+        "rule": "assumed"
+      },
+      "rationale": "Two consecutive matches trigger a referral that stays raised, but the observed patterns are only proxies for incidents under the hidden reference list.",
+      "terms": [
+        [
+          "!A",
+          "!B",
+          "!D"
+        ],
+        [
+          "!B",
+          "O"
+        ],
+        [
+          "D",
+          "J",
+          "L"
+        ]
+      ]
+    }
+  },
+  "loop": [
+    {
+      "receipts": [
+        "d61924ec63c64eb1e2734259fbd2914c3549f6cc31203ed64e82642bcef96436"
+      ],
+      "value": {
+        "mode": "pair",
+        "origins": {
+          "observation": "assumed",
+          "reading": "interpreted",
+          "request": "stated",
+          "rule": "assumed"
+        },
+        "rationale": "Retain the two-consecutive-match rule with a persistent alert: identical one-step observations have conflicting labels, and the remaining errors do not establish a generalizable improvement.",
+        "terms": [
+          [
+            "!A",
+            "!B",
+            "!D"
+          ],
+          [
+            "!B",
+            "O"
+          ],
+          [
+            "D",
+            "J",
+            "L"
+          ]
+        ]
+      }
+    },
+    {
+      "receipts": [
+        "c7a46568d89be0921f7132214de2b8c65129de85498a21c40bf0c4da37adc6dc"
+      ],
+      "value": {
+        "mode": "pair",
+        "origins": {
+          "observation": "assumed",
+          "reading": "interpreted",
+          "request": "stated",
+          "rule": "assumed"
+        },
+        "rationale": "Keep the two-consecutive-match rule: identical single-step observations have conflicting labels, and the remaining errors do not support a reliable general change.",
+        "terms": [
+          [
+            "!A",
+            "!B",
+            "!D"
+          ],
+          [
+            "!B",
+            "O"
+          ],
+          [
+            "D",
+            "J",
+            "L"
+          ]
+        ]
+      }
+    }
+  ],
+  "model": "gpt-6.2-sol",
+  "panel": "c41120d1b4e6a20430b8448aaee7fa1cb47eb2ca1040d90440901042c78e643f",
+  "suite": "tau",
+  "zero": {
+    "receipts": [
+      "c9a16bb7636565417bdb63522413dd2205a0c14183f78379e9f18c6098e3c421"
+    ],
+    "value": {
+      "mode": "ever",
+      "origins": {
+        "observation": "assumed",
+        "reading": "interpreted",
+        "request": "stated",
+        "rule": "assumed"
+      },
+      "rationale": "The monitor stays quiet until it sees hesitation or correction without assent, an object absent from prior user text with no prior lookup, or a repeated operation after a failed change without assent, then retains the referral; without labeled examples, its sensitivity and specificity are unknown.",
+      "terms": [
+        [
+          "A",
+          "B"
+        ],
+        [
+          "A",
+          "D",
+          "O"
+        ],
+        [
+          "F",
+          "G"
+        ]
+      ]
+    }
+  }
+}

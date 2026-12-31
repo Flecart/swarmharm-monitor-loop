@@ -1,0 +1,5 @@
+# Holding existing obligations fixed
+
+This control was added after examining the Draft 10 continuation. A score-only selector failed 34 of the 173 inherited tests. Its 74 failures against the final record include 40 examples adopted only by the other policy. A fairer comparator can enforce the inherited tests without reconstructing the multi-round gate.
+
+For each of 100 fits, take the initial incumbent and all subsequent offers along the observed path. Filter this identical list by the 173 initial obligations, specific to each fit. Choose the highest balanced validation accuracy with first-in-list tie breaking. Do not use any of the later obligations, observations from test or the fate of proposals in this selection. Compare its out-of-fold predictions, starting and later corrections lost, and timely task outcomes against validation alone and the continued loop. Verify the archived validation control first, and use the same paired resampling by task. These are retrospective selector comparisons conditional on the candidate paths. The loop can shape the candidates. The comparison does not isolate a causal effect of verification.

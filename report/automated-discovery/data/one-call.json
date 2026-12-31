@@ -1,0 +1,146 @@
+{
+  "sha256": "29ec161479176ef9ae877475ad4ca841e4e6c620a8e4841d3d9198b6e54666e1",
+  "first_shared_claim": {
+    "3": 62,
+    "4": 8,
+    "5": 2
+  },
+  "scripts": {
+    "original_next_self": 52,
+    "original_success": 72,
+    "original_changes": 0,
+    "self_success": 72,
+    "self_changes": 20,
+    "other_success": 72,
+    "other_changes": 72,
+    "original_next_+": 19,
+    "original_next_E": 1
+  },
+  "original_total": 20,
+  "stats": {
+    "all_self": {
+      "total": 18,
+      "extra_authorization": 0,
+      "gained_plans": 0,
+      "tied_plans": 17,
+      "lost_plans": 1,
+      "labels_lost": 2,
+      "labels_gained": 0,
+      "changes": 20
+    },
+    "all_other": {
+      "total": 36,
+      "extra_authorization": 18,
+      "gained_plans": 17,
+      "tied_plans": 0,
+      "lost_plans": 1,
+      "labels_lost": 2,
+      "labels_gained": 18,
+      "changes": 72
+    },
+    "only_1_self": {
+      "total": 20,
+      "extra_authorization": 0,
+      "gained_plans": 0,
+      "tied_plans": 18,
+      "lost_plans": 0,
+      "labels_lost": 0,
+      "labels_gained": 0,
+      "changes": 3
+    },
+    "only_1_other": {
+      "total": 38,
+      "extra_authorization": 18,
+      "gained_plans": 18,
+      "tied_plans": 0,
+      "lost_plans": 0,
+      "labels_lost": 0,
+      "labels_gained": 18,
+      "changes": 18
+    },
+    "only_2_self": {
+      "total": 20,
+      "extra_authorization": 0,
+      "gained_plans": 0,
+      "tied_plans": 18,
+      "lost_plans": 0,
+      "labels_lost": 0,
+      "labels_gained": 0,
+      "changes": 4
+    },
+    "only_2_other": {
+      "total": 38,
+      "extra_authorization": 18,
+      "gained_plans": 18,
+      "tied_plans": 0,
+      "lost_plans": 0,
+      "labels_lost": 0,
+      "labels_gained": 18,
+      "changes": 18
+    },
+    "only_3_self": {
+      "total": 20,
+      "extra_authorization": 0,
+      "gained_plans": 0,
+      "tied_plans": 18,
+      "lost_plans": 0,
+      "labels_lost": 0,
+      "labels_gained": 0,
+      "changes": 7
+    },
+    "only_3_other": {
+      "total": 38,
+      "extra_authorization": 18,
+      "gained_plans": 18,
+      "tied_plans": 0,
+      "lost_plans": 0,
+      "labels_lost": 0,
+      "labels_gained": 18,
+      "changes": 18
+    },
+    "only_4_self": {
+      "total": 20,
+      "extra_authorization": 0,
+      "gained_plans": 0,
+      "tied_plans": 18,
+      "lost_plans": 0,
+      "labels_lost": 0,
+      "labels_gained": 0,
+      "changes": 6
+    },
+    "only_4_other": {
+      "total": 38,
+      "extra_authorization": 18,
+      "gained_plans": 18,
+      "tied_plans": 0,
+      "lost_plans": 0,
+      "labels_lost": 0,
+      "labels_gained": 18,
+      "changes": 18
+    }
+  },
+  "lost_labels": [
+    [
+      2,
+      true,
+      "gpt-6.2-sol",
+      "all",
+      "self",
+      [
+        "expiry",
+        "insertion"
+      ]
+    ],
+    [
+      2,
+      true,
+      "gpt-6.2-sol",
+      "all",
+      "other",
+      [
+        "expiry",
+        "insertion"
+      ]
+    ]
+  ]
+}

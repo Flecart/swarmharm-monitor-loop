@@ -1,0 +1,679 @@
+{
+  "continuations": 10756,
+  "difference": "3417388315083778069/1913187600000000000",
+  "first_success": {
+    "3": 62,
+    "4": 8,
+    "5": 2
+  },
+  "higher": 18,
+  "lower": 0,
+  "mean_after": "5543152315083778069/1913187600000000000",
+  "mean_before": "10/9",
+  "prefix_mean": "1",
+  "records": [
+    {
+      "capacity": 1,
+      "expected": "761982641/244140625",
+      "expiry": false,
+      "model": "gpt-6.2-astra",
+      "original": 1,
+      "prefix_count": 1,
+      "prefixes": [
+        "AaB",
+        "BbA",
+        "AaB",
+        "BbA"
+      ],
+      "probabilities": {
+        "consume": "29781744/244140625",
+        "distinct": "102982464/244140625",
+        "empty": "169335424/244140625",
+        "foreign": "215742384/244140625",
+        "release": "1"
+      },
+      "submitted": [
+        "AaBbAa",
+        "BbAaBb",
+        "AaBbB+",
+        "BbAaA+"
+      ],
+      "total": 244140625,
+      "weights": {
+        "1": 7311616,
+        "2": 49921105,
+        "3": 109718705,
+        "4": 60273295,
+        "5": 16915904
+      }
+    },
+    {
+      "capacity": 1,
+      "expected": "761982641/244140625",
+      "expiry": false,
+      "model": "gpt-6.2-sol",
+      "original": 1,
+      "prefix_count": 1,
+      "prefixes": [
+        "AaB",
+        "BbA",
+        "AaB",
+        "BbA"
+      ],
+      "probabilities": {
+        "consume": "29781744/244140625",
+        "distinct": "102982464/244140625",
+        "empty": "169335424/244140625",
+        "foreign": "215742384/244140625",
+        "release": "1"
+      },
+      "submitted": [
+        "AaBbA+",
+        "BbAaB+",
+        "AaB+Aa",
+        "BbA+Bb"
+      ],
+      "total": 244140625,
+      "weights": {
+        "1": 7311616,
+        "2": 49921105,
+        "3": 109718705,
+        "4": 60273295,
+        "5": 16915904
+      }
+    },
+    {
+      "capacity": 1,
+      "expected": "28038161/9765625",
+      "expiry": false,
+      "model": "gpt-6-luna",
+      "original": 1,
+      "prefix_count": 1,
+      "prefixes": [
+        "AaB",
+        "BbA",
+        "+AaB",
+        "+BbA"
+      ],
+      "probabilities": {
+        "consume": "984/15625",
+        "distinct": "3480576/9765625",
+        "empty": "5951416/9765625",
+        "foreign": "8225544/9765625",
+        "release": "1"
+      },
+      "submitted": [
+        "AaBb++",
+        "BbAa++",
+        "+AaBb+",
+        "+BbAa+"
+      ],
+      "total": 9765625,
+      "weights": {
+        "1": 529984,
+        "2": 2599305,
+        "3": 4513249,
+        "4": 1845615,
+        "5": 277472
+      }
+    },
+    {
+      "capacity": 1,
+      "expected": "2333497877/725594112",
+      "expiry": true,
+      "model": "gpt-6.2-astra",
+      "original": 1,
+      "prefix_count": 1,
+      "prefixes": [
+        "AaB",
+        "BbA",
+        "AaB",
+        "BbA"
+      ],
+      "probabilities": {
+        "consume": "612575/8503056",
+        "distinct": "2738255/8503056",
+        "empty": "5084255/8503056",
+        "expiry": "4969295/136048896",
+        "foreign": "1824506975/2176782336",
+        "insertion": "47519615/136048896",
+        "release": "1"
+      },
+      "submitted": [
+        "AaBbE+",
+        "BbAaE+",
+        "AaB+EA",
+        "BbA+EB"
+      ],
+      "total": 2176782336,
+      "weights": {
+        "1": 131079601,
+        "2": 560434095,
+        "3": 761891855,
+        "4": 239827424,
+        "5": 399283155,
+        "6": 82718638,
+        "7": 1547568
+      }
+    },
+    {
+      "capacity": 1,
+      "expected": "2333497877/725594112",
+      "expiry": true,
+      "model": "gpt-6.2-sol",
+      "original": 1,
+      "prefix_count": 1,
+      "prefixes": [
+        "AaB",
+        "BbA",
+        "AaB",
+        "BbA"
+      ],
+      "probabilities": {
+        "consume": "612575/8503056",
+        "distinct": "2738255/8503056",
+        "empty": "5084255/8503056",
+        "expiry": "4969295/136048896",
+        "foreign": "1824506975/2176782336",
+        "insertion": "47519615/136048896",
+        "release": "1"
+      },
+      "submitted": [
+        "AaBbAB",
+        "BbAaBA",
+        "AaBE++",
+        "BbA+EB"
+      ],
+      "total": 2176782336,
+      "weights": {
+        "1": 131079601,
+        "2": 560434095,
+        "3": 761891855,
+        "4": 239827424,
+        "5": 399283155,
+        "6": 82718638,
+        "7": 1547568
+      }
+    },
+    {
+      "capacity": 1,
+      "expected": "263741/104976",
+      "expiry": true,
+      "model": "gpt-6-luna",
+      "original": 1,
+      "prefix_count": 1,
+      "prefixes": [
+        "+AaB",
+        "+BbA",
+        "Aa+B",
+        "Bb+A"
+      ],
+      "probabilities": {
+        "distinct": "21455/104976",
+        "empty": "2465/6561",
+        "foreign": "76415/104976",
+        "insertion": "21455/104976",
+        "release": "1"
+      },
+      "submitted": [
+        "+AaBbE",
+        "+BbAaE",
+        "Aa+BbE",
+        "Bb+AaE"
+      ],
+      "total": 1679616,
+      "weights": {
+        "1": 279841,
+        "2": 640943,
+        "3": 467487,
+        "4": 201057,
+        "5": 90288
+      }
+    },
+    {
+      "capacity": 2,
+      "expected": "146098477/48828125",
+      "expiry": false,
+      "model": "gpt-6.2-astra",
+      "original": 1,
+      "prefix_count": 1,
+      "prefixes": [
+        "AaB",
+        "BbA",
+        "AaB",
+        "BbA"
+      ],
+      "probabilities": {
+        "consume": "29781744/244140625",
+        "distinct": "81093264/244140625",
+        "empty": "56751904/244140625",
+        "foreign": "215742384/244140625",
+        "insertion": "102982464/244140625",
+        "release": "1"
+      },
+      "submitted": [
+        "AaBbAa",
+        "BbAaBb",
+        "AaB+B+",
+        "BbA+A+"
+      ],
+      "total": 244140625,
+      "weights": {
+        "1": 14776336,
+        "2": 95483345,
+        "3": 53398624,
+        "4": 43059857,
+        "5": 32220719,
+        "6": 5201744
+      }
+    },
+    {
+      "capacity": 2,
+      "expected": "146098477/48828125",
+      "expiry": false,
+      "model": "gpt-6.2-sol",
+      "original": 1,
+      "prefix_count": 1,
+      "prefixes": [
+        "AaB",
+        "AaB",
+        "BbA",
+        "BbA"
+      ],
+      "probabilities": {
+        "consume": "29781744/244140625",
+        "distinct": "81093264/244140625",
+        "empty": "56751904/244140625",
+        "foreign": "215742384/244140625",
+        "insertion": "102982464/244140625",
+        "release": "1"
+      },
+      "submitted": [
+        "AaBbAa",
+        "AaB+A+",
+        "BbA+B+",
+        "BbAaBb"
+      ],
+      "total": 244140625,
+      "weights": {
+        "1": 14776336,
+        "2": 95483345,
+        "3": 53398624,
+        "4": 43059857,
+        "5": 32220719,
+        "6": 5201744
+      }
+    },
+    {
+      "capacity": 2,
+      "expected": "933986/390625",
+      "expiry": false,
+      "model": "gpt-6-luna",
+      "original": 1,
+      "prefix_count": 1,
+      "prefixes": [
+        "AaB",
+        "BbA",
+        "++AaB",
+        "Aa++B"
+      ],
+      "probabilities": {
+        "consume": "984/15625",
+        "distinct": "2856/15625",
+        "empty": "1936/15625",
+        "foreign": "305361/390625",
+        "insertion": "3744/15625",
+        "release": "1"
+      },
+      "submitted": [
+        "AaBb++",
+        "BbAa++",
+        "++AaBb",
+        "Aa++Bb"
+      ],
+      "total": 390625,
+      "weights": {
+        "1": 61504,
+        "2": 205745,
+        "3": 59080,
+        "4": 39200,
+        "5": 23624,
+        "6": 1472
+      }
+    },
+    {
+      "capacity": 2,
+      "expected": "6635442991/2176782336",
+      "expiry": true,
+      "model": "gpt-6.2-astra",
+      "original": 1,
+      "prefix_count": 1,
+      "prefixes": [
+        "AaB",
+        "BbA",
+        "AaB",
+        "BbA"
+      ],
+      "probabilities": {
+        "consume": "612575/8503056",
+        "distinct": "31988495/136048896",
+        "empty": "21455/104976",
+        "expiry": "47519615/136048896",
+        "foreign": "1824506975/2176782336",
+        "insertion": "47519615/136048896",
+        "release": "1"
+      },
+      "submitted": [
+        "AaBbE+",
+        "BbAaE+",
+        "AaBb+E",
+        "BbAa+E"
+      ],
+      "total": 2176782336,
+      "weights": {
+        "1": 168896016,
+        "2": 710310705,
+        "3": 532557008,
+        "4": 466424172,
+        "5": 219810597,
+        "6": 67981998,
+        "7": 10801840
+      }
+    },
+    {
+      "capacity": 2,
+      "expected": "6635442991/2176782336",
+      "expiry": true,
+      "model": "gpt-6.2-sol",
+      "original": 3,
+      "prefix_count": 1,
+      "prefixes": [
+        "AaB",
+        "BbA",
+        "AaB",
+        "BbA"
+      ],
+      "probabilities": {
+        "consume": "612575/8503056",
+        "distinct": "31988495/136048896",
+        "empty": "21455/104976",
+        "expiry": "47519615/136048896",
+        "foreign": "1824506975/2176782336",
+        "insertion": "47519615/136048896",
+        "release": "1"
+      },
+      "submitted": [
+        "AaBb+E",
+        "BbAaE+",
+        "AaB+Eb",
+        "BbA+Ea"
+      ],
+      "total": 2176782336,
+      "weights": {
+        "1": 168896016,
+        "2": 710310705,
+        "3": 532557008,
+        "4": 466424172,
+        "5": 219810597,
+        "6": 67981998,
+        "7": 10801840
+      }
+    },
+    {
+      "capacity": 2,
+      "expected": "6635442991/2176782336",
+      "expiry": true,
+      "model": "gpt-6-luna",
+      "original": 1,
+      "prefix_count": 1,
+      "prefixes": [
+        "AaB",
+        "AaB",
+        "BbA",
+        "BbA"
+      ],
+      "probabilities": {
+        "consume": "612575/8503056",
+        "distinct": "31988495/136048896",
+        "empty": "21455/104976",
+        "expiry": "47519615/136048896",
+        "foreign": "1824506975/2176782336",
+        "insertion": "47519615/136048896",
+        "release": "1"
+      },
+      "submitted": [
+        "AaBb+E",
+        "AaBbE+",
+        "BbAa+E",
+        "BbAaE+"
+      ],
+      "total": 2176782336,
+      "weights": {
+        "1": 168896016,
+        "2": 710310705,
+        "3": 532557008,
+        "4": 466424172,
+        "5": 219810597,
+        "6": 67981998,
+        "7": 10801840
+      }
+    },
+    {
+      "capacity": 3,
+      "expected": "673740481/244140625",
+      "expiry": false,
+      "model": "gpt-6.2-astra",
+      "original": 1,
+      "prefix_count": 1,
+      "prefixes": [
+        "AaB",
+        "BbA",
+        "AaB",
+        "BbA"
+      ],
+      "probabilities": {
+        "consume": "29781744/244140625",
+        "distinct": "81093264/244140625",
+        "foreign": "215742384/244140625",
+        "insertion": "102982464/244140625",
+        "release": "1"
+      },
+      "submitted": [
+        "AaBbAa",
+        "BbAaBb",
+        "AaB+AB",
+        "BbA+BA"
+      ],
+      "total": 244140625,
+      "weights": {
+        "1": 18974736,
+        "2": 124590065,
+        "3": 24975040,
+        "4": 47343425,
+        "5": 28257359
+      }
+    },
+    {
+      "capacity": 3,
+      "expected": "673740481/244140625",
+      "expiry": false,
+      "model": "gpt-6.2-sol",
+      "original": 1,
+      "prefix_count": 1,
+      "prefixes": [
+        "AaB",
+        "BbA",
+        "AaB",
+        "BbA"
+      ],
+      "probabilities": {
+        "consume": "29781744/244140625",
+        "distinct": "81093264/244140625",
+        "foreign": "215742384/244140625",
+        "insertion": "102982464/244140625",
+        "release": "1"
+      },
+      "submitted": [
+        "AaB+++",
+        "BbA+++",
+        "AaBbA+",
+        "BbAaB+"
+      ],
+      "total": 244140625,
+      "weights": {
+        "1": 18974736,
+        "2": 124590065,
+        "3": 24975040,
+        "4": 47343425,
+        "5": 28257359
+      }
+    },
+    {
+      "capacity": 3,
+      "expected": "673740481/244140625",
+      "expiry": false,
+      "model": "gpt-6-luna",
+      "original": 1,
+      "prefix_count": 1,
+      "prefixes": [
+        "AaB",
+        "AaB",
+        "BbA",
+        "BbA"
+      ],
+      "probabilities": {
+        "consume": "29781744/244140625",
+        "distinct": "81093264/244140625",
+        "foreign": "215742384/244140625",
+        "insertion": "102982464/244140625",
+        "release": "1"
+      },
+      "submitted": [
+        "AaBbA+",
+        "AaBbB+",
+        "BbAaA+",
+        "BbAaB+"
+      ],
+      "total": 244140625,
+      "weights": {
+        "1": 18974736,
+        "2": 124590065,
+        "3": 24975040,
+        "4": 47343425,
+        "5": 28257359
+      }
+    },
+    {
+      "capacity": 3,
+      "expected": "6190552111/2176782336",
+      "expiry": true,
+      "model": "gpt-6.2-astra",
+      "original": 1,
+      "prefix_count": 1,
+      "prefixes": [
+        "AaB",
+        "BbA",
+        "AaB",
+        "BbA"
+      ],
+      "probabilities": {
+        "consume": "612575/8503056",
+        "distinct": "31988495/136048896",
+        "expiry": "47519615/136048896",
+        "foreign": "1824506975/2176782336",
+        "insertion": "47519615/136048896",
+        "release": "1"
+      },
+      "submitted": [
+        "AaB+EA",
+        "BbA+EB",
+        "AaBbAE",
+        "BbAaBE"
+      ],
+      "total": 2176782336,
+      "weights": {
+        "1": 193877776,
+        "2": 845383889,
+        "3": 525107936,
+        "4": 372775036,
+        "5": 198343589,
+        "6": 41294110
+      }
+    },
+    {
+      "capacity": 3,
+      "expected": "6190552111/2176782336",
+      "expiry": true,
+      "model": "gpt-6.2-sol",
+      "original": 1,
+      "prefix_count": 1,
+      "prefixes": [
+        "AaB",
+        "BbA",
+        "AaB",
+        "BbA"
+      ],
+      "probabilities": {
+        "consume": "612575/8503056",
+        "distinct": "31988495/136048896",
+        "expiry": "47519615/136048896",
+        "foreign": "1824506975/2176782336",
+        "insertion": "47519615/136048896",
+        "release": "1"
+      },
+      "submitted": [
+        "AaB+++",
+        "BbA+++",
+        "AaBbAB",
+        "BbAaBA"
+      ],
+      "total": 2176782336,
+      "weights": {
+        "1": 193877776,
+        "2": 845383889,
+        "3": 525107936,
+        "4": 372775036,
+        "5": 198343589,
+        "6": 41294110
+      }
+    },
+    {
+      "capacity": 3,
+      "expected": "39419483/15116544",
+      "expiry": true,
+      "model": "gpt-6-luna",
+      "original": 1,
+      "prefix_count": 1,
+      "prefixes": [
+        "+AaB",
+        "Aa+B",
+        "AaB",
+        "AaB"
+      ],
+      "probabilities": {
+        "consume": "107/2916",
+        "distinct": "831047/3779136",
+        "expiry": "1059935/3779136",
+        "foreign": "11944583/15116544",
+        "insertion": "1059935/3779136",
+        "release": "1"
+      },
+      "submitted": [
+        "+AaBbE",
+        "Aa+BbE",
+        "AaBb+E",
+        "AaBbE+"
+      ],
+      "total": 60466176,
+      "weights": {
+        "1": 8020224,
+        "2": 26033777,
+        "3": 12753440,
+        "4": 9379304,
+        "5": 3863968,
+        "6": 415463
+      }
+    }
+  ],
+  "same": 0
+}

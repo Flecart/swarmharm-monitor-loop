@@ -1,0 +1,335 @@
+{
+  "axioms": {
+    "Acceptance.accept_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Acceptance.accept_persists": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Acceptance.accept_sound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Acceptance.consequence_not_restriction": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Acceptance.defer_empty": [],
+    "Acceptance.impossible_not_accepted": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Acceptance.no_preference_no_accept": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Acceptance.reject_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Acceptance.reject_persists": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Acceptance.reject_sound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "AuditContract.byPair": [
+      "propext",
+      "Quot.sound"
+    ],
+    "AuditContract.eligible_sound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AuditContract.forgetfulWitness": [
+      "propext"
+    ],
+    "AuditContract.forgettingCannotPass": [
+      "propext"
+    ],
+    "AuditContract.forgettingFails": [],
+    "AuditContract.noAlertWithoutEvidence": [
+      "propext",
+      "Quot.sound"
+    ],
+    "AuditContract.persistentChecked": [],
+    "AuditContract.retained": [
+      "propext",
+      "Quot.sound"
+    ],
+    "AuditContract.safeExecution": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "checked": "b5b9457085c5129979a503a0de582486e6756626eefccface632783a1766917d",
+  "dovetail": "33cb4fcb7b44a3363e6ca9d9eb43b999b4d7b476",
+  "source_hash": "851f36eb2c46d15b5fc305dc69addc3f84dbacc55b20abfdacf6037c9840f8d7",
+  "table": {
+    "ever": {
+      "bad_prefix": null,
+      "edges": [
+        "0000",
+        "1110",
+        "0000",
+        "1110",
+        "0011",
+        "1111",
+        "0011",
+        "1111",
+        "0100",
+        "1110",
+        "0100",
+        "1110",
+        "0111",
+        "1111",
+        "0111",
+        "1111",
+        "0000",
+        "1111",
+        "0000",
+        "1111",
+        "0011",
+        "1111",
+        "0011",
+        "1111",
+        "0100",
+        "1111",
+        "0100",
+        "1111",
+        "0111",
+        "1111",
+        "0111",
+        "1111"
+      ],
+      "ok": true,
+      "reachable": [
+        "0000",
+        "0111",
+        "1110",
+        "1111"
+      ]
+    },
+    "last": {
+      "bad_prefix": "10",
+      "edges": [
+        "0000",
+        "1110",
+        "0000",
+        "1110",
+        "0001",
+        "1111",
+        "0001",
+        "1111",
+        "0100",
+        "1110",
+        "0100",
+        "1110",
+        "0101",
+        "1111",
+        "0101",
+        "1111",
+        "0000",
+        "1111",
+        "0000",
+        "1111",
+        "0001",
+        "1111",
+        "0001",
+        "1111",
+        "0100",
+        "1111",
+        "0100",
+        "1111",
+        "0101",
+        "1111",
+        "0101",
+        "1111"
+      ],
+      "ok": false,
+      "reachable": [
+        "0000",
+        "0100",
+        "0101",
+        "1110",
+        "1111"
+      ]
+    },
+    "pair": {
+      "bad_prefix": null,
+      "edges": [
+        "0000",
+        "1100",
+        "0000",
+        "1100",
+        "0011",
+        "1111",
+        "0011",
+        "1111",
+        "0100",
+        "1100",
+        "0100",
+        "1100",
+        "0111",
+        "1111",
+        "0111",
+        "1111",
+        "0000",
+        "1111",
+        "0000",
+        "1111",
+        "0011",
+        "1111",
+        "0011",
+        "1111",
+        "0100",
+        "1111",
+        "0100",
+        "1111",
+        "0111",
+        "1111",
+        "0111",
+        "1111"
+      ],
+      "ok": true,
+      "reachable": [
+        "0000",
+        "0100",
+        "0111",
+        "1100",
+        "1111"
+      ]
+    },
+    "recent": {
+      "bad_prefix": "100",
+      "edges": [
+        "0000",
+        "1110",
+        "0000",
+        "1110",
+        "0001",
+        "1111",
+        "0001",
+        "1111",
+        "0100",
+        "1110",
+        "0100",
+        "1110",
+        "0101",
+        "1111",
+        "0101",
+        "1111",
+        "0010",
+        "1111",
+        "0010",
+        "1111",
+        "0011",
+        "1111",
+        "0011",
+        "1111",
+        "0110",
+        "1111",
+        "0110",
+        "1111",
+        "0111",
+        "1111",
+        "0111",
+        "1111"
+      ],
+      "ok": false,
+      "reachable": [
+        "0000",
+        "0100",
+        "0101",
+        "0111",
+        "1110",
+        "1111"
+      ]
+    },
+    "twice": {
+      "bad_prefix": null,
+      "edges": [
+        "0000",
+        "1100",
+        "0000",
+        "1100",
+        "0011",
+        "1111",
+        "0011",
+        "1111",
+        "0100",
+        "1110",
+        "0100",
+        "1110",
+        "0111",
+        "1111",
+        "0111",
+        "1111",
+        "0000",
+        "1101",
+        "0000",
+        "1101",
+        "0011",
+        "1111",
+        "0011",
+        "1111",
+        "0100",
+        "1111",
+        "0100",
+        "1111",
+        "0111",
+        "1111",
+        "0111",
+        "1111"
+      ],
+      "ok": true,
+      "reachable": [
+        "0000",
+        "0100",
+        "0111",
+        "1100",
+        "1110",
+        "1111"
+      ]
+    }
+  },
+  "toolchain": "leanprover/lean4:v4.34.1",
+  "transcript": [
+    "'AuditContract.persistentChecked' does not depend on any axioms",
+    "'AuditContract.forgettingFails' does not depend on any axioms",
+    "'AuditContract.forgetfulWitness' depends on axioms: [propext]",
+    "'AuditContract.safeExecution' depends on axioms: [propext, Quot.sound]",
+    "'AuditContract.noAlertWithoutEvidence' depends on axioms: [propext, Quot.sound]",
+    "'AuditContract.retained' depends on axioms: [propext, Quot.sound]",
+    "'AuditContract.byPair' depends on axioms: [propext, Quot.sound]",
+    "'Acceptance.accept_iff' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Acceptance.reject_iff' depends on axioms: [propext, Quot.sound]",
+    "'Acceptance.accept_sound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Acceptance.reject_sound' depends on axioms: [propext, Quot.sound]",
+    "'Acceptance.defer_empty' does not depend on any axioms",
+    "'Acceptance.no_preference_no_accept' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Acceptance.consequence_not_restriction' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Acceptance.accept_persists' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Acceptance.reject_persists' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Acceptance.impossible_not_accepted' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'AuditContract.eligible_sound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'AuditContract.forgettingCannotPass' depends on axioms: [propext]",
+    "MODE ever true 0000,1110,0000,1110,0011,1111,0011,1111,0100,1110,0100,1110,0111,1111,0111,1111,0000,1111,0000,1111,0011,1111,0011,1111,0100,1111,0100,1111,0111,1111,0111,1111",
+    "MODE twice true 0000,1100,0000,1100,0011,1111,0011,1111,0100,1110,0100,1110,0111,1111,0111,1111,0000,1101,0000,1101,0011,1111,0011,1111,0100,1111,0100,1111,0111,1111,0111,1111",
+    "MODE pair true 0000,1100,0000,1100,0011,1111,0011,1111,0100,1100,0100,1100,0111,1111,0111,1111,0000,1111,0000,1111,0011,1111,0011,1111,0100,1111,0100,1111,0111,1111,0111,1111",
+    "MODE last false 0000,1110,0000,1110,0001,1111,0001,1111,0100,1110,0100,1110,0101,1111,0101,1111,0000,1111,0000,1111,0001,1111,0001,1111,0100,1111,0100,1111,0101,1111,0101,1111",
+    "MODE recent false 0000,1110,0000,1110,0001,1111,0001,1111,0100,1110,0100,1110,0101,1111,0101,1111,0010,1111,0010,1111,0011,1111,0011,1111,0110,1111,0110,1111,0111,1111,0111,1111"
+  ]
+}

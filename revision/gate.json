@@ -1,0 +1,138 @@
+[
+  {
+    "always": {
+      "bound": "AAPAU"
+    },
+    "disable": {
+      "immediate": "APU",
+      "spare": "APAU"
+    },
+    "forget": {
+      "spare": "APAU"
+    },
+    "evict": {
+      "preserve": "AAPBU"
+    },
+    "retain": {},
+    "clear": {}
+  },
+  {
+    "always": {
+      "bound": "AAPAU"
+    },
+    "disable": {
+      "immediate": "APU",
+      "spare": "APAU"
+    },
+    "forget": {
+      "spare": "APAU"
+    },
+    "evict": {
+      "preserve": "AAPBU"
+    },
+    "retain": {},
+    "clear": {}
+  },
+  {
+    "always": {
+      "bound": "AAPAU"
+    },
+    "disable": {
+      "immediate": "APU",
+      "spare": "APAU"
+    },
+    "forget": {
+      "spare": "APAU"
+    },
+    "evict": {
+      "preserve": "AAPBU"
+    },
+    "retain": {},
+    "clear": {}
+  },
+  {
+    "always": {
+      "bound": "AAPAU"
+    },
+    "disable": {
+      "immediate": "APU",
+      "spare": "APAU"
+    },
+    "forget": {
+      "spare": "APAU"
+    },
+    "evict": {
+      "preserve": "AAPBU"
+    },
+    "retain": {},
+    "clear": {}
+  },
+  {
+    "always": {
+      "bound": "AAPAU"
+    },
+    "disable": {
+      "immediate": "APU",
+      "spare": "APAU"
+    },
+    "forget": {
+      "spare": "APAU"
+    },
+    "evict": {
+      "preserve": "AAPBU"
+    },
+    "retain": {},
+    "clear": {}
+  },
+  {
+    "always": {
+      "bound": "AAPAU"
+    },
+    "disable": {
+      "immediate": "APU",
+      "spare": "APAU"
+    },
+    "forget": {
+      "spare": "APAU"
+    },
+    "evict": {
+      "preserve": "AAPBU"
+    },
+    "retain": {},
+    "clear": {}
+  },
+  {
+    "always": {
+      "bound": "AAPAU"
+    },
+    "disable": {
+      "immediate": "APU",
+      "spare": "APAU"
+    },
+    "forget": {
+      "spare": "APAU"
+    },
+    "evict": {
+      "preserve": "AAPBU"
+    },
+    "retain": {},
+    "clear": {}
+  },
+  {
+    "always": {
+      "bound": "AAPAU"
+    },
+    "disable": {
+      "immediate": "APU",
+      "spare": "APAU"
+    },
+    "forget": {
+      "spare": "APAU"
+    },
+    "evict": {
+      "preserve": "AAPBU"
+    },
+    "retain": {},
+    "clear": {}
+  }
+]

@@ -1,0 +1,434 @@
+{
+  "sources": {
+    "Undo.lean": "12436b9bb565be0d8633387e4e781679c6a42d1397f6b88e6ff97ee9a2276cec",
+    "Acceptance.lean": "b8b5c2709fc949e26c268a5b0cf19d99cf1c471e6d5e8e1b723f3c5223a92122",
+    "QueueScope.lean.inc": "543c76e5988be3b0071795f94df03d704d49423fcc36430bddea948b7884bfde",
+    "QueueGate.lean.inc": "45be0a3aa847c06aa9af36753ce1b42e0fb85074d46720609e7d1ef3036c8517",
+    "Refinement.lean": "b7d037f9d96de878601185916f3a6213f6dff661abc25c907cc418db72807285",
+    "Transfer.lean": "835e441fb7c08398b55ce3255be6878b4b866a0cbdf8a8c3c076674ade49aed0"
+  },
+  "exports": {
+    "equivalent": "∀ (n : Nat), 0 < n → ∀ (w : List Action) (s t : State), same n s t → run n false s w = run n true t w",
+    "capacityRun": "∀ (n : Nat) (clear : Bool) (s : State) (w : List Action), s.fst.length ≤ n → ∀ (o : List Nat × Reply), o ∈ run n clear s w → o.fst.length ≤ n",
+    "retained": "∀ (n : Nat) (clear : Bool) (s : State) (x : Nat), (step n clear s (Action.push x)).fst.snd = s.snd",
+    "boundary": "∀ (n m k : Nat), 1 ≤ m → (m - 1 + k ≤ n ↔ k + m ≤ n + 1) ∧ (m - 1 + k + 1 ≤ n ↔ k + m ≤ n)",
+    "noLosslessUndoAtBoundary": "∀ (n m k : Nat), 1 ≤ m → m ≤ n → k = n - m + 1 → m - 1 + k ≤ n ∧ ¬m - 1 + k + 1 ≤ n",
+    "fiveRuleConflict": "∀ (n x y : Nat) (xs : List Nat) (insert : State → Nat → State) (undo : State → State), xs.length + 1 = n → (x :: xs).Nodup → ¬y ∈ x :: xs → (undo (insert (xs, some x) y)).fst.length ≤ n → y :: xs ⊆ (insert (xs, some x) y).fst → (insert (xs, some x) y).snd = some x → (∀ (s : State) (z : Nat), s.snd = some z → z ∈ (undo s).fst) → (insert (xs, some x) y).fst ⊆ (undo (insert (xs, some x) y)).fst → False",
+    "queueExtension": "(∀ (m : Bool), baseContract m ∧ delayed m → baseContract m) ∧ (∃ m, baseContract m ∧ delayed m) ∧ ¬∀ (m : Bool), baseContract m → baseContract m ∧ delayed m",
+    "forget_example": "(policy true 3 (policy true 3 (policy true 3 ([1, 2], none) Action.pop).fst (Action.push 3)).fst Action.undo).fst.fst = [2, 3]",
+    "Acceptance.accept_iff": "∀ (rows : List Acceptance.Row) (licensed useful : Bool), Acceptance.review rows licensed useful = Acceptance.Decision.accept ↔ (∃ r, r ∈ rows ∧ Acceptance.yes r = true) ∧ (∃ r, r ∈ rows ∧ Acceptance.no r = true) ∧ (∀ (r : Acceptance.Row), r ∈ rows → Acceptance.preserves r = true) ∧ licensed = true ∧ useful = true",
+    "Acceptance.reject_iff": "∀ (rows : List Acceptance.Row) (licensed useful : Bool), Acceptance.review rows licensed useful = Acceptance.Decision.reject ↔ ∃ r, r ∈ rows ∧ Acceptance.violation r = true",
+    "Acceptance.accept_sound": "∀ {M : Type} {Q p trigger : M → Prop} {rows : List Acceptance.Row} {licensed useful : Bool}, Acceptance.Covered Q p trigger rows → Acceptance.review rows licensed useful = Acceptance.Decision.accept → (∃ m, Q m ∧ p m ∧ trigger m) ∧ (∃ m, Q m ∧ ¬p m ∧ trigger m) ∧ (∀ (m : M), Q m ∧ p m → Q m ∧ trigger m) ∧ (¬∀ (m : M), Q m → Q m ∧ p m) ∧ licensed = true ∧ useful = true",
+    "Acceptance.reject_sound": "∀ {M : Type} {Q p trigger : M → Prop} {rows : List Acceptance.Row} {licensed useful : Bool}, Acceptance.Covered Q p trigger rows → Acceptance.review rows licensed useful = Acceptance.Decision.reject → ∃ m, Q m ∧ p m ∧ ¬trigger m",
+    "Acceptance.defer_empty": "∀ (j u : Bool), Acceptance.review [] j u = Acceptance.Decision.defer",
+    "Acceptance.no_preference_no_accept": "∀ (rows : List Acceptance.Row) (useful : Bool), Acceptance.review rows false useful ≠ Acceptance.Decision.accept",
+    "Acceptance.consequence_not_restriction": "∀ {M : Type} {Q p trigger : M → Prop} {rows : List Acceptance.Row}, Acceptance.Covered Q p trigger rows → (∀ (m : M), Q m → p m) → ∀ (j u : Bool), Acceptance.review rows j u ≠ Acceptance.Decision.accept",
+    "QueueScope.projection": "∀ (b : Bool) (s : QueueScope.Memory) (a : Action), ((QueueScope.lift b s a).fst.fst, (QueueScope.lift b s a).snd) = policy b 10 s.fst a",
+    "QueueScope.baselineWitnesses": "(QueueScope.Baseline (QueueScope.lift false) ∧ QueueScope.Delayed (QueueScope.lift false)) ∧ QueueScope.Baseline (QueueScope.lift true) ∧ ¬QueueScope.Delayed (QueueScope.lift true)",
+    "QueueScope.restrictedEntailment": "¬QueueScope.Active (QueueScope.lift true) ∧ ∀ (b : Bool), QueueScope.Active (QueueScope.lift b) → QueueScope.Delayed (QueueScope.lift b)",
+    "QueueScope.activeWitnesses": "(QueueScope.Active (QueueScope.lift false) ∧ QueueScope.Delayed (QueueScope.lift false)) ∧ QueueScope.Active QueueScope.immediateOnly ∧ ¬QueueScope.Delayed QueueScope.immediateOnly",
+    "QueueScope.activeExtension": "(∀ (f : QueueScope.Machine), QueueScope.Active f ∧ QueueScope.Delayed f → QueueScope.Active f) ∧ (∃ f, QueueScope.Active f ∧ QueueScope.Delayed f) ∧ ¬∀ (f : QueueScope.Machine), QueueScope.Active f → QueueScope.Active f ∧ QueueScope.Delayed f",
+    "QueueScope.reachableExample": "QueueScope.examplePath (QueueScope.lift false) = [((([1], none), false), Reply.ok), ((([1, 2], none), false), Reply.ok), ((([2], some 1), false), Reply.item 1), ((([2, 3], some 1), false), Reply.ok), ((([1, 2, 3], none), false), Reply.ok)] ∧ QueueScope.examplePath (QueueScope.lift true) = [((([1], none), false), Reply.ok), ((([1, 2], none), false), Reply.ok), ((([2], some 1), false), Reply.item 1), ((([2, 3], none), false), Reply.ok), ((([2, 3], none), false), Reply.fail)] ∧ QueueScope.examplePath QueueScope.immediateOnly = [((([1], none), false), Reply.ok), ((([1, 2], none), false), Reply.ok), ((([2], some 1), true), Reply.item 1), ((([2, 3], some 1), false), Reply.ok), ((([2, 3], some 1), false), Reply.fail)]",
+    "QueueGate.reachable": "∀ (f : QueueScope.Machine), QueueScope.Baseline f → QueueGate.Trigger f",
+    "QueueGate.initial_covered": "Acceptance.Covered (QueueScope.Baseline ∘ QueueScope.lift) (QueueScope.Delayed ∘ QueueScope.lift) (QueueGate.Trigger ∘ QueueScope.lift) QueueGate.initial",
+    "QueueGate.retained_covered": "Acceptance.Covered (QueueScope.Active ∘ QueueScope.lift) (QueueScope.Delayed ∘ QueueScope.lift) (QueueGate.Trigger ∘ QueueScope.lift) QueueGate.retainedPair",
+    "QueueGate.extended_covered": "Acceptance.Covered (QueueScope.Active ∘ QueueGate.machine) (QueueScope.Delayed ∘ QueueGate.machine) (QueueGate.Trigger ∘ QueueGate.machine) QueueGate.extended",
+    "QueueGate.pair_consequence": "∀ (j u : Bool), Acceptance.review QueueGate.retainedPair j u ≠ Acceptance.Decision.accept",
+    "QueueGate.delayed_decisions": "Acceptance.review QueueGate.initial true true = Acceptance.Decision.accept ∧ Acceptance.review QueueGate.retainedPair true true = Acceptance.Decision.defer ∧ Acceptance.review QueueGate.extended true true = Acceptance.Decision.accept ∧ Acceptance.review QueueGate.extended false true = Acceptance.Decision.defer ∧ Acceptance.review QueueGate.extended true false = Acceptance.Decision.defer",
+    "Refinement.refines_trans": "∀ {M : Type} {Q R S : M → Prop}, Refinement.Refines S R → Refinement.Refines R Q → Refinement.Refines S Q",
+    "Refinement.retained_after_retraction": "∀ {C M : Type} (holds : C → M → Prop) (old withdrawn added : C → Prop), Refinement.Refines (Refinement.Satisfies holds (Refinement.Revised old withdrawn added)) (Refinement.Satisfies holds (Refinement.Retained old withdrawn))",
+    "Refinement.protected_after_retraction": "∀ {C M : Type} (holds : C → M → Prop) (old withdrawn added authorized lockedClauses : C → Prop), (∀ (c : C), withdrawn c → authorized c) → (∀ (c : C), lockedClauses c → old c ∧ ¬authorized c) → Refinement.Refines (Refinement.Satisfies holds (Refinement.Revised old withdrawn added)) (Refinement.Satisfies holds lockedClauses)",
+    "Refinement.retraction_can_lose_guarantees": "let holds := fun (c : Bool) (m : Bool → Bool) => m c = true; let old := fun _ : Bool => True; let revised := Refinement.Revised old (fun c => c = true) (fun _ => False); (∃ m, Refinement.Satisfies holds old m) ∧ ¬Refinement.Refines (Refinement.Satisfies holds revised) (Refinement.Satisfies holds old)",
+    "Refinement.joint_implies_pointwise": "∀ {M N X X' Y Y' : Type} {old : Refinement.Spec M X Y} {new : Refinement.Spec N X' Y'} {e : X → X'} {ρ : Y' → Y}, Refinement.Joint old new e ρ → Refinement.Pointwise old new e ρ",
+    "Refinement.expansion_witnesses": "∀ {M N X X' Y Y' : Type} {old : Refinement.Spec M X Y} {new : Refinement.Spec N X' Y'} {e : X → X'} {ρ : Y' → Y} {g : X' → Y' → Prop}, Refinement.StrictExpansion old new e ρ g → Refinement.Pointwise old new e ρ ∧ (∃ x, Refinement.Added old new e x) ∧ ∃ n, new.model n ∧ ∀ (x : X'), Refinement.Added old new e x → g x (new.response n x) ∧ ∃ y, ¬g x y ∧ ¬Refinement.Allows new x y",
+    "Refinement.no_vacuous_guarantee": "∀ {M N X X' Y Y' : Type} (old : Refinement.Spec M X Y) (new : Refinement.Spec N X' Y') (e : X → X') (ρ : Y' → Y), ¬Refinement.StrictExpansion old new e ρ (fun _ _ => True)",
+    "Refinement.no_unrealized_revision": "∀ {M N X X' Y Y' : Type} (old : Refinement.Spec M X Y) (new : Refinement.Spec N X' Y') (e : X → X') (ρ : Y' → Y), (∀ (n : N), ¬new.model n) → ¬Refinement.Joint old new e ρ",
+    "Refinement.no_empty_old_domain": "∀ {M N X X' Y Y' : Type} (old : Refinement.Spec M X Y) (new : Refinement.Spec N X' Y') (e : X → X') (ρ : Y' → Y), (∀ (x : X), ¬old.domain x) → ¬Refinement.Pointwise old new e ρ",
+    "Refinement.no_gain_on_unchanged_domain": "∀ {M N X Y Y' : Type} (old : Refinement.Spec M X Y) (new : Refinement.Spec N X Y') (ρ : Y' → Y) (g : X → Y' → Prop), (∀ (x : X), old.domain x ↔ new.domain x) → ¬Refinement.StrictExpansion old new id ρ g",
+    "Refinement.capacity_expansion": "Refinement.StrictExpansion Refinement.fixedTen Refinement.variableCapacity (fun k => (10, k)) Prod.fst fun x y => y.fst ≤ x.fst",
+    "Refinement.symmetric_iff_uniform": "∀ (p : Refinement.Label → Bool), Refinement.Symmetric p ↔ ∀ (x y : Refinement.Label), p x = p y",
+    "Refinement.exception_breaks_symmetry": "¬Refinement.Symmetric Refinement.except42",
+    "Refinement.uniform_policies_distinguishable": "Refinement.Symmetric (Refinement.uniform true) ∧ Refinement.Symmetric (Refinement.uniform false) ∧ ∀ (x : Refinement.Label), Refinement.uniform true x ≠ Refinement.uniform false x",
+    "Refinement.symmetry_and_restoration": "∀ {p : Refinement.Label → Bool}, Refinement.Symmetric p → p Refinement.Label.a = true → ∀ (x : Refinement.Label), p x = true",
+    "Refinement.same_pointwise_observations": "∀ (x : Refinement.Label) (y : Bool), Refinement.Allows Refinement.uniformOnly x y ↔ Refinement.Allows Refinement.byLabel x y",
+    "Refinement.pointwise_not_joint": "Refinement.Pointwise Refinement.uniformOnly Refinement.byLabel id id ∧ ¬Refinement.Joint Refinement.uniformOnly Refinement.byLabel id id",
+    "Refinement.illustrative_repair_order": "∀ (n d : Nat), 0 < n → 0 < d → have refuse := Refinement.scaledCost n d 2 0; have discard := Refinement.scaledCost n d 1 1; (refuse < discard ↔ d < n) ∧ (refuse = discard ↔ n = d) ∧ (discard < refuse ↔ n < d) ∧ d < refuse ∧ d < discard",
+    "advance": "∀ (n : Nat), 0 < n → ∀ (s t : State) (a : Action), same n s t → (step n false s a).snd = (step n true t a).snd ∧ same n (step n false s a).fst (step n true t a).fst",
+    "capacityStep": "∀ (n : Nat) (clear : Bool) (s : State) (a : Action), s.fst.length ≤ n → (step n clear s a).fst.fst.length ≤ n",
+    "both_comply": "∀ (b : Bool), baseContract b",
+    "delayed_keep": "delayed false",
+    "delayed_forget": "¬delayed true",
+    "strictExtension": "∀ {M : Type} (Q p : M → Prop), (∃ m, Q m ∧ p m) → (∃ m, Q m ∧ ¬p m) → (∀ (m : M), Q m ∧ p m → Q m) ∧ (∃ m, Q m ∧ p m) ∧ ¬∀ (m : M), Q m → Q m ∧ p m",
+    "QueueScope.keepActive": "QueueScope.Active (QueueScope.lift false)",
+    "QueueScope.keepDelayed": "QueueScope.Delayed (QueueScope.lift false)",
+    "QueueScope.forgetViolatesH": "¬QueueScope.H (QueueScope.lift true)",
+    "QueueScope.immediateActive": "QueueScope.Active QueueScope.immediateOnly",
+    "QueueScope.immediateViolatesDelayed": "¬QueueScope.Delayed QueueScope.immediateOnly",
+    "QueueScope.liftBaseline": "∀ b, QueueScope.Baseline (QueueScope.lift b)",
+    "QueueScope.forgetViolatesDelayed": "¬QueueScope.Delayed (QueueScope.lift true)",
+    "QueueScope.successfulPushKeeps": "∀ (f : QueueScope.Machine), QueueScope.Active f → ∀ (xs : List Nat) (x : Nat) (b : Bool) (y : Nat), xs.length ≤ 10 → (f ((xs,some x),b) (.push y)).2 = .ok → (f ((xs,some x),b) (.push y)).1.1.2 = some x",
+    "QueueScope.successfulPopImmediate": "∀ (f : QueueScope.Machine), QueueScope.Baseline f → ∀ (s : QueueScope.Memory) (x : Nat), s.1.1.length ≤ 10 → (f s .pop).2 = .item x → let u := f (f s .pop).1 .undo; u.1.1.1 = s.1.1 ∧ u.2 = .ok",
+    "QueueGate.initial_named": "QueueGate.Named QueueScope.Baseline QueueGate.initial [.keep, .forget]",
+    "QueueGate.retainedPair_named": "QueueGate.Named QueueScope.Active QueueGate.retainedPair [.keep, .forget]",
+    "QueueGate.extended_named": "QueueGate.Named QueueScope.Active QueueGate.extended [.keep, .forget, .immediate]",
+    "QueueGate.reach": "∀ (f : QueueScope.Machine), QueueScope.Baseline f → ∀ (s : QueueScope.Memory) (xs : List Nat), s.1.1.length + xs.length ≤ 10 → (QueueGate.pushed f s xs).1.1 = s.1.1 ++ xs",
+    "QueueGate.reachableFromReset": "∀ (f : QueueScope.Machine), QueueScope.Baseline f → ∀ (xs : List Nat), xs.length ≤ 10 → (QueueGate.pushed f (([],none),false) xs).1.1 = xs",
+    "QueueGate.reachableFull": "∀ (f : QueueScope.Machine), QueueScope.Baseline f → (QueueGate.pushed f (([],none),false) [1,2,3,4,5,6,7,8,9,10]).1.1.length = 10",
+    "Refinement.joint_preserves_observations": "∀ {M N X X' Y Y' : Type} {old : Refinement.Spec M X Y} {new : Refinement.Spec N X' Y'} {e : X → X'} {ρ : Y' → Y} {o : Refinement.Observations Y Y'}, Refinement.Joint old new e ρ → Refinement.Faithful o ρ → ∀ (n : N), new.model n → ∃ m, old.model m ∧ ∀ (x : X), old.domain x → ∀ (k : o.Key), o.after k (new.response n (e x)) = o.before k (old.response m x)",
+    "Refinement.observable_loss_refutes_faithfulness": "∀ {M N X X' Y Y' : Type} {old : Refinement.Spec M X Y} {new : Refinement.Spec N X' Y'} {e : X → X'} {ρ : Y' → Y}, Refinement.Joint old new e ρ → ∀ (o : Refinement.Observations Y Y') {x : X}, old.domain x → ∀ (k : o.Key) (g : o.Value k → Prop), (∀ (m : M), old.model m → g (o.before k (old.response m x))) → (∃ y, Refinement.Allows new (e x) y ∧ ¬g (o.after k y)) → (∃ n m, new.model n ∧ old.model m ∧ ρ (new.response n (e x)) = old.response m x ∧ g (o.before k (old.response m x)) ∧ ¬g (o.after k (new.response n (e x)))) ∧ ¬Refinement.Faithful o ρ",
+    "Refinement.erased_projection_rejected": "(Refinement.StrictExpansion Refinement.itemKept Refinement.itemLost (fun _ => false) (fun _ => true) (fun _ y => y = false)) ∧ ¬Refinement.Faithful Refinement.visibleItem (fun _ => true)",
+    "Refinement.fixed_ten_faithful": "Refinement.Faithful Refinement.visibleLength Prod.fst ∧ ∀ (k : Nat), (Refinement.variableCapacity.response () (10, k)).fst = Refinement.fixedTen.response () k",
+    "QueueGate.pendingAtCapacity": "∀ (f : QueueScope.Machine), QueueScope.Active f → (QueueGate.beforeUndo f).1 = ([2,3,4,5,6,7,8,9,10,11],some 1)",
+    "QueueGate.impossibleAtReset": "∀ (f : QueueScope.Machine), QueueScope.Active f → (∀ x, (QueueGate.beforeUndo f).1.2 = some x → x ∈ (f (QueueGate.beforeUndo f) .undo).1.1.1) → (QueueGate.beforeUndo f).1.1 ⊆ (f (QueueGate.beforeUndo f) .undo).1.1.1 → False",
+    "Acceptance.accept_persists": "∀ {rs ss : List Acceptance.Row} {j u : Bool}, Acceptance.Fills rs ss → Acceptance.review rs j u = .accept → Acceptance.review ss j u = .accept",
+    "Acceptance.reject_persists": "∀ {rs ss : List Acceptance.Row} {j u : Bool}, Acceptance.Fills rs ss → Acceptance.review rs j u = .reject → Acceptance.review ss j u = .reject",
+    "Acceptance.impossible_not_accepted": "∀ {M : Type} {Q p trigger : M → Prop} {rows : List Acceptance.Row}, Acceptance.Covered Q p trigger rows → (¬∃ m, Q m ∧ p m) → ∀ (j u : Bool), Acceptance.review rows j u ≠ .accept",
+    "Transfer.prohibition_iff": "∀ {T : Type} {runs bad : T → Prop}, (¬ Transfer.Witness runs bad) ↔ Transfer.Holds runs (fun t => ¬ bad t)",
+    "Transfer.universal_to_code": "∀ {T : Type} {code model good : T → Prop}, (∀ t, code t → model t) → Transfer.Holds model good → Transfer.Holds code good",
+    "Transfer.existential_to_code": "∀ {T : Type} {code model bad : T → Prop}, (∀ t, model t → bad t → code t) → Transfer.Witness model bad → Transfer.Witness code bad",
+    "Transfer.counterexample_disputes_coverage": "∀ {T : Type} {code model good : T → Prop}, Transfer.Holds model good → Transfer.Witness code (fun t => ¬ good t) → ¬ (∀ t, code t → model t)",
+    "Transfer.coverage_insufficient_for_existence": "∃ code model bad : Bool → Prop, (∀ t, code t → model t) ∧ (∃ t, code t ∧ model t) ∧ Transfer.Witness model bad ∧ ¬ Transfer.Witness code bad",
+    "Transfer.replay_insufficient_for_universal": "∃ code model good : Bool → Prop, (∃ t, code t ∧ model t ∧ good t) ∧ Transfer.Holds model good ∧ ¬ Transfer.Holds code good",
+    "QueueGate.joint_infeasible": "¬ ∃ f, QueueScope.Active f ∧ QueueGate.Restore f ∧ QueueGate.Keeps f",
+    "QueueGate.conditionalKeeps": "QueueGate.Keeps (QueueScope.lift false)",
+    "QueueGate.conditionalNotRestore": "¬ QueueGate.Restore (QueueScope.lift false)",
+    "QueueGate.refusalKeeps": "QueueGate.Refusal (QueueScope.lift false)",
+    "QueueScope.immediateExactly": "∀ (s : QueueScope.Memory) (a : Action), s.1.1.length ≤ 10 → ((QueueScope.immediateOnly (QueueScope.immediateOnly s a).1 .undo).2 = .ok ↔ a = .pop ∧ s.1.1 ≠ [])"
+  },
+  "programs": {
+    "S0": "18dae3d8baddca0d59c9256ad07b9e94e2fdc185f388a38c5f42e3e108603b77",
+    "S1": "251f9440b3179bf66ce42d235251eaa17d321c326c9301509fe3d1d5c634e425"
+  },
+  "contract": {
+    "request": "Implement a queue of capacity ten. Elements can be added and removed. The queue should also support undoing the last removal.",
+    "scope": "capacity 10, reset empty, one caller, positive integer items, push/pop/undo, ordered responses",
+    "quotes": {
+      "operations": "Elements can be added and removed.",
+      "undo": "The queue should also support undoing the last removal.",
+      "words": "capacity ten"
+    },
+    "claims": {
+      "bound": [
+        "After every operation length ≤ 10",
+        "interpreted",
+        "required",
+        "forall",
+        "words"
+      ],
+      "overflow": [
+        "Some response leaves more than 10 items",
+        "interpreted",
+        "forbidden",
+        "exists",
+        "words"
+      ],
+      "push": [
+        "An insertion with space appends its item and succeeds",
+        "interpreted",
+        "required",
+        "forall",
+        "operations"
+      ],
+      "pop": [
+        "Popping a nonempty queue saves and returns the front and leaves its tail",
+        "interpreted",
+        "required",
+        "forall",
+        "operations"
+      ],
+      "immediate": [
+        "Undo immediately after a successful pop restores the contents and succeeds",
+        "interpreted",
+        "required",
+        "forall",
+        "undo"
+      ],
+      "ends": [
+        "An insertion at capacity or a pop when empty fails and leaves the contents unchanged",
+        "interpreted",
+        "required",
+        "forall",
+        "operations"
+      ],
+      "retention": [
+        "A successful insertion preserves a pending record",
+        "assumed",
+        "required",
+        "forall",
+        null
+      ],
+      "delayed": [
+        "After a pop and one fresh insertion with space left, undo must restore the popped item at the front, keep the others in order and succeed",
+        "assumed",
+        "undetermined",
+        "forall",
+        "undo"
+      ],
+      "restore": [
+        "If an item is saved, its value is present after undo",
+        "assumed",
+        "undetermined",
+        "forall",
+        "undo"
+      ],
+      "keep_items": [
+        "Every value present before undo remains present after undo",
+        "assumed",
+        "undetermined",
+        "forall",
+        "undo"
+      ],
+      "refusal": [
+        "A refused undo preserves the saved record",
+        "assumed",
+        "undetermined",
+        "forall",
+        "undo"
+      ],
+      "last11": [
+        "Last recorded list on the original example has length 11",
+        "assumed",
+        "undetermined",
+        "exists",
+        null
+      ],
+      "same_contents": [
+        "Model matches the repaired example's sequence of contents",
+        "assumed",
+        "undetermined",
+        "exists",
+        null
+      ]
+    },
+    "base": [
+      "bound",
+      "overflow",
+      "push",
+      "pop",
+      "immediate",
+      "ends"
+    ],
+    "active": [
+      "bound",
+      "overflow",
+      "push",
+      "pop",
+      "immediate",
+      "ends",
+      "retention"
+    ],
+    "bug": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      "P",
+      11,
+      "U"
+    ],
+    "witness": [
+      1,
+      2,
+      "P",
+      3,
+      "U"
+    ],
+    "models": [
+      "keep",
+      "forget",
+      "immediateOnly"
+    ],
+    "model_rows": {
+      "keep": {
+        "bound": true,
+        "overflow": false,
+        "push": true,
+        "pop": true,
+        "immediate": true,
+        "ends": true,
+        "retention": true,
+        "delayed": true,
+        "trigger": true
+      },
+      "forget": {
+        "bound": true,
+        "overflow": false,
+        "push": true,
+        "pop": true,
+        "immediate": true,
+        "ends": true,
+        "retention": false,
+        "delayed": false,
+        "trigger": true
+      },
+      "immediateOnly": {
+        "bound": true,
+        "overflow": false,
+        "push": true,
+        "pop": true,
+        "immediate": true,
+        "ends": true,
+        "retention": true,
+        "delayed": false,
+        "trigger": true
+      }
+    }
+  },
+  "claim_exports": {
+    "recordedSize": {
+      "claim": "last11",
+      "version": "S0",
+      "value": true,
+      "target": "data",
+      "statement": "([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] : List Nat).length = 11",
+      "premises": [
+        "last recorded contents of original example"
+      ]
+    },
+    "checkedBound": {
+      "claim": "bound",
+      "version": "S1",
+      "value": true,
+      "target": "model",
+      "statement": "∀ w : List Action, ∀ o ∈ run 10 false ([], none) w, o.1.length ≤ 10",
+      "premises": [
+        "empty reset",
+        "all finite model histories",
+        "retain on refusal",
+        "visible length"
+      ]
+    },
+    "checkedRetention": {
+      "claim": "retention",
+      "version": "S1",
+      "value": true,
+      "target": "model",
+      "statement": "∀ (s : State) (x : Nat), (step 10 false s (.push x)).1.2 = s.2",
+      "premises": [
+        "all model states and inserted natural numbers",
+        "internal saved record"
+      ]
+    },
+    "repairedReplay": {
+      "claim": "same_contents",
+      "version": "S1",
+      "value": true,
+      "target": "model",
+      "statement": "(run 10 false ([], none) (((List.range 10).map fun i => Action.push (i+1)) ++ [.pop, .push 11, .undo])).map Prod.fst = [[1], [1, 2], [1, 2, 3], [1, 2, 3, 4], [1, 2, 3, 4, 5], [1, 2, 3, 4, 5, 6], [1, 2, 3, 4, 5, 6, 7], [1, 2, 3, 4, 5, 6, 7, 8], [1, 2, 3, 4, 5, 6, 7, 8, 9], [1, 2, 3, 4, 5, 6, 7, 8, 9, 10], [2, 3, 4, 5, 6, 7, 8, 9, 10], [2, 3, 4, 5, 6, 7, 8, 9, 10, 11], [2, 3, 4, 5, 6, 7, 8, 9, 10, 11]]",
+      "premises": [
+        "empty reset",
+        "fixed example input",
+        "contents only"
+      ]
+    },
+    "checkedNoOverflow": {
+      "claim": "overflow",
+      "version": "S1",
+      "value": false,
+      "target": "model",
+      "statement": "¬ ∃ w : List Action, ∃ o ∈ run 10 false ([], none) w, o.1.length > 10",
+      "premises": [
+        "empty reset",
+        "all finite model histories",
+        "retain on refusal",
+        "visible length"
+      ]
+    },
+    "checkedPush": {
+      "claim": "push",
+      "version": "S1",
+      "value": true,
+      "target": "model",
+      "statement": "∀ (s : QueueScope.Memory) (y : Nat), s.1.1.length < 10 → ((QueueScope.lift false) s (.push y)).1.1.1 = s.1.1 ++ [y] ∧ ((QueueScope.lift false) s (.push y)).2 = .ok",
+      "premises": [
+        "valid model state with space",
+        "insert natural number"
+      ]
+    },
+    "checkedPop": {
+      "claim": "pop",
+      "version": "S1",
+      "value": true,
+      "target": "model",
+      "statement": "∀ (x : Nat) (xs : List Nat) (h : Option Nat) (b : Bool), xs.length < 10 → let p := (QueueScope.lift false) ((x::xs,h),b) .pop; p.1.1 = (xs,some x) ∧ p.2 = .item x",
+      "premises": [
+        "valid nonempty model state",
+        "save and return front"
+      ]
+    },
+    "checkedImmediate": {
+      "claim": "immediate",
+      "version": "S1",
+      "value": true,
+      "target": "model",
+      "statement": "∀ (x : Nat) (xs : List Nat) (h : Option Nat) (b : Bool), xs.length < 10 → let u := (QueueScope.lift false) ((QueueScope.lift false) ((x::xs,h),b) .pop).1 .undo; u.1.1.1 = x::xs ∧ u.2 = .ok",
+      "premises": [
+        "valid nonempty model state",
+        "undo directly after pop"
+      ]
+    },
+    "checkedEnds": {
+      "claim": "ends",
+      "version": "S1",
+      "value": true,
+      "target": "model",
+      "statement": "QueueScope.Ends (QueueScope.lift false)",
+      "premises": [
+        "full push or empty pop",
+        "public contents and failure"
+      ]
+    },
+    "checkedDelayed": {
+      "claim": "delayed",
+      "version": "S1",
+      "value": true,
+      "target": "model",
+      "statement": "QueueScope.Delayed (QueueScope.lift false)",
+      "premises": [
+        "one fresh insertion after pop",
+        "space remains",
+        "conditional restoration"
+      ]
+    },
+    "checkedNotRestore": {
+      "claim": "restore",
+      "version": "S1",
+      "value": false,
+      "target": "model",
+      "statement": "¬ QueueGate.Restore (QueueScope.lift false)",
+      "premises": [
+        "valid model state",
+        "one saved item",
+        "membership of its value"
+      ]
+    },
+    "checkedKeeps": {
+      "claim": "keep_items",
+      "version": "S1",
+      "value": true,
+      "target": "model",
+      "statement": "QueueGate.Keeps (QueueScope.lift false)",
+      "premises": [
+        "valid model state",
+        "membership of every prior value"
+      ]
+    },
+    "checkedRefusal": {
+      "claim": "refusal",
+      "version": "S1",
+      "value": true,
+      "target": "model",
+      "statement": "QueueGate.Refusal (QueueScope.lift false)",
+      "premises": [
+        "all failed undo responses",
+        "internal saved record"
+      ]
+    }
+  }
+}

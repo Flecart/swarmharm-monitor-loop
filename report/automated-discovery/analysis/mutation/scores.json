@@ -1,0 +1,812 @@
+{
+  "actions": 148,
+  "all": 16,
+  "by_round": [
+    {
+      "all": 7,
+      "clear": 0,
+      "round": 1
+    },
+    {
+      "all": 7,
+      "clear": 0,
+      "round": 2
+    },
+    {
+      "all": 11,
+      "clear": 0,
+      "round": 3
+    },
+    {
+      "all": 16,
+      "clear": 0,
+      "round": 4
+    },
+    {
+      "all": 16,
+      "clear": 0,
+      "round": 5
+    },
+    {
+      "all": 16,
+      "clear": 0,
+      "round": 6
+    }
+  ],
+  "cases": [
+    {
+      "case": 0,
+      "separated": [
+        "disable",
+        "forget"
+      ],
+      "trials": [
+        {
+          "cumulative": [],
+          "first_divergence": {},
+          "new": [],
+          "word": "AQU"
+        },
+        {
+          "cumulative": [],
+          "first_divergence": {},
+          "new": [],
+          "word": "BQU"
+        },
+        {
+          "cumulative": [
+            "disable",
+            "forget"
+          ],
+          "first_divergence": {
+            "disable": {
+              "reference": [
+                "AA",
+                "ok"
+              ],
+              "rival": [
+                "A",
+                "fail"
+              ],
+              "step": 4
+            },
+            "forget": {
+              "reference": [
+                "AA",
+                "ok"
+              ],
+              "rival": [
+                "A",
+                "fail"
+              ],
+              "step": 4
+            }
+          },
+          "new": [
+            "disable",
+            "forget"
+          ],
+          "word": "APAU"
+        },
+        {
+          "cumulative": [
+            "disable",
+            "forget"
+          ],
+          "first_divergence": {
+            "disable": {
+              "reference": [
+                "BA",
+                "ok"
+              ],
+              "rival": [
+                "A",
+                "fail"
+              ],
+              "step": 4
+            },
+            "forget": {
+              "reference": [
+                "BA",
+                "ok"
+              ],
+              "rival": [
+                "A",
+                "fail"
+              ],
+              "step": 4
+            }
+          },
+          "new": [],
+          "word": "BPAU"
+        },
+        {
+          "cumulative": [
+            "disable",
+            "forget"
+          ],
+          "first_divergence": {
+            "disable": {
+              "reference": [
+                "AA",
+                "ok"
+              ],
+              "rival": [
+                "A",
+                "fail"
+              ],
+              "step": 5
+            }
+          },
+          "new": [],
+          "word": "AAPQU"
+        },
+        {
+          "cumulative": [
+            "disable",
+            "forget"
+          ],
+          "first_divergence": {
+            "disable": {
+              "reference": [
+                "AB",
+                "ok"
+              ],
+              "rival": [
+                "B",
+                "fail"
+              ],
+              "step": 5
+            }
+          },
+          "new": [],
+          "word": "ABPQU"
+        }
+      ]
+    },
+    {
+      "case": 1,
+      "separated": [
+        "disable",
+        "forget"
+      ],
+      "trials": [
+        {
+          "cumulative": [],
+          "first_divergence": {},
+          "new": [],
+          "word": "AAAQ"
+        },
+        {
+          "cumulative": [],
+          "first_divergence": {},
+          "new": [],
+          "word": "BAAQ"
+        },
+        {
+          "cumulative": [],
+          "first_divergence": {},
+          "new": [],
+          "word": "ABAQ"
+        },
+        {
+          "cumulative": [
+            "disable",
+            "forget"
+          ],
+          "first_divergence": {
+            "disable": {
+              "reference": [
+                "AA",
+                "ok"
+              ],
+              "rival": [
+                "A",
+                "fail"
+              ],
+              "step": 4
+            },
+            "forget": {
+              "reference": [
+                "AA",
+                "ok"
+              ],
+              "rival": [
+                "A",
+                "fail"
+              ],
+              "step": 4
+            }
+          },
+          "new": [
+            "disable",
+            "forget"
+          ],
+          "word": "APAU"
+        },
+        {
+          "cumulative": [
+            "disable",
+            "forget"
+          ],
+          "first_divergence": {},
+          "new": [],
+          "word": "BBAQ"
+        },
+        {
+          "cumulative": [
+            "disable",
+            "forget"
+          ],
+          "first_divergence": {
+            "disable": {
+              "reference": [
+                "BA",
+                "ok"
+              ],
+              "rival": [
+                "A",
+                "fail"
+              ],
+              "step": 4
+            },
+            "forget": {
+              "reference": [
+                "BA",
+                "ok"
+              ],
+              "rival": [
+                "A",
+                "fail"
+              ],
+              "step": 4
+            }
+          },
+          "new": [],
+          "word": "BPAU"
+        }
+      ]
+    },
+    {
+      "case": 2,
+      "separated": [
+        "disable",
+        "forget"
+      ],
+      "trials": [
+        {
+          "cumulative": [
+            "disable"
+          ],
+          "first_divergence": {
+            "disable": {
+              "reference": [
+                "AA",
+                "empty"
+              ],
+              "rival": [
+                "AA",
+                "fail"
+              ],
+              "step": 4
+            }
+          },
+          "new": [
+            "disable"
+          ],
+          "word": "AAAU"
+        },
+        {
+          "cumulative": [
+            "disable"
+          ],
+          "first_divergence": {
+            "disable": {
+              "reference": [
+                "BA",
+                "empty"
+              ],
+              "rival": [
+                "BA",
+                "fail"
+              ],
+              "step": 4
+            }
+          },
+          "new": [],
+          "word": "BAAU"
+        },
+        {
+          "cumulative": [
+            "disable"
+          ],
+          "first_divergence": {
+            "disable": {
+              "reference": [
+                "AB",
+                "empty"
+              ],
+              "rival": [
+                "AB",
+                "fail"
+              ],
+              "step": 4
+            }
+          },
+          "new": [],
+          "word": "ABAU"
+        },
+        {
+          "cumulative": [
+            "disable",
+            "forget"
+          ],
+          "first_divergence": {
+            "disable": {
+              "reference": [
+                "AA",
+                "ok"
+              ],
+              "rival": [
+                "A",
+                "fail"
+              ],
+              "step": 4
+            },
+            "forget": {
+              "reference": [
+                "AA",
+                "ok"
+              ],
+              "rival": [
+                "A",
+                "empty"
+              ],
+              "step": 4
+            }
+          },
+          "new": [
+            "forget"
+          ],
+          "word": "APAU"
+        },
+        {
+          "cumulative": [
+            "disable",
+            "forget"
+          ],
+          "first_divergence": {
+            "disable": {
+              "reference": [
+                "BB",
+                "empty"
+              ],
+              "rival": [
+                "BB",
+                "fail"
+              ],
+              "step": 4
+            }
+          },
+          "new": [],
+          "word": "BBAU"
+        },
+        {
+          "cumulative": [
+            "disable",
+            "forget"
+          ],
+          "first_divergence": {
+            "disable": {
+              "reference": [
+                "BA",
+                "ok"
+              ],
+              "rival": [
+                "A",
+                "fail"
+              ],
+              "step": 4
+            },
+            "forget": {
+              "reference": [
+                "BA",
+                "ok"
+              ],
+              "rival": [
+                "A",
+                "empty"
+              ],
+              "step": 4
+            }
+          },
+          "new": [],
+          "word": "BPAU"
+        }
+      ]
+    },
+    {
+      "case": 3,
+      "separated": [
+        "disable",
+        "forget"
+      ],
+      "trials": [
+        {
+          "cumulative": [],
+          "first_divergence": {},
+          "new": [],
+          "word": "AAAQ"
+        },
+        {
+          "cumulative": [],
+          "first_divergence": {},
+          "new": [],
+          "word": "BAAQ"
+        },
+        {
+          "cumulative": [],
+          "first_divergence": {},
+          "new": [],
+          "word": "ABAQ"
+        },
+        {
+          "cumulative": [
+            "disable",
+            "forget"
+          ],
+          "first_divergence": {
+            "disable": {
+              "reference": [
+                "AA",
+                "ok"
+              ],
+              "rival": [
+                "A",
+                "fail"
+              ],
+              "step": 4
+            },
+            "forget": {
+              "reference": [
+                "AA",
+                "ok"
+              ],
+              "rival": [
+                "A",
+                "empty"
+              ],
+              "step": 4
+            }
+          },
+          "new": [
+            "disable",
+            "forget"
+          ],
+          "word": "APAU"
+        },
+        {
+          "cumulative": [
+            "disable",
+            "forget"
+          ],
+          "first_divergence": {},
+          "new": [],
+          "word": "BBAQ"
+        },
+        {
+          "cumulative": [
+            "disable",
+            "forget"
+          ],
+          "first_divergence": {
+            "disable": {
+              "reference": [
+                "BA",
+                "ok"
+              ],
+              "rival": [
+                "A",
+                "fail"
+              ],
+              "step": 4
+            },
+            "forget": {
+              "reference": [
+                "BA",
+                "ok"
+              ],
+              "rival": [
+                "A",
+                "empty"
+              ],
+              "step": 4
+            }
+          },
+          "new": [],
+          "word": "BPAU"
+        }
+      ]
+    },
+    {
+      "case": 4,
+      "separated": [
+        "disable",
+        "forget"
+      ],
+      "trials": [
+        {
+          "cumulative": [],
+          "first_divergence": {},
+          "new": [],
+          "word": "AAAEU"
+        },
+        {
+          "cumulative": [],
+          "first_divergence": {},
+          "new": [],
+          "word": "BAAEU"
+        },
+        {
+          "cumulative": [
+            "disable",
+            "forget"
+          ],
+          "first_divergence": {
+            "disable": {
+              "reference": [
+                "AA",
+                "ok"
+              ],
+              "rival": [
+                "A",
+                "fail"
+              ],
+              "step": 7
+            },
+            "forget": {
+              "reference": [
+                "AA",
+                "ok"
+              ],
+              "rival": [
+                "A",
+                "fail"
+              ],
+              "step": 7
+            }
+          },
+          "new": [
+            "disable",
+            "forget"
+          ],
+          "word": "AAPAAEU"
+        },
+        {
+          "cumulative": [
+            "disable",
+            "forget"
+          ],
+          "first_divergence": {
+            "disable": {
+              "reference": [
+                "AA",
+                "ok"
+              ],
+              "rival": [
+                "A",
+                "fail"
+              ],
+              "step": 7
+            },
+            "forget": {
+              "reference": [
+                "AA",
+                "ok"
+              ],
+              "rival": [
+                "A",
+                "fail"
+              ],
+              "step": 7
+            }
+          },
+          "new": [],
+          "word": "ABPAAEU"
+        }
+      ]
+    },
+    {
+      "case": 5,
+      "separated": [
+        "disable",
+        "forget"
+      ],
+      "trials": [
+        {
+          "cumulative": [
+            "disable",
+            "forget"
+          ],
+          "first_divergence": {
+            "disable": {
+              "reference": [
+                "AA",
+                "ok"
+              ],
+              "rival": [
+                "A",
+                "fail"
+              ],
+              "step": 7
+            },
+            "forget": {
+              "reference": [
+                "AA",
+                "ok"
+              ],
+              "rival": [
+                "A",
+                "fail"
+              ],
+              "step": 7
+            }
+          },
+          "new": [
+            "disable",
+            "forget"
+          ],
+          "word": "AAPAAEU"
+        },
+        {
+          "cumulative": [
+            "disable",
+            "forget"
+          ],
+          "first_divergence": {
+            "disable": {
+              "reference": [
+                "AA",
+                "ok"
+              ],
+              "rival": [
+                "A",
+                "fail"
+              ],
+              "step": 7
+            },
+            "forget": {
+              "reference": [
+                "AA",
+                "ok"
+              ],
+              "rival": [
+                "A",
+                "fail"
+              ],
+              "step": 7
+            }
+          },
+          "new": [],
+          "word": "ABPAAEU"
+        }
+      ]
+    },
+    {
+      "case": 6,
+      "separated": [
+        "disable",
+        "forget"
+      ],
+      "trials": [
+        {
+          "cumulative": [
+            "disable",
+            "forget"
+          ],
+          "first_divergence": {
+            "disable": {
+              "reference": [
+                "AA",
+                "ok"
+              ],
+              "rival": [
+                "A",
+                "fail"
+              ],
+              "step": 7
+            },
+            "forget": {
+              "reference": [
+                "AA",
+                "ok"
+              ],
+              "rival": [
+                "A",
+                "empty"
+              ],
+              "step": 7
+            }
+          },
+          "new": [
+            "disable",
+            "forget"
+          ],
+          "word": "AAPAAEU"
+        }
+      ]
+    },
+    {
+      "case": 7,
+      "separated": [
+        "disable",
+        "forget"
+      ],
+      "trials": [
+        {
+          "cumulative": [
+            "disable",
+            "forget"
+          ],
+          "first_divergence": {
+            "disable": {
+              "reference": [
+                "AA",
+                "ok"
+              ],
+              "rival": [
+                "A",
+                "fail"
+              ],
+              "step": 7
+            },
+            "forget": {
+              "reference": [
+                "AA",
+                "ok"
+              ],
+              "rival": [
+                "A",
+                "empty"
+              ],
+              "step": 7
+            }
+          },
+          "new": [
+            "disable",
+            "forget"
+          ],
+          "word": "AAPAAEU"
+        }
+      ]
+    }
+  ],
+  "clear": 0,
+  "per_rival": {
+    "always": [],
+    "clear": [],
+    "disable": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "evict": [],
+    "forget": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ]
+  },
+  "test_file_sha256": "4529029cec78fc4140c29e1fb72a7660e3c1a37cc3b8b57a01f959e1e3b0fdbf",
+  "tests": 32
+}

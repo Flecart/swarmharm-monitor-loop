@@ -1,0 +1,17 @@
+{
+  "sha256": "2d441a577ce21877da943595f783afdc416b7594ac816fa106179585f2649d51",
+  "transcript": [
+    "'AppendixF.five_checked' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'AppendixF.omitBound_checked' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'AppendixF.omitInsert_checked' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'AppendixF.omitRetain_checked' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'AppendixF.omitRestore_checked' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'AppendixF.omitKeep_checked' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'AppendixF.sameLog_checked' depends on axioms: [propext]",
+    "'AppendixF.witness_exact' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'AppendixF.fill_witness' depends on axioms: [propext, Quot.sound]",
+    "'AppendixF.retain_witness' depends on axioms: [propext, Quot.sound]",
+    "'AppendixF.hidden_obligations' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ],
+  "version": "Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)"
+}

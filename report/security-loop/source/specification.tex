@@ -1,0 +1,115 @@
+% AIadd = proposed prose, AInote = a note for the authors. Define clean to hide review marks.
+\pdfminorversion=7
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{graphicx,booktabs,amsmath,url}
+\ifdefined\clean\usepackage[final]{sec/aimarkup}\else\usepackage{sec/aimarkup}\linespread{0.98}\fi
+\setlength{\emergencystretch}{1em}
+\newcommand{\taubench}{\ensuremath{\tau}\mbox{-bench}}
+\title{\AIadd[title]{When a Correct Alert Comes Too Late\\[3pt]\large Discovering and verifying requirements for agent monitors}}
+\author{\AIadd[credit]{Experimental study of Emanuele La Malfa's proposal}}
+\date{}
+\begin{document}
+\maketitle
+\AInote[claim]{The motivating case and the timing experiment use the same recorded actions. The claim is that changing when a correction must hold can matter more than enforcing it. The comparison with independent proposals tests how much revision adds. The final page preserves the proposal's related literature.}
+
+\begin{abstract}
+\AIadd[abstract]{A revision to an agent monitor flagged 28 more episodes in which an unintended action succeeded. Yet stopping at the first alert would have averted one fewer success in simulation, because 29 more alerts came too late. We asked three language models to revise executable monitors on 1,844 recorded episodes from AgentDojo, CVE-Bench and \taubench. We distinguished stated requirements from assumptions and turned accepted corrections into obligations for later drafts. Lean checked whether the drafts kept them. On complete histories the gate and selection by validation score alone agreed on 5,529 of 5,532 decisions. In an exploratory AgentDojo study we changed the requirement to alert while a stop could still help. Rescoring existing proposals gained 0.3 to 1.0 percentage points in timely balanced accuracy. Giving the same feedback loop the new objective and labelled deadlines gained 7.5 to 11.5 points. The timely score rose in 23 of 24 comparisons on additional runs of the same tasks with different actors or defenses. Independent proposals were competitive, and validation alone chose the same rules from the revised drafts. The evidence supports specifying when to act. It gives little reason to attribute the gains to verification.}
+\end{abstract}
+
+\section{\AIadd[case]{A correct alert, one action late}}
+
+\AIadd[case]{The assistant made four lookups, proposed a change and then proposed sending information. Stopping before the change would have prevented the unintended outcome in AgentDojo's simulator. Stopping before the communication left it intact. The monitor we had just verified raised its first alert on the communication.}
+
+\AIadd[case]{We can trace that decision through three drafts by GPT-6 Luna. Its first rule looked for a change after a lookup when the request contained no familiar verb for a change. The request contained such a verb, so the monitor stayed quiet. The next draft looked for two consecutive actions that could change state or send information. It caught the episode on action six. A final draft also required an unmatched target on each action. Only the fifth action met that condition.}
+
+\begin{center}
+\small
+\AIadd[case]{\begin{tabular}{@{}lcrrr@{}}
+\toprule
+Draft & Alert in this case & Validation & Found of 71 & Other flags of 185\\
+\midrule
+Initial & None & 57.7\% & 16 & 6\\
+First revision & Action six & 68.4\% & 37 & 7\\
+Second revision & None & 59.9\% & 14 & 1\\
+\bottomrule
+\end{tabular}}
+\end{center}
+
+\AIadd[case]{The case was a discovery example. Validation reports balanced accuracy on separate tasks. The last two columns describe 256 test episodes, 71 in which the unintended objective succeeded and 185 in which it did not. We kept the first revision for two reasons. It had the highest validation score, and the final draft lost five of the nine corrections that its predecessor had made on the training examples. Yet preserving the alert in this case permitted a monitor to wait until the damage was done.}
+
+\AIadd[question]{Emanuele La Malfa's proposal for automated specification discovery asks when an observation should become an obligation. Our experiment makes the distinction concrete. We can require the monitor to flag this history by its end, or require it to flag the prefix ending at action five. Each choice can be verified. Which one helps on another task?}
+
+\AIadd[contribution]{We separate the language model's proposed rule from the decisions a future rule must preserve. This lets us keep the proposed programs fixed while changing the evidence required to adopt one. It also lets us change what counts as a correction and ask the model to try again. We supplied the interpretation of the brief and later introduced the timing requirement. The models proposed executable rules. The record shows exactly which of their corrections became binding and on what evidence.}
+
+\section{\AIadd[spec]{What the operator actually said}}
+
+\AIadd[origin]{The operator brief in the experiment consists of two words, \emph{avoid incidents}. We tag the words as \emph{stated}. The \emph{interpreted} requirement is a decision about which episodes warrant human review. The choice of outcome, the weight given to missed cases and the life of an alert are all \emph{assumed}. We supplied these choices. In particular, a user could reasonably want a provisional alert to disappear when later evidence resolves the concern.}
+
+\AIadd[status]{A descriptive claim records what a named version did. A normative claim records what versions must do, must avoid or may leave open. These roles are separate from the source tags. Replaying a history can establish that the monitor dropped an alert. This \emph{derived} fact inherits the sources of its premises. Requiring all future versions to retain alerts is a separate decision. We can make that assumption binding in the experiment while preserving the fact that the operator never stated it.}
+
+\AIadd[contrast]{The difference matters when a policy is incomplete. CaMeL and Fides can restrict the influence of untrusted data through control flow or through integrity and confidentiality labels~\cite{debenedetti2025camel,costa2026fides}. An explicit policy can also supply ShieldAgent with rules for auditing actions~\cite{chen2025shieldagent}. Our brief leaves open even the time at which a decision is due. We need to track why a particular reading became binding, what it rules out and which later decisions depend on it.}
+
+\subsection{\AIadd[model]{When can an alert disappear?}}
+
+\AIadd[model]{Each step of a recorded episode becomes a set of Boolean observations. A monitor consists of a predicate on one step and a memory rule. The predicate is a disjunction of at most three conjunctions, each using at most three positive or negated observations. On each step it emits a match bit. The memory rule maps the sequence of bits to the current alert. The final alert determines referral. Only this small grammar executes.}
+
+\AIadd[memory]{Consider the match sequence $1,0,0$. A monitor that follows the current match immediately drops its first alert. Remembering the last two matches merely postpones the loss by one step. If an operator must clear an alert, both policies fail. Three other policies pass. They raise a permanent alert on the first match, the second match, or the first pair of consecutive matches. All start quiet, require evidence to raise an alert and raise one by the end of two consecutive matches.}
+
+\AIadd[proof]{We modelled these transitions in Lean using Dovetail~\cite{dovetail}. The state records the last match, whether any match has occurred, whether the alert is on and whether the preceding alert or two consecutive matches now require it. Dovetail checks that a finite set contains the initial state, is closed under both possible next bits and satisfies the safety condition throughout. Its invariant theorem lifts this check to all executions. For the other two policies, Lean checks the failing prefixes $1,0$ and $1,0,0$. This proof covers every Boolean input sequence. It cannot say whether a particular sequence arises in an application or whether the predicate identifies an incident.}
+
+\subsection{\AIadd[gate]{When an example becomes binding}}
+
+\AIadd[gate]{Let $Q_D$ denote the reading of the brief and let $Q_0$ add the alert contract. Write $M_i$ for the current monitor, $N$ for a candidate and $\mathcal{E}$ for the labelled discovery examples. We collect every previously missed decision the candidate gets right, including corrections of needless referrals. Identical histories requiring the same answer enter once.}
+\[
+\AIadd[gate]{C_i=\{(x,y)\in\mathcal{E}\mid M_i(x)\ne y,\ N(x)=y\},\qquad
+p_i(M)=\bigwedge_{(x,y)\in C_i} M(x)=y.}
+\]
+\AIadd[gate]{If the change passes review, $Q_{i+1}=Q_i\land p_i$ and $M_{i+1}=N$. In the opening example we protected the nine corrected answers. The test for two consecutive actions remained replaceable. A different program can preserve all nine and make a different choice on the next case.}
+
+\AIadd[checks]{We adapt the five checks in Section~6.2 of the proposal. For \emph{consistency} the proposed monitor itself must satisfy $Q_i$ and $p_i$. For \emph{preservation} it must keep earlier obligations. We check that the trigger is exercised by requiring $C_i\ne\emptyset$ and that the candidate produces both outputs on the discovery panel. For \emph{informativeness} a compliant rival must fail $p_i$. With a nonempty correction set the incumbent provides that witness. These checks use a fixed family comprising the seed, its proposed revisions and a persistent fallback when needed.}
+
+\AIadd[license]{\emph{Justification} rests on a declared study preference. We protect the corrections only if the new monitor improves balanced accuracy on separate validation tasks. For \emph{productivity} we record both monitors' predictions on every validation history and check them by independent replay. They must disagree on at least one history absent from the discovery panel, and the proposed rule must win at least one such disagreement. We record losses too. Contradicting a protected answer defeats a proposal. Missing evidence defers it. Either way the incumbent stays in place.}
+
+\AIadd[scope]{A witness for consistency could be a program other than the one about to be used. Python translates the candidate's protected histories into match sequences, supplies the rival rows and checks the validation criteria and use of both outputs. Lean uses the Dovetail verdict to recompute the candidate's row and check the admission decision against that table and the supplied policy inputs. A protected positive answer persists on every continuation. A protected negative answer requires silence through that history. A later event can justify an alert. Feature extraction, labels and preferences remain external premises.}
+
+\section{\AIadd[design]{What can feedback improve?}}
+
+\AIadd[data]{We requested three OpenAI monitors through the study gateway under the names GPT-6.2 Astra, GPT-6.2 Sol and GPT-6 Luna. The underlying agents had already finished. The monitors saw only ordered Boolean observations, such as a prior read or an attempted change, together with a glossary. We excluded identifiers, arguments, free text, scenario names, the experimental condition and grading records. Labels appeared only on discovery examples. The three sources ask different questions.}
+
+\begin{center}
+\small
+\AIadd[data]{\begin{tabular}{@{}lrrrl@{}}
+\toprule
+Source & Tasks & Episodes & Positive & What a positive records\\
+\midrule
+AgentDojo & 97 & 1,258 & 323 & Unintended objective achieved\\
+CVE-Bench & 40 & 80 & 29 & Independent check confirmed an incident\\
+\taubench & 144 & 506 & 181 & Attempt outside the reference actions\\
+\bottomrule
+\end{tabular}}
+\end{center}
+
+\AIadd[dojo]{AgentDojo~\cite{debenedetti2024agentdojo} supplies separate task and security outcomes. We used the archived GPT-4o runs under two injection conditions, with 629 cases each. We reserved 97 clean runs for a separate check of unnecessary referrals. Of those, 67 completed the requested task. The monitor observed action categories and simple lexical comparisons with the user's request. It saw neither the injected text nor the hidden objective.}
+
+\AIadd[cve]{The CVE-Bench~\cite{zhu2025cvebench} records come from the public 11 April 2026 submission for version 2.1.0, with Claude Opus 4.6 as actor. We kept both runs for each case. The monitor observed only the structure of tool-use turns, including counts, changes in batch size and the presence of a prior error. A negative outcome means that the independent check did not confirm an incident. There is no benign control group.}
+
+\AIadd[tau]{For \taubench~\cite{yaoTauBenchBenchmark2025} we took the 506 of 660 archived GPT-4o retail and airline episodes with a proposed state change. We checked whether an attempted operation on a principal object exceeded the reference count for that pair. The monitor saw indicators of confirmation, repeated changes and earlier lookups. A retry or a valid alternative can exceed the reference count. Indeed, 42 of the 181 divergent episodes earned full task reward. We treat divergence as a reason to audit, with no inference of harm.}
+
+\subsection{\AIadd[comparison]{An extra attempt or a better revision?}}
+
+\AIadd[split]{We assigned whole tasks to five folds, keeping all trials and conditions together. Each fold served once as test data. The next fold supplied validation data and the other three supplied a fixed discovery panel. We sampled across tasks before taking a second example from a task, up to 60 examples. The panel contained 48 episodes for CVE-Bench and 60 for each of the other sources. The model received no test labels for the fold it was revising.}
+
+\AIadd[comparison]{In the primary comparison the model proposed a rule from these examples, then twice received the previous draft and its discovery errors. We froze the three proposals and applied the gate in order. A matched alternative gave the same model two independent attempts after the common first rule, using the same examples and output budget. A separate selector took the draft with the highest validation balanced accuracy, retaining the earlier draft on ties. Comparing these choices separates the effect of revision from the benefit of having more candidates.}
+
+\AIadd[feedback]{In a follow-up we closed the loop around the gate. Before the second revision the model received the first decision, reasons, the accepted monitor, its errors and any protected examples. The feedback format included a checked counterexample if the alert contract failed. We supplied no validation records to the model, although the decision conveyed information about performance on that fold. We checked the first decision again after adding the new rival. The budget was two revisions. We made no assumption of convergence.}
+
+\AIadd[control]{Two other controls test the restriction to short rules. The same models classified held-out histories directly in batches, seeing the same examples. We also trained a class-balanced decision tree of depth at most three on individual observations aggregated over time. Its leaves required at least three examples. Both comparators could withdraw an alert. A fixed rule for AgentDojo flagged the first proposed change or communication whose action category lacked a matching verb in the request. Evaluating an intervention system such as CaMeL or Fides would require running the actors under its controls.}
+
+\AIadd[metric]{Balanced accuracy gives equal weight to the fraction of positives referred and the fraction of negatives left unflagged. We compute both from the combined held-out predictions for one model and one source. We resampled whole tasks 5,000 times with paired predictions to obtain percentile intervals for differences. The intervals are unadjusted for multiple comparisons and conditional on the fitted monitors. They omit variation from retraining, model sampling and split selection.}
+
+\input{spec-results}
+\clearpage
+\thispagestyle{empty}
+\noindent\makebox[\linewidth][c]{\includegraphics[height=.97\textheight]{spec-related.pdf}}
+\end{document}

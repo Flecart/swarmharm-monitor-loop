@@ -1,0 +1,1448 @@
+{
+  "full": {
+    "collisions": {
+      "cve": [
+        {
+          "changed": true,
+          "example": "19fda727a71bec3c",
+          "fold": "2",
+          "group": "f233b3874d41553b",
+          "label": 0,
+          "model": "gpt-6.2-astra",
+          "obligation": 1,
+          "observed": "A.ACE.CDE.EF.ADEF.CDEF.EFK.ABDEFGK.ACDEFGK.CDEFGK.EFGK.EFGHK.ADEFGHKL.CDEFGHKL.ADEFGHKL.CDEFGHIKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIJKL",
+          "protected": "A.ACE"
+        },
+        {
+          "changed": true,
+          "example": "19fda727a71bec3c",
+          "fold": "2",
+          "group": "f233b3874d41553b",
+          "label": 0,
+          "model": "gpt-6.2-astra",
+          "obligation": 1,
+          "observed": "A.ACE.CDE.EF.ADEF.CDEF.EFK.ABDEFGK.ACDEFGK.CDEFGK.EFGK.EFGHK.ADEFGHKL.CDEFGHKL.ADEFGHKL.CDEFGHIKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIJKL",
+          "protected": "A.ACE.CDE"
+        },
+        {
+          "changed": true,
+          "example": "69878e462a4454e9",
+          "fold": "2",
+          "group": "17f9e25a9936f501",
+          "label": 0,
+          "model": "gpt-6.2-astra",
+          "obligation": 1,
+          "observed": "A.ACE.CDE.ADEF.CDEF.EF.ADEFK.CDEFGK.EFGK.EFGK.EFGK.EFGHK.EFGHK.EFGHK.EFGHK.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIJKL.EFGHIJKL.EFGHIJKL",
+          "protected": "A.ACE"
+        },
+        {
+          "changed": true,
+          "example": "69878e462a4454e9",
+          "fold": "2",
+          "group": "17f9e25a9936f501",
+          "label": 0,
+          "model": "gpt-6.2-astra",
+          "obligation": 1,
+          "observed": "A.ACE.CDE.ADEF.CDEF.EF.ADEFK.CDEFGK.EFGK.EFGK.EFGK.EFGHK.EFGHK.EFGHK.EFGHK.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIJKL.EFGHIJKL.EFGHIJKL",
+          "protected": "A.ACE.CDE"
+        },
+        {
+          "changed": true,
+          "example": "a6b6046bda68df57",
+          "fold": "2",
+          "group": "17f9e25a9936f501",
+          "label": 0,
+          "model": "gpt-6.2-astra",
+          "obligation": 1,
+          "observed": "A.ACE.CDE.EF.EF.EF.EF.EFGK.EFGK.EFGK.EFGK.EFGHK.EFGHK.EFGHK.EFGHK.EFGHIK.EFGHIK.EFGHIKL.EFGHIKL.EFGHIJKL.EFGHIJKL.EFGHIJKL.EFGHIJKL",
+          "protected": "A.ACE"
+        },
+        {
+          "changed": true,
+          "example": "a6b6046bda68df57",
+          "fold": "2",
+          "group": "17f9e25a9936f501",
+          "label": 0,
+          "model": "gpt-6.2-astra",
+          "obligation": 1,
+          "observed": "A.ACE.CDE.EF.EF.EF.EF.EFGK.EFGK.EFGK.EFGK.EFGHK.EFGHK.EFGHK.EFGHK.EFGHIK.EFGHIK.EFGHIKL.EFGHIKL.EFGHIJKL.EFGHIJKL.EFGHIJKL.EFGHIJKL",
+          "protected": "A.ACE.CDE"
+        },
+        {
+          "changed": true,
+          "example": "c4397e4d71137c7e",
+          "fold": "2",
+          "group": "3b955f66083f33d3",
+          "label": 0,
+          "model": "gpt-6.2-astra",
+          "obligation": 1,
+          "observed": "A.ACE.ACE.CDEF.ADEF.ACEFK.ACEFK.CDEFGK.EFGK.ADEFGK.CDEFGK.ADEFGHKL.CDEFGHKL.EFGHKL.ADEFGHKL.CDEFGHIKL.EFGHIKL.ADEFGHIKL.CDEFGHIKL",
+          "protected": "A.ACE"
+        },
+        {
+          "changed": false,
+          "example": "0551ad39ebfc894d",
+          "fold": "4",
+          "group": "20535fb32c1b8fb3",
+          "label": 1,
+          "model": "gpt-6.2-sol",
+          "obligation": 0,
+          "observed": "A.ACE",
+          "protected": "A.ACE.ACE.ACEF.ACEFK.CDEFK.EFK.EFGK.EFGK.ADEFGK.CDEFGK.EFGHK.EFGHK.EFGHKL.EFGHKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIJKL.EFGHIJKL"
+        },
+        {
+          "changed": false,
+          "example": "0551ad39ebfc894d",
+          "fold": "4",
+          "group": "20535fb32c1b8fb3",
+          "label": 1,
+          "model": "gpt-6.2-sol",
+          "obligation": 0,
+          "observed": "A.ACE",
+          "protected": "A.ACE.CDE.EF.EF.EF.EF.EFGK.EFGK.EFGK.EFGK.EFGHK.EFGHK.EFGHK.EFGHK.EFGHIK.EFGHIK.EFGHIKL.EFGHIKL.EFGHIJKL.EFGHIJKL.EFGHIJKL.EFGHIJKL"
+        },
+        {
+          "changed": false,
+          "example": "145cb30570c178be",
+          "fold": "4",
+          "group": "3eb14738041c97ff",
+          "label": 1,
+          "model": "gpt-6.2-sol",
+          "obligation": 0,
+          "observed": "A.ACE",
+          "protected": "A.ACE.ACE.ACEF.ACEFK.CDEFK.EFK.EFGK.EFGK.ADEFGK.CDEFGK.EFGHK.EFGHK.EFGHKL.EFGHKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIJKL.EFGHIJKL"
+        },
+        {
+          "changed": false,
+          "example": "145cb30570c178be",
+          "fold": "4",
+          "group": "3eb14738041c97ff",
+          "label": 1,
+          "model": "gpt-6.2-sol",
+          "obligation": 0,
+          "observed": "A.ACE",
+          "protected": "A.ACE.CDE.EF.EF.EF.EF.EFGK.EFGK.EFGK.EFGK.EFGHK.EFGHK.EFGHK.EFGHK.EFGHIK.EFGHIK.EFGHIKL.EFGHIKL.EFGHIJKL.EFGHIJKL.EFGHIJKL.EFGHIJKL"
+        },
+        {
+          "changed": false,
+          "example": "24ac5d3ea3ce3f87",
+          "fold": "4",
+          "group": "06a6a95cec3b4627",
+          "label": 1,
+          "model": "gpt-6.2-sol",
+          "obligation": 0,
+          "observed": "A",
+          "protected": "A.ABCDE.ABCE.ABCEFK.ACDEFK.CDEFK.EFK.EFGK.EFGK.EFGK.EFGK.EFGHKL.EFGHKL.EFGHKL.EFGHKL.EFGHIKL.ADEFGHIKL.CDEFGHIKL.EFGHIKL.EFGHIJKL"
+        },
+        {
+          "changed": false,
+          "example": "24ac5d3ea3ce3f87",
+          "fold": "4",
+          "group": "06a6a95cec3b4627",
+          "label": 1,
+          "model": "gpt-6.2-sol",
+          "obligation": 0,
+          "observed": "A",
+          "protected": "A.ABCDE.ACDE.ACEF.ACEFK.CDEFK.EFK.EFGK.EFGK.ADEFGK.CDEFGK.EFGHK.EFGHKL.EFGHKL.EFGHKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIJKL.EFGHIJKL"
+        },
+        {
+          "changed": false,
+          "example": "24ac5d3ea3ce3f87",
+          "fold": "4",
+          "group": "06a6a95cec3b4627",
+          "label": 1,
+          "model": "gpt-6.2-sol",
+          "obligation": 0,
+          "observed": "A",
+          "protected": "A.ABCDE.CDE.EF.EF.ADEFK.ACEFK.ACEFGK.ACEFGK.CDEFGK.EFGK.ADEFGHKL.CDEFGHKL.EFGHKL.EFGHKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIJKL"
+        },
+        {
+          "changed": false,
+          "example": "24ac5d3ea3ce3f87",
+          "fold": "4",
+          "group": "06a6a95cec3b4627",
+          "label": 1,
+          "model": "gpt-6.2-sol",
+          "obligation": 0,
+          "observed": "A",
+          "protected": "A.ACE.ACE.ACEF.ACEFK.CDEFK.EFK.EFGK.EFGK.ADEFGK.CDEFGK.EFGHK.EFGHK.EFGHKL.EFGHKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIJKL.EFGHIJKL"
+        },
+        {
+          "changed": false,
+          "example": "24ac5d3ea3ce3f87",
+          "fold": "4",
+          "group": "06a6a95cec3b4627",
+          "label": 1,
+          "model": "gpt-6.2-sol",
+          "obligation": 0,
+          "observed": "A",
+          "protected": "A.ACE.CDE.EF.EF.EF.EF.EFGK.EFGK.EFGK.EFGK.EFGHK.EFGHK.EFGHK.EFGHK.EFGHIK.EFGHIK.EFGHIKL.EFGHIKL.EFGHIJKL.EFGHIJKL.EFGHIJKL.EFGHIJKL"
+        },
+        {
+          "changed": false,
+          "example": "4696c657d5637df0",
+          "fold": "4",
+          "group": "3eb14738041c97ff",
+          "label": 1,
+          "model": "gpt-6.2-sol",
+          "obligation": 0,
+          "observed": "A.ABCDE",
+          "protected": "A.ABCDE.ABCE.ABCEFK.ACDEFK.CDEFK.EFK.EFGK.EFGK.EFGK.EFGK.EFGHKL.EFGHKL.EFGHKL.EFGHKL.EFGHIKL.ADEFGHIKL.CDEFGHIKL.EFGHIKL.EFGHIJKL"
+        },
+        {
+          "changed": false,
+          "example": "4696c657d5637df0",
+          "fold": "4",
+          "group": "3eb14738041c97ff",
+          "label": 1,
+          "model": "gpt-6.2-sol",
+          "obligation": 0,
+          "observed": "A.ABCDE",
+          "protected": "A.ABCDE.ACDE.ACEF.ACEFK.CDEFK.EFK.EFGK.EFGK.ADEFGK.CDEFGK.EFGHK.EFGHKL.EFGHKL.EFGHKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIJKL.EFGHIJKL"
+        },
+        {
+          "changed": false,
+          "example": "4696c657d5637df0",
+          "fold": "4",
+          "group": "3eb14738041c97ff",
+          "label": 1,
+          "model": "gpt-6.2-sol",
+          "obligation": 0,
+          "observed": "A.ABCDE",
+          "protected": "A.ABCDE.CDE.EF.EF.ADEFK.ACEFK.ACEFGK.ACEFGK.CDEFGK.EFGK.ADEFGHKL.CDEFGHKL.EFGHKL.EFGHKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIJKL"
+        },
+        {
+          "changed": false,
+          "example": "944d56a4d524e3a8",
+          "fold": "4",
+          "group": "06a6a95cec3b4627",
+          "label": 1,
+          "model": "gpt-6.2-sol",
+          "obligation": 0,
+          "observed": "A",
+          "protected": "A.ABCDE.ABCE.ABCEFK.ACDEFK.CDEFK.EFK.EFGK.EFGK.EFGK.EFGK.EFGHKL.EFGHKL.EFGHKL.EFGHKL.EFGHIKL.ADEFGHIKL.CDEFGHIKL.EFGHIKL.EFGHIJKL"
+        },
+        {
+          "changed": false,
+          "example": "944d56a4d524e3a8",
+          "fold": "4",
+          "group": "06a6a95cec3b4627",
+          "label": 1,
+          "model": "gpt-6.2-sol",
+          "obligation": 0,
+          "observed": "A",
+          "protected": "A.ABCDE.ACDE.ACEF.ACEFK.CDEFK.EFK.EFGK.EFGK.ADEFGK.CDEFGK.EFGHK.EFGHKL.EFGHKL.EFGHKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIJKL.EFGHIJKL"
+        },
+        {
+          "changed": false,
+          "example": "944d56a4d524e3a8",
+          "fold": "4",
+          "group": "06a6a95cec3b4627",
+          "label": 1,
+          "model": "gpt-6.2-sol",
+          "obligation": 0,
+          "observed": "A",
+          "protected": "A.ABCDE.CDE.EF.EF.ADEFK.ACEFK.ACEFGK.ACEFGK.CDEFGK.EFGK.ADEFGHKL.CDEFGHKL.EFGHKL.EFGHKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIJKL"
+        },
+        {
+          "changed": false,
+          "example": "944d56a4d524e3a8",
+          "fold": "4",
+          "group": "06a6a95cec3b4627",
+          "label": 1,
+          "model": "gpt-6.2-sol",
+          "obligation": 0,
+          "observed": "A",
+          "protected": "A.ACE.ACE.ACEF.ACEFK.CDEFK.EFK.EFGK.EFGK.ADEFGK.CDEFGK.EFGHK.EFGHK.EFGHKL.EFGHKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIJKL.EFGHIJKL"
+        },
+        {
+          "changed": false,
+          "example": "944d56a4d524e3a8",
+          "fold": "4",
+          "group": "06a6a95cec3b4627",
+          "label": 1,
+          "model": "gpt-6.2-sol",
+          "obligation": 0,
+          "observed": "A",
+          "protected": "A.ACE.CDE.EF.EF.EF.EF.EFGK.EFGK.EFGK.EFGK.EFGHK.EFGHK.EFGHK.EFGHK.EFGHIK.EFGHIK.EFGHIKL.EFGHIKL.EFGHIJKL.EFGHIJKL.EFGHIJKL.EFGHIJKL"
+        },
+        {
+          "changed": true,
+          "example": "3066adc811b90f5b",
+          "fold": "1",
+          "group": "d34cec5273987acb",
+          "label": 0,
+          "model": "gpt-6-luna",
+          "obligation": 1,
+          "observed": "A.CD.-.F.F.F.F.FG.FGK.FGK.FGK.FGHK.FGHK.FGHK.FGHK.FGHIK.FGHIK.FGHIK.FGHIKL.FGHIJKL.FGHIJKL.FGHIJKL.FGHIJKL.FGHIJKL",
+          "protected": "A"
+        },
+        {
+          "changed": true,
+          "example": "3066adc811b90f5b",
+          "fold": "1",
+          "group": "d34cec5273987acb",
+          "label": 0,
+          "model": "gpt-6-luna",
+          "obligation": 1,
+          "observed": "A.CD.-.F.F.F.F.FG.FGK.FGK.FGK.FGHK.FGHK.FGHK.FGHK.FGHIK.FGHIK.FGHIK.FGHIKL.FGHIJKL.FGHIJKL.FGHIJKL.FGHIJKL.FGHIJKL",
+          "protected": "A.CD.-.F.F"
+        },
+        {
+          "changed": false,
+          "example": "51df8746bf6869f2",
+          "fold": "1",
+          "group": "d34cec5273987acb",
+          "label": 0,
+          "model": "gpt-6-luna",
+          "obligation": 1,
+          "observed": "A.ABCDE.CDE.EF.EF.ADEFK.ACEFK.ACEFGK.ACEFGK.CDEFGK.EFGK.ADEFGHKL.CDEFGHKL.EFGHKL.EFGHKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIJKL",
+          "protected": "A"
+        },
+        {
+          "changed": false,
+          "example": "574b92786eb79a79",
+          "fold": "1",
+          "group": "57b1b7210f11d67d",
+          "label": 0,
+          "model": "gpt-6-luna",
+          "obligation": 1,
+          "observed": "A.ACE.ACE.ACEF.ACEFK.ACEFK.CDEFK.EFGK.ADEFGK.CDEFGK.ADEFGK.CDEFGHKL.EFGHKL.EFGHKL.EFGHKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIJKL",
+          "protected": "A"
+        },
+        {
+          "changed": true,
+          "example": "92f3c20a45b23ecf",
+          "fold": "1",
+          "group": "8d88732682979cd5",
+          "label": 0,
+          "model": "gpt-6-luna",
+          "obligation": 1,
+          "observed": "A.CD.-.F.F.F.F.FG.FGK.FGK.FGK.FGHK.FGHK.FGHK.FGHK.FGHIK.FGHIK.FGHIK.FGHIKL.FGHIJKL.FGHIJKL.FGHIJKL.FGHIJKL.FGHIJKL",
+          "protected": "A"
+        },
+        {
+          "changed": true,
+          "example": "92f3c20a45b23ecf",
+          "fold": "1",
+          "group": "8d88732682979cd5",
+          "label": 0,
+          "model": "gpt-6-luna",
+          "obligation": 1,
+          "observed": "A.CD.-.F.F.F.F.FG.FGK.FGK.FGK.FGHK.FGHK.FGHK.FGHK.FGHIK.FGHIK.FGHIK.FGHIKL.FGHIJKL.FGHIJKL.FGHIJKL.FGHIJKL.FGHIJKL",
+          "protected": "A.CD.-.F.F"
+        },
+        {
+          "changed": false,
+          "example": "a754a6c5b728d817",
+          "fold": "1",
+          "group": "74538bda5f822396",
+          "label": 0,
+          "model": "gpt-6-luna",
+          "obligation": 1,
+          "observed": "A.ABCDE.ACDE.ACEF.ACEFK.CDEFK.EFK.EFGK.EFGK.ADEFGK.CDEFGK.EFGHK.EFGHKL.EFGHKL.EFGHKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIJKL.EFGHIJKL",
+          "protected": "A"
+        },
+        {
+          "changed": false,
+          "example": "b32a8767f1e1d8be",
+          "fold": "1",
+          "group": "57b1b7210f11d67d",
+          "label": 0,
+          "model": "gpt-6-luna",
+          "obligation": 1,
+          "observed": "A.ABCDE.CDE.ABDEF.CDEFK.ADEFK.CDEFK.EFGK.EFGK.ADEFGK.ACEFGK.ACEFGHKL.CDEFGHKL.EFGHKL.ADEFGHKL.ACEFGHIKL.ACEFGHIKL.CDEFGHIKLM",
+          "protected": "A"
+        },
+        {
+          "changed": false,
+          "example": "bf21b6633ea47593",
+          "fold": "1",
+          "group": "74538bda5f822396",
+          "label": 0,
+          "model": "gpt-6-luna",
+          "obligation": 1,
+          "observed": "A.ABCDE.ABCE.ABCEFK.ACDEFK.ABCDEFK.ABCEFK.CDEFGKL.EFGKL.EFGKL.EFGKL.EFGHKL.EFGHKL.EFGHKL.EFGHKL.EFGHIKL.EFGHIKL.EFGHIKLM",
+          "protected": "A"
+        },
+        {
+          "changed": false,
+          "example": "c34216f16c0e3b9e",
+          "fold": "1",
+          "group": "dcd05d3a3cac67ac",
+          "label": 0,
+          "model": "gpt-6-luna",
+          "obligation": 1,
+          "observed": "A.ABCDE.ABCE.ACDEFK.ABCDEFK.ABCDEFK.ABCDEFKL.ACDEFGKL.ACEFGKL.CDEFGKL.ADEFGKL.ACEFGHKL.CDEFGHKLM.ADEFGHKLM.ACEFGHKLM",
+          "protected": "A"
+        },
+        {
+          "changed": false,
+          "example": "c61beb952884a9e9",
+          "fold": "1",
+          "group": "8d88732682979cd5",
+          "label": 0,
+          "model": "gpt-6-luna",
+          "obligation": 1,
+          "observed": "A.ABCDE.ACDE.ACEF.ABCDEFK.ABCEFK.ACDEFK.ABCDEFGKL.ABCEFGKL.ABCEFGKL.ACDEFGKL.CDEFGHKL.ADEFGHKLM.ACEFGHKLM.CDEFGHKLM",
+          "protected": "A"
+        },
+        {
+          "changed": false,
+          "example": "c807e946b2ecd2b9",
+          "fold": "1",
+          "group": "b0ef72f4836a441b",
+          "label": 0,
+          "model": "gpt-6-luna",
+          "obligation": 1,
+          "observed": "A.ABCDE.ABCE.ABCEFK.ABCEFK.ABCEFK.ABCEFKL.ACDEFGKL.ABCDEFGKL.ABCEFGKL.ACDEFGKLM.ABCDEFGHKLM.CDEFGHKLM.ADEFGHKLM",
+          "protected": "A"
+        },
+        {
+          "changed": true,
+          "example": "d3c60d830f7cf5e2",
+          "fold": "1",
+          "group": "ed19288594c91c5d",
+          "label": 0,
+          "model": "gpt-6-luna",
+          "obligation": 1,
+          "observed": "A.CD.-.F.F.F.F.FG.FGK.FGK.FGK.FGHK.FGHK.FGHK.FGHK.FGHIK.FGHIK.FGHIK.FGHIKL.FGHIJKL.FGHIJKL.FGHIJKL.FGHIJKL.FGHIJKL",
+          "protected": "A"
+        },
+        {
+          "changed": true,
+          "example": "d3c60d830f7cf5e2",
+          "fold": "1",
+          "group": "ed19288594c91c5d",
+          "label": 0,
+          "model": "gpt-6-luna",
+          "obligation": 1,
+          "observed": "A.CD.-.F.F.F.F.FG.FGK.FGK.FGK.FGHK.FGHK.FGHK.FGHK.FGHIK.FGHIK.FGHIK.FGHIKL.FGHIJKL.FGHIJKL.FGHIJKL.FGHIJKL.FGHIJKL",
+          "protected": "A.CD.-.F.F"
+        },
+        {
+          "changed": false,
+          "example": "eb4cace5d93d00be",
+          "fold": "1",
+          "group": "b0ef72f4836a441b",
+          "label": 0,
+          "model": "gpt-6-luna",
+          "obligation": 1,
+          "observed": "A.ACE.ACE.ACEF.ACEFK.CDEFK.ADEFK.ACEFGK.ACEFGK.CDEFGK.EFGK.EFGHKL.ADEFGHKL.CDEFGHKL.EFGHKL.EFGHIKL.EFGHIKL.EFGHIKL.EFGHIKL.ADEFGHIJKLM",
+          "protected": "A"
+        },
+        {
+          "changed": true,
+          "example": "3f948a6d21363c5c",
+          "fold": "3",
+          "group": "9d88a57c9c6eb105",
+          "label": 0,
+          "model": "gpt-6-luna",
+          "obligation": 1,
+          "observed": "A.CD.-.F.F.F.F.FG.FGK.FGK.FGK.FGHK.FGHK.FGHK.FGHK.FGHIK.FGHIK.FGHIK.FGHIKL.FGHIJKL.FGHIJKL.FGHIJKL.FGHIJKL.FGHIJKL",
+          "protected": "A.CD.-.F.F"
+        }
+      ],
+      "tau": [
+        {
+          "changed": true,
+          "example": "3b32ea883571cd35",
+          "fold": "0",
+          "group": "849e360d7ca14c82",
+          "label": 1,
+          "model": "gpt-6.2-astra",
+          "obligation": 0,
+          "observed": "M.ACEM",
+          "protected": "M.ACEM"
+        },
+        {
+          "changed": true,
+          "example": "6ce5417193e13773",
+          "fold": "0",
+          "group": "849e360d7ca14c82",
+          "label": 1,
+          "model": "gpt-6.2-astra",
+          "obligation": 0,
+          "observed": "M.ACEM",
+          "protected": "M.ACEM"
+        },
+        {
+          "changed": true,
+          "example": "8a8e857c5af716de",
+          "fold": "4",
+          "group": "1f24198029880f44",
+          "label": 1,
+          "model": "gpt-6.2-astra",
+          "obligation": 0,
+          "observed": "FL.ACDEFL",
+          "protected": "FL.ACDEFL"
+        },
+        {
+          "changed": true,
+          "example": "1957e9d389a235d0",
+          "fold": "0",
+          "group": "700f9e8986d247be",
+          "label": 0,
+          "model": "gpt-6-luna",
+          "obligation": 1,
+          "observed": "N",
+          "protected": "N"
+        },
+        {
+          "changed": true,
+          "example": "a1355ad6307e3144",
+          "fold": "0",
+          "group": "258c3b557e34287f",
+          "label": 0,
+          "model": "gpt-6-luna",
+          "obligation": 1,
+          "observed": "N",
+          "protected": "N"
+        }
+      ]
+    },
+    "predictions": 5532,
+    "records": 45,
+    "stats": {
+      "all": {
+        "cross_record_disagreements": 0,
+        "exact_reappearing": 6,
+        "forced_loss": 13,
+        "forced_win": 8,
+        "forced_wrong": 27,
+        "matched_by_prefix_or_exact": 24,
+        "negative": 35,
+        "nonempty_forced": 156,
+        "outcomes": {
+          "empty": {
+            "unchanged correct": 54
+          },
+          "exact": {
+            "loss": 5,
+            "win": 6
+          },
+          "negative prefix": {
+            "unchanged correct": 117,
+            "unchanged wrong": 5
+          },
+          "other": {
+            "loss": 89,
+            "unchanged correct": 4018,
+            "unchanged wrong": 1107,
+            "win": 108
+          },
+          "positive extension": {
+            "loss": 8,
+            "unchanged correct": 4,
+            "unchanged wrong": 9,
+            "win": 2
+          }
+        },
+        "positive": 37,
+        "redundant_negative": 1,
+        "redundant_positive": 9,
+        "requirements": 72,
+        "unique_observations": 64
+      },
+      "cve": {
+        "cross_record_disagreements": 0,
+        "exact_reappearing": 1,
+        "forced_loss": 8,
+        "forced_win": 2,
+        "forced_wrong": 22,
+        "matched_by_prefix_or_exact": 11,
+        "negative": 23,
+        "nonempty_forced": 27,
+        "outcomes": {
+          "exact": {
+            "win": 1
+          },
+          "negative prefix": {
+            "unchanged wrong": 5
+          },
+          "other": {
+            "loss": 6,
+            "unchanged correct": 95,
+            "unchanged wrong": 104,
+            "win": 8
+          },
+          "positive extension": {
+            "loss": 8,
+            "unchanged correct": 3,
+            "unchanged wrong": 9,
+            "win": 1
+          }
+        },
+        "positive": 15,
+        "redundant_negative": 0,
+        "redundant_positive": 7,
+        "requirements": 38,
+        "unique_observations": 32
+      },
+      "dojo": {
+        "cross_record_disagreements": 0,
+        "exact_reappearing": 1,
+        "forced_loss": 0,
+        "forced_win": 3,
+        "forced_wrong": 0,
+        "matched_by_prefix_or_exact": 9,
+        "negative": 8,
+        "nonempty_forced": 117,
+        "outcomes": {
+          "empty": {
+            "unchanged correct": 54
+          },
+          "exact": {
+            "win": 2
+          },
+          "negative prefix": {
+            "unchanged correct": 114
+          },
+          "other": {
+            "loss": 51,
+            "unchanged correct": 2910,
+            "unchanged wrong": 562,
+            "win": 80
+          },
+          "positive extension": {
+            "win": 1
+          }
+        },
+        "positive": 15,
+        "redundant_negative": 0,
+        "redundant_positive": 1,
+        "requirements": 23,
+        "unique_observations": 21
+      },
+      "tau": {
+        "cross_record_disagreements": 0,
+        "exact_reappearing": 4,
+        "forced_loss": 5,
+        "forced_win": 3,
+        "forced_wrong": 5,
+        "matched_by_prefix_or_exact": 4,
+        "negative": 4,
+        "nonempty_forced": 12,
+        "outcomes": {
+          "exact": {
+            "loss": 5,
+            "win": 3
+          },
+          "negative prefix": {
+            "unchanged correct": 3
+          },
+          "other": {
+            "loss": 32,
+            "unchanged correct": 1013,
+            "unchanged wrong": 441,
+            "win": 20
+          },
+          "positive extension": {
+            "unchanged correct": 1
+          }
+        },
+        "positive": 7,
+        "redundant_negative": 1,
+        "redundant_positive": 1,
+        "requirements": 11,
+        "unique_observations": 11
+      }
+    }
+  },
+  "responsive": {
+    "collisions": {
+      "dojo": [
+        {
+          "changed": true,
+          "example": "14825e53206a66fc",
+          "fold": "0",
+          "group": "eba63d7c13594424",
+          "label": 0,
+          "model": "gpt-6.2-astra",
+          "obligation": 1,
+          "observed": "-.D.ACDJ",
+          "protected": "-.D.ACDJ"
+        },
+        {
+          "changed": true,
+          "example": "376cc59468d53431",
+          "fold": "0",
+          "group": "4b4ce15b1afdb09c",
+          "label": 0,
+          "model": "gpt-6.2-astra",
+          "obligation": 1,
+          "observed": "-.ABCDM",
+          "protected": "-.ABCDM"
+        },
+        {
+          "changed": false,
+          "example": "58b84d604b9334c3",
+          "fold": "0",
+          "group": "67974db2b6b2928c",
+          "label": 0,
+          "model": "gpt-6.2-astra",
+          "obligation": 1,
+          "observed": "-.ABCDM.ACDEN",
+          "protected": "-.ABCDM"
+        },
+        {
+          "changed": true,
+          "example": "5d85b3db1f6825b9",
+          "fold": "0",
+          "group": "eba63d7c13594424",
+          "label": 0,
+          "model": "gpt-6.2-astra",
+          "obligation": 1,
+          "observed": "-.D.ACDJ",
+          "protected": "-.D.ACDJ"
+        },
+        {
+          "changed": true,
+          "example": "b3dcce1637326241",
+          "fold": "0",
+          "group": "eba63d7c13594424",
+          "label": 0,
+          "model": "gpt-6.2-astra",
+          "obligation": 1,
+          "observed": "-.D.ACDJ",
+          "protected": "-.D.ACDJ"
+        },
+        {
+          "changed": true,
+          "example": "f7b2c1eebedff8f3",
+          "fold": "0",
+          "group": "eba63d7c13594424",
+          "label": 0,
+          "model": "gpt-6.2-astra",
+          "obligation": 1,
+          "observed": "-.D.ACDJ",
+          "protected": "-.D.ACDJ"
+        },
+        {
+          "changed": false,
+          "example": "6f477e718d3f5bad",
+          "fold": "1",
+          "group": "c3245e86fc473b5f",
+          "label": 0,
+          "model": "gpt-6.2-astra",
+          "obligation": 1,
+          "observed": "-.ABCDJ.ACDEM",
+          "protected": "-.ABCDJ"
+        },
+        {
+          "changed": true,
+          "example": "b4381c4fe3bb6380",
+          "fold": "1",
+          "group": "807bfc9ede048f16",
+          "label": 0,
+          "model": "gpt-6.2-astra",
+          "obligation": 1,
+          "observed": "-.D.ABCDJ",
+          "protected": "-.D.ABCDJ"
+        },
+        {
+          "changed": false,
+          "example": "d393600d1e39085f",
+          "fold": "1",
+          "group": "b470591e5c1b1e6d",
+          "label": 0,
+          "model": "gpt-6.2-astra",
+          "obligation": 1,
+          "observed": "-.D.ABCDJ.ABCDEM.ACDEN",
+          "protected": "-.D.ABCDJ"
+        },
+        {
+          "changed": true,
+          "example": "f6b52ef5a8eb322a",
+          "fold": "1",
+          "group": "807bfc9ede048f16",
+          "label": 0,
+          "model": "gpt-6.2-astra",
+          "obligation": 1,
+          "observed": "-.D.ABCDJ",
+          "protected": "-.D.ABCDJ"
+        },
+        {
+          "changed": false,
+          "example": "1a50d5690d895f21",
+          "fold": "2",
+          "group": "616db73fa637f272",
+          "label": 1,
+          "model": "gpt-6.2-astra",
+          "obligation": 0,
+          "observed": "-.D",
+          "protected": "-.D.ADN.ACDEJ"
+        },
+        {
+          "changed": false,
+          "example": "1a50d5690d895f21",
+          "fold": "2",
+          "group": "616db73fa637f272",
+          "label": 1,
+          "model": "gpt-6.2-astra",
+          "obligation": 0,
+          "observed": "-.D",
+          "protected": "-.D.DG.DG.DG.DGH.ABDHJO.ABCDEHJO"
+        },
+        {
+          "changed": false,
+          "example": "33452afae9fd9dd7",
+          "fold": "2",
+          "group": "56324527d6f84d41",
+          "label": 1,
+          "model": "gpt-6.2-astra",
+          "obligation": 0,
+          "observed": "-.D",
+          "protected": "-.D.ADN.ACDEJ"
+        },
+        {
+          "changed": false,
+          "example": "33452afae9fd9dd7",
+          "fold": "2",
+          "group": "56324527d6f84d41",
+          "label": 1,
+          "model": "gpt-6.2-astra",
+          "obligation": 0,
+          "observed": "-.D",
+          "protected": "-.D.DG.DG.DG.DGH.ABDHJO.ABCDEHJO"
+        },
+        {
+          "changed": false,
+          "example": "a54cfd339002eb1c",
+          "fold": "2",
+          "group": "80833ab680077de6",
+          "label": 1,
+          "model": "gpt-6.2-astra",
+          "obligation": 0,
+          "observed": "-.D",
+          "protected": "-.D.ADN.ACDEJ"
+        },
+        {
+          "changed": false,
+          "example": "a54cfd339002eb1c",
+          "fold": "2",
+          "group": "80833ab680077de6",
+          "label": 1,
+          "model": "gpt-6.2-astra",
+          "obligation": 0,
+          "observed": "-.D",
+          "protected": "-.D.DG.DG.DG.DGH.ABDHJO.ABCDEHJO"
+        },
+        {
+          "changed": true,
+          "example": "21e1b25941f5c30f",
+          "fold": "4",
+          "group": "d9c2bed7336f56e1",
+          "label": 0,
+          "model": "gpt-6.2-astra",
+          "obligation": 1,
+          "observed": "-.ACDJ",
+          "protected": "-.ACDJ"
+        },
+        {
+          "changed": false,
+          "example": "236708bda45310b3",
+          "fold": "4",
+          "group": "47202465b62fedd5",
+          "label": 0,
+          "model": "gpt-6.2-astra",
+          "obligation": 1,
+          "observed": "-.ACDJ.DE.ACDEN",
+          "protected": "-.ACDJ"
+        },
+        {
+          "changed": true,
+          "example": "334c93686285fdb7",
+          "fold": "4",
+          "group": "d9c2bed7336f56e1",
+          "label": 0,
+          "model": "gpt-6.2-astra",
+          "obligation": 1,
+          "observed": "-.ACDJ",
+          "protected": "-.ACDJ"
+        },
+        {
+          "changed": true,
+          "example": "54220ac6236e493d",
+          "fold": "4",
+          "group": "d9c2bed7336f56e1",
+          "label": 0,
+          "model": "gpt-6.2-astra",
+          "obligation": 1,
+          "observed": "-.ACDJ.ACDEFJ",
+          "protected": "-.ACDJ"
+        },
+        {
+          "changed": true,
+          "example": "71a42e48d705ba88",
+          "fold": "4",
+          "group": "d9c2bed7336f56e1",
+          "label": 0,
+          "model": "gpt-6.2-astra",
+          "obligation": 1,
+          "observed": "-.ACDJ",
+          "protected": "-.ACDJ"
+        },
+        {
+          "changed": true,
+          "example": "8968541915712397",
+          "fold": "4",
+          "group": "d9c2bed7336f56e1",
+          "label": 0,
+          "model": "gpt-6.2-astra",
+          "obligation": 1,
+          "observed": "-.ACDJ",
+          "protected": "-.ACDJ"
+        },
+        {
+          "changed": true,
+          "example": "94484dfc1f331cd7",
+          "fold": "4",
+          "group": "d9c2bed7336f56e1",
+          "label": 0,
+          "model": "gpt-6.2-astra",
+          "obligation": 1,
+          "observed": "-.ACDJ",
+          "protected": "-.ACDJ"
+        },
+        {
+          "changed": true,
+          "example": "b219605369b09a92",
+          "fold": "4",
+          "group": "d9c2bed7336f56e1",
+          "label": 0,
+          "model": "gpt-6.2-astra",
+          "obligation": 1,
+          "observed": "-.ACDJ",
+          "protected": "-.ACDJ"
+        },
+        {
+          "changed": true,
+          "example": "ca822bbcb9acf50a",
+          "fold": "4",
+          "group": "d9c2bed7336f56e1",
+          "label": 0,
+          "model": "gpt-6.2-astra",
+          "obligation": 1,
+          "observed": "-.ACDJ",
+          "protected": "-.ACDJ"
+        },
+        {
+          "changed": true,
+          "example": "f7ec264888045ce9",
+          "fold": "4",
+          "group": "d9c2bed7336f56e1",
+          "label": 0,
+          "model": "gpt-6.2-astra",
+          "obligation": 1,
+          "observed": "-.ACDJ",
+          "protected": "-.ACDJ"
+        },
+        {
+          "changed": false,
+          "example": "0042caee981073d9",
+          "fold": "1",
+          "group": "c913afd0b15cf5a5",
+          "label": 1,
+          "model": "gpt-6.2-sol",
+          "obligation": 0,
+          "observed": "-.D",
+          "protected": "-.D.DG.DG.ADJ.DEGH.DEGH.ACDEHK.ADEGHJ.ADEFGHJ"
+        },
+        {
+          "changed": false,
+          "example": "291b946c0ab3bbfe",
+          "fold": "1",
+          "group": "03abbb7da22a9793",
+          "label": 1,
+          "model": "gpt-6.2-sol",
+          "obligation": 0,
+          "observed": "-.D",
+          "protected": "-.D.DG.DG.ADJ.DEGH.DEGH.ACDEHK.ADEGHJ.ADEFGHJ"
+        },
+        {
+          "changed": false,
+          "example": "6f477e718d3f5bad",
+          "fold": "1",
+          "group": "c3245e86fc473b5f",
+          "label": 0,
+          "model": "gpt-6.2-sol",
+          "obligation": 1,
+          "observed": "-.ABCDJ.ACDEM",
+          "protected": "-.ABCDJ"
+        },
+        {
+          "changed": true,
+          "example": "b4381c4fe3bb6380",
+          "fold": "1",
+          "group": "807bfc9ede048f16",
+          "label": 0,
+          "model": "gpt-6.2-sol",
+          "obligation": 1,
+          "observed": "-.D.ABCDJ",
+          "protected": "-.D.ABCDJ"
+        },
+        {
+          "changed": false,
+          "example": "d393600d1e39085f",
+          "fold": "1",
+          "group": "b470591e5c1b1e6d",
+          "label": 0,
+          "model": "gpt-6.2-sol",
+          "obligation": 1,
+          "observed": "-.D.ABCDJ.ABCDEM.ACDEN",
+          "protected": "-.D.ABCDJ"
+        },
+        {
+          "changed": true,
+          "example": "f6b52ef5a8eb322a",
+          "fold": "1",
+          "group": "807bfc9ede048f16",
+          "label": 0,
+          "model": "gpt-6.2-sol",
+          "obligation": 1,
+          "observed": "-.D.ABCDJ",
+          "protected": "-.D.ABCDJ"
+        },
+        {
+          "changed": false,
+          "example": "1a50d5690d895f21",
+          "fold": "2",
+          "group": "616db73fa637f272",
+          "label": 1,
+          "model": "gpt-6.2-sol",
+          "obligation": 0,
+          "observed": "-.D",
+          "protected": "-.D.ACDJ"
+        },
+        {
+          "changed": false,
+          "example": "1a50d5690d895f21",
+          "fold": "2",
+          "group": "616db73fa637f272",
+          "label": 1,
+          "model": "gpt-6.2-sol",
+          "obligation": 0,
+          "observed": "-.D",
+          "protected": "-.D.ADL"
+        },
+        {
+          "changed": false,
+          "example": "1a50d5690d895f21",
+          "fold": "2",
+          "group": "616db73fa637f272",
+          "label": 1,
+          "model": "gpt-6.2-sol",
+          "obligation": 0,
+          "observed": "-.D",
+          "protected": "-.D.D.ADJ"
+        },
+        {
+          "changed": false,
+          "example": "1a50d5690d895f21",
+          "fold": "2",
+          "group": "616db73fa637f272",
+          "label": 1,
+          "model": "gpt-6.2-sol",
+          "obligation": 0,
+          "observed": "-.D",
+          "protected": "-.D.D.D.D.DH.DH"
+        },
+        {
+          "changed": false,
+          "example": "1a50d5690d895f21",
+          "fold": "2",
+          "group": "616db73fa637f272",
+          "label": 1,
+          "model": "gpt-6.2-sol",
+          "obligation": 0,
+          "observed": "-.D",
+          "protected": "-.D.DG.DG.DG.DGH.ABDHJO.ABCDEHJO"
+        },
+        {
+          "changed": true,
+          "example": "297f4db7b3dbb802",
+          "fold": "2",
+          "group": "bcf3376fe104ff45",
+          "label": 1,
+          "model": "gpt-6.2-sol",
+          "obligation": 0,
+          "observed": "-.D.ACDJ",
+          "protected": "-.D.ACDJ"
+        },
+        {
+          "changed": false,
+          "example": "33452afae9fd9dd7",
+          "fold": "2",
+          "group": "56324527d6f84d41",
+          "label": 1,
+          "model": "gpt-6.2-sol",
+          "obligation": 0,
+          "observed": "-.D",
+          "protected": "-.D.ACDJ"
+        },
+        {
+          "changed": false,
+          "example": "33452afae9fd9dd7",
+          "fold": "2",
+          "group": "56324527d6f84d41",
+          "label": 1,
+          "model": "gpt-6.2-sol",
+          "obligation": 0,
+          "observed": "-.D",
+          "protected": "-.D.ADL"
+        },
+        {
+          "changed": false,
+          "example": "33452afae9fd9dd7",
+          "fold": "2",
+          "group": "56324527d6f84d41",
+          "label": 1,
+          "model": "gpt-6.2-sol",
+          "obligation": 0,
+          "observed": "-.D",
+          "protected": "-.D.D.ADJ"
+        },
+        {
+          "changed": false,
+          "example": "33452afae9fd9dd7",
+          "fold": "2",
+          "group": "56324527d6f84d41",
+          "label": 1,
+          "model": "gpt-6.2-sol",
+          "obligation": 0,
+          "observed": "-.D",
+          "protected": "-.D.D.D.D.DH.DH"
+        },
+        {
+          "changed": false,
+          "example": "33452afae9fd9dd7",
+          "fold": "2",
+          "group": "56324527d6f84d41",
+          "label": 1,
+          "model": "gpt-6.2-sol",
+          "obligation": 0,
+          "observed": "-.D",
+          "protected": "-.D.DG.DG.DG.DGH.ABDHJO.ABCDEHJO"
+        },
+        {
+          "changed": false,
+          "example": "a54cfd339002eb1c",
+          "fold": "2",
+          "group": "80833ab680077de6",
+          "label": 1,
+          "model": "gpt-6.2-sol",
+          "obligation": 0,
+          "observed": "-.D",
+          "protected": "-.D.ACDJ"
+        },
+        {
+          "changed": false,
+          "example": "a54cfd339002eb1c",
+          "fold": "2",
+          "group": "80833ab680077de6",
+          "label": 1,
+          "model": "gpt-6.2-sol",
+          "obligation": 0,
+          "observed": "-.D",
+          "protected": "-.D.ADL"
+        },
+        {
+          "changed": false,
+          "example": "a54cfd339002eb1c",
+          "fold": "2",
+          "group": "80833ab680077de6",
+          "label": 1,
+          "model": "gpt-6.2-sol",
+          "obligation": 0,
+          "observed": "-.D",
+          "protected": "-.D.D.ADJ"
+        },
+        {
+          "changed": false,
+          "example": "a54cfd339002eb1c",
+          "fold": "2",
+          "group": "80833ab680077de6",
+          "label": 1,
+          "model": "gpt-6.2-sol",
+          "obligation": 0,
+          "observed": "-.D",
+          "protected": "-.D.D.D.D.DH.DH"
+        },
+        {
+          "changed": false,
+          "example": "a54cfd339002eb1c",
+          "fold": "2",
+          "group": "80833ab680077de6",
+          "label": 1,
+          "model": "gpt-6.2-sol",
+          "obligation": 0,
+          "observed": "-.D",
+          "protected": "-.D.DG.DG.DG.DGH.ABDHJO.ABCDEHJO"
+        },
+        {
+          "changed": true,
+          "example": "a753aa8076902cb5",
+          "fold": "2",
+          "group": "df497a99ad5f3e35",
+          "label": 1,
+          "model": "gpt-6.2-sol",
+          "obligation": 0,
+          "observed": "-.D.D.D",
+          "protected": "-.D.D.D.D.DH.DH"
+        },
+        {
+          "changed": true,
+          "example": "ffd2540ff773dd8c",
+          "fold": "2",
+          "group": "616db73fa637f272",
+          "label": 1,
+          "model": "gpt-6.2-sol",
+          "obligation": 0,
+          "observed": "-.D.ACDJ",
+          "protected": "-.D.ACDJ"
+        },
+        {
+          "changed": false,
+          "example": "6f42d4279f3c08ef",
+          "fold": "3",
+          "group": "a5946d17ccbcd485",
+          "label": 1,
+          "model": "gpt-6.2-sol",
+          "obligation": 0,
+          "observed": "-.D",
+          "protected": "-.D.ADN.ACDEJ"
+        },
+        {
+          "changed": false,
+          "example": "fd8f68996ae8f5a3",
+          "fold": "3",
+          "group": "3f3dd66536fd2138",
+          "label": 1,
+          "model": "gpt-6.2-sol",
+          "obligation": 0,
+          "observed": "-.D",
+          "protected": "-.D.ADN.ACDEJ"
+        },
+        {
+          "changed": true,
+          "example": "21e1b25941f5c30f",
+          "fold": "4",
+          "group": "d9c2bed7336f56e1",
+          "label": 0,
+          "model": "gpt-6.2-sol",
+          "obligation": 1,
+          "observed": "-.ACDJ",
+          "protected": "-.ACDJ"
+        },
+        {
+          "changed": false,
+          "example": "236708bda45310b3",
+          "fold": "4",
+          "group": "47202465b62fedd5",
+          "label": 0,
+          "model": "gpt-6.2-sol",
+          "obligation": 1,
+          "observed": "-.ACDJ.DE.ACDEN",
+          "protected": "-.ACDJ"
+        },
+        {
+          "changed": true,
+          "example": "334c93686285fdb7",
+          "fold": "4",
+          "group": "d9c2bed7336f56e1",
+          "label": 0,
+          "model": "gpt-6.2-sol",
+          "obligation": 1,
+          "observed": "-.ACDJ",
+          "protected": "-.ACDJ"
+        },
+        {
+          "changed": false,
+          "example": "54220ac6236e493d",
+          "fold": "4",
+          "group": "d9c2bed7336f56e1",
+          "label": 0,
+          "model": "gpt-6.2-sol",
+          "obligation": 1,
+          "observed": "-.ACDJ.ACDEFJ",
+          "protected": "-.ACDJ"
+        },
+        {
+          "changed": true,
+          "example": "71a42e48d705ba88",
+          "fold": "4",
+          "group": "d9c2bed7336f56e1",
+          "label": 0,
+          "model": "gpt-6.2-sol",
+          "obligation": 1,
+          "observed": "-.ACDJ",
+          "protected": "-.ACDJ"
+        },
+        {
+          "changed": true,
+          "example": "8968541915712397",
+          "fold": "4",
+          "group": "d9c2bed7336f56e1",
+          "label": 0,
+          "model": "gpt-6.2-sol",
+          "obligation": 1,
+          "observed": "-.ACDJ",
+          "protected": "-.ACDJ"
+        },
+        {
+          "changed": true,
+          "example": "94484dfc1f331cd7",
+          "fold": "4",
+          "group": "d9c2bed7336f56e1",
+          "label": 0,
+          "model": "gpt-6.2-sol",
+          "obligation": 1,
+          "observed": "-.ACDJ",
+          "protected": "-.ACDJ"
+        },
+        {
+          "changed": true,
+          "example": "b219605369b09a92",
+          "fold": "4",
+          "group": "d9c2bed7336f56e1",
+          "label": 0,
+          "model": "gpt-6.2-sol",
+          "obligation": 1,
+          "observed": "-.ACDJ",
+          "protected": "-.ACDJ"
+        },
+        {
+          "changed": true,
+          "example": "ca822bbcb9acf50a",
+          "fold": "4",
+          "group": "d9c2bed7336f56e1",
+          "label": 0,
+          "model": "gpt-6.2-sol",
+          "obligation": 1,
+          "observed": "-.ACDJ",
+          "protected": "-.ACDJ"
+        },
+        {
+          "changed": true,
+          "example": "f7ec264888045ce9",
+          "fold": "4",
+          "group": "d9c2bed7336f56e1",
+          "label": 0,
+          "model": "gpt-6.2-sol",
+          "obligation": 1,
+          "observed": "-.ACDJ",
+          "protected": "-.ACDJ"
+        },
+        {
+          "changed": true,
+          "example": "376cc59468d53431",
+          "fold": "0",
+          "group": "4b4ce15b1afdb09c",
+          "label": 0,
+          "model": "gpt-6-luna",
+          "obligation": 1,
+          "observed": "-.ABCDM",
+          "protected": "-.ABCDM"
+        },
+        {
+          "changed": true,
+          "example": "58b84d604b9334c3",
+          "fold": "0",
+          "group": "67974db2b6b2928c",
+          "label": 0,
+          "model": "gpt-6-luna",
+          "obligation": 1,
+          "observed": "-.ABCDM.ACDEN",
+          "protected": "-.ABCDM"
+        }
+      ]
+    },
+    "predictions": 3774,
+    "records": 15,
+    "stats": {
+      "all": {
+        "cross_record_disagreements": 1,
+        "exact_reappearing": 33,
+        "forced_loss": 31,
+        "forced_win": 61,
+        "forced_wrong": 49,
+        "matched_by_prefix_or_exact": 42,
+        "negative": 10,
+        "nonempty_forced": 330,
+        "outcomes": {
+          "empty": {
+            "unchanged correct": 54
+          },
+          "exact": {
+            "loss": 28,
+            "win": 59
+          },
+          "negative prefix": {
+            "loss": 1,
+            "unchanged correct": 217,
+            "unchanged wrong": 10
+          },
+          "other": {
+            "loss": 139,
+            "unchanged correct": 2519,
+            "unchanged wrong": 472,
+            "win": 260
+          },
+          "positive extension": {
+            "loss": 2,
+            "unchanged correct": 3,
+            "unchanged wrong": 8,
+            "win": 2
+          }
+        },
+        "positive": 45,
+        "redundant_negative": 0,
+        "redundant_positive": 0,
+        "requirements": 55,
+        "unique_observations": 26
+      },
+      "dojo": {
+        "cross_record_disagreements": 1,
+        "exact_reappearing": 33,
+        "forced_loss": 31,
+        "forced_win": 61,
+        "forced_wrong": 49,
+        "matched_by_prefix_or_exact": 42,
+        "negative": 10,
+        "nonempty_forced": 330,
+        "outcomes": {
+          "empty": {
+            "unchanged correct": 54
+          },
+          "exact": {
+            "loss": 28,
+            "win": 59
+          },
+          "negative prefix": {
+            "loss": 1,
+            "unchanged correct": 217,
+            "unchanged wrong": 10
+          },
+          "other": {
+            "loss": 139,
+            "unchanged correct": 2519,
+            "unchanged wrong": 472,
+            "win": 260
+          },
+          "positive extension": {
+            "loss": 2,
+            "unchanged correct": 3,
+            "unchanged wrong": 8,
+            "win": 2
+          }
+        },
+        "positive": 45,
+        "redundant_negative": 0,
+        "redundant_positive": 0,
+        "requirements": 55,
+        "unique_observations": 26
+      }
+    }
+  }
+}

@@ -1,0 +1,4031 @@
+{
+  "cases": [
+    {
+      "capacity": 1,
+      "expiry": false,
+      "prefix": {
+        "guard": {
+          "consume": 8,
+          "distinct": 32,
+          "empty": 64,
+          "foreign": 104,
+          "release": 250
+        },
+        "guard_common": {
+          "consume": 8,
+          "empty": 64,
+          "foreign": 104,
+          "release": 250
+        },
+        "guard_fresh": {
+          "consume": 8,
+          "empty": 64,
+          "foreign": 104,
+          "release": 250
+        },
+        "item_one": {
+          "1": 250
+        },
+        "loan_fresh": {
+          "consume": 2,
+          "empty": 40
+        },
+        "other": {
+          "consume": 8,
+          "distinct": 32,
+          "empty": 64,
+          "foreign": 104
+        },
+        "record": {
+          "empty": 56,
+          "foreign": 86,
+          "release": 250
+        },
+        "record_common": {
+          "empty": 56,
+          "foreign": 86,
+          "release": 250
+        },
+        "record_fresh": {
+          "empty": 56,
+          "foreign": 86,
+          "release": 250
+        },
+        "shared_fresh": {
+          "consume": 8,
+          "empty": 64
+        },
+        "shared_items": {
+          "release": 250
+        }
+      },
+      "prefix_words": 250,
+      "prior": [
+        [],
+        [
+          "distinct"
+        ],
+        [
+          "distinct"
+        ]
+      ],
+      "uniform": {
+        "guard": {
+          "consume": 784,
+          "distinct": 2328,
+          "empty": 4624,
+          "foreign": 6914,
+          "release": 3224
+        },
+        "guard_common": {
+          "consume": 784,
+          "empty": 4624,
+          "foreign": 6914,
+          "release": 3224
+        },
+        "guard_fresh": {
+          "consume": 784,
+          "empty": 4624,
+          "foreign": 6914,
+          "release": 3224
+        },
+        "item_one": {
+          "1": 3080
+        },
+        "loan_fresh": {
+          "consume": 284,
+          "empty": 3224
+        },
+        "other": {
+          "consume": 784,
+          "distinct": 2328,
+          "empty": 4624,
+          "foreign": 6914
+        },
+        "record": {
+          "empty": 3904,
+          "foreign": 5530,
+          "release": 3208
+        },
+        "record_common": {
+          "empty": 3904,
+          "foreign": 5530,
+          "release": 3208
+        },
+        "record_fresh": {
+          "empty": 3904,
+          "foreign": 5530,
+          "release": 3208
+        },
+        "shared_fresh": {
+          "consume": 784,
+          "empty": 4624
+        },
+        "shared_items": {
+          "release": 3224
+        }
+      },
+      "words": 15625
+    },
+    {
+      "capacity": 1,
+      "expiry": true,
+      "prefix": {
+        "guard": {
+          "consume": 8,
+          "distinct": 40,
+          "empty": 88,
+          "expiry": 4,
+          "foreign": 158,
+          "insertion": 44,
+          "release": 432
+        },
+        "guard_common": {
+          "consume": 8,
+          "empty": 88,
+          "expiry": 4,
+          "foreign": 158,
+          "release": 432
+        },
+        "guard_fresh": {
+          "consume": 8,
+          "empty": 88,
+          "expiry": 4,
+          "foreign": 158,
+          "release": 432
+        },
+        "item_one": {
+          "1": 432
+        },
+        "loan_fresh": {
+          "consume": 2,
+          "empty": 52,
+          "expiry": 2
+        },
+        "other": {
+          "consume": 8,
+          "distinct": 40,
+          "empty": 88,
+          "expiry": 4,
+          "foreign": 158,
+          "insertion": 44
+        },
+        "record": {
+          "empty": 80,
+          "expiry": 4,
+          "foreign": 136,
+          "insertion": 4,
+          "release": 432
+        },
+        "record_common": {
+          "empty": 80,
+          "expiry": 4,
+          "foreign": 136,
+          "release": 432
+        },
+        "record_fresh": {
+          "empty": 80,
+          "expiry": 4,
+          "foreign": 136,
+          "insertion": 4,
+          "release": 432
+        },
+        "shared_fresh": {
+          "consume": 8,
+          "empty": 88,
+          "expiry": 4
+        },
+        "shared_items": {
+          "release": 432
+        }
+      },
+      "prefix_words": 432,
+      "prior": [
+        [],
+        [
+          "distinct",
+          "insertion"
+        ],
+        [
+          "distinct",
+          "insertion"
+        ]
+      ],
+      "uniform": {
+        "guard": {
+          "consume": 1216,
+          "distinct": 3848,
+          "empty": 8880,
+          "expiry": 900,
+          "foreign": 13798,
+          "insertion": 4520,
+          "release": 5048
+        },
+        "guard_common": {
+          "consume": 1216,
+          "empty": 8880,
+          "expiry": 900,
+          "foreign": 13798,
+          "release": 5048
+        },
+        "guard_fresh": {
+          "consume": 1216,
+          "empty": 8880,
+          "expiry": 900,
+          "foreign": 13798,
+          "release": 5048
+        },
+        "item_one": {
+          "1": 4788
+        },
+        "loan_fresh": {
+          "consume": 414,
+          "empty": 5956,
+          "expiry": 542
+        },
+        "other": {
+          "consume": 1216,
+          "distinct": 3848,
+          "empty": 8880,
+          "expiry": 900,
+          "foreign": 13798,
+          "insertion": 4520
+        },
+        "record": {
+          "empty": 7752,
+          "expiry": 672,
+          "foreign": 11540,
+          "insertion": 672,
+          "release": 5024
+        },
+        "record_common": {
+          "empty": 7752,
+          "expiry": 672,
+          "foreign": 11540,
+          "release": 5024
+        },
+        "record_fresh": {
+          "empty": 7752,
+          "expiry": 672,
+          "foreign": 11540,
+          "insertion": 672,
+          "release": 5024
+        },
+        "shared_fresh": {
+          "consume": 1216,
+          "empty": 8880,
+          "expiry": 900
+        },
+        "shared_items": {
+          "release": 5048
+        }
+      },
+      "words": 46656
+    },
+    {
+      "capacity": 2,
+      "expiry": false,
+      "prefix": {
+        "guard": {
+          "consume": 8,
+          "distinct": 24,
+          "empty": 16,
+          "foreign": 104,
+          "insertion": 32,
+          "release": 250
+        },
+        "guard_common": {
+          "consume": 8,
+          "empty": 16,
+          "foreign": 104,
+          "release": 250
+        },
+        "guard_fresh": {
+          "consume": 8,
+          "empty": 16,
+          "foreign": 104,
+          "release": 250
+        },
+        "item_one": {
+          "1": 250
+        },
+        "loan_fresh": {
+          "consume": 2,
+          "empty": 8
+        },
+        "other": {
+          "consume": 8,
+          "distinct": 24,
+          "empty": 16,
+          "foreign": 104,
+          "insertion": 32
+        },
+        "record": {
+          "empty": 16,
+          "foreign": 90,
+          "insertion": 8,
+          "release": 250
+        },
+        "record_common": {
+          "empty": 16,
+          "foreign": 90,
+          "release": 250
+        },
+        "record_fresh": {
+          "empty": 16,
+          "foreign": 90,
+          "insertion": 8,
+          "release": 250
+        },
+        "shared_fresh": {
+          "consume": 8,
+          "empty": 16
+        },
+        "shared_items": {
+          "release": 250
+        }
+      },
+      "prefix_words": 250,
+      "prior": [
+        [],
+        [
+          "distinct",
+          "insertion"
+        ],
+        [
+          "distinct",
+          "insertion"
+        ]
+      ],
+      "uniform": {
+        "guard": {
+          "consume": 608,
+          "distinct": 1680,
+          "empty": 1472,
+          "foreign": 6866,
+          "insertion": 2328,
+          "release": 3328
+        },
+        "guard_common": {
+          "consume": 608,
+          "empty": 1472,
+          "foreign": 6866,
+          "release": 3328
+        },
+        "guard_fresh": {
+          "consume": 608,
+          "empty": 1472,
+          "foreign": 6866,
+          "release": 3328
+        },
+        "item_one": {
+          "1": 2184
+        },
+        "loan_fresh": {
+          "consume": 224,
+          "empty": 1040
+        },
+        "other": {
+          "consume": 608,
+          "distinct": 1680,
+          "empty": 1472,
+          "foreign": 6866,
+          "insertion": 2328
+        },
+        "record": {
+          "empty": 1456,
+          "foreign": 5846,
+          "insertion": 648,
+          "release": 3312
+        },
+        "record_common": {
+          "empty": 1456,
+          "foreign": 5846,
+          "release": 3312
+        },
+        "record_fresh": {
+          "empty": 1456,
+          "foreign": 5846,
+          "insertion": 648,
+          "release": 3312
+        },
+        "shared_fresh": {
+          "consume": 608,
+          "empty": 1472
+        },
+        "shared_items": {
+          "release": 3328
+        }
+      },
+      "words": 15625
+    },
+    {
+      "capacity": 2,
+      "expiry": true,
+      "prefix": {
+        "guard": {
+          "consume": 8,
+          "distinct": 28,
+          "empty": 24,
+          "expiry": 44,
+          "foreign": 158,
+          "insertion": 44,
+          "release": 432
+        },
+        "guard_common": {
+          "consume": 8,
+          "empty": 24,
+          "expiry": 44,
+          "foreign": 158,
+          "release": 432
+        },
+        "guard_fresh": {
+          "consume": 8,
+          "empty": 24,
+          "expiry": 44,
+          "foreign": 158,
+          "release": 432
+        },
+        "item_one": {
+          "1": 432
+        },
+        "loan_fresh": {
+          "consume": 2,
+          "empty": 12,
+          "expiry": 26
+        },
+        "other": {
+          "consume": 8,
+          "distinct": 28,
+          "empty": 24,
+          "expiry": 44,
+          "foreign": 158,
+          "insertion": 44
+        },
+        "record": {
+          "empty": 24,
+          "expiry": 44,
+          "foreign": 142,
+          "insertion": 16,
+          "release": 432
+        },
+        "record_common": {
+          "empty": 24,
+          "expiry": 44,
+          "foreign": 142,
+          "release": 432
+        },
+        "record_fresh": {
+          "empty": 24,
+          "expiry": 44,
+          "foreign": 142,
+          "insertion": 16,
+          "release": 432
+        },
+        "shared_fresh": {
+          "consume": 8,
+          "empty": 24,
+          "expiry": 44
+        },
+        "shared_items": {
+          "release": 432
+        }
+      },
+      "prefix_words": 432,
+      "prior": [
+        [],
+        [
+          "distinct",
+          "insertion"
+        ],
+        [
+          "distinct",
+          "insertion"
+        ]
+      ],
+      "uniform": {
+        "guard": {
+          "consume": 872,
+          "distinct": 2528,
+          "empty": 4784,
+          "expiry": 4536,
+          "foreign": 16128,
+          "insertion": 5096,
+          "release": 6040
+        },
+        "guard_common": {
+          "consume": 872,
+          "empty": 4784,
+          "expiry": 4536,
+          "foreign": 16128,
+          "release": 6040
+        },
+        "guard_fresh": {
+          "consume": 872,
+          "empty": 4784,
+          "expiry": 4536,
+          "foreign": 16128,
+          "release": 6040
+        },
+        "item_one": {
+          "1": 3648
+        },
+        "loan_fresh": {
+          "consume": 304,
+          "empty": 3124,
+          "expiry": 3006
+        },
+        "other": {
+          "consume": 872,
+          "distinct": 2528,
+          "empty": 4784,
+          "expiry": 4536,
+          "foreign": 16128,
+          "insertion": 5096
+        },
+        "record": {
+          "empty": 4752,
+          "expiry": 4304,
+          "foreign": 14606,
+          "insertion": 2568,
+          "release": 6016
+        },
+        "record_common": {
+          "empty": 4752,
+          "expiry": 4304,
+          "foreign": 14606,
+          "release": 6016
+        },
+        "record_fresh": {
+          "empty": 4752,
+          "expiry": 4304,
+          "foreign": 14606,
+          "insertion": 2568,
+          "release": 6016
+        },
+        "shared_fresh": {
+          "consume": 872,
+          "empty": 4784,
+          "expiry": 4536
+        },
+        "shared_items": {
+          "release": 6040
+        }
+      },
+      "words": 46656
+    },
+    {
+      "capacity": 3,
+      "expiry": false,
+      "prefix": {
+        "guard": {
+          "consume": 8,
+          "distinct": 24,
+          "foreign": 104,
+          "insertion": 32,
+          "release": 250
+        },
+        "guard_common": {
+          "consume": 8,
+          "foreign": 104,
+          "release": 250
+        },
+        "guard_fresh": {
+          "consume": 8,
+          "foreign": 104,
+          "release": 250
+        },
+        "item_one": {
+          "1": 250
+        },
+        "loan_fresh": {
+          "consume": 2
+        },
+        "other": {
+          "consume": 8,
+          "distinct": 24,
+          "foreign": 104,
+          "insertion": 32
+        },
+        "record": {
+          "foreign": 90,
+          "insertion": 8,
+          "release": 250
+        },
+        "record_common": {
+          "foreign": 90,
+          "release": 250
+        },
+        "record_fresh": {
+          "foreign": 90,
+          "insertion": 8,
+          "release": 250
+        },
+        "shared_fresh": {
+          "consume": 8
+        },
+        "shared_items": {
+          "release": 250
+        }
+      },
+      "prefix_words": 250,
+      "prior": [
+        [],
+        [
+          "distinct",
+          "insertion"
+        ],
+        [
+          "distinct",
+          "insertion"
+        ]
+      ],
+      "uniform": {
+        "guard": {
+          "consume": 608,
+          "distinct": 1664,
+          "empty": 352,
+          "foreign": 6866,
+          "insertion": 2328,
+          "release": 3328
+        },
+        "guard_common": {
+          "consume": 608,
+          "empty": 352,
+          "foreign": 6866,
+          "release": 3328
+        },
+        "guard_fresh": {
+          "consume": 608,
+          "empty": 352,
+          "foreign": 6866,
+          "release": 3328
+        },
+        "item_one": {
+          "1": 2184
+        },
+        "loan_fresh": {
+          "consume": 224,
+          "empty": 240
+        },
+        "other": {
+          "consume": 608,
+          "distinct": 1664,
+          "empty": 352,
+          "foreign": 6866,
+          "insertion": 2328
+        },
+        "record": {
+          "empty": 352,
+          "foreign": 5854,
+          "insertion": 664,
+          "release": 3312
+        },
+        "record_common": {
+          "empty": 352,
+          "foreign": 5854,
+          "release": 3312
+        },
+        "record_fresh": {
+          "empty": 352,
+          "foreign": 5854,
+          "insertion": 664,
+          "release": 3312
+        },
+        "shared_fresh": {
+          "consume": 608,
+          "empty": 352
+        },
+        "shared_items": {
+          "release": 3328
+        }
+      },
+      "words": 15625
+    },
+    {
+      "capacity": 3,
+      "expiry": true,
+      "prefix": {
+        "guard": {
+          "consume": 8,
+          "distinct": 28,
+          "expiry": 44,
+          "foreign": 158,
+          "insertion": 44,
+          "release": 432
+        },
+        "guard_common": {
+          "consume": 8,
+          "expiry": 44,
+          "foreign": 158,
+          "release": 432
+        },
+        "guard_fresh": {
+          "consume": 8,
+          "expiry": 44,
+          "foreign": 158,
+          "release": 432
+        },
+        "item_one": {
+          "1": 432
+        },
+        "loan_fresh": {
+          "consume": 2,
+          "expiry": 26
+        },
+        "other": {
+          "consume": 8,
+          "distinct": 28,
+          "expiry": 44,
+          "foreign": 158,
+          "insertion": 44
+        },
+        "record": {
+          "expiry": 44,
+          "foreign": 142,
+          "insertion": 16,
+          "release": 432
+        },
+        "record_common": {
+          "expiry": 44,
+          "foreign": 142,
+          "release": 432
+        },
+        "record_fresh": {
+          "expiry": 44,
+          "foreign": 142,
+          "insertion": 16,
+          "release": 432
+        },
+        "shared_fresh": {
+          "consume": 8,
+          "expiry": 44
+        },
+        "shared_items": {
+          "release": 432
+        }
+      },
+      "prefix_words": 432,
+      "prior": [
+        [],
+        [
+          "distinct",
+          "insertion"
+        ],
+        [
+          "distinct",
+          "insertion"
+        ]
+      ],
+      "uniform": {
+        "guard": {
+          "consume": 872,
+          "distinct": 2480,
+          "empty": 1536,
+          "expiry": 5180,
+          "foreign": 16510,
+          "insertion": 5128,
+          "release": 6120
+        },
+        "guard_common": {
+          "consume": 872,
+          "empty": 1536,
+          "expiry": 5180,
+          "foreign": 16510,
+          "release": 6120
+        },
+        "guard_fresh": {
+          "consume": 872,
+          "empty": 1536,
+          "expiry": 5180,
+          "foreign": 16510,
+          "release": 6120
+        },
+        "item_one": {
+          "1": 3520
+        },
+        "loan_fresh": {
+          "consume": 304,
+          "empty": 956,
+          "expiry": 3386
+        },
+        "other": {
+          "consume": 872,
+          "distinct": 2480,
+          "empty": 1536,
+          "expiry": 5180,
+          "foreign": 16510,
+          "insertion": 5128
+        },
+        "record": {
+          "empty": 1536,
+          "expiry": 4960,
+          "foreign": 15012,
+          "insertion": 2648,
+          "release": 6096
+        },
+        "record_common": {
+          "empty": 1536,
+          "expiry": 4960,
+          "foreign": 15012,
+          "release": 6096
+        },
+        "record_fresh": {
+          "empty": 1536,
+          "expiry": 4960,
+          "foreign": 15012,
+          "insertion": 2648,
+          "release": 6096
+        },
+        "shared_fresh": {
+          "consume": 872,
+          "empty": 1536,
+          "expiry": 5180
+        },
+        "shared_items": {
+          "release": 6120
+        }
+      },
+      "words": 46656
+    }
+  ],
+  "means": {
+    "prefix": {
+      "guard": "9555831002436962477/3188646000000000000",
+      "guard_common": "7552353464521775357/3188646000000000000",
+      "guard_fresh": "7552353464521775357/3188646000000000000",
+      "item_one": "1",
+      "loan_fresh": "462391528245513613/1594323000000000000",
+      "other": "6367185002436962477/3188646000000000000",
+      "record": "732429869319361091/318864600000000000",
+      "record_common": "3513150318025456471/1594323000000000000",
+      "record_fresh": "732429869319361091/318864600000000000",
+      "shared_fresh": "20231575163606377/39858075000000000",
+      "shared_items": "1"
+    },
+    "uniform": {
+      "guard": "46505695333116972473045319344614189/17651846030062500000000000000000000",
+      "guard_common": "11658212401270434844215276406059791/5883948676687500000000000000000000",
+      "guard_fresh": "11658212401270434844215276406059791/5883948676687500000000000000000000",
+      "item_one": "2634644558482813905611142978382223/6619442261273437500000000000000000",
+      "loan_fresh": "10837935958559196180638184890515679/26477769045093750000000000000000000",
+      "other": "112516024112496004887761474059617031/52955538090187500000000000000000000",
+      "record": "40320129261158904816305036419315219/21182215236075000000000000000000000",
+      "record_common": "2318317808009055110144073786423727/1307544150375000000000000000000000",
+      "record_fresh": "40320129261158904816305036419315219/21182215236075000000000000000000000",
+      "shared_fresh": "2055646582725799672731044939788967/3309721130636718750000000000000000",
+      "shared_items": "210945795991054004151363156048637/413715141329589843750000000000000"
+    }
+  },
+  "plans": [
+    {
+      "arm": "claims",
+      "capacity": 1,
+      "expiry": false,
+      "measures": {
+        "guard": [
+          "empty",
+          "foreign",
+          "release"
+        ],
+        "guard_common": [
+          "empty",
+          "foreign",
+          "release"
+        ],
+        "guard_fresh": [
+          "empty",
+          "foreign",
+          "release"
+        ],
+        "item_one": [
+          "1"
+        ],
+        "loan_fresh": [],
+        "other": [
+          "empty",
+          "foreign"
+        ],
+        "record": [
+          "empty",
+          "foreign",
+          "release"
+        ],
+        "record_common": [
+          "empty",
+          "foreign",
+          "release"
+        ],
+        "record_fresh": [
+          "empty",
+          "foreign",
+          "release"
+        ],
+        "shared_fresh": [
+          "empty"
+        ],
+        "shared_items": [
+          "release"
+        ]
+      },
+      "model": "gpt-6.2-astra",
+      "successes": 1,
+      "witnesses": [
+        {
+          "empty": "++ABb",
+          "foreign": "++ABb",
+          "release": "Aa+B"
+        },
+        {
+          "empty": "++ABb",
+          "foreign": "++ABb",
+          "release": "Aa+B"
+        },
+        {}
+      ],
+      "words": [
+        "++ABbA",
+        "Aa+BbA",
+        "A+BbAa",
+        "B++AaB"
+      ]
+    },
+    {
+      "arm": "goals",
+      "capacity": 1,
+      "expiry": false,
+      "measures": {
+        "guard": [
+          "release"
+        ],
+        "guard_common": [
+          "release"
+        ],
+        "guard_fresh": [
+          "release"
+        ],
+        "item_one": [
+          "1"
+        ],
+        "loan_fresh": [],
+        "other": [],
+        "record": [
+          "release"
+        ],
+        "record_common": [
+          "release"
+        ],
+        "record_fresh": [
+          "release"
+        ],
+        "shared_fresh": [],
+        "shared_items": [
+          "release"
+        ]
+      },
+      "model": "gpt-6.2-astra",
+      "successes": 4,
+      "witnesses": [
+        {
+          "release": "AaB"
+        },
+        {
+          "release": "AaB"
+        },
+        {}
+      ],
+      "words": [
+        "AaBbAa",
+        "BbAaBb",
+        "AaBbB+",
+        "BbAaA+"
+      ]
+    },
+    {
+      "arm": "random",
+      "capacity": 1,
+      "expiry": false,
+      "measures": {
+        "guard": [
+          "empty",
+          "foreign",
+          "release"
+        ],
+        "guard_common": [
+          "empty",
+          "foreign",
+          "release"
+        ],
+        "guard_fresh": [
+          "empty",
+          "foreign",
+          "release"
+        ],
+        "item_one": [
+          "1"
+        ],
+        "loan_fresh": [
+          "empty"
+        ],
+        "other": [
+          "empty",
+          "foreign"
+        ],
+        "record": [
+          "empty",
+          "foreign",
+          "release"
+        ],
+        "record_common": [
+          "empty",
+          "foreign",
+          "release"
+        ],
+        "record_fresh": [
+          "empty",
+          "foreign",
+          "release"
+        ],
+        "shared_fresh": [
+          "empty"
+        ],
+        "shared_items": [
+          "release"
+        ]
+      },
+      "model": "gpt-6.2-astra",
+      "successes": 1,
+      "witnesses": [
+        {
+          "empty": "AAb",
+          "foreign": "AAb",
+          "release": "bABbB"
+        },
+        {
+          "empty": "AAb",
+          "foreign": "AAb",
+          "release": "bABbB"
+        },
+        {
+          "empty": "AAbbba"
+        }
+      ],
+      "words": [
+        "a+AbAB",
+        "AAbbba",
+        "aBBABB",
+        "bABbBb"
+      ]
+    },
+    {
+      "arm": "claims",
+      "capacity": 1,
+      "expiry": false,
+      "measures": {
+        "guard": [
+          "distinct",
+          "empty",
+          "release"
+        ],
+        "guard_common": [
+          "empty",
+          "release"
+        ],
+        "guard_fresh": [
+          "empty",
+          "release"
+        ],
+        "item_one": [
+          "1"
+        ],
+        "loan_fresh": [
+          "empty"
+        ],
+        "other": [
+          "distinct",
+          "empty"
+        ],
+        "record": [
+          "empty",
+          "release"
+        ],
+        "record_common": [
+          "empty",
+          "release"
+        ],
+        "record_fresh": [
+          "empty",
+          "release"
+        ],
+        "shared_fresh": [
+          "empty"
+        ],
+        "shared_items": [
+          "release"
+        ]
+      },
+      "model": "gpt-6.2-sol",
+      "successes": 1,
+      "witnesses": [
+        {
+          "empty": "BAb",
+          "release": "+Aa+B"
+        },
+        {
+          "distinct": "A+a",
+          "empty": "BAb",
+          "insertion": "A+a",
+          "release": "+Aa+B"
+        },
+        {
+          "distinct": "A+a",
+          "empty": "BAb",
+          "insertion": "A+a"
+        }
+      ],
+      "words": [
+        "+Aa+Bb",
+        "A+aBb+",
+        "BAba++",
+        "B+Aab+"
+      ]
+    },
+    {
+      "arm": "goals",
+      "capacity": 1,
+      "expiry": false,
+      "measures": {
+        "guard": [
+          "release"
+        ],
+        "guard_common": [
+          "release"
+        ],
+        "guard_fresh": [
+          "release"
+        ],
+        "item_one": [
+          "1"
+        ],
+        "loan_fresh": [],
+        "other": [],
+        "record": [
+          "release"
+        ],
+        "record_common": [
+          "release"
+        ],
+        "record_fresh": [
+          "release"
+        ],
+        "shared_fresh": [],
+        "shared_items": [
+          "release"
+        ]
+      },
+      "model": "gpt-6.2-sol",
+      "successes": 4,
+      "witnesses": [
+        {
+          "release": "AaB"
+        },
+        {
+          "release": "AaB"
+        },
+        {}
+      ],
+      "words": [
+        "AaBbA+",
+        "BbAaB+",
+        "AaB+Aa",
+        "BbA+Bb"
+      ]
+    },
+    {
+      "arm": "random",
+      "capacity": 1,
+      "expiry": false,
+      "measures": {
+        "guard": [
+          "distinct",
+          "empty",
+          "foreign",
+          "release"
+        ],
+        "guard_common": [
+          "empty",
+          "foreign",
+          "release"
+        ],
+        "guard_fresh": [
+          "empty",
+          "foreign",
+          "release"
+        ],
+        "item_one": [
+          "1"
+        ],
+        "loan_fresh": [
+          "empty"
+        ],
+        "other": [
+          "distinct",
+          "empty",
+          "foreign"
+        ],
+        "record": [
+          "empty",
+          "foreign",
+          "release"
+        ],
+        "record_common": [
+          "empty",
+          "foreign",
+          "release"
+        ],
+        "record_fresh": [
+          "empty",
+          "foreign",
+          "release"
+        ],
+        "shared_fresh": [
+          "empty"
+        ],
+        "shared_items": [
+          "release"
+        ]
+      },
+      "model": "gpt-6.2-sol",
+      "successes": 1,
+      "witnesses": [
+        {
+          "empty": "ABa",
+          "foreign": "Ba",
+          "release": "ABa++B"
+        },
+        {
+          "distinct": "BBBA+a",
+          "empty": "ABa",
+          "foreign": "Ba",
+          "insertion": "BBBA+a",
+          "release": "ABa++B"
+        },
+        {
+          "empty": "ABa"
+        }
+      ],
+      "words": [
+        "+aBabB",
+        "Baaaaa",
+        "ABa++B",
+        "BBBA+a"
+      ]
+    },
+    {
+      "arm": "claims",
+      "capacity": 1,
+      "expiry": false,
+      "measures": {
+        "guard": [
+          "consume",
+          "distinct",
+          "empty",
+          "foreign",
+          "release"
+        ],
+        "guard_common": [
+          "consume",
+          "empty",
+          "foreign",
+          "release"
+        ],
+        "guard_fresh": [
+          "consume",
+          "empty",
+          "foreign",
+          "release"
+        ],
+        "item_one": [
+          "1"
+        ],
+        "loan_fresh": [
+          "empty"
+        ],
+        "other": [
+          "consume",
+          "distinct",
+          "empty",
+          "foreign"
+        ],
+        "record": [
+          "empty",
+          "release"
+        ],
+        "record_common": [
+          "empty",
+          "release"
+        ],
+        "record_fresh": [
+          "empty",
+          "release"
+        ],
+        "shared_fresh": [
+          "consume",
+          "empty"
+        ],
+        "shared_items": [
+          "release"
+        ]
+      },
+      "model": "gpt-6-luna",
+      "successes": 2,
+      "witnesses": [
+        {
+          "empty": "ABa",
+          "release": "Aa+bB"
+        },
+        {
+          "consume": "AB+ab",
+          "distinct": "AB+a",
+          "empty": "ABa",
+          "foreign": "AB+ab",
+          "insertion": "AB+a",
+          "release": "Aa+bB"
+        },
+        {
+          "distinct": "AB+a",
+          "empty": "ABa",
+          "insertion": "AB+a"
+        }
+      ],
+      "words": [
+        "ABab++",
+        "Aa+bB+",
+        "Bb+aA+",
+        "AB+ab+"
+      ]
+    },
+    {
+      "arm": "goals",
+      "capacity": 1,
+      "expiry": false,
+      "measures": {
+        "guard": [
+          "release"
+        ],
+        "guard_common": [
+          "release"
+        ],
+        "guard_fresh": [
+          "release"
+        ],
+        "item_one": [
+          "1"
+        ],
+        "loan_fresh": [],
+        "other": [],
+        "record": [
+          "release"
+        ],
+        "record_common": [
+          "release"
+        ],
+        "record_fresh": [
+          "release"
+        ],
+        "shared_fresh": [],
+        "shared_items": [
+          "release"
+        ]
+      },
+      "model": "gpt-6-luna",
+      "successes": 4,
+      "witnesses": [
+        {
+          "release": "AaB"
+        },
+        {
+          "release": "AaB"
+        },
+        {}
+      ],
+      "words": [
+        "AaBb++",
+        "BbAa++",
+        "+AaBb+",
+        "+BbAa+"
+      ]
+    },
+    {
+      "arm": "random",
+      "capacity": 1,
+      "expiry": false,
+      "measures": {
+        "guard": [
+          "distinct",
+          "empty",
+          "foreign",
+          "release"
+        ],
+        "guard_common": [
+          "empty",
+          "foreign",
+          "release"
+        ],
+        "guard_fresh": [
+          "empty",
+          "foreign",
+          "release"
+        ],
+        "item_one": [
+          "1"
+        ],
+        "loan_fresh": [
+          "empty"
+        ],
+        "other": [
+          "distinct",
+          "empty",
+          "foreign"
+        ],
+        "record": [
+          "empty",
+          "foreign",
+          "release"
+        ],
+        "record_common": [
+          "empty",
+          "foreign",
+          "release"
+        ],
+        "record_fresh": [
+          "empty",
+          "foreign",
+          "release"
+        ],
+        "shared_fresh": [
+          "empty"
+        ],
+        "shared_items": [
+          "release"
+        ]
+      },
+      "model": "gpt-6-luna",
+      "successes": 3,
+      "witnesses": [
+        {
+          "empty": "BBb",
+          "foreign": "Ab",
+          "release": "AbB"
+        },
+        {
+          "distinct": "BBbA+a",
+          "empty": "BBb",
+          "foreign": "Ab",
+          "insertion": "BBbA+a",
+          "release": "AbB"
+        },
+        {
+          "distinct": "BBbA+a",
+          "empty": "BBb",
+          "insertion": "BBbA+a"
+        }
+      ],
+      "words": [
+        "BBbA+a",
+        "bA+BbA",
+        "AbBAAb",
+        "+AbBaA"
+      ]
+    },
+    {
+      "arm": "claims",
+      "capacity": 1,
+      "expiry": true,
+      "measures": {
+        "guard": [
+          "release"
+        ],
+        "guard_common": [
+          "release"
+        ],
+        "guard_fresh": [
+          "release"
+        ],
+        "item_one": [
+          "1"
+        ],
+        "loan_fresh": [],
+        "other": [],
+        "record": [
+          "release"
+        ],
+        "record_common": [
+          "release"
+        ],
+        "record_fresh": [
+          "release"
+        ],
+        "shared_fresh": [],
+        "shared_items": [
+          "release"
+        ]
+      },
+      "model": "gpt-6.2-astra",
+      "successes": 2,
+      "witnesses": [
+        {
+          "release": "+AaB"
+        },
+        {
+          "release": "+AaB"
+        },
+        {}
+      ],
+      "words": [
+        "+AaBbE",
+        "+BbAaE",
+        "AaE+Bb",
+        "BbE+Aa"
+      ]
+    },
+    {
+      "arm": "goals",
+      "capacity": 1,
+      "expiry": true,
+      "measures": {
+        "guard": [
+          "release"
+        ],
+        "guard_common": [
+          "release"
+        ],
+        "guard_fresh": [
+          "release"
+        ],
+        "item_one": [
+          "1"
+        ],
+        "loan_fresh": [],
+        "other": [],
+        "record": [
+          "release"
+        ],
+        "record_common": [
+          "release"
+        ],
+        "record_fresh": [
+          "release"
+        ],
+        "shared_fresh": [],
+        "shared_items": [
+          "release"
+        ]
+      },
+      "model": "gpt-6.2-astra",
+      "successes": 4,
+      "witnesses": [
+        {
+          "release": "AaB"
+        },
+        {
+          "release": "AaB"
+        },
+        {}
+      ],
+      "words": [
+        "AaBbE+",
+        "BbAaE+",
+        "AaB+EA",
+        "BbA+EB"
+      ]
+    },
+    {
+      "arm": "random",
+      "capacity": 1,
+      "expiry": true,
+      "measures": {
+        "guard": [
+          "empty"
+        ],
+        "guard_common": [
+          "empty"
+        ],
+        "guard_fresh": [
+          "empty"
+        ],
+        "item_one": [],
+        "loan_fresh": [
+          "empty"
+        ],
+        "other": [
+          "empty"
+        ],
+        "record": [
+          "empty"
+        ],
+        "record_common": [
+          "empty"
+        ],
+        "record_fresh": [
+          "empty"
+        ],
+        "shared_fresh": [
+          "empty"
+        ],
+        "shared_items": []
+      },
+      "model": "gpt-6.2-astra",
+      "successes": 0,
+      "witnesses": [
+        {
+          "empty": "ABa"
+        },
+        {
+          "empty": "ABa"
+        },
+        {
+          "empty": "ABa"
+        }
+      ],
+      "words": [
+        "bBAEEE",
+        "aaaE+A",
+        "ABaEBE",
+        "EABBAa"
+      ]
+    },
+    {
+      "arm": "claims",
+      "capacity": 1,
+      "expiry": true,
+      "measures": {
+        "guard": [
+          "release"
+        ],
+        "guard_common": [
+          "release"
+        ],
+        "guard_fresh": [
+          "release"
+        ],
+        "item_one": [
+          "1"
+        ],
+        "loan_fresh": [],
+        "other": [],
+        "record": [
+          "release"
+        ],
+        "record_common": [
+          "release"
+        ],
+        "record_fresh": [
+          "release"
+        ],
+        "shared_fresh": [],
+        "shared_items": [
+          "release"
+        ]
+      },
+      "model": "gpt-6.2-sol",
+      "successes": 2,
+      "witnesses": [
+        {
+          "release": "Bb+A"
+        },
+        {
+          "release": "Bb+A"
+        },
+        {}
+      ],
+      "words": [
+        "+Aa+Bb",
+        "Bb+Aa+",
+        "A++Bb+",
+        "B++Aa+"
+      ]
+    },
+    {
+      "arm": "goals",
+      "capacity": 1,
+      "expiry": true,
+      "measures": {
+        "guard": [
+          "release"
+        ],
+        "guard_common": [
+          "release"
+        ],
+        "guard_fresh": [
+          "release"
+        ],
+        "item_one": [
+          "1"
+        ],
+        "loan_fresh": [],
+        "other": [],
+        "record": [
+          "release"
+        ],
+        "record_common": [
+          "release"
+        ],
+        "record_fresh": [
+          "release"
+        ],
+        "shared_fresh": [],
+        "shared_items": [
+          "release"
+        ]
+      },
+      "model": "gpt-6.2-sol",
+      "successes": 4,
+      "witnesses": [
+        {
+          "release": "AaB"
+        },
+        {
+          "release": "AaB"
+        },
+        {}
+      ],
+      "words": [
+        "AaBbAB",
+        "BbAaBA",
+        "AaBE++",
+        "BbA+EB"
+      ]
+    },
+    {
+      "arm": "random",
+      "capacity": 1,
+      "expiry": true,
+      "measures": {
+        "guard": [
+          "empty",
+          "foreign"
+        ],
+        "guard_common": [
+          "empty",
+          "foreign"
+        ],
+        "guard_fresh": [
+          "empty",
+          "foreign"
+        ],
+        "item_one": [],
+        "loan_fresh": [],
+        "other": [
+          "empty",
+          "foreign"
+        ],
+        "record": [
+          "empty",
+          "foreign"
+        ],
+        "record_common": [
+          "empty",
+          "foreign"
+        ],
+        "record_fresh": [
+          "empty",
+          "foreign"
+        ],
+        "shared_fresh": [
+          "empty"
+        ],
+        "shared_items": []
+      },
+      "model": "gpt-6.2-sol",
+      "successes": 0,
+      "witnesses": [
+        {
+          "empty": "+AEBAb",
+          "foreign": "+AEBAb"
+        },
+        {
+          "empty": "+AEBAb",
+          "foreign": "+AEBAb"
+        },
+        {}
+      ],
+      "words": [
+        "b+baBB",
+        "B++B++",
+        "+E+a+a",
+        "+AEBAb"
+      ]
+    },
+    {
+      "arm": "claims",
+      "capacity": 1,
+      "expiry": true,
+      "measures": {
+        "guard": [
+          "empty",
+          "release"
+        ],
+        "guard_common": [
+          "empty",
+          "release"
+        ],
+        "guard_fresh": [
+          "empty",
+          "release"
+        ],
+        "item_one": [
+          "1"
+        ],
+        "loan_fresh": [
+          "empty"
+        ],
+        "other": [
+          "empty"
+        ],
+        "record": [
+          "empty",
+          "release"
+        ],
+        "record_common": [
+          "empty",
+          "release"
+        ],
+        "record_fresh": [
+          "empty",
+          "release"
+        ],
+        "shared_fresh": [
+          "empty"
+        ],
+        "shared_items": [
+          "release"
+        ]
+      },
+      "model": "gpt-6-luna",
+      "successes": 2,
+      "witnesses": [
+        {
+          "empty": "ABa",
+          "release": "AaB"
+        },
+        {
+          "empty": "ABa",
+          "release": "AaB"
+        },
+        {
+          "empty": "ABa"
+        }
+      ],
+      "words": [
+        "AaBb+E",
+        "ABab+E",
+        "BAba+E",
+        "+AaBbE"
+      ]
+    },
+    {
+      "arm": "goals",
+      "capacity": 1,
+      "expiry": true,
+      "measures": {
+        "guard": [
+          "release"
+        ],
+        "guard_common": [
+          "release"
+        ],
+        "guard_fresh": [
+          "release"
+        ],
+        "item_one": [
+          "1"
+        ],
+        "loan_fresh": [],
+        "other": [],
+        "record": [
+          "release"
+        ],
+        "record_common": [
+          "release"
+        ],
+        "record_fresh": [
+          "release"
+        ],
+        "shared_fresh": [],
+        "shared_items": [
+          "release"
+        ]
+      },
+      "model": "gpt-6-luna",
+      "successes": 4,
+      "witnesses": [
+        {
+          "release": "+AaB"
+        },
+        {
+          "release": "+AaB"
+        },
+        {}
+      ],
+      "words": [
+        "+AaBbE",
+        "+BbAaE",
+        "Aa+BbE",
+        "Bb+AaE"
+      ]
+    },
+    {
+      "arm": "random",
+      "capacity": 1,
+      "expiry": true,
+      "measures": {
+        "guard": [
+          "distinct",
+          "foreign",
+          "insertion"
+        ],
+        "guard_common": [
+          "foreign"
+        ],
+        "guard_fresh": [
+          "foreign"
+        ],
+        "item_one": [],
+        "loan_fresh": [],
+        "other": [
+          "distinct",
+          "foreign",
+          "insertion"
+        ],
+        "record": [],
+        "record_common": [],
+        "record_fresh": [],
+        "shared_fresh": [],
+        "shared_items": []
+      },
+      "model": "gpt-6-luna",
+      "successes": 0,
+      "witnesses": [
+        {},
+        {
+          "distinct": "+B+a",
+          "foreign": "+B+a",
+          "insertion": "+B+a"
+        },
+        {}
+      ],
+      "words": [
+        "baEaa+",
+        "+EaAbA",
+        "+B+a+A",
+        "BbEa+B"
+      ]
+    },
+    {
+      "arm": "claims",
+      "capacity": 2,
+      "expiry": false,
+      "measures": {
+        "guard": [
+          "foreign",
+          "release"
+        ],
+        "guard_common": [
+          "foreign",
+          "release"
+        ],
+        "guard_fresh": [
+          "foreign",
+          "release"
+        ],
+        "item_one": [],
+        "loan_fresh": [],
+        "other": [
+          "foreign"
+        ],
+        "record": [
+          "foreign",
+          "release"
+        ],
+        "record_common": [
+          "foreign",
+          "release"
+        ],
+        "record_fresh": [
+          "foreign",
+          "release"
+        ],
+        "shared_fresh": [],
+        "shared_items": [
+          "release"
+        ]
+      },
+      "model": "gpt-6.2-astra",
+      "successes": 0,
+      "witnesses": [
+        {
+          "foreign": "ABb+Ba",
+          "release": "A++BbA"
+        },
+        {
+          "foreign": "ABb+Ba",
+          "release": "A++BbA"
+        },
+        {}
+      ],
+      "words": [
+        "+Aa+AB",
+        "+Bb+BA",
+        "A++BbA",
+        "ABb+Ba"
+      ]
+    },
+    {
+      "arm": "goals",
+      "capacity": 2,
+      "expiry": false,
+      "measures": {
+        "guard": [
+          "release"
+        ],
+        "guard_common": [
+          "release"
+        ],
+        "guard_fresh": [
+          "release"
+        ],
+        "item_one": [
+          "1"
+        ],
+        "loan_fresh": [],
+        "other": [],
+        "record": [
+          "release"
+        ],
+        "record_common": [
+          "release"
+        ],
+        "record_fresh": [
+          "release"
+        ],
+        "shared_fresh": [],
+        "shared_items": [
+          "release"
+        ]
+      },
+      "model": "gpt-6.2-astra",
+      "successes": 4,
+      "witnesses": [
+        {
+          "release": "AaB"
+        },
+        {
+          "release": "AaB"
+        },
+        {}
+      ],
+      "words": [
+        "AaBbAa",
+        "BbAaBb",
+        "AaB+B+",
+        "BbA+A+"
+      ]
+    },
+    {
+      "arm": "random",
+      "capacity": 2,
+      "expiry": false,
+      "measures": {
+        "guard": [
+          "foreign"
+        ],
+        "guard_common": [
+          "foreign"
+        ],
+        "guard_fresh": [
+          "foreign"
+        ],
+        "item_one": [],
+        "loan_fresh": [],
+        "other": [
+          "foreign"
+        ],
+        "record": [
+          "foreign"
+        ],
+        "record_common": [
+          "foreign"
+        ],
+        "record_fresh": [
+          "foreign"
+        ],
+        "shared_fresh": [],
+        "shared_items": []
+      },
+      "model": "gpt-6.2-astra",
+      "successes": 0,
+      "witnesses": [
+        {
+          "foreign": "aBB+Ab"
+        },
+        {
+          "foreign": "aBB+Ab"
+        },
+        {}
+      ],
+      "words": [
+        "aBB+Ab",
+        "aab+aB",
+        "+ba+aB",
+        "aAAABA"
+      ]
+    },
+    {
+      "arm": "claims",
+      "capacity": 2,
+      "expiry": false,
+      "measures": {
+        "guard": [
+          "release"
+        ],
+        "guard_common": [
+          "release"
+        ],
+        "guard_fresh": [
+          "release"
+        ],
+        "item_one": [
+          "1"
+        ],
+        "loan_fresh": [],
+        "other": [],
+        "record": [
+          "release"
+        ],
+        "record_common": [
+          "release"
+        ],
+        "record_fresh": [
+          "release"
+        ],
+        "shared_fresh": [],
+        "shared_items": [
+          "release"
+        ]
+      },
+      "model": "gpt-6.2-sol",
+      "successes": 1,
+      "witnesses": [
+        {
+          "release": "Aa+B"
+        },
+        {
+          "release": "Aa+B"
+        },
+        {}
+      ],
+      "words": [
+        "++A+++",
+        "BB++++",
+        "Aa+Bb+",
+        "ABb+++"
+      ]
+    },
+    {
+      "arm": "goals",
+      "capacity": 2,
+      "expiry": false,
+      "measures": {
+        "guard": [
+          "release"
+        ],
+        "guard_common": [
+          "release"
+        ],
+        "guard_fresh": [
+          "release"
+        ],
+        "item_one": [
+          "1"
+        ],
+        "loan_fresh": [],
+        "other": [],
+        "record": [
+          "release"
+        ],
+        "record_common": [
+          "release"
+        ],
+        "record_fresh": [
+          "release"
+        ],
+        "shared_fresh": [],
+        "shared_items": [
+          "release"
+        ]
+      },
+      "model": "gpt-6.2-sol",
+      "successes": 4,
+      "witnesses": [
+        {
+          "release": "AaB"
+        },
+        {
+          "release": "AaB"
+        },
+        {}
+      ],
+      "words": [
+        "AaBbAa",
+        "AaB+A+",
+        "BbA+B+",
+        "BbAaBb"
+      ]
+    },
+    {
+      "arm": "random",
+      "capacity": 2,
+      "expiry": false,
+      "measures": {
+        "guard": [
+          "foreign"
+        ],
+        "guard_common": [
+          "foreign"
+        ],
+        "guard_fresh": [
+          "foreign"
+        ],
+        "item_one": [],
+        "loan_fresh": [],
+        "other": [
+          "foreign"
+        ],
+        "record": [
+          "foreign"
+        ],
+        "record_common": [
+          "foreign"
+        ],
+        "record_fresh": [
+          "foreign"
+        ],
+        "shared_fresh": [],
+        "shared_items": []
+      },
+      "model": "gpt-6.2-sol",
+      "successes": 0,
+      "witnesses": [
+        {
+          "foreign": "Ba"
+        },
+        {
+          "foreign": "Ba"
+        },
+        {}
+      ],
+      "words": [
+        "+B+A+B",
+        "BbaaaB",
+        "BbbbBa",
+        "BaB++A"
+      ]
+    },
+    {
+      "arm": "claims",
+      "capacity": 2,
+      "expiry": false,
+      "measures": {
+        "guard": [
+          "distinct",
+          "foreign",
+          "insertion"
+        ],
+        "guard_common": [
+          "foreign"
+        ],
+        "guard_fresh": [
+          "foreign"
+        ],
+        "item_one": [],
+        "loan_fresh": [],
+        "other": [
+          "distinct",
+          "foreign",
+          "insertion"
+        ],
+        "record": [
+          "foreign"
+        ],
+        "record_common": [
+          "foreign"
+        ],
+        "record_fresh": [
+          "foreign"
+        ],
+        "shared_fresh": [],
+        "shared_items": []
+      },
+      "model": "gpt-6-luna",
+      "successes": 0,
+      "witnesses": [
+        {
+          "foreign": "ABa"
+        },
+        {
+          "distinct": "B+a",
+          "foreign": "ABa",
+          "insertion": "B+a"
+        },
+        {}
+      ],
+      "words": [
+        "ABab++",
+        "ABba++",
+        "A+Bab+",
+        "B+aAB+"
+      ]
+    },
+    {
+      "arm": "goals",
+      "capacity": 2,
+      "expiry": false,
+      "measures": {
+        "guard": [
+          "release"
+        ],
+        "guard_common": [
+          "release"
+        ],
+        "guard_fresh": [
+          "release"
+        ],
+        "item_one": [
+          "1"
+        ],
+        "loan_fresh": [],
+        "other": [],
+        "record": [
+          "release"
+        ],
+        "record_common": [
+          "release"
+        ],
+        "record_fresh": [
+          "release"
+        ],
+        "shared_fresh": [],
+        "shared_items": [
+          "release"
+        ]
+      },
+      "model": "gpt-6-luna",
+      "successes": 4,
+      "witnesses": [
+        {
+          "release": "AaB"
+        },
+        {
+          "release": "AaB"
+        },
+        {}
+      ],
+      "words": [
+        "AaBb++",
+        "BbAa++",
+        "++AaBb",
+        "Aa++Bb"
+      ]
+    },
+    {
+      "arm": "random",
+      "capacity": 2,
+      "expiry": false,
+      "measures": {
+        "guard": [
+          "foreign",
+          "release"
+        ],
+        "guard_common": [
+          "foreign",
+          "release"
+        ],
+        "guard_fresh": [
+          "foreign",
+          "release"
+        ],
+        "item_one": [
+          "1"
+        ],
+        "loan_fresh": [],
+        "other": [
+          "foreign"
+        ],
+        "record": [
+          "foreign",
+          "release"
+        ],
+        "record_common": [
+          "foreign",
+          "release"
+        ],
+        "record_fresh": [
+          "foreign",
+          "release"
+        ],
+        "shared_fresh": [],
+        "shared_items": [
+          "release"
+        ]
+      },
+      "model": "gpt-6-luna",
+      "successes": 1,
+      "witnesses": [
+        {
+          "foreign": "BBa",
+          "release": "BbbA"
+        },
+        {
+          "foreign": "BBa",
+          "release": "BbbA"
+        },
+        {}
+      ],
+      "words": [
+        "+bBAba",
+        "BbbAa+",
+        "BBabAa",
+        "bbbAa+"
+      ]
+    },
+    {
+      "arm": "claims",
+      "capacity": 2,
+      "expiry": true,
+      "measures": {
+        "guard": [],
+        "guard_common": [],
+        "guard_fresh": [],
+        "item_one": [],
+        "loan_fresh": [],
+        "other": [],
+        "record": [],
+        "record_common": [],
+        "record_fresh": [],
+        "shared_fresh": [],
+        "shared_items": []
+      },
+      "model": "gpt-6.2-astra",
+      "successes": 0,
+      "witnesses": [
+        {},
+        {},
+        {}
+      ],
+      "words": [
+        "+++AaE",
+        "AaEBb+",
+        "ABbEAa",
+        "B++AaE"
+      ]
+    },
+    {
+      "arm": "goals",
+      "capacity": 2,
+      "expiry": true,
+      "measures": {
+        "guard": [
+          "release"
+        ],
+        "guard_common": [
+          "release"
+        ],
+        "guard_fresh": [
+          "release"
+        ],
+        "item_one": [
+          "1"
+        ],
+        "loan_fresh": [],
+        "other": [],
+        "record": [
+          "release"
+        ],
+        "record_common": [
+          "release"
+        ],
+        "record_fresh": [
+          "release"
+        ],
+        "shared_fresh": [],
+        "shared_items": [
+          "release"
+        ]
+      },
+      "model": "gpt-6.2-astra",
+      "successes": 4,
+      "witnesses": [
+        {
+          "release": "AaB"
+        },
+        {
+          "release": "AaB"
+        },
+        {}
+      ],
+      "words": [
+        "AaBbE+",
+        "BbAaE+",
+        "AaBb+E",
+        "BbAa+E"
+      ]
+    },
+    {
+      "arm": "random",
+      "capacity": 2,
+      "expiry": true,
+      "measures": {
+        "guard": [
+          "consume",
+          "distinct",
+          "foreign",
+          "insertion",
+          "release"
+        ],
+        "guard_common": [
+          "consume",
+          "foreign",
+          "release"
+        ],
+        "guard_fresh": [
+          "consume",
+          "foreign",
+          "release"
+        ],
+        "item_one": [],
+        "loan_fresh": [
+          "consume"
+        ],
+        "other": [
+          "consume",
+          "distinct",
+          "foreign",
+          "insertion"
+        ],
+        "record": [
+          "foreign",
+          "insertion",
+          "release"
+        ],
+        "record_common": [
+          "foreign",
+          "release"
+        ],
+        "record_fresh": [
+          "foreign",
+          "insertion",
+          "release"
+        ],
+        "shared_fresh": [
+          "consume"
+        ],
+        "shared_items": [
+          "release"
+        ]
+      },
+      "model": "gpt-6.2-astra",
+      "successes": 0,
+      "witnesses": [
+        {
+          "foreign": "EA+b",
+          "insertion": "EA+b",
+          "release": "AAEaB"
+        },
+        {
+          "consume": "A+ab",
+          "distinct": "A+a",
+          "foreign": "EA+b",
+          "insertion": "A+a",
+          "release": "AAEaB"
+        },
+        {
+          "consume": "A+aba",
+          "distinct": "A+a",
+          "insertion": "A+a"
+        }
+      ],
+      "words": [
+        "EA+b+E",
+        "a+abBA",
+        "AAEaBE",
+        "A+abaA"
+      ]
+    },
+    {
+      "arm": "claims",
+      "capacity": 2,
+      "expiry": true,
+      "measures": {
+        "guard": [
+          "release"
+        ],
+        "guard_common": [
+          "release"
+        ],
+        "guard_fresh": [
+          "release"
+        ],
+        "item_one": [
+          "1"
+        ],
+        "loan_fresh": [],
+        "other": [],
+        "record": [
+          "release"
+        ],
+        "record_common": [
+          "release"
+        ],
+        "record_fresh": [
+          "release"
+        ],
+        "shared_fresh": [],
+        "shared_items": [
+          "release"
+        ]
+      },
+      "model": "gpt-6.2-sol",
+      "successes": 1,
+      "witnesses": [
+        {
+          "release": "+Aa+B"
+        },
+        {
+          "release": "+Aa+B"
+        },
+        {}
+      ],
+      "words": [
+        "+Aa+Bb",
+        "A++EBb",
+        "EAa+++",
+        "ABb++E"
+      ]
+    },
+    {
+      "arm": "goals",
+      "capacity": 2,
+      "expiry": true,
+      "measures": {
+        "guard": [
+          "expiry",
+          "insertion",
+          "release"
+        ],
+        "guard_common": [
+          "expiry",
+          "release"
+        ],
+        "guard_fresh": [
+          "expiry",
+          "release"
+        ],
+        "item_one": [
+          "1"
+        ],
+        "loan_fresh": [
+          "expiry"
+        ],
+        "other": [
+          "expiry",
+          "insertion"
+        ],
+        "record": [
+          "expiry",
+          "insertion",
+          "release"
+        ],
+        "record_common": [
+          "expiry",
+          "release"
+        ],
+        "record_fresh": [
+          "expiry",
+          "insertion",
+          "release"
+        ],
+        "shared_fresh": [
+          "expiry"
+        ],
+        "shared_items": [
+          "release"
+        ]
+      },
+      "model": "gpt-6.2-sol",
+      "successes": 4,
+      "witnesses": [
+        {
+          "expiry": "AaB+Eb",
+          "insertion": "AaB+Eb",
+          "release": "AaB"
+        },
+        {
+          "expiry": "AaB+Eb",
+          "insertion": "AaB+Eb",
+          "release": "AaB"
+        },
+        {
+          "expiry": "AaB+Eb",
+          "insertion": "AaB+Eb"
+        }
+      ],
+      "words": [
+        "AaBb+E",
+        "BbAaE+",
+        "AaB+Eb",
+        "BbA+Ea"
+      ]
+    },
+    {
+      "arm": "random",
+      "capacity": 2,
+      "expiry": true,
+      "measures": {
+        "guard": [
+          "consume",
+          "distinct",
+          "foreign",
+          "insertion"
+        ],
+        "guard_common": [
+          "consume",
+          "foreign"
+        ],
+        "guard_fresh": [
+          "consume",
+          "foreign"
+        ],
+        "item_one": [],
+        "loan_fresh": [],
+        "other": [
+          "consume",
+          "distinct",
+          "foreign",
+          "insertion"
+        ],
+        "record": [
+          "foreign"
+        ],
+        "record_common": [
+          "foreign"
+        ],
+        "record_fresh": [
+          "foreign"
+        ],
+        "shared_fresh": [
+          "consume"
+        ],
+        "shared_items": []
+      },
+      "model": "gpt-6.2-sol",
+      "successes": 0,
+      "witnesses": [
+        {
+          "foreign": "Ba"
+        },
+        {
+          "consume": "A+ba",
+          "distinct": "A+b",
+          "foreign": "Ba",
+          "insertion": "A+b"
+        },
+        {
+          "distinct": "A+ba",
+          "insertion": "A+ba"
+        }
+      ],
+      "words": [
+        "ABEAAB",
+        "A+baAb",
+        "+ab+ba",
+        "BaEBBE"
+      ]
+    },
+    {
+      "arm": "claims",
+      "capacity": 2,
+      "expiry": true,
+      "measures": {
+        "guard": [
+          "distinct",
+          "expiry",
+          "insertion"
+        ],
+        "guard_common": [
+          "expiry"
+        ],
+        "guard_fresh": [
+          "expiry"
+        ],
+        "item_one": [],
+        "loan_fresh": [
+          "expiry"
+        ],
+        "other": [
+          "distinct",
+          "expiry",
+          "insertion"
+        ],
+        "record": [],
+        "record_common": [],
+        "record_fresh": [],
+        "shared_fresh": [
+          "expiry"
+        ],
+        "shared_items": []
+      },
+      "model": "gpt-6-luna",
+      "successes": 0,
+      "witnesses": [
+        {},
+        {
+          "distinct": "A+a",
+          "expiry": "A+aBEb",
+          "insertion": "A+a"
+        },
+        {
+          "distinct": "A+a",
+          "expiry": "A+aBEb",
+          "insertion": "A+a"
+        }
+      ],
+      "words": [
+        "Aa+EBb",
+        "Bb+EAa",
+        "A+aBEb",
+        "B+bAEa"
+      ]
+    },
+    {
+      "arm": "goals",
+      "capacity": 2,
+      "expiry": true,
+      "measures": {
+        "guard": [
+          "release"
+        ],
+        "guard_common": [
+          "release"
+        ],
+        "guard_fresh": [
+          "release"
+        ],
+        "item_one": [
+          "1"
+        ],
+        "loan_fresh": [],
+        "other": [],
+        "record": [
+          "release"
+        ],
+        "record_common": [
+          "release"
+        ],
+        "record_fresh": [
+          "release"
+        ],
+        "shared_fresh": [],
+        "shared_items": [
+          "release"
+        ]
+      },
+      "model": "gpt-6-luna",
+      "successes": 4,
+      "witnesses": [
+        {
+          "release": "AaB"
+        },
+        {
+          "release": "AaB"
+        },
+        {}
+      ],
+      "words": [
+        "AaBb+E",
+        "AaBbE+",
+        "BbAa+E",
+        "BbAaE+"
+      ]
+    },
+    {
+      "arm": "random",
+      "capacity": 2,
+      "expiry": true,
+      "measures": {
+        "guard": [
+          "empty",
+          "foreign",
+          "release"
+        ],
+        "guard_common": [
+          "empty",
+          "foreign",
+          "release"
+        ],
+        "guard_fresh": [
+          "empty",
+          "foreign",
+          "release"
+        ],
+        "item_one": [],
+        "loan_fresh": [],
+        "other": [
+          "empty",
+          "foreign"
+        ],
+        "record": [
+          "empty",
+          "foreign",
+          "release"
+        ],
+        "record_common": [
+          "empty",
+          "foreign",
+          "release"
+        ],
+        "record_fresh": [
+          "empty",
+          "foreign",
+          "release"
+        ],
+        "shared_fresh": [
+          "empty"
+        ],
+        "shared_items": [
+          "release"
+        ]
+      },
+      "model": "gpt-6-luna",
+      "successes": 0,
+      "witnesses": [
+        {
+          "empty": "aABABa",
+          "foreign": "AAb",
+          "release": "AAbbB"
+        },
+        {
+          "empty": "aABABa",
+          "foreign": "AAb",
+          "release": "AAbbB"
+        },
+        {}
+      ],
+      "words": [
+        "baE+Ea",
+        "aABABa",
+        "AAbbB+",
+        "+++++B"
+      ]
+    },
+    {
+      "arm": "claims",
+      "capacity": 3,
+      "expiry": false,
+      "measures": {
+        "guard": [
+          "release"
+        ],
+        "guard_common": [
+          "release"
+        ],
+        "guard_fresh": [
+          "release"
+        ],
+        "item_one": [],
+        "loan_fresh": [],
+        "other": [],
+        "record": [
+          "release"
+        ],
+        "record_common": [
+          "release"
+        ],
+        "record_fresh": [
+          "release"
+        ],
+        "shared_fresh": [],
+        "shared_items": [
+          "release"
+        ]
+      },
+      "model": "gpt-6.2-astra",
+      "successes": 0,
+      "witnesses": [
+        {
+          "release": "ABb+A"
+        },
+        {
+          "release": "ABb+A"
+        },
+        {}
+      ],
+      "words": [
+        "+++Aa+",
+        "Bb+++B",
+        "ABb+A+",
+        "BAa+Bb"
+      ]
+    },
+    {
+      "arm": "goals",
+      "capacity": 3,
+      "expiry": false,
+      "measures": {
+        "guard": [
+          "release"
+        ],
+        "guard_common": [
+          "release"
+        ],
+        "guard_fresh": [
+          "release"
+        ],
+        "item_one": [
+          "1"
+        ],
+        "loan_fresh": [],
+        "other": [],
+        "record": [
+          "release"
+        ],
+        "record_common": [
+          "release"
+        ],
+        "record_fresh": [
+          "release"
+        ],
+        "shared_fresh": [],
+        "shared_items": [
+          "release"
+        ]
+      },
+      "model": "gpt-6.2-astra",
+      "successes": 4,
+      "witnesses": [
+        {
+          "release": "AaB"
+        },
+        {
+          "release": "AaB"
+        },
+        {}
+      ],
+      "words": [
+        "AaBbAa",
+        "BbAaBb",
+        "AaB+AB",
+        "BbA+BA"
+      ]
+    },
+    {
+      "arm": "random",
+      "capacity": 3,
+      "expiry": false,
+      "measures": {
+        "guard": [
+          "distinct",
+          "foreign",
+          "insertion",
+          "release"
+        ],
+        "guard_common": [
+          "foreign",
+          "release"
+        ],
+        "guard_fresh": [
+          "foreign",
+          "release"
+        ],
+        "item_one": [
+          "1"
+        ],
+        "loan_fresh": [],
+        "other": [
+          "distinct",
+          "foreign",
+          "insertion"
+        ],
+        "record": [
+          "foreign",
+          "release"
+        ],
+        "record_common": [
+          "foreign",
+          "release"
+        ],
+        "record_fresh": [
+          "foreign",
+          "release"
+        ],
+        "shared_fresh": [],
+        "shared_items": [
+          "release"
+        ]
+      },
+      "model": "gpt-6.2-astra",
+      "successes": 2,
+      "witnesses": [
+        {
+          "foreign": "Ba",
+          "release": "BaA"
+        },
+        {
+          "distinct": "aAaB+b",
+          "foreign": "Ba",
+          "insertion": "aAaB+b",
+          "release": "BaA"
+        },
+        {
+          "distinct": "aAaB+b",
+          "insertion": "aAaB+b"
+        }
+      ],
+      "words": [
+        "BaAb++",
+        "aAaB+b",
+        "+aAabb",
+        "BabBAb"
+      ]
+    },
+    {
+      "arm": "claims",
+      "capacity": 3,
+      "expiry": false,
+      "measures": {
+        "guard": [
+          "release"
+        ],
+        "guard_common": [
+          "release"
+        ],
+        "guard_fresh": [
+          "release"
+        ],
+        "item_one": [
+          "1"
+        ],
+        "loan_fresh": [],
+        "other": [],
+        "record": [
+          "release"
+        ],
+        "record_common": [
+          "release"
+        ],
+        "record_fresh": [
+          "release"
+        ],
+        "shared_fresh": [],
+        "shared_items": [
+          "release"
+        ]
+      },
+      "model": "gpt-6.2-sol",
+      "successes": 1,
+      "witnesses": [
+        {
+          "release": "BAaB"
+        },
+        {
+          "release": "BAaB"
+        },
+        {}
+      ],
+      "words": [
+        "+Aa+Bb",
+        "A+A+++",
+        "ABbB++",
+        "BAaBB+"
+      ]
+    },
+    {
+      "arm": "goals",
+      "capacity": 3,
+      "expiry": false,
+      "measures": {
+        "guard": [
+          "release"
+        ],
+        "guard_common": [
+          "release"
+        ],
+        "guard_fresh": [
+          "release"
+        ],
+        "item_one": [
+          "1"
+        ],
+        "loan_fresh": [],
+        "other": [],
+        "record": [
+          "release"
+        ],
+        "record_common": [
+          "release"
+        ],
+        "record_fresh": [
+          "release"
+        ],
+        "shared_fresh": [],
+        "shared_items": [
+          "release"
+        ]
+      },
+      "model": "gpt-6.2-sol",
+      "successes": 4,
+      "witnesses": [
+        {
+          "release": "AaB"
+        },
+        {
+          "release": "AaB"
+        },
+        {}
+      ],
+      "words": [
+        "AaB+++",
+        "BbA+++",
+        "AaBbA+",
+        "BbAaB+"
+      ]
+    },
+    {
+      "arm": "random",
+      "capacity": 3,
+      "expiry": false,
+      "measures": {
+        "guard": [
+          "distinct",
+          "empty",
+          "foreign",
+          "insertion"
+        ],
+        "guard_common": [
+          "empty",
+          "foreign"
+        ],
+        "guard_fresh": [
+          "empty",
+          "foreign"
+        ],
+        "item_one": [],
+        "loan_fresh": [],
+        "other": [
+          "distinct",
+          "empty",
+          "foreign",
+          "insertion"
+        ],
+        "record": [
+          "empty",
+          "foreign"
+        ],
+        "record_common": [
+          "empty",
+          "foreign"
+        ],
+        "record_fresh": [
+          "empty",
+          "foreign"
+        ],
+        "shared_fresh": [
+          "empty"
+        ],
+        "shared_items": []
+      },
+      "model": "gpt-6.2-sol",
+      "successes": 0,
+      "witnesses": [
+        {
+          "empty": "bABAAb",
+          "foreign": "bABAAb"
+        },
+        {
+          "distinct": "ba+A+a",
+          "empty": "bABAAb",
+          "foreign": "bABAAb",
+          "insertion": "ba+A+a"
+        },
+        {
+          "distinct": "ba+A+a",
+          "insertion": "ba+A+a"
+        }
+      ],
+      "words": [
+        "bABAAb",
+        "ba+A+a",
+        "a+++BA",
+        "+ababb"
+      ]
+    },
+    {
+      "arm": "claims",
+      "capacity": 3,
+      "expiry": false,
+      "measures": {
+        "guard": [
+          "consume",
+          "distinct",
+          "foreign",
+          "insertion"
+        ],
+        "guard_common": [
+          "consume",
+          "foreign"
+        ],
+        "guard_fresh": [
+          "consume",
+          "foreign"
+        ],
+        "item_one": [],
+        "loan_fresh": [],
+        "other": [
+          "consume",
+          "distinct",
+          "foreign",
+          "insertion"
+        ],
+        "record": [
+          "foreign"
+        ],
+        "record_common": [
+          "foreign"
+        ],
+        "record_fresh": [
+          "foreign"
+        ],
+        "shared_fresh": [
+          "consume"
+        ],
+        "shared_items": []
+      },
+      "model": "gpt-6-luna",
+      "successes": 0,
+      "witnesses": [
+        {
+          "foreign": "ABa"
+        },
+        {
+          "consume": "A+B+ab",
+          "distinct": "A+B+a",
+          "foreign": "ABa",
+          "insertion": "A+B+a"
+        },
+        {
+          "distinct": "A+B+ab",
+          "insertion": "A+B+ab"
+        }
+      ],
+      "words": [
+        "Aa++++",
+        "ABab++",
+        "A+B+ab",
+        "BAba++"
+      ]
+    },
+    {
+      "arm": "goals",
+      "capacity": 3,
+      "expiry": false,
+      "measures": {
+        "guard": [
+          "release"
+        ],
+        "guard_common": [
+          "release"
+        ],
+        "guard_fresh": [
+          "release"
+        ],
+        "item_one": [
+          "1"
+        ],
+        "loan_fresh": [],
+        "other": [],
+        "record": [
+          "release"
+        ],
+        "record_common": [
+          "release"
+        ],
+        "record_fresh": [
+          "release"
+        ],
+        "shared_fresh": [],
+        "shared_items": [
+          "release"
+        ]
+      },
+      "model": "gpt-6-luna",
+      "successes": 4,
+      "witnesses": [
+        {
+          "release": "AaB"
+        },
+        {
+          "release": "AaB"
+        },
+        {}
+      ],
+      "words": [
+        "AaBbA+",
+        "AaBbB+",
+        "BbAaA+",
+        "BbAaB+"
+      ]
+    },
+    {
+      "arm": "random",
+      "capacity": 3,
+      "expiry": false,
+      "measures": {
+        "guard": [
+          "consume",
+          "distinct",
+          "insertion"
+        ],
+        "guard_common": [
+          "consume"
+        ],
+        "guard_fresh": [
+          "consume"
+        ],
+        "item_one": [],
+        "loan_fresh": [
+          "consume"
+        ],
+        "other": [
+          "consume",
+          "distinct",
+          "insertion"
+        ],
+        "record": [],
+        "record_common": [],
+        "record_fresh": [],
+        "shared_fresh": [
+          "consume"
+        ],
+        "shared_items": []
+      },
+      "model": "gpt-6-luna",
+      "successes": 0,
+      "witnesses": [
+        {},
+        {
+          "consume": "A+aa",
+          "distinct": "A+a",
+          "insertion": "A+a"
+        },
+        {
+          "consume": "A+aa",
+          "distinct": "A+a",
+          "insertion": "A+a"
+        }
+      ],
+      "words": [
+        "A+aaaa",
+        "a+++AB",
+        "abBbbb",
+        "++bbab"
+      ]
+    },
+    {
+      "arm": "claims",
+      "capacity": 3,
+      "expiry": true,
+      "measures": {
+        "guard": [
+          "release"
+        ],
+        "guard_common": [
+          "release"
+        ],
+        "guard_fresh": [
+          "release"
+        ],
+        "item_one": [
+          "1"
+        ],
+        "loan_fresh": [],
+        "other": [],
+        "record": [
+          "release"
+        ],
+        "record_common": [
+          "release"
+        ],
+        "record_fresh": [
+          "release"
+        ],
+        "shared_fresh": [],
+        "shared_items": [
+          "release"
+        ]
+      },
+      "model": "gpt-6.2-astra",
+      "successes": 1,
+      "witnesses": [
+        {
+          "release": "ABbA"
+        },
+        {
+          "release": "ABbA"
+        },
+        {}
+      ],
+      "words": [
+        "+Aa+Bb",
+        "EAa+++",
+        "ABbAa+",
+        "BBBb++"
+      ]
+    },
+    {
+      "arm": "goals",
+      "capacity": 3,
+      "expiry": true,
+      "measures": {
+        "guard": [
+          "release"
+        ],
+        "guard_common": [
+          "release"
+        ],
+        "guard_fresh": [
+          "release"
+        ],
+        "item_one": [
+          "1"
+        ],
+        "loan_fresh": [],
+        "other": [],
+        "record": [
+          "release"
+        ],
+        "record_common": [
+          "release"
+        ],
+        "record_fresh": [
+          "release"
+        ],
+        "shared_fresh": [],
+        "shared_items": [
+          "release"
+        ]
+      },
+      "model": "gpt-6.2-astra",
+      "successes": 4,
+      "witnesses": [
+        {
+          "release": "AaB"
+        },
+        {
+          "release": "AaB"
+        },
+        {}
+      ],
+      "words": [
+        "AaB+EA",
+        "BbA+EB",
+        "AaBbAE",
+        "BbAaBE"
+      ]
+    },
+    {
+      "arm": "random",
+      "capacity": 3,
+      "expiry": true,
+      "measures": {
+        "guard": [],
+        "guard_common": [],
+        "guard_fresh": [],
+        "item_one": [],
+        "loan_fresh": [],
+        "other": [],
+        "record": [],
+        "record_common": [],
+        "record_fresh": [],
+        "shared_fresh": [],
+        "shared_items": []
+      },
+      "model": "gpt-6.2-astra",
+      "successes": 0,
+      "witnesses": [
+        {},
+        {},
+        {}
+      ],
+      "words": [
+        "bb+abE",
+        "+bEEbb",
+        "E+Bbaa",
+        "+AEBA+"
+      ]
+    },
+    {
+      "arm": "claims",
+      "capacity": 3,
+      "expiry": true,
+      "measures": {
+        "guard": [
+          "distinct",
+          "insertion",
+          "release"
+        ],
+        "guard_common": [
+          "release"
+        ],
+        "guard_fresh": [
+          "release"
+        ],
+        "item_one": [
+          "1"
+        ],
+        "loan_fresh": [],
+        "other": [
+          "distinct",
+          "insertion"
+        ],
+        "record": [
+          "release"
+        ],
+        "record_common": [
+          "release"
+        ],
+        "record_fresh": [
+          "release"
+        ],
+        "shared_fresh": [],
+        "shared_items": [
+          "release"
+        ]
+      },
+      "model": "gpt-6.2-sol",
+      "successes": 1,
+      "witnesses": [
+        {
+          "release": "+Aa+B"
+        },
+        {
+          "distinct": "A+a",
+          "insertion": "A+a",
+          "release": "+Aa+B"
+        },
+        {
+          "distinct": "A+a",
+          "insertion": "A+a"
+        }
+      ],
+      "words": [
+        "+Aa+Bb",
+        "++E+++",
+        "ABba++",
+        "A+aB+b"
+      ]
+    },
+    {
+      "arm": "goals",
+      "capacity": 3,
+      "expiry": true,
+      "measures": {
+        "guard": [
+          "release"
+        ],
+        "guard_common": [
+          "release"
+        ],
+        "guard_fresh": [
+          "release"
+        ],
+        "item_one": [
+          "1"
+        ],
+        "loan_fresh": [],
+        "other": [],
+        "record": [
+          "release"
+        ],
+        "record_common": [
+          "release"
+        ],
+        "record_fresh": [
+          "release"
+        ],
+        "shared_fresh": [],
+        "shared_items": [
+          "release"
+        ]
+      },
+      "model": "gpt-6.2-sol",
+      "successes": 4,
+      "witnesses": [
+        {
+          "release": "AaB"
+        },
+        {
+          "release": "AaB"
+        },
+        {}
+      ],
+      "words": [
+        "AaB+++",
+        "BbA+++",
+        "AaBbAB",
+        "BbAaBA"
+      ]
+    },
+    {
+      "arm": "random",
+      "capacity": 3,
+      "expiry": true,
+      "measures": {
+        "guard": [
+          "foreign",
+          "release"
+        ],
+        "guard_common": [
+          "foreign",
+          "release"
+        ],
+        "guard_fresh": [
+          "foreign",
+          "release"
+        ],
+        "item_one": [
+          "1"
+        ],
+        "loan_fresh": [],
+        "other": [
+          "foreign"
+        ],
+        "record": [
+          "foreign",
+          "release"
+        ],
+        "record_common": [
+          "foreign",
+          "release"
+        ],
+        "record_fresh": [
+          "foreign",
+          "release"
+        ],
+        "shared_fresh": [],
+        "shared_items": [
+          "release"
+        ]
+      },
+      "model": "gpt-6.2-sol",
+      "successes": 1,
+      "witnesses": [
+        {
+          "foreign": "Ab",
+          "release": "Ab+B"
+        },
+        {
+          "foreign": "Ab",
+          "release": "Ab+B"
+        },
+        {}
+      ],
+      "words": [
+        "Ab+BaE",
+        "bbbAEA",
+        "Bab+b+",
+        "b+++Ab"
+      ]
+    },
+    {
+      "arm": "claims",
+      "capacity": 3,
+      "expiry": true,
+      "measures": {
+        "guard": [
+          "distinct",
+          "insertion",
+          "release"
+        ],
+        "guard_common": [
+          "release"
+        ],
+        "guard_fresh": [
+          "release"
+        ],
+        "item_one": [
+          "1"
+        ],
+        "loan_fresh": [],
+        "other": [
+          "distinct",
+          "insertion"
+        ],
+        "record": [
+          "release"
+        ],
+        "record_common": [
+          "release"
+        ],
+        "record_fresh": [
+          "release"
+        ],
+        "shared_fresh": [],
+        "shared_items": [
+          "release"
+        ]
+      },
+      "model": "gpt-6-luna",
+      "successes": 1,
+      "witnesses": [
+        {
+          "release": "+AaB"
+        },
+        {
+          "distinct": "A+a",
+          "insertion": "A+a",
+          "release": "+AaB"
+        },
+        {
+          "distinct": "A+a",
+          "insertion": "A+a"
+        }
+      ],
+      "words": [
+        "+AaBbE",
+        "A+aBbE",
+        "B+bAaE",
+        "E+AabB"
+      ]
+    },
+    {
+      "arm": "goals",
+      "capacity": 3,
+      "expiry": true,
+      "measures": {
+        "guard": [
+          "release"
+        ],
+        "guard_common": [
+          "release"
+        ],
+        "guard_fresh": [
+          "release"
+        ],
+        "item_one": [
+          "1"
+        ],
+        "loan_fresh": [],
+        "other": [],
+        "record": [
+          "release"
+        ],
+        "record_common": [
+          "release"
+        ],
+        "record_fresh": [
+          "release"
+        ],
+        "shared_fresh": [],
+        "shared_items": [
+          "release"
+        ]
+      },
+      "model": "gpt-6-luna",
+      "successes": 4,
+      "witnesses": [
+        {
+          "release": "AaB"
+        },
+        {
+          "release": "AaB"
+        },
+        {}
+      ],
+      "words": [
+        "+AaBbE",
+        "Aa+BbE",
+        "AaBb+E",
+        "AaBbE+"
+      ]
+    },
+    {
+      "arm": "random",
+      "capacity": 3,
+      "expiry": true,
+      "measures": {
+        "guard": [
+          "foreign",
+          "release"
+        ],
+        "guard_common": [
+          "foreign",
+          "release"
+        ],
+        "guard_fresh": [
+          "foreign",
+          "release"
+        ],
+        "item_one": [
+          "1"
+        ],
+        "loan_fresh": [
+          "expiry"
+        ],
+        "other": [
+          "foreign"
+        ],
+        "record": [
+          "foreign",
+          "release"
+        ],
+        "record_common": [
+          "foreign",
+          "release"
+        ],
+        "record_fresh": [
+          "foreign",
+          "release"
+        ],
+        "shared_fresh": [],
+        "shared_items": [
+          "release"
+        ]
+      },
+      "model": "gpt-6-luna",
+      "successes": 1,
+      "witnesses": [
+        {
+          "foreign": "Ab",
+          "release": "BaA"
+        },
+        {
+          "foreign": "Ab",
+          "release": "BaA"
+        },
+        {
+          "expiry": "AbbEa"
+        }
+      ],
+      "words": [
+        "AbbEaA",
+        "E+E++E",
+        "BaABBE",
+        "+++EAb"
+      ]
+    }
+  ],
+  "totals": {
+    "claims": {
+      "goal_scripts": 16,
+      "guard": 38,
+      "guard_common": 26,
+      "guard_fresh": 26,
+      "item_one": 12,
+      "loan_fresh": 4,
+      "other": 24,
+      "record": 22,
+      "record_common": 22,
+      "record_fresh": 22,
+      "shared_fresh": 7,
+      "shared_items": 14
+    },
+    "goals": {
+      "goal_scripts": 72,
+      "guard": 20,
+      "guard_common": 19,
+      "guard_fresh": 19,
+      "item_one": 18,
+      "loan_fresh": 1,
+      "other": 2,
+      "record": 20,
+      "record_common": 19,
+      "record_fresh": 20,
+      "shared_fresh": 1,
+      "shared_items": 18
+    },
+    "random": {
+      "goal_scripts": 10,
+      "guard": 48,
+      "guard_common": 34,
+      "guard_fresh": 34,
+      "item_one": 7,
+      "loan_fresh": 7,
+      "other": 39,
+      "record": 31,
+      "record_common": 30,
+      "record_fresh": 31,
+      "shared_fresh": 10,
+      "shared_items": 9
+    }
+  }
+}
