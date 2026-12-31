@@ -1,0 +1,56 @@
+% Standalone editorial proposal, not a replacement for the shared manuscript.
+% Compile with pdfLaTeX, BibTeX, pdfLaTeX twice. Uses sources.bib.
+% Data source: 29 December 2026 author-review draft, pp. 1-2, 4 and 7-8.
+% The queue example comes from Emanuele La Malfa's proposal. Retain the
+% appropriate attribution when integrating this text into the full manuscript.
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{booktabs}
+\usepackage[hidelinks]{hyperref}
+\title{Which Fixes Do Our Tests Actually Protect?}
+\author{Proposed opening for discussion}
+\date{}
+\begin{document}
+\maketitle
+\begin{abstract}
+A repair can pass every required test without settling what the program should do next. We study this gap in two directions. First, we show reviewers one of two repairs to a bounded queue and ask for a test. With earlier reports and outcomes, their tests distinguish the repairs on six of seven interfaces where a distinction is observable. With that history withheld, they do so on four. Second, we ask which improvements to software that flags actions for review another passing revision could undo. The selected revisions correct 116 held-out decisions and introduce 102 errors. For 90 of those corrections, considered separately, we find a replacement rule that passes the specified review but loses that correction. These retrospective comparisons identify choices left open by the checks. They do not predict which choices a future developer will make.
+\end{abstract}
+
+\section{Introduction}
+A queue is full. A user tries to undo a removal, but the queue has no room to put the item back. The program refuses. The user tries again. Should the program say that the queue is still full, or that there is nothing left to undo?
+
+Both answers are possible after a repair that prevents overflow. One repair keeps the record of the removal and the other discards it. A regression test that checks the capacity accepts both. A test that insists on one reply to the retry rules out the other repair. Before adding that assertion, a maintainer needs to know whether anyone asked for it.
+
+\begin{center}
+\small
+\begin{tabular}{@{}lll@{}}
+\toprule
+Two-place queue & Keep the record & Clear the record \\
+\midrule
+Insert A, remove A, insert B twice & Full & Full \\
+Undo the removal of A & Refused & Refused \\
+Try again & Still full & Nothing to undo \\
+\bottomrule
+\end{tabular}\\[4pt]
+\emph{The replies are paraphrased. This interface reports distinct reasons for refusal.}
+\end{center}
+
+We study this problem from two directions. First we fix two repairs and ask whether a reviewer shown only one can find a test on which they differ. Then we fix an improved decision and ask whether another rule could reverse it while still passing review. In both directions a concrete alternative shows what the current requirements leave open. It does not choose the better answer.
+
+\section{From a test to a requirement}
+\paragraph{What a test tells us.}
+Teams use tests to document agreements as well as to check implementations~\cite{bjarnason2016tests}. The test oracle problem concerns how to judge the result of an execution~\cite{barr2015oracle}. In the retry example we can observe both outputs exactly. What we lack is a reason to require one of them. Work on implied scenarios~\cite{uchitel2004implied} shows how an unexpected interaction can prompt a decision about what the system should do. Partial models~\cite{salay2013uncertainty} give a way to keep such decisions open as designs change.
+
+\paragraph{What alternatives tell us.}
+In program synthesis, a test separating two candidate programs can be put to an oracle~\cite{jha2010oracle}. In interactive code generation, users can judge tests~\cite{fakhouryLLMBasedTestDrivenInteractive2024} or answer questions prompted by inconsistent code behaviour~\cite{mu2024clarify}. Users can judge short traces to select between candidate translations of a requirement~\cite{mendozaAutomatingRequirementsFormalization2026}. Counterexamples can also guide recovery of missing constraints~\cite{tibermacine2026cgrid}. Our focus is the point before a preference is supplied. We require evidence that the alternatives satisfy the same stated obligations, then ask which observations distinguish them. Disagreement alone is insufficient: one program could simply violate the request.
+
+\paragraph{What remains protected.}
+Our reverse search is related to predictive multiplicity~\cite{marx2020multiplicity}: the alternative that changes one decision need not be the one that changes another. Here competing rules must pass a particular review, including the requirement to preserve protected examples. We therefore ask for each corrected decision whether \emph{some} permitted replacement can reverse it. This does not measure the largest number that \emph{one} replacement can reverse.
+
+\paragraph{Limits of the comparison.}
+The interfaces are variations on one queue, the comparisons were developed after inspecting the results, and the alternative programs or the rules for generating them were supplied. A test can separate two programs without its author predicting how. The monitor analysis uses held-out decisions retrospectively to look for alternatives; it is not an estimate of regression frequency. We distinguish a behaviour protected by the specified checks from a behaviour that a user ought to require.
+
+\bibliographystyle{plain}
+\bibliography{sources}
+\end{document}
