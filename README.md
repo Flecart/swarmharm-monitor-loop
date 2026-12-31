@@ -1,6 +1,8 @@
 # Automated specification discovery
 
-[When should a test become a requirement?](report/literature/review.pdf) · [Annotated literature and draft opening](report/literature/README.md)
+[When should a test become a requirement?](report/literature/review.pdf) · [Literature review and draft opening](report/literature/README.md) · [42 papers by topic](report/literature/README.md#all-42-papers)
+
+[Where can we test specification discovery outside software?](report/literature/fields.md) Start with [household preferences](https://arxiv.org/html/2205.10712), [recycling guidance](report/literature/fields.md#portland) or [a penalty shoot-out ruling](https://downloads.theifab.com/downloads/circular-31).
 
 [Continuous discovery pilot](continuous/README.md) · [Shared benchmark proposal](BENCHMARK.md) · [Draft 10 experiments](draft10/README.md) · [Revision gate](revision/README.md) · [Defensive replay](specbench/README.md) · [CVE-Bench adapter](cve_audit/README.md)
 

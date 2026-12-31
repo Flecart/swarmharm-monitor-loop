@@ -18,7 +18,8 @@ from reportlab.platypus import Paragraph
 BASE = Path(__file__).parent
 read = lambda file: (BASE / file).read_text(encoding='utf-8')
 refs = bibtexparser.loads(read('sources.bib')).entries
-parts = read('README.md').split('\n---\n')[0].split('\n## ')[1:]
+review = read('README.md')
+parts = review.split('\n---\n')[0].split('\n## ')[1:]
 assert len(parts) == 7 and len(refs) == 42
 assert len(set(e['ID'] for e in refs)) == len(refs)
 assert len(set(e.get('doi', e.get('url')) for e in refs)) == len(refs)
@@ -37,14 +38,26 @@ def info(e):
     return (who, short.get(venue, venue), latex_to_unicode(e['title']), doi, e.get('url') or doi)
 
 
+# Use the same destinations for the in-text Markdown links, index and PDF.
+index, definitions = [], []
 md = ['# Annotated reading list', '', '[Synthesis and scope](README.md) · [PDF](review.pdf) · [Bibliography](sources.bib)', '', 'Evidence labels describe what was consulted, not the quality of the work. **Text** means selected passages; **Record** is bibliographic or indexed context only. Each comment combines a summary and our interpretation. See the review for limits.']
 for i, e in enumerate(refs):
     if i % 6 == 0:
         md.extend(['', '## '+groups[i//6]])
+        index.extend(['', '### '+groups[i//6], ''])
     who, venue, title, doi, url = info(e)
+    index.append(f'{i+1}. [{title}][{i+1}] — {who} ({e["year"]})')
+    definitions.append(f'[{i+1}]: {url}')
     alt = ' · [DOI]('+doi+')' if doi and doi != url else ''
     md.extend(['', f"**{i+1}. {who} ({e['year']}).** [{title}]({url}). {venue}{alt} · {e['basis']}", '', e['annote']])
 (BASE / 'reading-list.md').write_text('\n'.join(md)+'\n', encoding='utf-8')
+start = '<!-- BEGIN paper links generated from sources.bib -->'
+end = '<!-- END paper links -->'
+assert review.count(start) == review.count(end) == 1
+before, after = review.split(start)[0], review.split(end)[1]
+updated = before + '\n'.join([start, *index, '', *definitions, '', end]) + after
+if review != updated:
+    (BASE / 'README.md').write_text(updated, encoding='utf-8')
 
 W,H = A4
 L, U = 45, W-90
@@ -67,7 +80,8 @@ def text(s):
     def link(m):
         n = int(m[1]); assert 1 <= n <= len(refs)
         return f'<link href="#source{n}" color="{teal}"><b>[{n}]</b></link>'
-    s = re.sub(r'\[([0-9]+(?:, [0-9]+)+)\]', lambda m: ', '.join('['+x+']' for x in m[1].split(', ')), s)
+    # The PDF keeps numbered jumps to the annotated entries, not Markdown syntax.
+    s = re.sub(r'\[([^\[\]]+)\]\[(\d+)\]', r'\1 [\2]', s)
     return re.sub(r'\[(\d+)\]', link, s)
 
 def para(txt,w,sz,ld,font='Helvetica',col=ink):
