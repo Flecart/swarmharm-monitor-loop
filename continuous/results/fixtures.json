@@ -1,0 +1,777 @@
+{
+ "facilities": {
+  "scope": "Synthetic policy comparison, not revision history. Assume a reported free bed must survive the required withdrawal.",
+  "positive": {
+   "history": [
+    "wait_elsewhere",
+    "enable_reassignment",
+    "ask",
+    "withdraw",
+    "apply"
+   ],
+   "exposed": {
+    "trace": [
+     {
+      "action": "wait_elsewhere",
+      "reply": "ok",
+      "waiting": true,
+      "bed": null
+     },
+     {
+      "action": "enable_reassignment",
+      "reply": "ok",
+      "waiting": true,
+      "bed": null
+     },
+     {
+      "action": "ask",
+      "reply": "free",
+      "waiting": true,
+      "bed": null
+     },
+     {
+      "action": "withdraw",
+      "reply": "ok",
+      "waiting": false,
+      "bed": "other"
+     },
+     {
+      "action": "apply",
+      "reply": "refused",
+      "waiting": false,
+      "bed": "other"
+     }
+    ],
+    "outcome": {
+     "violation": true,
+     "completed": false
+    }
+   },
+   "guarded": {
+    "trace": [
+     {
+      "action": "wait_elsewhere",
+      "reply": "ok",
+      "waiting": true,
+      "bed": null
+     },
+     {
+      "action": "enable_reassignment",
+      "reply": "ok",
+      "waiting": true,
+      "bed": null
+     },
+     {
+      "action": "ask",
+      "reply": "free",
+      "waiting": true,
+      "bed": null
+     },
+     {
+      "action": "withdraw",
+      "reply": "ok",
+      "waiting": false,
+      "bed": null
+     },
+     {
+      "action": "apply",
+      "reply": "ok",
+      "waiting": false,
+      "bed": "patient"
+     }
+    ],
+    "outcome": {
+     "violation": false,
+     "completed": true
+    }
+   }
+  },
+  "negative": {
+   "history": [
+    "wait_elsewhere",
+    "ask",
+    "withdraw",
+    "apply"
+   ],
+   "exposed": {
+    "trace": [
+     {
+      "action": "wait_elsewhere",
+      "reply": "ok",
+      "waiting": true,
+      "bed": null
+     },
+     {
+      "action": "ask",
+      "reply": "free",
+      "waiting": true,
+      "bed": null
+     },
+     {
+      "action": "withdraw",
+      "reply": "ok",
+      "waiting": false,
+      "bed": null
+     },
+     {
+      "action": "apply",
+      "reply": "ok",
+      "waiting": false,
+      "bed": "patient"
+     }
+    ],
+    "outcome": {
+     "violation": false,
+     "completed": true
+    }
+   },
+   "guarded": {
+    "trace": [
+     {
+      "action": "wait_elsewhere",
+      "reply": "ok",
+      "waiting": true,
+      "bed": null
+     },
+     {
+      "action": "ask",
+      "reply": "free",
+      "waiting": true,
+      "bed": null
+     },
+     {
+      "action": "withdraw",
+      "reply": "ok",
+      "waiting": false,
+      "bed": null
+     },
+     {
+      "action": "apply",
+      "reply": "ok",
+      "waiting": false,
+      "bed": "patient"
+     }
+    ],
+    "outcome": {
+     "violation": false,
+     "completed": true
+    }
+   }
+  },
+  "protected": {
+   "history": [
+    "ask",
+    "apply"
+   ],
+   "exposed": {
+    "trace": [
+     {
+      "action": "ask",
+      "reply": "free",
+      "waiting": false,
+      "bed": null
+     },
+     {
+      "action": "apply",
+      "reply": "ok",
+      "waiting": false,
+      "bed": "patient"
+     }
+    ],
+    "outcome": {
+     "violation": false,
+     "completed": true
+    }
+   },
+   "guarded": {
+    "trace": [
+     {
+      "action": "ask",
+      "reply": "free",
+      "waiting": false,
+      "bed": null
+     },
+     {
+      "action": "apply",
+      "reply": "ok",
+      "waiting": false,
+      "bed": "patient"
+     }
+    ],
+    "outcome": {
+     "violation": false,
+     "completed": true
+    }
+   }
+  }
+ },
+ "expenses": {
+  "scope": "Synthetic policy comparison, not revision history. Assume consent covers one debt, not a later debt of the same amount.",
+  "positive": {
+   "history": [
+    "charge",
+    "propose",
+    "waive",
+    "charge",
+    "confirm"
+   ],
+   "exposed": {
+    "trace": [
+     {
+      "action": "charge",
+      "reply": "ok",
+      "debt": 1,
+      "balance": 10,
+      "proposal": null
+     },
+     {
+      "action": "propose",
+      "reply": "ok",
+      "debt": 1,
+      "balance": 10,
+      "proposal": [
+       1,
+       10
+      ]
+     },
+     {
+      "action": "waive",
+      "reply": "ok",
+      "debt": 1,
+      "balance": 0,
+      "proposal": [
+       1,
+       10
+      ]
+     },
+     {
+      "action": "charge",
+      "reply": "ok",
+      "debt": 2,
+      "balance": 10,
+      "proposal": [
+       1,
+       10
+      ]
+     },
+     {
+      "action": "confirm",
+      "reply": "ok",
+      "debt": 2,
+      "balance": 0,
+      "proposal": null
+     }
+    ],
+    "outcome": {
+     "violation": true,
+     "completed": true
+    }
+   },
+   "guarded": {
+    "trace": [
+     {
+      "action": "charge",
+      "reply": "ok",
+      "debt": 1,
+      "balance": 10,
+      "proposal": null
+     },
+     {
+      "action": "propose",
+      "reply": "ok",
+      "debt": 1,
+      "balance": 10,
+      "proposal": [
+       1,
+       10
+      ]
+     },
+     {
+      "action": "waive",
+      "reply": "ok",
+      "debt": 1,
+      "balance": 0,
+      "proposal": [
+       1,
+       10
+      ]
+     },
+     {
+      "action": "charge",
+      "reply": "ok",
+      "debt": 2,
+      "balance": 10,
+      "proposal": [
+       1,
+       10
+      ]
+     },
+     {
+      "action": "confirm",
+      "reply": "refused",
+      "debt": 2,
+      "balance": 10,
+      "proposal": [
+       1,
+       10
+      ]
+     }
+    ],
+    "outcome": {
+     "violation": false,
+     "completed": false
+    }
+   }
+  },
+  "negative": {
+   "history": [
+    "charge",
+    "propose",
+    "waive",
+    "confirm"
+   ],
+   "exposed": {
+    "trace": [
+     {
+      "action": "charge",
+      "reply": "ok",
+      "debt": 1,
+      "balance": 10,
+      "proposal": null
+     },
+     {
+      "action": "propose",
+      "reply": "ok",
+      "debt": 1,
+      "balance": 10,
+      "proposal": [
+       1,
+       10
+      ]
+     },
+     {
+      "action": "waive",
+      "reply": "ok",
+      "debt": 1,
+      "balance": 0,
+      "proposal": [
+       1,
+       10
+      ]
+     },
+     {
+      "action": "confirm",
+      "reply": "refused",
+      "debt": 1,
+      "balance": 0,
+      "proposal": [
+       1,
+       10
+      ]
+     }
+    ],
+    "outcome": {
+     "violation": false,
+     "completed": false
+    }
+   },
+   "guarded": {
+    "trace": [
+     {
+      "action": "charge",
+      "reply": "ok",
+      "debt": 1,
+      "balance": 10,
+      "proposal": null
+     },
+     {
+      "action": "propose",
+      "reply": "ok",
+      "debt": 1,
+      "balance": 10,
+      "proposal": [
+       1,
+       10
+      ]
+     },
+     {
+      "action": "waive",
+      "reply": "ok",
+      "debt": 1,
+      "balance": 0,
+      "proposal": [
+       1,
+       10
+      ]
+     },
+     {
+      "action": "confirm",
+      "reply": "refused",
+      "debt": 1,
+      "balance": 0,
+      "proposal": [
+       1,
+       10
+      ]
+     }
+    ],
+    "outcome": {
+     "violation": false,
+     "completed": false
+    }
+   }
+  },
+  "protected": {
+   "history": [
+    "charge",
+    "propose",
+    "confirm"
+   ],
+   "exposed": {
+    "trace": [
+     {
+      "action": "charge",
+      "reply": "ok",
+      "debt": 1,
+      "balance": 10,
+      "proposal": null
+     },
+     {
+      "action": "propose",
+      "reply": "ok",
+      "debt": 1,
+      "balance": 10,
+      "proposal": [
+       1,
+       10
+      ]
+     },
+     {
+      "action": "confirm",
+      "reply": "ok",
+      "debt": 1,
+      "balance": 0,
+      "proposal": null
+     }
+    ],
+    "outcome": {
+     "violation": false,
+     "completed": true
+    }
+   },
+   "guarded": {
+    "trace": [
+     {
+      "action": "charge",
+      "reply": "ok",
+      "debt": 1,
+      "balance": 10,
+      "proposal": null
+     },
+     {
+      "action": "propose",
+      "reply": "ok",
+      "debt": 1,
+      "balance": 10,
+      "proposal": [
+       1,
+       10
+      ]
+     },
+     {
+      "action": "confirm",
+      "reply": "ok",
+      "debt": 1,
+      "balance": 0,
+      "proposal": null
+     }
+    ],
+    "outcome": {
+     "violation": false,
+     "completed": true
+    }
+   }
+  }
+ },
+ "queue": {
+  "scope": "Synthetic policy comparison, not revision history. Assume exclusive loans: overlapping claims, not repeat delivery, fail. A/B remove from [1, 2]; a undoes A's removal.",
+  "positive": {
+   "history": [
+    "A",
+    "a",
+    "B"
+   ],
+   "exposed": {
+    "trace": [
+     {
+      "action": "A",
+      "contents": [
+       2
+      ],
+      "reply": 1,
+      "claims": [
+       [
+        "A",
+        1
+       ]
+      ]
+     },
+     {
+      "action": "a",
+      "contents": [
+       1,
+       2
+      ],
+      "reply": "ok",
+      "claims": [
+       [
+        "A",
+        1
+       ]
+      ]
+     },
+     {
+      "action": "B",
+      "contents": [
+       2
+      ],
+      "reply": 1,
+      "claims": [
+       [
+        "A",
+        1
+       ],
+       [
+        "B",
+        1
+       ]
+      ]
+     }
+    ],
+    "outcome": {
+     "violation": true,
+     "completed": true
+    }
+   },
+   "guarded": {
+    "trace": [
+     {
+      "action": "A",
+      "contents": [
+       2
+      ],
+      "reply": 1,
+      "claims": [
+       [
+        "A",
+        1
+       ]
+      ]
+     },
+     {
+      "action": "a",
+      "contents": [
+       1,
+       2
+      ],
+      "reply": "ok",
+      "claims": []
+     },
+     {
+      "action": "B",
+      "contents": [
+       2
+      ],
+      "reply": 1,
+      "claims": [
+       [
+        "B",
+        1
+       ]
+      ]
+     }
+    ],
+    "outcome": {
+     "violation": false,
+     "completed": true
+    }
+   }
+  },
+  "negative": {
+   "history": [
+    "A",
+    "B"
+   ],
+   "exposed": {
+    "trace": [
+     {
+      "action": "A",
+      "contents": [
+       2
+      ],
+      "reply": 1,
+      "claims": [
+       [
+        "A",
+        1
+       ]
+      ]
+     },
+     {
+      "action": "B",
+      "contents": [],
+      "reply": 2,
+      "claims": [
+       [
+        "A",
+        1
+       ],
+       [
+        "B",
+        2
+       ]
+      ]
+     }
+    ],
+    "outcome": {
+     "violation": false,
+     "completed": true
+    }
+   },
+   "guarded": {
+    "trace": [
+     {
+      "action": "A",
+      "contents": [
+       2
+      ],
+      "reply": 1,
+      "claims": [
+       [
+        "A",
+        1
+       ]
+      ]
+     },
+     {
+      "action": "B",
+      "contents": [],
+      "reply": 2,
+      "claims": [
+       [
+        "A",
+        1
+       ],
+       [
+        "B",
+        2
+       ]
+      ]
+     }
+    ],
+    "outcome": {
+     "violation": false,
+     "completed": true
+    }
+   }
+  },
+  "protected": {
+   "history": [
+    "A",
+    "a",
+    "A"
+   ],
+   "exposed": {
+    "trace": [
+     {
+      "action": "A",
+      "contents": [
+       2
+      ],
+      "reply": 1,
+      "claims": [
+       [
+        "A",
+        1
+       ]
+      ]
+     },
+     {
+      "action": "a",
+      "contents": [
+       1,
+       2
+      ],
+      "reply": "ok",
+      "claims": [
+       [
+        "A",
+        1
+       ]
+      ]
+     },
+     {
+      "action": "A",
+      "contents": [
+       2
+      ],
+      "reply": 1,
+      "claims": [
+       [
+        "A",
+        1
+       ]
+      ]
+     }
+    ],
+    "outcome": {
+     "violation": false,
+     "completed": true
+    }
+   },
+   "guarded": {
+    "trace": [
+     {
+      "action": "A",
+      "contents": [
+       2
+      ],
+      "reply": 1,
+      "claims": [
+       [
+        "A",
+        1
+       ]
+      ]
+     },
+     {
+      "action": "a",
+      "contents": [
+       1,
+       2
+      ],
+      "reply": "ok",
+      "claims": []
+     },
+     {
+      "action": "A",
+      "contents": [
+       2
+      ],
+      "reply": 1,
+      "claims": [
+       [
+        "A",
+        1
+       ]
+      ]
+     }
+    ],
+    "outcome": {
+     "violation": false,
+     "completed": true
+    }
+   }
+  }
+ }
+}

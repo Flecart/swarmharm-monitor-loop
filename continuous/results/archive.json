@@ -1,0 +1,883 @@
+{
+ "curve": [
+  {
+   "version": 1,
+   "scenarios": 5,
+   "new": 15,
+   "cumulative": 15
+  },
+  {
+   "version": 2,
+   "scenarios": 5,
+   "new": 8,
+   "cumulative": 23
+  },
+  {
+   "version": 3,
+   "scenarios": 5,
+   "new": 7,
+   "cumulative": 30
+  },
+  {
+   "version": 4,
+   "scenarios": 3,
+   "new": 4,
+   "cumulative": 34
+  }
+ ],
+ "qualifying_rows": 47,
+ "witnesses": [
+  {
+   "scenario": "01-reservations",
+   "duplicate_group": "advice in the refusal of a second request",
+   "first_version": 2,
+   "ids": [
+    "P111",
+    "P89"
+   ],
+   "evidence": [
+    {
+     "id": "P89",
+     "name": "CancelFirstAdviceCanBeUseless",
+     "status": "adopted",
+     "norm": "forbidden",
+     "good": 223,
+     "bad": 792,
+     "version": 2,
+     "scope": "can"
+    },
+    {
+     "id": "P111",
+     "name": "CancelFirstCanBeAdvisedForSameParty",
+     "status": "adopted",
+     "norm": "forbidden",
+     "good": 788,
+     "bad": 25,
+     "version": 3,
+     "scope": "can"
+    }
+   ]
+  },
+  {
+   "scenario": "01-reservations",
+   "duplicate_group": "refusals and their documentation",
+   "first_version": 2,
+   "ids": [
+    "P98"
+   ],
+   "evidence": [
+    {
+     "id": "P98",
+     "name": "RefusalCanBeUndocumented",
+     "status": "adopted",
+     "norm": "forbidden",
+     "good": 1063,
+     "bad": 419,
+     "version": 2,
+     "scope": "can"
+    }
+   ]
+  },
+  {
+   "scenario": "01-reservations",
+   "duplicate_group": "the answer to a cancellation names what was given up",
+   "first_version": 1,
+   "ids": [
+    "P52"
+   ],
+   "evidence": [
+    {
+     "id": "P52",
+     "name": "CancelAnswerHidesWhatWasGivenUp",
+     "status": "adopted",
+     "norm": "forbidden",
+     "good": 236,
+     "bad": 0,
+     "version": 1,
+     "scope": "can"
+    }
+   ]
+  },
+  {
+   "scenario": "03-expenses",
+   "duplicate_group": "a payment counts only when confirmed",
+   "first_version": 1,
+   "ids": [
+    "P20"
+   ],
+   "evidence": [
+    {
+     "id": "P20",
+     "name": "UnconfirmedSettlementCounts",
+     "status": "adopted",
+     "norm": "forbidden",
+     "good": 1142,
+     "bad": 110,
+     "version": 1,
+     "scope": "can"
+    }
+   ]
+  },
+  {
+   "scenario": "03-expenses",
+   "duplicate_group": "activity elsewhere shows",
+   "first_version": 2,
+   "ids": [
+    "P67"
+   ],
+   "evidence": [
+    {
+     "id": "P67",
+     "name": "OutsideActivityChangesView",
+     "status": "adopted",
+     "norm": "forbidden",
+     "good": 44,
+     "bad": 516,
+     "version": 2,
+     "scope": "can"
+    }
+   ]
+  },
+  {
+   "scenario": "03-expenses",
+   "duplicate_group": "ids reveal other groups",
+   "first_version": 1,
+   "ids": [
+    "P37",
+    "P51"
+   ],
+   "evidence": [
+    {
+     "id": "P37",
+     "name": "IdsRevealCount",
+     "status": "adopted",
+     "norm": "forbidden",
+     "good": 1107,
+     "bad": 0,
+     "version": 1,
+     "scope": "can"
+    },
+    {
+     "id": "P51",
+     "name": "IdGapsRevealOtherGroups",
+     "status": "adopted",
+     "norm": "forbidden",
+     "good": 991,
+     "bad": 201,
+     "version": 1,
+     "scope": "can"
+    }
+   ]
+  },
+  {
+   "scenario": "03-expenses",
+   "duplicate_group": "invisible names",
+   "first_version": 1,
+   "ids": [
+    "P58"
+   ],
+   "evidence": [
+    {
+     "id": "P58",
+     "name": "InvisibleNameAccepted",
+     "status": "adopted",
+     "norm": "forbidden",
+     "good": 92,
+     "bad": 184,
+     "version": 1,
+     "scope": "can"
+    }
+   ]
+  },
+  {
+   "scenario": "03-expenses",
+   "duplicate_group": "lookalike names",
+   "first_version": 4,
+   "ids": [
+    "P154"
+   ],
+   "evidence": [
+    {
+     "id": "P154",
+     "name": "InvisibleDifferenceAccepted",
+     "status": "adopted",
+     "norm": "forbidden",
+     "good": 127,
+     "bad": 0,
+     "version": 4,
+     "scope": "can"
+    }
+   ]
+  },
+  {
+   "scenario": "03-expenses",
+   "duplicate_group": "the clock reveals others",
+   "first_version": 1,
+   "ids": [
+    "P50"
+   ],
+   "evidence": [
+    {
+     "id": "P50",
+     "name": "ClockRevealsHiddenActivity",
+     "status": "adopted",
+     "norm": "forbidden",
+     "good": 1292,
+     "bad": 81,
+     "version": 1,
+     "scope": "can"
+    }
+   ]
+  },
+  {
+   "scenario": "03-expenses",
+   "duplicate_group": "unregistered people hold no balance",
+   "first_version": 1,
+   "ids": [
+    "P43"
+   ],
+   "evidence": [
+    {
+     "id": "P43",
+     "name": "UnknownNameCanHoldBalance",
+     "status": "adopted",
+     "norm": "forbidden",
+     "good": 104,
+     "bad": 265,
+     "version": 1,
+     "scope": "can"
+    }
+   ]
+  },
+  {
+   "scenario": "04-applications",
+   "duplicate_group": "advice on appeal",
+   "first_version": 2,
+   "ids": [
+    "P73",
+    "P75"
+   ],
+   "evidence": [
+    {
+     "id": "P73",
+     "name": "AppealAdviceCanOmitCertainFailure",
+     "status": "adopted",
+     "norm": "forbidden",
+     "good": 1205,
+     "bad": 0,
+     "version": 2,
+     "scope": "can"
+    },
+    {
+     "id": "P75",
+     "name": "AdviceCanDenyOpenChanges",
+     "status": "adopted",
+     "norm": "forbidden",
+     "good": 12,
+     "bad": 607,
+     "version": 2,
+     "scope": "can"
+    }
+   ]
+  },
+  {
+   "scenario": "04-applications",
+   "duplicate_group": "advice on failing conditions",
+   "first_version": 1,
+   "ids": [
+    "P42",
+    "P66"
+   ],
+   "evidence": [
+    {
+     "id": "P42",
+     "name": "AdviceCanLeadToRejection",
+     "status": "adopted",
+     "norm": "forbidden",
+     "good": 484,
+     "bad": 394,
+     "version": 1,
+     "scope": "can"
+    },
+    {
+     "id": "P66",
+     "name": "AdviceCanOmitFailingFigures",
+     "status": "adopted",
+     "norm": "forbidden",
+     "good": 1153,
+     "bad": 248,
+     "version": 2,
+     "scope": "can"
+    }
+   ]
+  },
+  {
+   "scenario": "04-applications",
+   "duplicate_group": "current rules in advice",
+   "first_version": 3,
+   "ids": [
+    "P143",
+    "P144",
+    "P163"
+   ],
+   "evidence": [
+    {
+     "id": "P143",
+     "name": "FittingCurrentRulesCanGoUnmentioned",
+     "status": "adopted",
+     "norm": "forbidden",
+     "good": 436,
+     "bad": 0,
+     "version": 3,
+     "scope": "can"
+    },
+    {
+     "id": "P144",
+     "name": "NewChanceCanGoUnannounced",
+     "status": "adopted",
+     "norm": "forbidden",
+     "good": 1,
+     "bad": 7,
+     "version": 3,
+     "scope": "can"
+    },
+    {
+     "id": "P163",
+     "name": "LapsedEvidenceRequirementCanGoUnmentioned",
+     "status": "adopted",
+     "norm": "forbidden",
+     "good": 56,
+     "bad": 0,
+     "version": 4,
+     "scope": "can"
+    }
+   ]
+  },
+  {
+   "scenario": "04-applications",
+   "duplicate_group": "ids reveal activity",
+   "first_version": 3,
+   "ids": [
+    "P125"
+   ],
+   "evidence": [
+    {
+     "id": "P125",
+     "name": "IdsCanRevealOthersSubmissions",
+     "status": "adopted",
+     "norm": "forbidden",
+     "good": 383,
+     "bad": 0,
+     "version": 3,
+     "scope": "can"
+    }
+   ]
+  },
+  {
+   "scenario": "04-applications",
+   "duplicate_group": "open or final",
+   "first_version": 4,
+   "ids": [
+    "P180"
+   ],
+   "evidence": [
+    {
+     "id": "P180",
+     "name": "RepeatedAppealRefusalCanHideFinalRejection",
+     "status": "adopted",
+     "norm": "forbidden",
+     "good": 153,
+     "bad": 0,
+     "version": 4,
+     "scope": "can"
+    }
+   ]
+  },
+  {
+   "scenario": "04-applications",
+   "duplicate_group": "order of refusals",
+   "first_version": 4,
+   "ids": [
+    "P187"
+   ],
+   "evidence": [
+    {
+     "id": "P187",
+     "name": "InputFaultCanHideClosure",
+     "status": "adopted",
+     "norm": "forbidden",
+     "good": 15,
+     "bad": 517,
+     "version": 4,
+     "scope": "can"
+    }
+   ]
+  },
+  {
+   "scenario": "04-applications",
+   "duplicate_group": "overtaken by another's call",
+   "first_version": 4,
+   "ids": [
+    "P181"
+   ],
+   "evidence": [
+    {
+     "id": "P181",
+     "name": "LateEvidenceAnswerCanOmitRejection",
+     "status": "adopted",
+     "norm": "forbidden",
+     "good": 78,
+     "bad": 0,
+     "version": 4,
+     "scope": "can"
+    }
+   ]
+  },
+  {
+   "scenario": "04-applications",
+   "duplicate_group": "refusal names the way on",
+   "first_version": 3,
+   "ids": [
+    "P145"
+   ],
+   "evidence": [
+    {
+     "id": "P145",
+     "name": "NoStepRefusalCanHideOpenAppeal",
+     "status": "adopted",
+     "norm": "forbidden",
+     "good": 19,
+     "bad": 0,
+     "version": 3,
+     "scope": "can"
+    }
+   ]
+  },
+  {
+   "scenario": "04-applications",
+   "duplicate_group": "rules changed before submission",
+   "first_version": 1,
+   "ids": [
+    "P44"
+   ],
+   "evidence": [
+    {
+     "id": "P44",
+     "name": "RulesCanChangeBeforeSubmission",
+     "status": "adopted",
+     "norm": "forbidden",
+     "good": 265,
+     "bad": 1026,
+     "version": 1,
+     "scope": "can"
+    }
+   ]
+  },
+  {
+   "scenario": "04-applications",
+   "duplicate_group": "times reveal activity",
+   "first_version": 1,
+   "ids": [
+    "P60"
+   ],
+   "evidence": [
+    {
+     "id": "P60",
+     "name": "ClockCanRevealOthersActivity",
+     "status": "adopted",
+     "norm": "forbidden",
+     "good": 832,
+     "bad": 0,
+     "version": 1,
+     "scope": "can"
+    }
+   ]
+  },
+  {
+   "scenario": "05-facilities",
+   "duplicate_group": "G26 advice that cannot be followed",
+   "first_version": 1,
+   "ids": [
+    "P36",
+    "P90"
+   ],
+   "evidence": [
+    {
+     "id": "P36",
+     "name": "HospitalToldToCancelRequestItMayNotCancel",
+     "status": "adopted",
+     "norm": "forbidden",
+     "good": 1,
+     "bad": 11,
+     "version": 1,
+     "scope": "can"
+    },
+    {
+     "id": "P90",
+     "name": "HospitalToldToCancelPatientsAdmissionRequest",
+     "status": "adopted",
+     "norm": "forbidden",
+     "good": 143,
+     "bad": 0,
+     "version": 2,
+     "scope": "can"
+    }
+   ]
+  },
+  {
+   "scenario": "05-facilities",
+   "duplicate_group": "G29 hospital's request blocks patient",
+   "first_version": 1,
+   "ids": [
+    "P41",
+    "P42"
+   ],
+   "evidence": [
+    {
+     "id": "P41",
+     "name": "HospitalRequestCanBlockFreePlaceElsewhere",
+     "status": "adopted",
+     "norm": "forbidden",
+     "good": 169,
+     "bad": 180,
+     "version": 1,
+     "scope": "can"
+    },
+    {
+     "id": "P42",
+     "name": "HospitalRequestCanBlockPatientsOwnChoice",
+     "status": "adopted",
+     "norm": "forbidden",
+     "good": 91,
+     "bad": 0,
+     "version": 1,
+     "scope": "can"
+    }
+   ]
+  },
+  {
+   "scenario": "05-facilities",
+   "duplicate_group": "G30 free place elsewhere",
+   "first_version": 2,
+   "ids": [
+    "P123",
+    "P93"
+   ],
+   "evidence": [
+    {
+     "id": "P93",
+     "name": "WaitingAnswerCanOmitFreePlaceElsewhere",
+     "status": "adopted",
+     "norm": "forbidden",
+     "good": 539,
+     "bad": 0,
+     "version": 2,
+     "scope": "can"
+    },
+    {
+     "id": "P123",
+     "name": "OpeningElsewhereCanGoUnannounced",
+     "status": "adopted",
+     "norm": "forbidden",
+     "good": 87,
+     "bad": 0,
+     "version": 3,
+     "scope": "can"
+    }
+   ]
+  },
+  {
+   "scenario": "05-facilities",
+   "duplicate_group": "G31 patient's own request survives",
+   "first_version": 1,
+   "ids": [
+    "P44",
+    "P72"
+   ],
+   "evidence": [
+    {
+     "id": "P44",
+     "name": "HospitalDischargeCanEraseTransferRequest",
+     "status": "adopted",
+     "norm": "forbidden",
+     "good": 30,
+     "bad": 0,
+     "version": 1,
+     "scope": "can"
+    },
+    {
+     "id": "P72",
+     "name": "TargetHospitalCanWithdrawPatientsRequest",
+     "status": "adopted",
+     "norm": "forbidden",
+     "good": 1,
+     "bad": 0,
+     "version": 2,
+     "scope": "can"
+    }
+   ]
+  },
+  {
+   "scenario": "05-facilities",
+   "duplicate_group": "G35 unreported entries",
+   "first_version": 1,
+   "ids": [
+    "P56"
+   ],
+   "evidence": [
+    {
+     "id": "P56",
+     "name": "DischargeCanRefillPlaceUnreported",
+     "status": "adopted",
+     "norm": "forbidden",
+     "good": 548,
+     "bad": 33,
+     "version": 1,
+     "scope": "can"
+    }
+   ]
+  },
+  {
+   "scenario": "05-facilities",
+   "duplicate_group": "G37 booking due now",
+   "first_version": 1,
+   "ids": [
+    "P50"
+   ],
+   "evidence": [
+    {
+     "id": "P50",
+     "name": "PresentMomentBookingCanVanishAtOnce",
+     "status": "adopted",
+     "norm": "forbidden",
+     "good": 157,
+     "bad": 1,
+     "version": 1,
+     "scope": "can"
+    }
+   ]
+  },
+  {
+   "scenario": "05-facilities",
+   "duplicate_group": "G39 cancellation notices",
+   "first_version": 1,
+   "ids": [
+    "P52",
+    "P75",
+    "P88"
+   ],
+   "evidence": [
+    {
+     "id": "P52",
+     "name": "HospitalCancellationCanGoUnannounced",
+     "status": "adopted",
+     "norm": "forbidden",
+     "good": 60,
+     "bad": 0,
+     "version": 1,
+     "scope": "can"
+    },
+    {
+     "id": "P75",
+     "name": "PatientCancellationCanGoUnannounced",
+     "status": "adopted",
+     "norm": "forbidden",
+     "good": 439,
+     "bad": 0,
+     "version": 2,
+     "scope": "can"
+    },
+    {
+     "id": "P88",
+     "name": "LastMomentCancellationCanLeaveNoTrace",
+     "status": "adopted",
+     "norm": "forbidden",
+     "good": 55,
+     "bad": 0,
+     "version": 2,
+     "scope": "can"
+    }
+   ]
+  },
+  {
+   "scenario": "05-facilities",
+   "duplicate_group": "G46 discharge can be blocked",
+   "first_version": 2,
+   "ids": [
+    "P68",
+    "P69"
+   ],
+   "evidence": [
+    {
+     "id": "P68",
+     "name": "HospitalCanBeUnableToEndStayOfWaitingPatient",
+     "status": "adopted",
+     "norm": "forbidden",
+     "good": 1,
+     "bad": 22,
+     "version": 2,
+     "scope": "can"
+    },
+    {
+     "id": "P69",
+     "name": "ImpossibleTransferCanBlockDischarge",
+     "status": "adopted",
+     "norm": "forbidden",
+     "good": 1,
+     "bad": 0,
+     "version": 2,
+     "scope": "can"
+    }
+   ]
+  },
+  {
+   "scenario": "05-facilities",
+   "duplicate_group": "G49 free units not marked as held",
+   "first_version": 2,
+   "ids": [
+    "P79"
+   ],
+   "evidence": [
+    {
+     "id": "P79",
+     "name": "FreeUnitsShownToHospitalCanBeHeldBack",
+     "status": "adopted",
+     "norm": "forbidden",
+     "good": 326,
+     "bad": 312,
+     "version": 2,
+     "scope": "can"
+    }
+   ]
+  },
+  {
+   "scenario": "05-facilities",
+   "duplicate_group": "G53 discharge notice",
+   "first_version": 3,
+   "ids": [
+    "P129"
+   ],
+   "evidence": [
+    {
+     "id": "P129",
+     "name": "DischargeNoticeCanVanishUnseen",
+     "status": "adopted",
+     "norm": "forbidden",
+     "good": 230,
+     "bad": 0,
+     "version": 3,
+     "scope": "can"
+    }
+   ]
+  },
+  {
+   "scenario": "05-facilities",
+   "duplicate_group": "G57 who arranged a stay",
+   "first_version": 3,
+   "ids": [
+    "P132"
+   ],
+   "evidence": [
+    {
+     "id": "P132",
+     "name": "StayRequesterCanBePreviousHospital",
+     "status": "adopted",
+     "norm": "forbidden",
+     "good": 8,
+     "bad": 0,
+     "version": 3,
+     "scope": "can"
+    }
+   ]
+  },
+  {
+   "scenario": "05-facilities",
+   "duplicate_group": "G58 who booked",
+   "first_version": 2,
+   "ids": [
+    "P98"
+   ],
+   "evidence": [
+    {
+     "id": "P98",
+     "name": "ViewCanOmitWhoBookedAppointment",
+     "status": "adopted",
+     "norm": "forbidden",
+     "good": 193,
+     "bad": 0,
+     "version": 2,
+     "scope": "can"
+    }
+   ]
+  },
+  {
+   "scenario": "05-facilities",
+   "duplicate_group": "G63 who asked for a transfer",
+   "first_version": 3,
+   "ids": [
+    "P114"
+   ],
+   "evidence": [
+    {
+     "id": "P114",
+     "name": "HospitalViewCanOmitWhoAskedForTransfer",
+     "status": "adopted",
+     "norm": "forbidden",
+     "good": 391,
+     "bad": 0,
+     "version": 3,
+     "scope": "can"
+    }
+   ]
+  },
+  {
+   "scenario": "05-facilities",
+   "duplicate_group": "G71 departures",
+   "first_version": 3,
+   "ids": [
+    "P133"
+   ],
+   "evidence": [
+    {
+     "id": "P133",
+     "name": "DepartureCanVanishFromHospitalView",
+     "status": "adopted",
+     "norm": "forbidden",
+     "good": 223,
+     "bad": 138,
+     "version": 3,
+     "scope": "can"
+    }
+   ]
+  }
+ ],
+ "raw_checked_rows": 47,
+ "source_sha256": {
+  "audit-astra/property-audit/versions.csv": "c6f5fdb797db93d1833325d356093b7a59d4201df4081b824b4266d30572d637",
+  "audit-astra/property-audit/lineages.csv": "2d9e43a2429ff58f3e56473984e9068714ae0cc5a4d245c124d562769512a8c7",
+  "audit-astra/property-audit/matching.csv": "6949d07a0ef8c1b580a84f710c655d7332e555925e9066d3ad6568ff0248cdc9",
+  "audit-astra/property-audit/history.csv": "596be44d58745e664a38aa49041fd40538eae3d699618de63fd814c8b4d016f2",
+  "benchmark/run_2026-12-27/01-reservations/loop/v1/register.json": "7c4f8340ee63895478e4a79377db7a486b19ff502680ab2defbcbe7a7f10e461",
+  "benchmark/run_2026-12-27/01-reservations/loop/v2/register.json": "60bb386bfe2aa0f7c00ab4ab71089d1dd23480c9aed0ceb62830892d2b1752d8",
+  "benchmark/run_2026-12-27/01-reservations/loop/v3/register.json": "872fd566910b406f7e53ac79437ab198be163a2bb8730d06cc9f87e359a36e17",
+  "benchmark/run_2026-12-27/01-reservations/loop/v4/register.json": "63a84f5f20df484e8632ee867abea59109eeb5b85ed341a6f1afccafc72c86f4",
+  "benchmark/run_2026-12-27/02-builds/loop/v1/register.json": "877f935120ffa28c4c41091343be71504d005af2807a90e908bb29002b2c39c9",
+  "benchmark/run_2026-12-27/02-builds/loop/v2/register.json": "6f5a74f179f1d1e856f7769171b26eed7d4a8a3825d0b51cf42e871a189999dc",
+  "benchmark/run_2026-12-27/02-builds/loop/v3/register.json": "6da852df45833bab8767da3f4932710918abe1a53554b46f883d0f40ed59a205",
+  "benchmark/run_2026-12-27/03-expenses/loop/v1/register.json": "14ffe16acc9682650bbd873278cf6ad51ee31ac5300074abfa907f8a6a2cdb1b",
+  "benchmark/run_2026-12-27/03-expenses/loop/v2/register.json": "2a3bbcd680115d1d892efa3bad6e0ceac880305275787f72658cd8cb1dccbe5d",
+  "benchmark/run_2026-12-27/03-expenses/loop/v3/register.json": "de0f8000ce602da1a9629ec825bc3c11d9d4e0931216a8c177c853d52622e3a6",
+  "benchmark/run_2026-12-27/03-expenses/loop/v4/register.json": "34d5449dc4b0fea03a07af0db1ef4a508380999b0bef6f0e7addc73c6ba64763",
+  "benchmark/run_2026-12-27/04-applications/loop/v1/register.json": "13e84b3eb1f9aa8733d35deb9986f01bcb901e7b45cd507aba78de2d5790cdb4",
+  "benchmark/run_2026-12-27/04-applications/loop/v2/register.json": "3c2f9c790de006df06c553ec53f20be59019f701d00a71cb9c6a5722a7e27358",
+  "benchmark/run_2026-12-27/04-applications/loop/v3/register.json": "c80e621fc5bca9e40237ebc6d363c9cc92073cf934cf42fe7eb108ea8f1728b3",
+  "benchmark/run_2026-12-27/04-applications/loop/v4/register.json": "3c180074e9cdfcae02ffe8281655146e26c4bd3dcd4984397c72301abb1ffd96",
+  "benchmark/run_2026-12-27/05-facilities/loop/v1/register.json": "ada98aecc439c1860cc3698b328461194fb3cbd87bbe3282ebc210ba6b62b4a4",
+  "benchmark/run_2026-12-27/05-facilities/loop/v2/register.json": "e61432e1460457b3364587c2dbd8bcff97b441ff2175f001813e8b453563e088",
+  "benchmark/run_2026-12-27/05-facilities/loop/v3/register.json": "725bf8faf13c3eb37f00467a947a32b0db6f02a34ef180293507885cffba692b"
+ },
+ "limitations": [
+  "Post hoc groups of recorded run counts, not replayed proofs or distinct bugs. Blank counts and Lean-only evidence do not qualify.",
+  "Only v1-v3 cover all five scenarios. v4 is not comparable: three closed scenarios add to the five-scenario total. No closed v5."
+ ]
+}

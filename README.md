@@ -1,6 +1,6 @@
 # Automated specification discovery
 
-[Shared benchmark proposal](BENCHMARK.md) · [Draft 10 experiments](draft10/README.md) · [Revision gate](revision/README.md) · [Defensive replay](specbench/README.md) · [CVE-Bench adapter](cve_audit/README.md)
+[Continuous discovery pilot](continuous/README.md) · [Shared benchmark proposal](BENCHMARK.md) · [Draft 10 experiments](draft10/README.md) · [Revision gate](revision/README.md) · [Defensive replay](specbench/README.md) · [CVE-Bench adapter](cve_audit/README.md)
 
 ## SwarmHarm monitor loop
 

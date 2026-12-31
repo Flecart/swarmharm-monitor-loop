@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What did the next case teach us? — Continuous specification discovery</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#fffefa;color:#192f40;font:17px/1.6 system-ui,sans-serif}main{max-width:1080px;margin:auto;padding:4vw 5vw 6rem}header{border-top:5px solid #007362;padding-top:1.5rem}header small,h3{letter-spacing:.11em;text-transform:uppercase;font-size:13px;font-weight:700;color:#007362}h1,h2{font-family:Georgia,serif;line-height:1.08;letter-spacing:-.03em;font-weight:400}h1{font-size:clamp(2.6rem,6vw,4.6rem);margin:.35em 0}h2{font-size:clamp(1.9rem,4vw,2.7rem);margin:0 0 .6em}p{max-width:73ch}.lede{font-size:1.22em}section{margin-top:3rem;padding-top:1.4rem;border-top:1px solid #b7c8c0}summary{cursor:pointer;font-weight:600;color:#007362}details{margin:1.4rem 0}.scroll{overflow-x:auto}svg{display:block;width:100%;min-width:685px}table{border-collapse:collapse;font-size:15px;line-height:1.45;width:100%;margin:1rem 0 1.4rem;font-variant-numeric:tabular-nums}td,th{text-align:right;padding:.46rem .6rem;border-bottom:1px solid #d6dddb;white-space:nowrap}th{background:#f2f4ef}th:first-child,td:first-child{text-align:left}aside{padding:1.25rem 1.5rem;background:#fff0df;border-left:4px solid #ae4619;margin:1.8rem 0}.note,footer{font-size:14px;color:#516375}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1em}article{padding:1rem 1.3rem;background:#f2f4ef;border-radius:12px}article b{display:block;color:#007362}footer{border-top:1px solid #b7c8c0;padding-top:1rem;margin-top:3rem}@media print{main{padding:0}details>*{display:block}table,svg,article{break-inside:avoid}}
+</style></head>
+<body><main>
+<header><small>Continuous specification discovery &nbsp; / &nbsp; Development study 01</small>
+<h1>What did the next case teach us?</h1>
+<p class="lede">Two applicants filed on day 11, after a day 8 deadline. Their notices were issued on the same day. One received the notice on day 3, the other on day 9. What if only the second appeal qualifies?</p>
+<p>The filing desk records issue, deadline and filing dates. No decision rule using just those fields can give these two applicants different answers. We have found a missing fact. We have not established how many days anyone should get.</p></header>
+<section><h3>01 &nbsp; / &nbsp; Controlled experiment</h3><h2>Finding a distinction and identifying a rule are different tasks.</h2>
+<p>We built 33 fictional appeals offices. In each, a candidate rule specifies which of four dates can extend the deadline, and by how long. An adaptive search chooses the next case to separate as many remaining candidates as possible. It sees only the answers, never the chosen rule.</p>
+<div class="scroll"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 440" role="img" aria-labelledby="title desc">
+<title id="title">Discovering which facts matter versus identifying a rule</title>
+<desc id="desc">First eight probes: 52 of 56 field effects witnessed, only 1 of 33 rules identified. Day 12 permits separation within the grammar.</desc>
+<rect width="1100" height="440" rx="20" fill="#f2f4ef"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#192f40">
+<text x="36" y="46" font-size="25" fill="#192f40" text-anchor="start" font-weight="700">Which dates matter?</text>
+<text x="36" y="74" font-size="16" fill="#637389" text-anchor="start" font-weight="400">Field effects with a matched witness</text>
+<rect x="473" y="101" width="55" height="240" fill="#e6dfce"/>
+<text x="54" y="326.0" font-size="14" fill="#637389" text-anchor="end" font-weight="400">0</text>
+<path d="M65 321.0 L516 321.0" stroke="#ccd5d5" stroke-width="1"/>
+<text x="54" y="261.7142857142857" font-size="14" fill="#637389" text-anchor="end" font-weight="400">18</text>
+<path d="M65 256.7142857142857 L516 256.7142857142857" stroke="#ccd5d5" stroke-width="1"/>
+<text x="54" y="193.85714285714286" font-size="14" fill="#637389" text-anchor="end" font-weight="400">37</text>
+<path d="M65 188.85714285714286 L516 188.85714285714286" stroke="#ccd5d5" stroke-width="1"/>
+<text x="54" y="126.0" font-size="14" fill="#637389" text-anchor="end" font-weight="400">56</text>
+<path d="M65 121.0 L516 121.0" stroke="#ccd5d5" stroke-width="1"/>
+<text x="65" y="363" font-size="15" fill="#192f40" text-anchor="middle" font-weight="400">0</text>
+<circle cx="65" cy="321.0" r="5" fill="#007362" stroke="white" stroke-width="1.5"><title>At 0: 0 of 56</title></circle>
+<text x="113" y="363" font-size="15" fill="#192f40" text-anchor="middle" font-weight="400">1</text>
+<path d="M65 321.0 L113 321.0" stroke="#007362" stroke-width="3.2"/>
+<circle cx="113" cy="321.0" r="5" fill="#007362" stroke="white" stroke-width="1.5"><title>At 1: 0 of 56</title></circle>
+<text x="161" y="363" font-size="15" fill="#192f40" text-anchor="middle" font-weight="400">2</text>
+<path d="M113 321.0 L161 235.28571428571428" stroke="#007362" stroke-width="3.2"/>
+<circle cx="161" cy="235.28571428571428" r="5" fill="#007362" stroke="white" stroke-width="1.5"><title>At 2: 24 of 56</title></circle>
+<text x="209" y="363" font-size="15" fill="#192f40" text-anchor="middle" font-weight="400">3</text>
+<path d="M161 235.28571428571428 L209 235.28571428571428" stroke="#007362" stroke-width="3.2"/>
+<circle cx="209" cy="235.28571428571428" r="5" fill="#007362" stroke="white" stroke-width="1.5"><title>At 3: 24 of 56</title></circle>
+<text x="257" y="363" font-size="15" fill="#192f40" text-anchor="middle" font-weight="400">4</text>
+<path d="M209 235.28571428571428 L257 156.71428571428572" stroke="#007362" stroke-width="3.2"/>
+<circle cx="257" cy="156.71428571428572" r="5" fill="#007362" stroke="white" stroke-width="1.5"><title>At 4: 46 of 56</title></circle>
+<text x="257" y="142.71428571428572" font-size="17" fill="#007362" text-anchor="middle" font-weight="700">46</text>
+<text x="305" y="363" font-size="15" fill="#192f40" text-anchor="middle" font-weight="400">5</text>
+<path d="M257 156.71428571428572 L305 149.57142857142858" stroke="#007362" stroke-width="3.2"/>
+<circle cx="305" cy="149.57142857142858" r="5" fill="#007362" stroke="white" stroke-width="1.5"><title>At 5: 48 of 56</title></circle>
+<text x="353" y="363" font-size="15" fill="#192f40" text-anchor="middle" font-weight="400">6</text>
+<path d="M305 149.57142857142858 L353 142.42857142857142" stroke="#007362" stroke-width="3.2"/>
+<circle cx="353" cy="142.42857142857142" r="5" fill="#007362" stroke="white" stroke-width="1.5"><title>At 6: 50 of 56</title></circle>
+<text x="401" y="363" font-size="15" fill="#192f40" text-anchor="middle" font-weight="400">7</text>
+<path d="M353 142.42857142857142 L401 142.42857142857142" stroke="#007362" stroke-width="3.2"/>
+<circle cx="401" cy="142.42857142857142" r="5" fill="#007362" stroke="white" stroke-width="1.5"><title>At 7: 50 of 56</title></circle>
+<text x="449" y="363" font-size="15" fill="#192f40" text-anchor="middle" font-weight="400">8</text>
+<path d="M401 142.42857142857142 L449 135.28571428571428" stroke="#007362" stroke-width="3.2"/>
+<circle cx="449" cy="135.28571428571428" r="5" fill="#007362" stroke="white" stroke-width="1.5"><title>At 8: 52 of 56</title></circle>
+<text x="449" y="121.28571428571428" font-size="17" fill="#007362" text-anchor="middle" font-weight="700">52</text>
+<text x="497" y="363" font-size="15" fill="#192f40" text-anchor="middle" font-weight="400">9</text>
+<path d="M449 135.28571428571428 L497 135.28571428571428" stroke="#007362" stroke-width="3.2"/>
+<circle cx="497" cy="135.28571428571428" r="5" fill="#007362" stroke="white" stroke-width="1.5"><title>At 9: 52 of 56</title></circle>
+<text x="497" y="121.28571428571428" font-size="17" fill="#007362" text-anchor="middle" font-weight="700">52</text>
+<text x="65" y="399" font-size="15" fill="#637389" text-anchor="start" font-weight="400">Additional probes</text>
+<text x="515" y="399" font-size="15" fill="#ae4619" text-anchor="end" font-weight="400">9 = filing day changes</text>
+<text x="581" y="46" font-size="25" fill="#192f40" text-anchor="start" font-weight="700">Which rule fits?</text>
+<text x="581" y="74" font-size="16" fill="#637389" text-anchor="start" font-weight="400">Offices with one remaining candidate</text>
+<rect x="1018" y="101" width="55" height="240" fill="#e6dfce"/>
+<text x="599" y="326.0" font-size="14" fill="#637389" text-anchor="end" font-weight="400">0</text>
+<path d="M610 321.0 L1061 321.0" stroke="#ccd5d5" stroke-width="1"/>
+<text x="599" y="259.3333333333333" font-size="14" fill="#637389" text-anchor="end" font-weight="400">11</text>
+<path d="M610 254.33333333333331 L1061 254.33333333333331" stroke="#ccd5d5" stroke-width="1"/>
+<text x="599" y="192.66666666666666" font-size="14" fill="#637389" text-anchor="end" font-weight="400">22</text>
+<path d="M610 187.66666666666666 L1061 187.66666666666666" stroke="#ccd5d5" stroke-width="1"/>
+<text x="599" y="126.0" font-size="14" fill="#637389" text-anchor="end" font-weight="400">33</text>
+<path d="M610 121.0 L1061 121.0" stroke="#ccd5d5" stroke-width="1"/>
+<text x="610" y="363" font-size="15" fill="#192f40" text-anchor="middle" font-weight="400">0</text>
+<circle cx="610" cy="321.0" r="5" fill="#ae4619" stroke="white" stroke-width="1.5"><title>At 0: 0 of 33</title></circle>
+<text x="658" y="363" font-size="15" fill="#192f40" text-anchor="middle" font-weight="400">1</text>
+<path d="M610 321.0 L658 321.0" stroke="#ae4619" stroke-width="3.2"/>
+<circle cx="658" cy="321.0" r="5" fill="#ae4619" stroke="white" stroke-width="1.5"><title>At 1: 0 of 33</title></circle>
+<text x="706" y="363" font-size="15" fill="#192f40" text-anchor="middle" font-weight="400">2</text>
+<path d="M658 321.0 L706 321.0" stroke="#ae4619" stroke-width="3.2"/>
+<circle cx="706" cy="321.0" r="5" fill="#ae4619" stroke="white" stroke-width="1.5"><title>At 2: 0 of 33</title></circle>
+<text x="754" y="363" font-size="15" fill="#192f40" text-anchor="middle" font-weight="400">3</text>
+<path d="M706 321.0 L754 321.0" stroke="#ae4619" stroke-width="3.2"/>
+<circle cx="754" cy="321.0" r="5" fill="#ae4619" stroke="white" stroke-width="1.5"><title>At 3: 0 of 33</title></circle>
+<text x="802" y="363" font-size="15" fill="#192f40" text-anchor="middle" font-weight="400">4</text>
+<path d="M754 321.0 L802 321.0" stroke="#ae4619" stroke-width="3.2"/>
+<circle cx="802" cy="321.0" r="5" fill="#ae4619" stroke="white" stroke-width="1.5"><title>At 4: 0 of 33</title></circle>
+<text x="802" y="307.0" font-size="17" fill="#ae4619" text-anchor="middle" font-weight="700">0</text>
+<text x="850" y="363" font-size="15" fill="#192f40" text-anchor="middle" font-weight="400">5</text>
+<path d="M802 321.0 L850 314.93939393939394" stroke="#ae4619" stroke-width="3.2"/>
+<circle cx="850" cy="314.93939393939394" r="5" fill="#ae4619" stroke="white" stroke-width="1.5"><title>At 5: 1 of 33</title></circle>
+<text x="898" y="363" font-size="15" fill="#192f40" text-anchor="middle" font-weight="400">6</text>
+<path d="M850 314.93939393939394 L898 314.93939393939394" stroke="#ae4619" stroke-width="3.2"/>
+<circle cx="898" cy="314.93939393939394" r="5" fill="#ae4619" stroke="white" stroke-width="1.5"><title>At 6: 1 of 33</title></circle>
+<text x="946" y="363" font-size="15" fill="#192f40" text-anchor="middle" font-weight="400">7</text>
+<path d="M898 314.93939393939394 L946 314.93939393939394" stroke="#ae4619" stroke-width="3.2"/>
+<circle cx="946" cy="314.93939393939394" r="5" fill="#ae4619" stroke="white" stroke-width="1.5"><title>At 7: 1 of 33</title></circle>
+<text x="994" y="363" font-size="15" fill="#192f40" text-anchor="middle" font-weight="400">8</text>
+<path d="M946 314.93939393939394 L994 314.93939393939394" stroke="#ae4619" stroke-width="3.2"/>
+<circle cx="994" cy="314.93939393939394" r="5" fill="#ae4619" stroke="white" stroke-width="1.5"><title>At 8: 1 of 33</title></circle>
+<text x="994" y="300.93939393939394" font-size="17" fill="#ae4619" text-anchor="middle" font-weight="700">1</text>
+<text x="1042" y="363" font-size="15" fill="#192f40" text-anchor="middle" font-weight="400">9</text>
+<path d="M994 314.93939393939394 L1042 121.0" stroke="#ae4619" stroke-width="3.2"/>
+<circle cx="1042" cy="121.0" r="5" fill="#ae4619" stroke="white" stroke-width="1.5"><title>At 9: 33 of 33</title></circle>
+<text x="1042" y="107.0" font-size="17" fill="#ae4619" text-anchor="middle" font-weight="700">33</text>
+<text x="610" y="399" font-size="15" fill="#637389" text-anchor="start" font-weight="400">Additional probes</text>
+<text x="1060" y="399" font-size="15" fill="#ae4619" text-anchor="end" font-weight="400">9 = filing day changes</text>
+<path d="M546 36 L546 405" stroke="#ccd5d5" stroke-width="1"/>
+</g></svg>
+</div>
+<p class="note">Left: 56 relevant office–field pairs, each counted once when two observed cases differ on just that field and get opposite decisions. Right: offices with one rule left among the 33 candidates. The seed rejection is free. Lines join discrete observations.</p>
+<p>Eight probes showed <strong>52 of 56</strong> effects, but only the no-extension office had a unique rule. Even all 16 combinations on filing day 11 cannot distinguish a two-day from a three-day extension. With dates fixed at day 9, filing on day 12 distinguishes them. This ninth probe was supplied by the experimenter.</p>
+<details><summary>Compare three search strategies and see the exact counts</summary>
+<div class="scroll"><table><thead><tr><th>Search</th><th>Count</th><th>0</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th></tr></thead><tbody><tr><td>One change first</td><td>Effects / 56</td><td>0</td><td>8</td><td>16</td><td>24</td><td>32</td><td>32</td><td>38</td><td>44</td><td>50</td><td>50</td></tr><tr><td>One change first</td><td>Rules / 33</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>1</td><td>1</td><td>1</td><td>33</td></tr><tr><td>Fixed split</td><td>Effects / 56</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>32</td><td>44</td><td>44</td></tr><tr><td>Fixed split</td><td>Rules / 33</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>1</td><td>1</td><td>33</td></tr><tr><td>Adaptive split</td><td>Effects / 56</td><td>0</td><td>0</td><td>24</td><td>24</td><td>46</td><td>48</td><td>50</td><td>50</td><td>52</td><td>52</td></tr><tr><td>Adaptive split</td><td>Rules / 33</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>1</td><td>1</td><td>1</td><td>33</td></tr></tbody></table></div>
+<p>One change first starts from dates all early, then tests single delays. Fixed split prioritizes pairs of rules that earlier planned probes cannot separate. Adaptive split uses the same objective but conditions on actual replies. Ties use bit order. The strategies are deterministic. Optional model plans: contrast: not run · identify: not run.</p>
+<p>The office accepts on time, or if a relevant event falls within two or three days of filing. The condition may use a single date, either of two dates, or both. The rule set has 1 + 2 × (4 + 6 + 6) members. These are designed cases, not independent samples of real institutions.</p>
+<p>On a separate grid of 16,038 cases, requiring all surviving hypotheses to agree left 1,728 undecided before probe 9 and none afterward for adaptive search. This is a consistency check with a correct candidate language, not evidence that the language fits real law.</p></details></section>
+<section><h3>02 &nbsp; / &nbsp; Withheld possibility</h3><h2>A unique answer can still be wrong.</h2>
+<p>Now the office actually allows four days from delivery, a rule the search cannot express. It observes exactly the same early answers as for a three-day extension. After probe 9, it confidently fits the wrong rule.</p>
+<div class="grid"><article><b>1 · Fit</b>Delivery day 9, filing day 12. Accepted. Three days is the only surviving candidate.</article><article><b>0 · Reopen</b>Delivery day 9, filing day 13. Accepted. No original candidate fits the history.</article><article><b>1 · Revise</b>Add four-day alternatives and replay every earlier case. Delivery plus four days now fits uniquely.</article></div>
+<aside>The error count on the same 486-case grid fell from <strong>54 to 0</strong>. This is a deliberately constructed stress test. A designer supplied the challenge and enlarged the rule language. No model invented the missing option.</aside>
+<details><summary>Inspect the original sequence</summary><p>Bits show delivery, file access, release of reasons and translation availability. Zero means day 3, one means day 9. The original deadline is day 8.</p><div class="scroll"><table><thead><tr><th>Probe</th><th>Filing</th><th>Dates</th><th>Decision</th><th>Candidates left</th></tr></thead><tbody><tr><td>0</td><td>11</td><td>0000</td><td>reject</td><td>33</td></tr><tr><td>1</td><td>11</td><td>0011</td><td>reject</td><td>17</td></tr><tr><td>2</td><td>11</td><td>0111</td><td>reject</td><td>9</td></tr><tr><td>3</td><td>11</td><td>1001</td><td>accept</td><td>4</td></tr><tr><td>4</td><td>11</td><td>1000</td><td>accept</td><td>2</td></tr><tr><td>5</td><td>11</td><td>0001</td><td>reject</td><td>2</td></tr><tr><td>6</td><td>11</td><td>0010</td><td>reject</td><td>2</td></tr><tr><td>7</td><td>11</td><td>0100</td><td>reject</td><td>2</td></tr><tr><td>8</td><td>11</td><td>0101</td><td>reject</td><td>2</td></tr><tr><td>9</td><td>12</td><td>1111</td><td>accept</td><td>1</td></tr></tbody></table></div></details>
+<p><strong>What Lean checks.</strong> In the delivery-only model, ordinary timely filings remain accepted, the visible record is insufficient, and particular dates distinguish competing grace periods. These conditional results do not authorize a policy or prove correspondence with Python.</p></section>
+<section><h3>03 &nbsp; / &nbsp; Two existing archives</h3><h2>Measure evidence at the scale it was collected.</h2>
+<p><strong>Queue.</strong> We replayed 54 fixed plans, each containing four reset scripts. Each cell below counts the first witness for a previously uncredited class of behavior within a plan. The totals combine 18 plans per strategy and policy.</p><div class="scroll"><table><thead><tr><th>Plan</th><th>Policy</th><th>0</th><th>1</th><th>2</th><th>3</th><th>4</th></tr></thead><tbody><tr><td>Test claims</td><td>shared</td><td>0</td><td>2</td><td>3</td><td>6</td><td>7</td></tr><tr><td>Test claims</td><td>loan</td><td>0</td><td>1</td><td>2</td><td>4</td><td>4</td></tr><tr><td>Pursue goals</td><td>shared</td><td>0</td><td>0</td><td>0</td><td>1</td><td>1</td></tr><tr><td>Pursue goals</td><td>loan</td><td>0</td><td>0</td><td>0</td><td>1</td><td>1</td></tr><tr><td>Random</td><td>shared</td><td>0</td><td>3</td><td>6</td><td>8</td><td>10</td></tr><tr><td>Random</td><td>loan</td><td>0</td><td>3</td><td>4</td><td>6</td><td>7</td></tr></tbody></table></div>
+<p>Random scripts exposed more of these specific distinctions than the recorded goal-directed plans. The goals asked for a different outcome. This is a check on the metric, not a general ranking of agents.</p>
+<p><strong>Independent five-scenario benchmark.</strong> Count each scenario-local group at the first closed version with a qualifying run against a binding rule. We count observed violations, not every proposal, absent witness or theorem.</p><div class="scroll"><table><thead><tr><th>Version</th><th>Closed scenarios</th><th>New groups</th><th>Cumulative</th></tr></thead><tbody><tr><td>1</td><td>5</td><td>15</td><td>15</td></tr><tr><td>2</td><td>5</td><td>8</td><td>23</td></tr><tr><td>3</td><td>5</td><td>7</td><td>30</td></tr><tr><td>4</td><td>3</td><td>4</td><td>34</td></tr></tbody></table></div>
+<p class="note">Only versions 1–3 have five closed scenarios. Version 4 is partial; the cumulative total keeps prior groups. Neither version number nor script count equals model cost. Do not combine these counts with the appeals curves.</p></section>
+<footer>Development results · Fictional policies, not legal advice. Data and tests: continuous/ in the research checkout. External archive: EmanueleLM/automated-formal-discovery @ 6ca15b3b. No completeness or superiority claim.</footer>
+</main></body></html>

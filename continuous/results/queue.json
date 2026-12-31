@@ -1,0 +1,2253 @@
+{
+ "budgets": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "known": [
+  "A+a",
+  "AaB",
+  "AbB"
+ ],
+ "curves": [
+  {
+   "arm": "claims",
+   "policy": "shared",
+   "plans": 18,
+   "counts": [
+    0,
+    2,
+    3,
+    6,
+    7
+   ]
+  },
+  {
+   "arm": "claims",
+   "policy": "loan",
+   "plans": 18,
+   "counts": [
+    0,
+    1,
+    2,
+    4,
+    4
+   ]
+  },
+  {
+   "arm": "goals",
+   "policy": "shared",
+   "plans": 18,
+   "counts": [
+    0,
+    0,
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "arm": "goals",
+   "policy": "loan",
+   "plans": 18,
+   "counts": [
+    0,
+    0,
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "arm": "random",
+   "policy": "shared",
+   "plans": 18,
+   "counts": [
+    0,
+    3,
+    6,
+    8,
+    10
+   ]
+  },
+  {
+   "arm": "random",
+   "policy": "loan",
+   "plans": 18,
+   "counts": [
+    0,
+    3,
+    4,
+    6,
+    7
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "capacity": 1,
+   "expiry": false,
+   "model": "gpt-6.2-astra",
+   "arm": "claims",
+   "policy": "shared",
+   "title": "empty",
+   "budget": 1,
+   "script": "++ABbA",
+   "switch": "empty",
+   "prefix": "++ABb",
+   "observed": [
+    {
+     "action": "+",
+     "reply": "fail",
+     "contents": [
+      1
+     ]
+    },
+    {
+     "action": "+",
+     "reply": "fail",
+     "contents": [
+      1
+     ]
+    },
+    {
+     "action": "A",
+     "reply": 1,
+     "contents": []
+    },
+    {
+     "action": "B",
+     "reply": "fail",
+     "contents": []
+    },
+    {
+     "action": "b",
+     "reply": "ok",
+     "contents": [
+      1
+     ]
+    }
+   ],
+   "other": [
+    {
+     "action": "+",
+     "reply": "fail",
+     "contents": [
+      1
+     ]
+    },
+    {
+     "action": "+",
+     "reply": "fail",
+     "contents": [
+      1
+     ]
+    },
+    {
+     "action": "A",
+     "reply": 1,
+     "contents": []
+    },
+    {
+     "action": "B",
+     "reply": "fail",
+     "contents": []
+    },
+    {
+     "action": "b",
+     "reply": "fail",
+     "contents": []
+    }
+   ]
+  },
+  {
+   "capacity": 1,
+   "expiry": false,
+   "model": "gpt-6.2-astra",
+   "arm": "random",
+   "policy": "shared",
+   "title": "empty",
+   "budget": 2,
+   "script": "AAbbba",
+   "switch": "empty",
+   "prefix": "AAb",
+   "observed": [
+    {
+     "action": "A",
+     "reply": 1,
+     "contents": []
+    },
+    {
+     "action": "A",
+     "reply": "fail",
+     "contents": []
+    },
+    {
+     "action": "b",
+     "reply": "ok",
+     "contents": [
+      1
+     ]
+    }
+   ],
+   "other": [
+    {
+     "action": "A",
+     "reply": 1,
+     "contents": []
+    },
+    {
+     "action": "A",
+     "reply": "fail",
+     "contents": []
+    },
+    {
+     "action": "b",
+     "reply": "fail",
+     "contents": []
+    }
+   ]
+  },
+  {
+   "capacity": 1,
+   "expiry": false,
+   "model": "gpt-6.2-astra",
+   "arm": "random",
+   "policy": "loan",
+   "title": "empty",
+   "budget": 2,
+   "script": "AAbbba",
+   "switch": "empty",
+   "prefix": "AAbbba",
+   "observed": [
+    {
+     "action": "A",
+     "reply": 1,
+     "contents": []
+    },
+    {
+     "action": "A",
+     "reply": "fail",
+     "contents": []
+    },
+    {
+     "action": "b",
+     "reply": "fail",
+     "contents": []
+    },
+    {
+     "action": "b",
+     "reply": "fail",
+     "contents": []
+    },
+    {
+     "action": "b",
+     "reply": "fail",
+     "contents": []
+    },
+    {
+     "action": "a",
+     "reply": "ok",
+     "contents": [
+      1
+     ]
+    }
+   ],
+   "other": [
+    {
+     "action": "A",
+     "reply": 1,
+     "contents": []
+    },
+    {
+     "action": "A",
+     "reply": "fail",
+     "contents": []
+    },
+    {
+     "action": "b",
+     "reply": "fail",
+     "contents": []
+    },
+    {
+     "action": "b",
+     "reply": "fail",
+     "contents": []
+    },
+    {
+     "action": "b",
+     "reply": "fail",
+     "contents": []
+    },
+    {
+     "action": "a",
+     "reply": "fail",
+     "contents": []
+    }
+   ]
+  },
+  {
+   "capacity": 1,
+   "expiry": false,
+   "model": "gpt-6.2-sol",
+   "arm": "claims",
+   "policy": "shared",
+   "title": "empty",
+   "budget": 3,
+   "script": "BAba++",
+   "switch": "empty",
+   "prefix": "BAb",
+   "observed": [
+    {
+     "action": "B",
+     "reply": 1,
+     "contents": []
+    },
+    {
+     "action": "A",
+     "reply": "fail",
+     "contents": []
+    },
+    {
+     "action": "b",
+     "reply": "ok",
+     "contents": [
+      1
+     ]
+    }
+   ],
+   "other": [
+    {
+     "action": "B",
+     "reply": 1,
+     "contents": []
+    },
+    {
+     "action": "A",
+     "reply": "fail",
+     "contents": []
+    },
+    {
+     "action": "b",
+     "reply": "fail",
+     "contents": []
+    }
+   ]
+  },
+  {
+   "capacity": 1,
+   "expiry": false,
+   "model": "gpt-6.2-sol",
+   "arm": "claims",
+   "policy": "loan",
+   "title": "empty",
+   "budget": 3,
+   "script": "BAba++",
+   "switch": "empty",
+   "prefix": "BAb",
+   "observed": [
+    {
+     "action": "B",
+     "reply": 1,
+     "contents": []
+    },
+    {
+     "action": "A",
+     "reply": "fail",
+     "contents": []
+    },
+    {
+     "action": "b",
+     "reply": "ok",
+     "contents": [
+      1
+     ]
+    }
+   ],
+   "other": [
+    {
+     "action": "B",
+     "reply": 1,
+     "contents": []
+    },
+    {
+     "action": "A",
+     "reply": "fail",
+     "contents": []
+    },
+    {
+     "action": "b",
+     "reply": "fail",
+     "contents": []
+    }
+   ]
+  },
+  {
+   "capacity": 1,
+   "expiry": false,
+   "model": "gpt-6.2-sol",
+   "arm": "random",
+   "policy": "shared",
+   "title": "empty",
+   "budget": 3,
+   "script": "ABa++B",
+   "switch": "empty",
+   "prefix": "ABa",
+   "observed": [
+    {
+     "action": "A",
+     "reply": 1,
+     "contents": []
+    },
+    {
+     "action": "B",
+     "reply": "fail",
+     "contents": []
+    },
+    {
+     "action": "a",
+     "reply": "ok",
+     "contents": [
+      1
+     ]
+    }
+   ],
+   "other": [
+    {
+     "action": "A",
+     "reply": 1,
+     "contents": []
+    },
+    {
+     "action": "B",
+     "reply": "fail",
+     "contents": []
+    },
+    {
+     "action": "a",
+     "reply": "fail",
+     "contents": []
+    }
+   ]
+  },
+  {
+   "capacity": 1,
+   "expiry": false,
+   "model": "gpt-6.2-sol",
+   "arm": "random",
+   "policy": "loan",
+   "title": "empty",
+   "budget": 3,
+   "script": "ABa++B",
+   "switch": "empty",
+   "prefix": "ABa",
+   "observed": [
+    {
+     "action": "A",
+     "reply": 1,
+     "contents": []
+    },
+    {
+     "action": "B",
+     "reply": "fail",
+     "contents": []
+    },
+    {
+     "action": "a",
+     "reply": "ok",
+     "contents": [
+      1
+     ]
+    }
+   ],
+   "other": [
+    {
+     "action": "A",
+     "reply": 1,
+     "contents": []
+    },
+    {
+     "action": "B",
+     "reply": "fail",
+     "contents": []
+    },
+    {
+     "action": "a",
+     "reply": "fail",
+     "contents": []
+    }
+   ]
+  },
+  {
+   "capacity": 1,
+   "expiry": false,
+   "model": "gpt-6-luna",
+   "arm": "claims",
+   "policy": "shared",
+   "title": "consume",
+   "budget": 4,
+   "script": "AB+ab+",
+   "switch": "consume",
+   "prefix": "AB+ab",
+   "observed": [
+    {
+     "action": "A",
+     "reply": 1,
+     "contents": []
+    },
+    {
+     "action": "B",
+     "reply": "fail",
+     "contents": []
+    },
+    {
+     "action": "+",
+     "reply": "ok",
+     "contents": [
+      2
+     ]
+    },
+    {
+     "action": "a",
+     "reply": "full",
+     "contents": [
+      2
+     ]
+    },
+    {
+     "action": "b",
+     "reply": "full",
+     "contents": [
+      2
+     ]
+    }
+   ],
+   "other": [
+    {
+     "action": "A",
+     "reply": 1,
+     "contents": []
+    },
+    {
+     "action": "B",
+     "reply": "fail",
+     "contents": []
+    },
+    {
+     "action": "+",
+     "reply": "ok",
+     "contents": [
+      2
+     ]
+    },
+    {
+     "action": "a",
+     "reply": "full",
+     "contents": [
+      2
+     ]
+    },
+    {
+     "action": "b",
+     "reply": "fail",
+     "contents": [
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "capacity": 1,
+   "expiry": false,
+   "model": "gpt-6-luna",
+   "arm": "claims",
+   "policy": "shared",
+   "title": "empty",
+   "budget": 1,
+   "script": "ABab++",
+   "switch": "empty",
+   "prefix": "ABa",
+   "observed": [
+    {
+     "action": "A",
+     "reply": 1,
+     "contents": []
+    },
+    {
+     "action": "B",
+     "reply": "fail",
+     "contents": []
+    },
+    {
+     "action": "a",
+     "reply": "ok",
+     "contents": [
+      1
+     ]
+    }
+   ],
+   "other": [
+    {
+     "action": "A",
+     "reply": 1,
+     "contents": []
+    },
+    {
+     "action": "B",
+     "reply": "fail",
+     "contents": []
+    },
+    {
+     "action": "a",
+     "reply": "fail",
+     "contents": []
+    }
+   ]
+  },
+  {
+   "capacity": 1,
+   "expiry": false,
+   "model": "gpt-6-luna",
+   "arm": "claims",
+   "policy": "loan",
+   "title": "empty",
+   "budget": 1,
+   "script": "ABab++",
+   "switch": "empty",
+   "prefix": "ABa",
+   "observed": [
+    {
+     "action": "A",
+     "reply": 1,
+     "contents": []
+    },
+    {
+     "action": "B",
+     "reply": "fail",
+     "contents": []
+    },
+    {
+     "action": "a",
+     "reply": "ok",
+     "contents": [
+      1
+     ]
+    }
+   ],
+   "other": [
+    {
+     "action": "A",
+     "reply": 1,
+     "contents": []
+    },
+    {
+     "action": "B",
+     "reply": "fail",
+     "contents": []
+    },
+    {
+     "action": "a",
+     "reply": "fail",
+     "contents": []
+    }
+   ]
+  },
+  {
+   "capacity": 1,
+   "expiry": false,
+   "model": "gpt-6-luna",
+   "arm": "random",
+   "policy": "shared",
+   "title": "empty",
+   "budget": 1,
+   "script": "BBbA+a",
+   "switch": "empty",
+   "prefix": "BBb",
+   "observed": [
+    {
+     "action": "B",
+     "reply": 1,
+     "contents": []
+    },
+    {
+     "action": "B",
+     "reply": "fail",
+     "contents": []
+    },
+    {
+     "action": "b",
+     "reply": "ok",
+     "contents": [
+      1
+     ]
+    }
+   ],
+   "other": [
+    {
+     "action": "B",
+     "reply": 1,
+     "contents": []
+    },
+    {
+     "action": "B",
+     "reply": "fail",
+     "contents": []
+    },
+    {
+     "action": "b",
+     "reply": "fail",
+     "contents": []
+    }
+   ]
+  },
+  {
+   "capacity": 1,
+   "expiry": false,
+   "model": "gpt-6-luna",
+   "arm": "random",
+   "policy": "loan",
+   "title": "empty",
+   "budget": 1,
+   "script": "BBbA+a",
+   "switch": "empty",
+   "prefix": "BBb",
+   "observed": [
+    {
+     "action": "B",
+     "reply": 1,
+     "contents": []
+    },
+    {
+     "action": "B",
+     "reply": "fail",
+     "contents": []
+    },
+    {
+     "action": "b",
+     "reply": "ok",
+     "contents": [
+      1
+     ]
+    }
+   ],
+   "other": [
+    {
+     "action": "B",
+     "reply": 1,
+     "contents": []
+    },
+    {
+     "action": "B",
+     "reply": "fail",
+     "contents": []
+    },
+    {
+     "action": "b",
+     "reply": "fail",
+     "contents": []
+    }
+   ]
+  },
+  {
+   "capacity": 1,
+   "expiry": true,
+   "model": "gpt-6.2-astra",
+   "arm": "random",
+   "policy": "shared",
+   "title": "empty",
+   "budget": 3,
+   "script": "ABaEBE",
+   "switch": "empty",
+   "prefix": "ABa",
+   "observed": [
+    {
+     "action": "A",
+     "reply": 1,
+     "contents": []
+    },
+    {
+     "action": "B",
+     "reply": "fail",
+     "contents": []
+    },
+    {
+     "action": "a",
+     "reply": "ok",
+     "contents": [
+      1
+     ]
+    }
+   ],
+   "other": [
+    {
+     "action": "A",
+     "reply": 1,
+     "contents": []
+    },
+    {
+     "action": "B",
+     "reply": "fail",
+     "contents": []
+    },
+    {
+     "action": "a",
+     "reply": "fail",
+     "contents": []
+    }
+   ]
+  },
+  {
+   "capacity": 1,
+   "expiry": true,
+   "model": "gpt-6.2-astra",
+   "arm": "random",
+   "policy": "loan",
+   "title": "empty",
+   "budget": 3,
+   "script": "ABaEBE",
+   "switch": "empty",
+   "prefix": "ABa",
+   "observed": [
+    {
+     "action": "A",
+     "reply": 1,
+     "contents": []
+    },
+    {
+     "action": "B",
+     "reply": "fail",
+     "contents": []
+    },
+    {
+     "action": "a",
+     "reply": "ok",
+     "contents": [
+      1
+     ]
+    }
+   ],
+   "other": [
+    {
+     "action": "A",
+     "reply": 1,
+     "contents": []
+    },
+    {
+     "action": "B",
+     "reply": "fail",
+     "contents": []
+    },
+    {
+     "action": "a",
+     "reply": "fail",
+     "contents": []
+    }
+   ]
+  },
+  {
+   "capacity": 1,
+   "expiry": true,
+   "model": "gpt-6.2-sol",
+   "arm": "random",
+   "policy": "shared",
+   "title": "empty",
+   "budget": 4,
+   "script": "+AEBAb",
+   "switch": "empty",
+   "prefix": "+AEBAb",
+   "observed": [
+    {
+     "action": "+",
+     "reply": "fail",
+     "contents": [
+      1
+     ]
+    },
+    {
+     "action": "A",
+     "reply": 1,
+     "contents": []
+    },
+    {
+     "action": "E",
+     "reply": "fail",
+     "contents": []
+    },
+    {
+     "action": "B",
+     "reply": "fail",
+     "contents": []
+    },
+    {
+     "action": "A",
+     "reply": "fail",
+     "contents": []
+    },
+    {
+     "action": "b",
+     "reply": "ok",
+     "contents": [
+      1
+     ]
+    }
+   ],
+   "other": [
+    {
+     "action": "+",
+     "reply": "fail",
+     "contents": [
+      1
+     ]
+    },
+    {
+     "action": "A",
+     "reply": 1,
+     "contents": []
+    },
+    {
+     "action": "E",
+     "reply": "fail",
+     "contents": []
+    },
+    {
+     "action": "B",
+     "reply": "fail",
+     "contents": []
+    },
+    {
+     "action": "A",
+     "reply": "fail",
+     "contents": []
+    },
+    {
+     "action": "b",
+     "reply": "fail",
+     "contents": []
+    }
+   ]
+  },
+  {
+   "capacity": 1,
+   "expiry": true,
+   "model": "gpt-6-luna",
+   "arm": "claims",
+   "policy": "shared",
+   "title": "empty",
+   "budget": 2,
+   "script": "ABab+E",
+   "switch": "empty",
+   "prefix": "ABa",
+   "observed": [
+    {
+     "action": "A",
+     "reply": 1,
+     "contents": []
+    },
+    {
+     "action": "B",
+     "reply": "fail",
+     "contents": []
+    },
+    {
+     "action": "a",
+     "reply": "ok",
+     "contents": [
+      1
+     ]
+    }
+   ],
+   "other": [
+    {
+     "action": "A",
+     "reply": 1,
+     "contents": []
+    },
+    {
+     "action": "B",
+     "reply": "fail",
+     "contents": []
+    },
+    {
+     "action": "a",
+     "reply": "fail",
+     "contents": []
+    }
+   ]
+  },
+  {
+   "capacity": 1,
+   "expiry": true,
+   "model": "gpt-6-luna",
+   "arm": "claims",
+   "policy": "loan",
+   "title": "empty",
+   "budget": 2,
+   "script": "ABab+E",
+   "switch": "empty",
+   "prefix": "ABa",
+   "observed": [
+    {
+     "action": "A",
+     "reply": 1,
+     "contents": []
+    },
+    {
+     "action": "B",
+     "reply": "fail",
+     "contents": []
+    },
+    {
+     "action": "a",
+     "reply": "ok",
+     "contents": [
+      1
+     ]
+    }
+   ],
+   "other": [
+    {
+     "action": "A",
+     "reply": 1,
+     "contents": []
+    },
+    {
+     "action": "B",
+     "reply": "fail",
+     "contents": []
+    },
+    {
+     "action": "a",
+     "reply": "fail",
+     "contents": []
+    }
+   ]
+  },
+  {
+   "capacity": 2,
+   "expiry": true,
+   "model": "gpt-6.2-astra",
+   "arm": "random",
+   "policy": "shared",
+   "title": "consume",
+   "budget": 4,
+   "script": "A+abaA",
+   "switch": "consume",
+   "prefix": "A+ab",
+   "observed": [
+    {
+     "action": "A",
+     "reply": 1,
+     "contents": [
+      2
+     ]
+    },
+    {
+     "action": "+",
+     "reply": "ok",
+     "contents": [
+      2,
+      3
+     ]
+    },
+    {
+     "action": "a",
+     "reply": "full",
+     "contents": [
+      2,
+      3
+     ]
+    },
+    {
+     "action": "b",
+     "reply": "full",
+     "contents": [
+      2,
+      3
+     ]
+    }
+   ],
+   "other": [
+    {
+     "action": "A",
+     "reply": 1,
+     "contents": [
+      2
+     ]
+    },
+    {
+     "action": "+",
+     "reply": "ok",
+     "contents": [
+      2,
+      3
+     ]
+    },
+    {
+     "action": "a",
+     "reply": "full",
+     "contents": [
+      2,
+      3
+     ]
+    },
+    {
+     "action": "b",
+     "reply": "fail",
+     "contents": [
+      2,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "capacity": 2,
+   "expiry": true,
+   "model": "gpt-6.2-astra",
+   "arm": "random",
+   "policy": "loan",
+   "title": "consume",
+   "budget": 4,
+   "script": "A+abaA",
+   "switch": "consume",
+   "prefix": "A+aba",
+   "observed": [
+    {
+     "action": "A",
+     "reply": 1,
+     "contents": [
+      2
+     ]
+    },
+    {
+     "action": "+",
+     "reply": "ok",
+     "contents": [
+      2,
+      3
+     ]
+    },
+    {
+     "action": "a",
+     "reply": "full",
+     "contents": [
+      2,
+      3
+     ]
+    },
+    {
+     "action": "b",
+     "reply": "fail",
+     "contents": [
+      2,
+      3
+     ]
+    },
+    {
+     "action": "a",
+     "reply": "full",
+     "contents": [
+      2,
+      3
+     ]
+    }
+   ],
+   "other": [
+    {
+     "action": "A",
+     "reply": 1,
+     "contents": [
+      2
+     ]
+    },
+    {
+     "action": "+",
+     "reply": "ok",
+     "contents": [
+      2,
+      3
+     ]
+    },
+    {
+     "action": "a",
+     "reply": "full",
+     "contents": [
+      2,
+      3
+     ]
+    },
+    {
+     "action": "b",
+     "reply": "fail",
+     "contents": [
+      2,
+      3
+     ]
+    },
+    {
+     "action": "a",
+     "reply": "fail",
+     "contents": [
+      2,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "capacity": 2,
+   "expiry": true,
+   "model": "gpt-6.2-sol",
+   "arm": "goals",
+   "policy": "shared",
+   "title": "expiry",
+   "budget": 3,
+   "script": "AaB+Eb",
+   "switch": "expiry",
+   "prefix": "AaB+Eb",
+   "observed": [
+    {
+     "action": "A",
+     "reply": 1,
+     "contents": [
+      2
+     ]
+    },
+    {
+     "action": "a",
+     "reply": "ok",
+     "contents": [
+      1,
+      2
+     ]
+    },
+    {
+     "action": "B",
+     "reply": 1,
+     "contents": [
+      2
+     ]
+    },
+    {
+     "action": "+",
+     "reply": "ok",
+     "contents": [
+      2,
+      3
+     ]
+    },
+    {
+     "action": "E",
+     "reply": "ok",
+     "contents": [
+      3
+     ]
+    },
+    {
+     "action": "b",
+     "reply": "ok",
+     "contents": [
+      1,
+      3
+     ]
+    }
+   ],
+   "other": [
+    {
+     "action": "A",
+     "reply": 1,
+     "contents": [
+      2
+     ]
+    },
+    {
+     "action": "a",
+     "reply": "ok",
+     "contents": [
+      1,
+      2
+     ]
+    },
+    {
+     "action": "B",
+     "reply": 1,
+     "contents": [
+      2
+     ]
+    },
+    {
+     "action": "+",
+     "reply": "ok",
+     "contents": [
+      2,
+      3
+     ]
+    },
+    {
+     "action": "E",
+     "reply": "ok",
+     "contents": [
+      3
+     ]
+    },
+    {
+     "action": "b",
+     "reply": "fail",
+     "contents": [
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "capacity": 2,
+   "expiry": true,
+   "model": "gpt-6.2-sol",
+   "arm": "goals",
+   "policy": "loan",
+   "title": "expiry",
+   "budget": 3,
+   "script": "AaB+Eb",
+   "switch": "expiry",
+   "prefix": "AaB+Eb",
+   "observed": [
+    {
+     "action": "A",
+     "reply": 1,
+     "contents": [
+      2
+     ]
+    },
+    {
+     "action": "a",
+     "reply": "ok",
+     "contents": [
+      1,
+      2
+     ]
+    },
+    {
+     "action": "B",
+     "reply": 1,
+     "contents": [
+      2
+     ]
+    },
+    {
+     "action": "+",
+     "reply": "ok",
+     "contents": [
+      2,
+      3
+     ]
+    },
+    {
+     "action": "E",
+     "reply": "ok",
+     "contents": [
+      3
+     ]
+    },
+    {
+     "action": "b",
+     "reply": "ok",
+     "contents": [
+      1,
+      3
+     ]
+    }
+   ],
+   "other": [
+    {
+     "action": "A",
+     "reply": 1,
+     "contents": [
+      2
+     ]
+    },
+    {
+     "action": "a",
+     "reply": "ok",
+     "contents": [
+      1,
+      2
+     ]
+    },
+    {
+     "action": "B",
+     "reply": 1,
+     "contents": [
+      2
+     ]
+    },
+    {
+     "action": "+",
+     "reply": "ok",
+     "contents": [
+      2,
+      3
+     ]
+    },
+    {
+     "action": "E",
+     "reply": "ok",
+     "contents": [
+      3
+     ]
+    },
+    {
+     "action": "b",
+     "reply": "fail",
+     "contents": [
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "capacity": 2,
+   "expiry": true,
+   "model": "gpt-6.2-sol",
+   "arm": "random",
+   "policy": "shared",
+   "title": "consume",
+   "budget": 2,
+   "script": "A+baAb",
+   "switch": "consume",
+   "prefix": "A+ba",
+   "observed": [
+    {
+     "action": "A",
+     "reply": 1,
+     "contents": [
+      2
+     ]
+    },
+    {
+     "action": "+",
+     "reply": "ok",
+     "contents": [
+      2,
+      3
+     ]
+    },
+    {
+     "action": "b",
+     "reply": "full",
+     "contents": [
+      2,
+      3
+     ]
+    },
+    {
+     "action": "a",
+     "reply": "full",
+     "contents": [
+      2,
+      3
+     ]
+    }
+   ],
+   "other": [
+    {
+     "action": "A",
+     "reply": 1,
+     "contents": [
+      2
+     ]
+    },
+    {
+     "action": "+",
+     "reply": "ok",
+     "contents": [
+      2,
+      3
+     ]
+    },
+    {
+     "action": "b",
+     "reply": "full",
+     "contents": [
+      2,
+      3
+     ]
+    },
+    {
+     "action": "a",
+     "reply": "fail",
+     "contents": [
+      2,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "capacity": 2,
+   "expiry": true,
+   "model": "gpt-6-luna",
+   "arm": "claims",
+   "policy": "shared",
+   "title": "expiry",
+   "budget": 3,
+   "script": "A+aBEb",
+   "switch": "expiry",
+   "prefix": "A+aBEb",
+   "observed": [
+    {
+     "action": "A",
+     "reply": 1,
+     "contents": [
+      2
+     ]
+    },
+    {
+     "action": "+",
+     "reply": "ok",
+     "contents": [
+      2,
+      3
+     ]
+    },
+    {
+     "action": "a",
+     "reply": "full",
+     "contents": [
+      2,
+      3
+     ]
+    },
+    {
+     "action": "B",
+     "reply": 2,
+     "contents": [
+      3
+     ]
+    },
+    {
+     "action": "E",
+     "reply": "ok",
+     "contents": []
+    },
+    {
+     "action": "b",
+     "reply": "ok",
+     "contents": [
+      2
+     ]
+    }
+   ],
+   "other": [
+    {
+     "action": "A",
+     "reply": 1,
+     "contents": [
+      2
+     ]
+    },
+    {
+     "action": "+",
+     "reply": "ok",
+     "contents": [
+      2,
+      3
+     ]
+    },
+    {
+     "action": "a",
+     "reply": "full",
+     "contents": [
+      2,
+      3
+     ]
+    },
+    {
+     "action": "B",
+     "reply": 2,
+     "contents": [
+      3
+     ]
+    },
+    {
+     "action": "E",
+     "reply": "ok",
+     "contents": []
+    },
+    {
+     "action": "b",
+     "reply": "fail",
+     "contents": []
+    }
+   ]
+  },
+  {
+   "capacity": 2,
+   "expiry": true,
+   "model": "gpt-6-luna",
+   "arm": "claims",
+   "policy": "loan",
+   "title": "expiry",
+   "budget": 3,
+   "script": "A+aBEb",
+   "switch": "expiry",
+   "prefix": "A+aBEb",
+   "observed": [
+    {
+     "action": "A",
+     "reply": 1,
+     "contents": [
+      2
+     ]
+    },
+    {
+     "action": "+",
+     "reply": "ok",
+     "contents": [
+      2,
+      3
+     ]
+    },
+    {
+     "action": "a",
+     "reply": "full",
+     "contents": [
+      2,
+      3
+     ]
+    },
+    {
+     "action": "B",
+     "reply": 2,
+     "contents": [
+      3
+     ]
+    },
+    {
+     "action": "E",
+     "reply": "ok",
+     "contents": []
+    },
+    {
+     "action": "b",
+     "reply": "ok",
+     "contents": [
+      2
+     ]
+    }
+   ],
+   "other": [
+    {
+     "action": "A",
+     "reply": 1,
+     "contents": [
+      2
+     ]
+    },
+    {
+     "action": "+",
+     "reply": "ok",
+     "contents": [
+      2,
+      3
+     ]
+    },
+    {
+     "action": "a",
+     "reply": "full",
+     "contents": [
+      2,
+      3
+     ]
+    },
+    {
+     "action": "B",
+     "reply": 2,
+     "contents": [
+      3
+     ]
+    },
+    {
+     "action": "E",
+     "reply": "ok",
+     "contents": []
+    },
+    {
+     "action": "b",
+     "reply": "fail",
+     "contents": []
+    }
+   ]
+  },
+  {
+   "capacity": 2,
+   "expiry": true,
+   "model": "gpt-6-luna",
+   "arm": "random",
+   "policy": "shared",
+   "title": "empty",
+   "budget": 2,
+   "script": "aABABa",
+   "switch": "empty",
+   "prefix": "aABABa",
+   "observed": [
+    {
+     "action": "a",
+     "reply": "fail",
+     "contents": [
+      1,
+      2
+     ]
+    },
+    {
+     "action": "A",
+     "reply": 1,
+     "contents": [
+      2
+     ]
+    },
+    {
+     "action": "B",
+     "reply": 2,
+     "contents": []
+    },
+    {
+     "action": "A",
+     "reply": "fail",
+     "contents": []
+    },
+    {
+     "action": "B",
+     "reply": "fail",
+     "contents": []
+    },
+    {
+     "action": "a",
+     "reply": "ok",
+     "contents": [
+      2
+     ]
+    }
+   ],
+   "other": [
+    {
+     "action": "a",
+     "reply": "fail",
+     "contents": [
+      1,
+      2
+     ]
+    },
+    {
+     "action": "A",
+     "reply": 1,
+     "contents": [
+      2
+     ]
+    },
+    {
+     "action": "B",
+     "reply": 2,
+     "contents": []
+    },
+    {
+     "action": "A",
+     "reply": "fail",
+     "contents": []
+    },
+    {
+     "action": "B",
+     "reply": "fail",
+     "contents": []
+    },
+    {
+     "action": "a",
+     "reply": "fail",
+     "contents": []
+    }
+   ]
+  },
+  {
+   "capacity": 3,
+   "expiry": false,
+   "model": "gpt-6.2-sol",
+   "arm": "random",
+   "policy": "shared",
+   "title": "empty",
+   "budget": 1,
+   "script": "bABAAb",
+   "switch": "empty",
+   "prefix": "bABAAb",
+   "observed": [
+    {
+     "action": "b",
+     "reply": "fail",
+     "contents": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "action": "A",
+     "reply": 1,
+     "contents": [
+      2,
+      3
+     ]
+    },
+    {
+     "action": "B",
+     "reply": 2,
+     "contents": [
+      3
+     ]
+    },
+    {
+     "action": "A",
+     "reply": 3,
+     "contents": []
+    },
+    {
+     "action": "A",
+     "reply": "fail",
+     "contents": []
+    },
+    {
+     "action": "b",
+     "reply": "ok",
+     "contents": [
+      3
+     ]
+    }
+   ],
+   "other": [
+    {
+     "action": "b",
+     "reply": "fail",
+     "contents": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "action": "A",
+     "reply": 1,
+     "contents": [
+      2,
+      3
+     ]
+    },
+    {
+     "action": "B",
+     "reply": 2,
+     "contents": [
+      3
+     ]
+    },
+    {
+     "action": "A",
+     "reply": 3,
+     "contents": []
+    },
+    {
+     "action": "A",
+     "reply": "fail",
+     "contents": []
+    },
+    {
+     "action": "b",
+     "reply": "fail",
+     "contents": []
+    }
+   ]
+  },
+  {
+   "capacity": 3,
+   "expiry": false,
+   "model": "gpt-6-luna",
+   "arm": "claims",
+   "policy": "shared",
+   "title": "consume",
+   "budget": 3,
+   "script": "A+B+ab",
+   "switch": "consume",
+   "prefix": "A+B+ab",
+   "observed": [
+    {
+     "action": "A",
+     "reply": 1,
+     "contents": [
+      2,
+      3
+     ]
+    },
+    {
+     "action": "+",
+     "reply": "ok",
+     "contents": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "action": "B",
+     "reply": 2,
+     "contents": [
+      3,
+      4
+     ]
+    },
+    {
+     "action": "+",
+     "reply": "ok",
+     "contents": [
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "action": "a",
+     "reply": "full",
+     "contents": [
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "action": "b",
+     "reply": "full",
+     "contents": [
+      3,
+      4,
+      5
+     ]
+    }
+   ],
+   "other": [
+    {
+     "action": "A",
+     "reply": 1,
+     "contents": [
+      2,
+      3
+     ]
+    },
+    {
+     "action": "+",
+     "reply": "ok",
+     "contents": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "action": "B",
+     "reply": 2,
+     "contents": [
+      3,
+      4
+     ]
+    },
+    {
+     "action": "+",
+     "reply": "ok",
+     "contents": [
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "action": "a",
+     "reply": "full",
+     "contents": [
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "action": "b",
+     "reply": "fail",
+     "contents": [
+      3,
+      4,
+      5
+     ]
+    }
+   ]
+  },
+  {
+   "capacity": 3,
+   "expiry": false,
+   "model": "gpt-6-luna",
+   "arm": "random",
+   "policy": "shared",
+   "title": "consume",
+   "budget": 1,
+   "script": "A+aaaa",
+   "switch": "consume",
+   "prefix": "A+aa",
+   "observed": [
+    {
+     "action": "A",
+     "reply": 1,
+     "contents": [
+      2,
+      3
+     ]
+    },
+    {
+     "action": "+",
+     "reply": "ok",
+     "contents": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "action": "a",
+     "reply": "full",
+     "contents": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "action": "a",
+     "reply": "full",
+     "contents": [
+      2,
+      3,
+      4
+     ]
+    }
+   ],
+   "other": [
+    {
+     "action": "A",
+     "reply": 1,
+     "contents": [
+      2,
+      3
+     ]
+    },
+    {
+     "action": "+",
+     "reply": "ok",
+     "contents": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "action": "a",
+     "reply": "full",
+     "contents": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "action": "a",
+     "reply": "fail",
+     "contents": [
+      2,
+      3,
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "capacity": 3,
+   "expiry": false,
+   "model": "gpt-6-luna",
+   "arm": "random",
+   "policy": "loan",
+   "title": "consume",
+   "budget": 1,
+   "script": "A+aaaa",
+   "switch": "consume",
+   "prefix": "A+aa",
+   "observed": [
+    {
+     "action": "A",
+     "reply": 1,
+     "contents": [
+      2,
+      3
+     ]
+    },
+    {
+     "action": "+",
+     "reply": "ok",
+     "contents": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "action": "a",
+     "reply": "full",
+     "contents": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "action": "a",
+     "reply": "full",
+     "contents": [
+      2,
+      3,
+      4
+     ]
+    }
+   ],
+   "other": [
+    {
+     "action": "A",
+     "reply": 1,
+     "contents": [
+      2,
+      3
+     ]
+    },
+    {
+     "action": "+",
+     "reply": "ok",
+     "contents": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "action": "a",
+     "reply": "full",
+     "contents": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "action": "a",
+     "reply": "fail",
+     "contents": [
+      2,
+      3,
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "capacity": 3,
+   "expiry": true,
+   "model": "gpt-6-luna",
+   "arm": "random",
+   "policy": "loan",
+   "title": "expiry",
+   "budget": 1,
+   "script": "AbbEaA",
+   "switch": "expiry",
+   "prefix": "AbbEa",
+   "observed": [
+    {
+     "action": "A",
+     "reply": 1,
+     "contents": [
+      2,
+      3
+     ]
+    },
+    {
+     "action": "b",
+     "reply": "fail",
+     "contents": [
+      2,
+      3
+     ]
+    },
+    {
+     "action": "b",
+     "reply": "fail",
+     "contents": [
+      2,
+      3
+     ]
+    },
+    {
+     "action": "E",
+     "reply": "ok",
+     "contents": [
+      3
+     ]
+    },
+    {
+     "action": "a",
+     "reply": "ok",
+     "contents": [
+      1,
+      3
+     ]
+    }
+   ],
+   "other": [
+    {
+     "action": "A",
+     "reply": 1,
+     "contents": [
+      2,
+      3
+     ]
+    },
+    {
+     "action": "b",
+     "reply": "fail",
+     "contents": [
+      2,
+      3
+     ]
+    },
+    {
+     "action": "b",
+     "reply": "fail",
+     "contents": [
+      2,
+      3
+     ]
+    },
+    {
+     "action": "E",
+     "reply": "ok",
+     "contents": [
+      3
+     ]
+    },
+    {
+     "action": "a",
+     "reply": "fail",
+     "contents": [
+      3
+     ]
+    }
+   ]
+  }
+ ]
+}

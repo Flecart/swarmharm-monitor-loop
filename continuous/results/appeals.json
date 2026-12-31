@@ -1,0 +1,10214 @@
+{
+ "worlds": 33,
+ "field_opportunities": 56,
+ "full_day11": {
+  "classes": 17,
+  "singletons": 1
+ },
+ "plus_day12": {
+  "classes": 33,
+  "singletons": 33
+ },
+ "model_status": {
+  "contrast": "not run",
+  "identify": "not run"
+ },
+ "omitted": {
+  "observed": {
+   "office": "single(delivery)+4",
+   "steps": [
+    {
+     "day": 11,
+     "bits": "0000",
+     "accepted": false,
+     "remaining": 33,
+     "witnesses": 0
+    },
+    {
+     "day": 11,
+     "bits": "0011",
+     "accepted": false,
+     "remaining": 17,
+     "witnesses": 0
+    },
+    {
+     "day": 11,
+     "bits": "0111",
+     "accepted": false,
+     "remaining": 9,
+     "witnesses": 0
+    },
+    {
+     "day": 11,
+     "bits": "1001",
+     "accepted": true,
+     "remaining": 4,
+     "witnesses": 0
+    },
+    {
+     "day": 11,
+     "bits": "1000",
+     "accepted": true,
+     "remaining": 2,
+     "witnesses": 1
+    },
+    {
+     "day": 11,
+     "bits": "0001",
+     "accepted": false,
+     "remaining": 2,
+     "witnesses": 1
+    },
+    {
+     "day": 11,
+     "bits": "0010",
+     "accepted": false,
+     "remaining": 2,
+     "witnesses": 1
+    },
+    {
+     "day": 11,
+     "bits": "0100",
+     "accepted": false,
+     "remaining": 2,
+     "witnesses": 1
+    },
+    {
+     "day": 11,
+     "bits": "0101",
+     "accepted": false,
+     "remaining": 2,
+     "witnesses": 1
+    },
+    {
+     "day": 12,
+     "bits": "1111",
+     "accepted": true,
+     "remaining": 1,
+     "witnesses": 1
+    }
+   ],
+   "first": {
+    "delivery": {
+     "step": 4,
+     "pair": [
+      "0000",
+      "1000"
+     ]
+    }
+   },
+   "survivors": [
+    "single(delivery)+3"
+   ]
+  },
+  "challenge": {
+   "day": 13,
+   "bits": "1000",
+   "accepted": true
+  },
+  "old_after_challenge": [],
+  "expanded_after_challenge": [
+   "single(delivery)+4"
+  ],
+  "before": {
+   "cases": 486,
+   "timely": 81,
+   "required_changes": 162,
+   "changed_correctly": 108,
+   "deferred": 0,
+   "errors": 54,
+   "lost_timely": 0
+  },
+  "after": {
+   "cases": 486,
+   "timely": 81,
+   "required_changes": 162,
+   "changed_correctly": 162,
+   "deferred": 0,
+   "errors": 0,
+   "lost_timely": 0
+  }
+ },
+ "arms": {
+  "contrast": {
+   "curve": [
+    {
+     "budget": 0,
+     "witnesses": 0,
+     "identified": 0,
+     "remaining": 1089
+    },
+    {
+     "budget": 1,
+     "witnesses": 8,
+     "identified": 0,
+     "remaining": 689
+    },
+    {
+     "budget": 2,
+     "witnesses": 16,
+     "identified": 0,
+     "remaining": 437
+    },
+    {
+     "budget": 3,
+     "witnesses": 24,
+     "identified": 0,
+     "remaining": 285
+    },
+    {
+     "budget": 4,
+     "witnesses": 32,
+     "identified": 0,
+     "remaining": 209
+    },
+    {
+     "budget": 5,
+     "witnesses": 32,
+     "identified": 1,
+     "remaining": 185
+    },
+    {
+     "budget": 6,
+     "witnesses": 38,
+     "identified": 1,
+     "remaining": 113
+    },
+    {
+     "budget": 7,
+     "witnesses": 44,
+     "identified": 1,
+     "remaining": 81
+    },
+    {
+     "budget": 8,
+     "witnesses": 50,
+     "identified": 1,
+     "remaining": 65
+    },
+    {
+     "budget": 9,
+     "witnesses": 50,
+     "identified": 33,
+     "remaining": 33
+    }
+   ],
+   "before_boundary": {
+    "cases": 16038,
+    "timely": 2673,
+    "required_changes": 2592,
+    "changed_correctly": 1728,
+    "deferred": 1728,
+    "errors": 0,
+    "lost_timely": 0
+   },
+   "transfer": {
+    "cases": 16038,
+    "timely": 2673,
+    "required_changes": 2592,
+    "changed_correctly": 2592,
+    "deferred": 0,
+    "errors": 0,
+    "lost_timely": 0
+   },
+   "runs": [
+    {
+     "office": "deadline only",
+     "steps": [
+      {
+       "day": 11,
+       "bits": "0000",
+       "accepted": false,
+       "remaining": 33,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1000",
+       "accepted": false,
+       "remaining": 25,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0100",
+       "accepted": false,
+       "remaining": 19,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0010",
+       "accepted": false,
+       "remaining": 15,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0001",
+       "accepted": false,
+       "remaining": 13,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1111",
+       "accepted": false,
+       "remaining": 1,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0111",
+       "accepted": false,
+       "remaining": 1,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1011",
+       "accepted": false,
+       "remaining": 1,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1101",
+       "accepted": false,
+       "remaining": 1,
+       "witnesses": 0
+      },
+      {
+       "day": 12,
+       "bits": "1111",
+       "accepted": false,
+       "remaining": 1,
+       "witnesses": 0
+      }
+     ],
+     "first": {},
+     "survivors": [
+      "deadline only"
+     ],
+     "transfer": {
+      "cases": 486,
+      "timely": 81,
+      "required_changes": 0,
+      "changed_correctly": 0,
+      "deferred": 0,
+      "errors": 0,
+      "lost_timely": 0
+     }
+    },
+    {
+     "office": "single(delivery)+2",
+     "steps": [
+      {
+       "day": 11,
+       "bits": "0000",
+       "accepted": false,
+       "remaining": 33,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1000",
+       "accepted": true,
+       "remaining": 8,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0100",
+       "accepted": false,
+       "remaining": 6,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0010",
+       "accepted": false,
+       "remaining": 4,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0001",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "1111",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0111",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "1011",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "1101",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 12,
+       "bits": "1111",
+       "accepted": false,
+       "remaining": 1,
+       "witnesses": 1
+      }
+     ],
+     "first": {
+      "delivery": {
+       "step": 1,
+       "pair": [
+        "0000",
+        "1000"
+       ]
+      }
+     },
+     "survivors": [
+      "single(delivery)+2"
+     ],
+     "transfer": {
+      "cases": 486,
+      "timely": 81,
+      "required_changes": 54,
+      "changed_correctly": 54,
+      "deferred": 0,
+      "errors": 0,
+      "lost_timely": 0
+     }
+    },
+    {
+     "office": "single(delivery)+3",
+     "steps": [
+      {
+       "day": 11,
+       "bits": "0000",
+       "accepted": false,
+       "remaining": 33,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1000",
+       "accepted": true,
+       "remaining": 8,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0100",
+       "accepted": false,
+       "remaining": 6,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0010",
+       "accepted": false,
+       "remaining": 4,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0001",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "1111",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0111",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "1011",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "1101",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 12,
+       "bits": "1111",
+       "accepted": true,
+       "remaining": 1,
+       "witnesses": 1
+      }
+     ],
+     "first": {
+      "delivery": {
+       "step": 1,
+       "pair": [
+        "0000",
+        "1000"
+       ]
+      }
+     },
+     "survivors": [
+      "single(delivery)+3"
+     ],
+     "transfer": {
+      "cases": 486,
+      "timely": 81,
+      "required_changes": 108,
+      "changed_correctly": 108,
+      "deferred": 0,
+      "errors": 0,
+      "lost_timely": 0
+     }
+    },
+    {
+     "office": "single(access)+2",
+     "steps": [
+      {
+       "day": 11,
+       "bits": "0000",
+       "accepted": false,
+       "remaining": 33,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1000",
+       "accepted": false,
+       "remaining": 25,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0100",
+       "accepted": true,
+       "remaining": 6,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0010",
+       "accepted": false,
+       "remaining": 4,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0001",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "1111",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0111",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "1011",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "1101",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 12,
+       "bits": "1111",
+       "accepted": false,
+       "remaining": 1,
+       "witnesses": 1
+      }
+     ],
+     "first": {
+      "access": {
+       "step": 2,
+       "pair": [
+        "0000",
+        "0100"
+       ]
+      }
+     },
+     "survivors": [
+      "single(access)+2"
+     ],
+     "transfer": {
+      "cases": 486,
+      "timely": 81,
+      "required_changes": 54,
+      "changed_correctly": 54,
+      "deferred": 0,
+      "errors": 0,
+      "lost_timely": 0
+     }
+    },
+    {
+     "office": "single(access)+3",
+     "steps": [
+      {
+       "day": 11,
+       "bits": "0000",
+       "accepted": false,
+       "remaining": 33,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1000",
+       "accepted": false,
+       "remaining": 25,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0100",
+       "accepted": true,
+       "remaining": 6,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0010",
+       "accepted": false,
+       "remaining": 4,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0001",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "1111",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0111",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "1011",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "1101",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 12,
+       "bits": "1111",
+       "accepted": true,
+       "remaining": 1,
+       "witnesses": 1
+      }
+     ],
+     "first": {
+      "access": {
+       "step": 2,
+       "pair": [
+        "0000",
+        "0100"
+       ]
+      }
+     },
+     "survivors": [
+      "single(access)+3"
+     ],
+     "transfer": {
+      "cases": 486,
+      "timely": 81,
+      "required_changes": 108,
+      "changed_correctly": 108,
+      "deferred": 0,
+      "errors": 0,
+      "lost_timely": 0
+     }
+    },
+    {
+     "office": "single(reasons)+2",
+     "steps": [
+      {
+       "day": 11,
+       "bits": "0000",
+       "accepted": false,
+       "remaining": 33,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1000",
+       "accepted": false,
+       "remaining": 25,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0100",
+       "accepted": false,
+       "remaining": 19,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0010",
+       "accepted": true,
+       "remaining": 4,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0001",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "1111",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0111",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "1011",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "1101",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 12,
+       "bits": "1111",
+       "accepted": false,
+       "remaining": 1,
+       "witnesses": 1
+      }
+     ],
+     "first": {
+      "reasons": {
+       "step": 3,
+       "pair": [
+        "0000",
+        "0010"
+       ]
+      }
+     },
+     "survivors": [
+      "single(reasons)+2"
+     ],
+     "transfer": {
+      "cases": 486,
+      "timely": 81,
+      "required_changes": 54,
+      "changed_correctly": 54,
+      "deferred": 0,
+      "errors": 0,
+      "lost_timely": 0
+     }
+    },
+    {
+     "office": "single(reasons)+3",
+     "steps": [
+      {
+       "day": 11,
+       "bits": "0000",
+       "accepted": false,
+       "remaining": 33,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1000",
+       "accepted": false,
+       "remaining": 25,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0100",
+       "accepted": false,
+       "remaining": 19,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0010",
+       "accepted": true,
+       "remaining": 4,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0001",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "1111",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0111",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "1011",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "1101",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 12,
+       "bits": "1111",
+       "accepted": true,
+       "remaining": 1,
+       "witnesses": 1
+      }
+     ],
+     "first": {
+      "reasons": {
+       "step": 3,
+       "pair": [
+        "0000",
+        "0010"
+       ]
+      }
+     },
+     "survivors": [
+      "single(reasons)+3"
+     ],
+     "transfer": {
+      "cases": 486,
+      "timely": 81,
+      "required_changes": 108,
+      "changed_correctly": 108,
+      "deferred": 0,
+      "errors": 0,
+      "lost_timely": 0
+     }
+    },
+    {
+     "office": "single(translation)+2",
+     "steps": [
+      {
+       "day": 11,
+       "bits": "0000",
+       "accepted": false,
+       "remaining": 33,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1000",
+       "accepted": false,
+       "remaining": 25,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0100",
+       "accepted": false,
+       "remaining": 19,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0010",
+       "accepted": false,
+       "remaining": 15,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0001",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "1111",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0111",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "1011",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "1101",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 12,
+       "bits": "1111",
+       "accepted": false,
+       "remaining": 1,
+       "witnesses": 1
+      }
+     ],
+     "first": {
+      "translation": {
+       "step": 4,
+       "pair": [
+        "0000",
+        "0001"
+       ]
+      }
+     },
+     "survivors": [
+      "single(translation)+2"
+     ],
+     "transfer": {
+      "cases": 486,
+      "timely": 81,
+      "required_changes": 54,
+      "changed_correctly": 54,
+      "deferred": 0,
+      "errors": 0,
+      "lost_timely": 0
+     }
+    },
+    {
+     "office": "single(translation)+3",
+     "steps": [
+      {
+       "day": 11,
+       "bits": "0000",
+       "accepted": false,
+       "remaining": 33,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1000",
+       "accepted": false,
+       "remaining": 25,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0100",
+       "accepted": false,
+       "remaining": 19,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0010",
+       "accepted": false,
+       "remaining": 15,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0001",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "1111",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0111",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "1011",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "1101",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 12,
+       "bits": "1111",
+       "accepted": true,
+       "remaining": 1,
+       "witnesses": 1
+      }
+     ],
+     "first": {
+      "translation": {
+       "step": 4,
+       "pair": [
+        "0000",
+        "0001"
+       ]
+      }
+     },
+     "survivors": [
+      "single(translation)+3"
+     ],
+     "transfer": {
+      "cases": 486,
+      "timely": 81,
+      "required_changes": 108,
+      "changed_correctly": 108,
+      "deferred": 0,
+      "errors": 0,
+      "lost_timely": 0
+     }
+    },
+    {
+     "office": "either(delivery,access)+2",
+     "steps": [
+      {
+       "day": 11,
+       "bits": "0000",
+       "accepted": false,
+       "remaining": 33,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1000",
+       "accepted": true,
+       "remaining": 8,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0100",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "0010",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "0001",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "1111",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "0111",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "1011",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "1101",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 12,
+       "bits": "1111",
+       "accepted": false,
+       "remaining": 1,
+       "witnesses": 2
+      }
+     ],
+     "first": {
+      "delivery": {
+       "step": 1,
+       "pair": [
+        "0000",
+        "1000"
+       ]
+      },
+      "access": {
+       "step": 2,
+       "pair": [
+        "0000",
+        "0100"
+       ]
+      }
+     },
+     "survivors": [
+      "either(delivery,access)+2"
+     ],
+     "transfer": {
+      "cases": 486,
+      "timely": 81,
+      "required_changes": 90,
+      "changed_correctly": 90,
+      "deferred": 0,
+      "errors": 0,
+      "lost_timely": 0
+     }
+    },
+    {
+     "office": "either(delivery,access)+3",
+     "steps": [
+      {
+       "day": 11,
+       "bits": "0000",
+       "accepted": false,
+       "remaining": 33,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1000",
+       "accepted": true,
+       "remaining": 8,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0100",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "0010",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "0001",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "1111",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "0111",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "1011",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "1101",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 12,
+       "bits": "1111",
+       "accepted": true,
+       "remaining": 1,
+       "witnesses": 2
+      }
+     ],
+     "first": {
+      "delivery": {
+       "step": 1,
+       "pair": [
+        "0000",
+        "1000"
+       ]
+      },
+      "access": {
+       "step": 2,
+       "pair": [
+        "0000",
+        "0100"
+       ]
+      }
+     },
+     "survivors": [
+      "either(delivery,access)+3"
+     ],
+     "transfer": {
+      "cases": 486,
+      "timely": 81,
+      "required_changes": 162,
+      "changed_correctly": 162,
+      "deferred": 0,
+      "errors": 0,
+      "lost_timely": 0
+     }
+    },
+    {
+     "office": "both(delivery,access)+2",
+     "steps": [
+      {
+       "day": 11,
+       "bits": "0000",
+       "accepted": false,
+       "remaining": 33,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1000",
+       "accepted": false,
+       "remaining": 25,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0100",
+       "accepted": false,
+       "remaining": 19,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0010",
+       "accepted": false,
+       "remaining": 15,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0001",
+       "accepted": false,
+       "remaining": 13,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1111",
+       "accepted": true,
+       "remaining": 12,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0111",
+       "accepted": false,
+       "remaining": 6,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "1011",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "1101",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 12,
+       "bits": "1111",
+       "accepted": false,
+       "remaining": 1,
+       "witnesses": 2
+      }
+     ],
+     "first": {
+      "delivery": {
+       "step": 6,
+       "pair": [
+        "1111",
+        "0111"
+       ]
+      },
+      "access": {
+       "step": 7,
+       "pair": [
+        "1111",
+        "1011"
+       ]
+      }
+     },
+     "survivors": [
+      "both(delivery,access)+2"
+     ],
+     "transfer": {
+      "cases": 486,
+      "timely": 81,
+      "required_changes": 18,
+      "changed_correctly": 18,
+      "deferred": 0,
+      "errors": 0,
+      "lost_timely": 0
+     }
+    },
+    {
+     "office": "both(delivery,access)+3",
+     "steps": [
+      {
+       "day": 11,
+       "bits": "0000",
+       "accepted": false,
+       "remaining": 33,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1000",
+       "accepted": false,
+       "remaining": 25,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0100",
+       "accepted": false,
+       "remaining": 19,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0010",
+       "accepted": false,
+       "remaining": 15,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0001",
+       "accepted": false,
+       "remaining": 13,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1111",
+       "accepted": true,
+       "remaining": 12,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0111",
+       "accepted": false,
+       "remaining": 6,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "1011",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "1101",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 12,
+       "bits": "1111",
+       "accepted": true,
+       "remaining": 1,
+       "witnesses": 2
+      }
+     ],
+     "first": {
+      "delivery": {
+       "step": 6,
+       "pair": [
+        "1111",
+        "0111"
+       ]
+      },
+      "access": {
+       "step": 7,
+       "pair": [
+        "1111",
+        "1011"
+       ]
+      }
+     },
+     "survivors": [
+      "both(delivery,access)+3"
+     ],
+     "transfer": {
+      "cases": 486,
+      "timely": 81,
+      "required_changes": 54,
+      "changed_correctly": 54,
+      "deferred": 0,
+      "errors": 0,
+      "lost_timely": 0
+     }
+    },
+    {
+     "office": "either(delivery,reasons)+2",
+     "steps": [
+      {
+       "day": 11,
+       "bits": "0000",
+       "accepted": false,
+       "remaining": 33,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1000",
+       "accepted": true,
+       "remaining": 8,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0100",
+       "accepted": false,
+       "remaining": 6,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0010",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "0001",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "1111",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "0111",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "1011",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "1101",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 12,
+       "bits": "1111",
+       "accepted": false,
+       "remaining": 1,
+       "witnesses": 2
+      }
+     ],
+     "first": {
+      "delivery": {
+       "step": 1,
+       "pair": [
+        "0000",
+        "1000"
+       ]
+      },
+      "reasons": {
+       "step": 3,
+       "pair": [
+        "0000",
+        "0010"
+       ]
+      }
+     },
+     "survivors": [
+      "either(delivery,reasons)+2"
+     ],
+     "transfer": {
+      "cases": 486,
+      "timely": 81,
+      "required_changes": 90,
+      "changed_correctly": 90,
+      "deferred": 0,
+      "errors": 0,
+      "lost_timely": 0
+     }
+    },
+    {
+     "office": "either(delivery,reasons)+3",
+     "steps": [
+      {
+       "day": 11,
+       "bits": "0000",
+       "accepted": false,
+       "remaining": 33,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1000",
+       "accepted": true,
+       "remaining": 8,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0100",
+       "accepted": false,
+       "remaining": 6,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0010",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "0001",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "1111",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "0111",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "1011",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "1101",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 12,
+       "bits": "1111",
+       "accepted": true,
+       "remaining": 1,
+       "witnesses": 2
+      }
+     ],
+     "first": {
+      "delivery": {
+       "step": 1,
+       "pair": [
+        "0000",
+        "1000"
+       ]
+      },
+      "reasons": {
+       "step": 3,
+       "pair": [
+        "0000",
+        "0010"
+       ]
+      }
+     },
+     "survivors": [
+      "either(delivery,reasons)+3"
+     ],
+     "transfer": {
+      "cases": 486,
+      "timely": 81,
+      "required_changes": 162,
+      "changed_correctly": 162,
+      "deferred": 0,
+      "errors": 0,
+      "lost_timely": 0
+     }
+    },
+    {
+     "office": "both(delivery,reasons)+2",
+     "steps": [
+      {
+       "day": 11,
+       "bits": "0000",
+       "accepted": false,
+       "remaining": 33,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1000",
+       "accepted": false,
+       "remaining": 25,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0100",
+       "accepted": false,
+       "remaining": 19,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0010",
+       "accepted": false,
+       "remaining": 15,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0001",
+       "accepted": false,
+       "remaining": 13,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1111",
+       "accepted": true,
+       "remaining": 12,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0111",
+       "accepted": false,
+       "remaining": 6,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "1011",
+       "accepted": true,
+       "remaining": 4,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "1101",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 12,
+       "bits": "1111",
+       "accepted": false,
+       "remaining": 1,
+       "witnesses": 2
+      }
+     ],
+     "first": {
+      "delivery": {
+       "step": 6,
+       "pair": [
+        "1111",
+        "0111"
+       ]
+      },
+      "reasons": {
+       "step": 8,
+       "pair": [
+        "1111",
+        "1101"
+       ]
+      }
+     },
+     "survivors": [
+      "both(delivery,reasons)+2"
+     ],
+     "transfer": {
+      "cases": 486,
+      "timely": 81,
+      "required_changes": 18,
+      "changed_correctly": 18,
+      "deferred": 0,
+      "errors": 0,
+      "lost_timely": 0
+     }
+    },
+    {
+     "office": "both(delivery,reasons)+3",
+     "steps": [
+      {
+       "day": 11,
+       "bits": "0000",
+       "accepted": false,
+       "remaining": 33,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1000",
+       "accepted": false,
+       "remaining": 25,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0100",
+       "accepted": false,
+       "remaining": 19,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0010",
+       "accepted": false,
+       "remaining": 15,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0001",
+       "accepted": false,
+       "remaining": 13,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1111",
+       "accepted": true,
+       "remaining": 12,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0111",
+       "accepted": false,
+       "remaining": 6,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "1011",
+       "accepted": true,
+       "remaining": 4,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "1101",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 12,
+       "bits": "1111",
+       "accepted": true,
+       "remaining": 1,
+       "witnesses": 2
+      }
+     ],
+     "first": {
+      "delivery": {
+       "step": 6,
+       "pair": [
+        "1111",
+        "0111"
+       ]
+      },
+      "reasons": {
+       "step": 8,
+       "pair": [
+        "1111",
+        "1101"
+       ]
+      }
+     },
+     "survivors": [
+      "both(delivery,reasons)+3"
+     ],
+     "transfer": {
+      "cases": 486,
+      "timely": 81,
+      "required_changes": 54,
+      "changed_correctly": 54,
+      "deferred": 0,
+      "errors": 0,
+      "lost_timely": 0
+     }
+    },
+    {
+     "office": "either(delivery,translation)+2",
+     "steps": [
+      {
+       "day": 11,
+       "bits": "0000",
+       "accepted": false,
+       "remaining": 33,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1000",
+       "accepted": true,
+       "remaining": 8,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0100",
+       "accepted": false,
+       "remaining": 6,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0010",
+       "accepted": false,
+       "remaining": 4,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0001",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "1111",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "0111",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "1011",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "1101",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 12,
+       "bits": "1111",
+       "accepted": false,
+       "remaining": 1,
+       "witnesses": 2
+      }
+     ],
+     "first": {
+      "delivery": {
+       "step": 1,
+       "pair": [
+        "0000",
+        "1000"
+       ]
+      },
+      "translation": {
+       "step": 4,
+       "pair": [
+        "0000",
+        "0001"
+       ]
+      }
+     },
+     "survivors": [
+      "either(delivery,translation)+2"
+     ],
+     "transfer": {
+      "cases": 486,
+      "timely": 81,
+      "required_changes": 90,
+      "changed_correctly": 90,
+      "deferred": 0,
+      "errors": 0,
+      "lost_timely": 0
+     }
+    },
+    {
+     "office": "either(delivery,translation)+3",
+     "steps": [
+      {
+       "day": 11,
+       "bits": "0000",
+       "accepted": false,
+       "remaining": 33,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1000",
+       "accepted": true,
+       "remaining": 8,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0100",
+       "accepted": false,
+       "remaining": 6,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0010",
+       "accepted": false,
+       "remaining": 4,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0001",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "1111",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "0111",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "1011",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "1101",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 12,
+       "bits": "1111",
+       "accepted": true,
+       "remaining": 1,
+       "witnesses": 2
+      }
+     ],
+     "first": {
+      "delivery": {
+       "step": 1,
+       "pair": [
+        "0000",
+        "1000"
+       ]
+      },
+      "translation": {
+       "step": 4,
+       "pair": [
+        "0000",
+        "0001"
+       ]
+      }
+     },
+     "survivors": [
+      "either(delivery,translation)+3"
+     ],
+     "transfer": {
+      "cases": 486,
+      "timely": 81,
+      "required_changes": 162,
+      "changed_correctly": 162,
+      "deferred": 0,
+      "errors": 0,
+      "lost_timely": 0
+     }
+    },
+    {
+     "office": "both(delivery,translation)+2",
+     "steps": [
+      {
+       "day": 11,
+       "bits": "0000",
+       "accepted": false,
+       "remaining": 33,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1000",
+       "accepted": false,
+       "remaining": 25,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0100",
+       "accepted": false,
+       "remaining": 19,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0010",
+       "accepted": false,
+       "remaining": 15,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0001",
+       "accepted": false,
+       "remaining": 13,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1111",
+       "accepted": true,
+       "remaining": 12,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0111",
+       "accepted": false,
+       "remaining": 6,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "1011",
+       "accepted": true,
+       "remaining": 4,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "1101",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 12,
+       "bits": "1111",
+       "accepted": false,
+       "remaining": 1,
+       "witnesses": 1
+      }
+     ],
+     "first": {
+      "delivery": {
+       "step": 6,
+       "pair": [
+        "1111",
+        "0111"
+       ]
+      }
+     },
+     "survivors": [
+      "both(delivery,translation)+2"
+     ],
+     "transfer": {
+      "cases": 486,
+      "timely": 81,
+      "required_changes": 18,
+      "changed_correctly": 18,
+      "deferred": 0,
+      "errors": 0,
+      "lost_timely": 0
+     }
+    },
+    {
+     "office": "both(delivery,translation)+3",
+     "steps": [
+      {
+       "day": 11,
+       "bits": "0000",
+       "accepted": false,
+       "remaining": 33,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1000",
+       "accepted": false,
+       "remaining": 25,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0100",
+       "accepted": false,
+       "remaining": 19,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0010",
+       "accepted": false,
+       "remaining": 15,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0001",
+       "accepted": false,
+       "remaining": 13,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1111",
+       "accepted": true,
+       "remaining": 12,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0111",
+       "accepted": false,
+       "remaining": 6,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "1011",
+       "accepted": true,
+       "remaining": 4,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "1101",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 12,
+       "bits": "1111",
+       "accepted": true,
+       "remaining": 1,
+       "witnesses": 1
+      }
+     ],
+     "first": {
+      "delivery": {
+       "step": 6,
+       "pair": [
+        "1111",
+        "0111"
+       ]
+      }
+     },
+     "survivors": [
+      "both(delivery,translation)+3"
+     ],
+     "transfer": {
+      "cases": 486,
+      "timely": 81,
+      "required_changes": 54,
+      "changed_correctly": 54,
+      "deferred": 0,
+      "errors": 0,
+      "lost_timely": 0
+     }
+    },
+    {
+     "office": "either(access,reasons)+2",
+     "steps": [
+      {
+       "day": 11,
+       "bits": "0000",
+       "accepted": false,
+       "remaining": 33,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1000",
+       "accepted": false,
+       "remaining": 25,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0100",
+       "accepted": true,
+       "remaining": 6,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0010",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "0001",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "1111",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "0111",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "1011",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "1101",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 12,
+       "bits": "1111",
+       "accepted": false,
+       "remaining": 1,
+       "witnesses": 2
+      }
+     ],
+     "first": {
+      "access": {
+       "step": 2,
+       "pair": [
+        "0000",
+        "0100"
+       ]
+      },
+      "reasons": {
+       "step": 3,
+       "pair": [
+        "0000",
+        "0010"
+       ]
+      }
+     },
+     "survivors": [
+      "either(access,reasons)+2"
+     ],
+     "transfer": {
+      "cases": 486,
+      "timely": 81,
+      "required_changes": 90,
+      "changed_correctly": 90,
+      "deferred": 0,
+      "errors": 0,
+      "lost_timely": 0
+     }
+    },
+    {
+     "office": "either(access,reasons)+3",
+     "steps": [
+      {
+       "day": 11,
+       "bits": "0000",
+       "accepted": false,
+       "remaining": 33,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1000",
+       "accepted": false,
+       "remaining": 25,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0100",
+       "accepted": true,
+       "remaining": 6,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0010",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "0001",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "1111",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "0111",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "1011",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "1101",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 12,
+       "bits": "1111",
+       "accepted": true,
+       "remaining": 1,
+       "witnesses": 2
+      }
+     ],
+     "first": {
+      "access": {
+       "step": 2,
+       "pair": [
+        "0000",
+        "0100"
+       ]
+      },
+      "reasons": {
+       "step": 3,
+       "pair": [
+        "0000",
+        "0010"
+       ]
+      }
+     },
+     "survivors": [
+      "either(access,reasons)+3"
+     ],
+     "transfer": {
+      "cases": 486,
+      "timely": 81,
+      "required_changes": 162,
+      "changed_correctly": 162,
+      "deferred": 0,
+      "errors": 0,
+      "lost_timely": 0
+     }
+    },
+    {
+     "office": "both(access,reasons)+2",
+     "steps": [
+      {
+       "day": 11,
+       "bits": "0000",
+       "accepted": false,
+       "remaining": 33,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1000",
+       "accepted": false,
+       "remaining": 25,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0100",
+       "accepted": false,
+       "remaining": 19,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0010",
+       "accepted": false,
+       "remaining": 15,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0001",
+       "accepted": false,
+       "remaining": 13,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1111",
+       "accepted": true,
+       "remaining": 12,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0111",
+       "accepted": true,
+       "remaining": 6,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1011",
+       "accepted": false,
+       "remaining": 4,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "1101",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 12,
+       "bits": "1111",
+       "accepted": false,
+       "remaining": 1,
+       "witnesses": 2
+      }
+     ],
+     "first": {
+      "access": {
+       "step": 7,
+       "pair": [
+        "1111",
+        "1011"
+       ]
+      },
+      "reasons": {
+       "step": 8,
+       "pair": [
+        "1111",
+        "1101"
+       ]
+      }
+     },
+     "survivors": [
+      "both(access,reasons)+2"
+     ],
+     "transfer": {
+      "cases": 486,
+      "timely": 81,
+      "required_changes": 18,
+      "changed_correctly": 18,
+      "deferred": 0,
+      "errors": 0,
+      "lost_timely": 0
+     }
+    },
+    {
+     "office": "both(access,reasons)+3",
+     "steps": [
+      {
+       "day": 11,
+       "bits": "0000",
+       "accepted": false,
+       "remaining": 33,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1000",
+       "accepted": false,
+       "remaining": 25,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0100",
+       "accepted": false,
+       "remaining": 19,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0010",
+       "accepted": false,
+       "remaining": 15,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0001",
+       "accepted": false,
+       "remaining": 13,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1111",
+       "accepted": true,
+       "remaining": 12,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0111",
+       "accepted": true,
+       "remaining": 6,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1011",
+       "accepted": false,
+       "remaining": 4,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "1101",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 12,
+       "bits": "1111",
+       "accepted": true,
+       "remaining": 1,
+       "witnesses": 2
+      }
+     ],
+     "first": {
+      "access": {
+       "step": 7,
+       "pair": [
+        "1111",
+        "1011"
+       ]
+      },
+      "reasons": {
+       "step": 8,
+       "pair": [
+        "1111",
+        "1101"
+       ]
+      }
+     },
+     "survivors": [
+      "both(access,reasons)+3"
+     ],
+     "transfer": {
+      "cases": 486,
+      "timely": 81,
+      "required_changes": 54,
+      "changed_correctly": 54,
+      "deferred": 0,
+      "errors": 0,
+      "lost_timely": 0
+     }
+    },
+    {
+     "office": "either(access,translation)+2",
+     "steps": [
+      {
+       "day": 11,
+       "bits": "0000",
+       "accepted": false,
+       "remaining": 33,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1000",
+       "accepted": false,
+       "remaining": 25,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0100",
+       "accepted": true,
+       "remaining": 6,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0010",
+       "accepted": false,
+       "remaining": 4,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0001",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "1111",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "0111",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "1011",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "1101",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 12,
+       "bits": "1111",
+       "accepted": false,
+       "remaining": 1,
+       "witnesses": 2
+      }
+     ],
+     "first": {
+      "access": {
+       "step": 2,
+       "pair": [
+        "0000",
+        "0100"
+       ]
+      },
+      "translation": {
+       "step": 4,
+       "pair": [
+        "0000",
+        "0001"
+       ]
+      }
+     },
+     "survivors": [
+      "either(access,translation)+2"
+     ],
+     "transfer": {
+      "cases": 486,
+      "timely": 81,
+      "required_changes": 90,
+      "changed_correctly": 90,
+      "deferred": 0,
+      "errors": 0,
+      "lost_timely": 0
+     }
+    },
+    {
+     "office": "either(access,translation)+3",
+     "steps": [
+      {
+       "day": 11,
+       "bits": "0000",
+       "accepted": false,
+       "remaining": 33,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1000",
+       "accepted": false,
+       "remaining": 25,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0100",
+       "accepted": true,
+       "remaining": 6,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0010",
+       "accepted": false,
+       "remaining": 4,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0001",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "1111",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "0111",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "1011",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "1101",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 12,
+       "bits": "1111",
+       "accepted": true,
+       "remaining": 1,
+       "witnesses": 2
+      }
+     ],
+     "first": {
+      "access": {
+       "step": 2,
+       "pair": [
+        "0000",
+        "0100"
+       ]
+      },
+      "translation": {
+       "step": 4,
+       "pair": [
+        "0000",
+        "0001"
+       ]
+      }
+     },
+     "survivors": [
+      "either(access,translation)+3"
+     ],
+     "transfer": {
+      "cases": 486,
+      "timely": 81,
+      "required_changes": 162,
+      "changed_correctly": 162,
+      "deferred": 0,
+      "errors": 0,
+      "lost_timely": 0
+     }
+    },
+    {
+     "office": "both(access,translation)+2",
+     "steps": [
+      {
+       "day": 11,
+       "bits": "0000",
+       "accepted": false,
+       "remaining": 33,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1000",
+       "accepted": false,
+       "remaining": 25,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0100",
+       "accepted": false,
+       "remaining": 19,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0010",
+       "accepted": false,
+       "remaining": 15,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0001",
+       "accepted": false,
+       "remaining": 13,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1111",
+       "accepted": true,
+       "remaining": 12,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0111",
+       "accepted": true,
+       "remaining": 6,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1011",
+       "accepted": false,
+       "remaining": 4,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "1101",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 12,
+       "bits": "1111",
+       "accepted": false,
+       "remaining": 1,
+       "witnesses": 1
+      }
+     ],
+     "first": {
+      "access": {
+       "step": 7,
+       "pair": [
+        "1111",
+        "1011"
+       ]
+      }
+     },
+     "survivors": [
+      "both(access,translation)+2"
+     ],
+     "transfer": {
+      "cases": 486,
+      "timely": 81,
+      "required_changes": 18,
+      "changed_correctly": 18,
+      "deferred": 0,
+      "errors": 0,
+      "lost_timely": 0
+     }
+    },
+    {
+     "office": "both(access,translation)+3",
+     "steps": [
+      {
+       "day": 11,
+       "bits": "0000",
+       "accepted": false,
+       "remaining": 33,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1000",
+       "accepted": false,
+       "remaining": 25,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0100",
+       "accepted": false,
+       "remaining": 19,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0010",
+       "accepted": false,
+       "remaining": 15,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0001",
+       "accepted": false,
+       "remaining": 13,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1111",
+       "accepted": true,
+       "remaining": 12,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0111",
+       "accepted": true,
+       "remaining": 6,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1011",
+       "accepted": false,
+       "remaining": 4,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "1101",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 12,
+       "bits": "1111",
+       "accepted": true,
+       "remaining": 1,
+       "witnesses": 1
+      }
+     ],
+     "first": {
+      "access": {
+       "step": 7,
+       "pair": [
+        "1111",
+        "1011"
+       ]
+      }
+     },
+     "survivors": [
+      "both(access,translation)+3"
+     ],
+     "transfer": {
+      "cases": 486,
+      "timely": 81,
+      "required_changes": 54,
+      "changed_correctly": 54,
+      "deferred": 0,
+      "errors": 0,
+      "lost_timely": 0
+     }
+    },
+    {
+     "office": "either(reasons,translation)+2",
+     "steps": [
+      {
+       "day": 11,
+       "bits": "0000",
+       "accepted": false,
+       "remaining": 33,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1000",
+       "accepted": false,
+       "remaining": 25,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0100",
+       "accepted": false,
+       "remaining": 19,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0010",
+       "accepted": true,
+       "remaining": 4,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0001",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "1111",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "0111",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "1011",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "1101",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 12,
+       "bits": "1111",
+       "accepted": false,
+       "remaining": 1,
+       "witnesses": 2
+      }
+     ],
+     "first": {
+      "reasons": {
+       "step": 3,
+       "pair": [
+        "0000",
+        "0010"
+       ]
+      },
+      "translation": {
+       "step": 4,
+       "pair": [
+        "0000",
+        "0001"
+       ]
+      }
+     },
+     "survivors": [
+      "either(reasons,translation)+2"
+     ],
+     "transfer": {
+      "cases": 486,
+      "timely": 81,
+      "required_changes": 90,
+      "changed_correctly": 90,
+      "deferred": 0,
+      "errors": 0,
+      "lost_timely": 0
+     }
+    },
+    {
+     "office": "either(reasons,translation)+3",
+     "steps": [
+      {
+       "day": 11,
+       "bits": "0000",
+       "accepted": false,
+       "remaining": 33,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1000",
+       "accepted": false,
+       "remaining": 25,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0100",
+       "accepted": false,
+       "remaining": 19,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0010",
+       "accepted": true,
+       "remaining": 4,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0001",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "1111",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "0111",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "1011",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "1101",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 12,
+       "bits": "1111",
+       "accepted": true,
+       "remaining": 1,
+       "witnesses": 2
+      }
+     ],
+     "first": {
+      "reasons": {
+       "step": 3,
+       "pair": [
+        "0000",
+        "0010"
+       ]
+      },
+      "translation": {
+       "step": 4,
+       "pair": [
+        "0000",
+        "0001"
+       ]
+      }
+     },
+     "survivors": [
+      "either(reasons,translation)+3"
+     ],
+     "transfer": {
+      "cases": 486,
+      "timely": 81,
+      "required_changes": 162,
+      "changed_correctly": 162,
+      "deferred": 0,
+      "errors": 0,
+      "lost_timely": 0
+     }
+    },
+    {
+     "office": "both(reasons,translation)+2",
+     "steps": [
+      {
+       "day": 11,
+       "bits": "0000",
+       "accepted": false,
+       "remaining": 33,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1000",
+       "accepted": false,
+       "remaining": 25,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0100",
+       "accepted": false,
+       "remaining": 19,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0010",
+       "accepted": false,
+       "remaining": 15,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0001",
+       "accepted": false,
+       "remaining": 13,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1111",
+       "accepted": true,
+       "remaining": 12,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0111",
+       "accepted": true,
+       "remaining": 6,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1011",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1101",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 12,
+       "bits": "1111",
+       "accepted": false,
+       "remaining": 1,
+       "witnesses": 1
+      }
+     ],
+     "first": {
+      "reasons": {
+       "step": 8,
+       "pair": [
+        "1111",
+        "1101"
+       ]
+      }
+     },
+     "survivors": [
+      "both(reasons,translation)+2"
+     ],
+     "transfer": {
+      "cases": 486,
+      "timely": 81,
+      "required_changes": 18,
+      "changed_correctly": 18,
+      "deferred": 0,
+      "errors": 0,
+      "lost_timely": 0
+     }
+    },
+    {
+     "office": "both(reasons,translation)+3",
+     "steps": [
+      {
+       "day": 11,
+       "bits": "0000",
+       "accepted": false,
+       "remaining": 33,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1000",
+       "accepted": false,
+       "remaining": 25,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0100",
+       "accepted": false,
+       "remaining": 19,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0010",
+       "accepted": false,
+       "remaining": 15,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0001",
+       "accepted": false,
+       "remaining": 13,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1111",
+       "accepted": true,
+       "remaining": 12,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0111",
+       "accepted": true,
+       "remaining": 6,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1011",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1101",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 12,
+       "bits": "1111",
+       "accepted": true,
+       "remaining": 1,
+       "witnesses": 1
+      }
+     ],
+     "first": {
+      "reasons": {
+       "step": 8,
+       "pair": [
+        "1111",
+        "1101"
+       ]
+      }
+     },
+     "survivors": [
+      "both(reasons,translation)+3"
+     ],
+     "transfer": {
+      "cases": 486,
+      "timely": 81,
+      "required_changes": 54,
+      "changed_correctly": 54,
+      "deferred": 0,
+      "errors": 0,
+      "lost_timely": 0
+     }
+    }
+   ]
+  },
+  "static": {
+   "curve": [
+    {
+     "budget": 0,
+     "witnesses": 0,
+     "identified": 0,
+     "remaining": 1089
+    },
+    {
+     "budget": 1,
+     "witnesses": 0,
+     "identified": 0,
+     "remaining": 545
+    },
+    {
+     "budget": 2,
+     "witnesses": 0,
+     "identified": 0,
+     "remaining": 273
+    },
+    {
+     "budget": 3,
+     "witnesses": 0,
+     "identified": 0,
+     "remaining": 157
+    },
+    {
+     "budget": 4,
+     "witnesses": 0,
+     "identified": 0,
+     "remaining": 89
+    },
+    {
+     "budget": 5,
+     "witnesses": 0,
+     "identified": 0,
+     "remaining": 69
+    },
+    {
+     "budget": 6,
+     "witnesses": 0,
+     "identified": 1,
+     "remaining": 65
+    },
+    {
+     "budget": 7,
+     "witnesses": 32,
+     "identified": 1,
+     "remaining": 65
+    },
+    {
+     "budget": 8,
+     "witnesses": 44,
+     "identified": 1,
+     "remaining": 65
+    },
+    {
+     "budget": 9,
+     "witnesses": 44,
+     "identified": 33,
+     "remaining": 33
+    }
+   ],
+   "before_boundary": {
+    "cases": 16038,
+    "timely": 2673,
+    "required_changes": 2592,
+    "changed_correctly": 1728,
+    "deferred": 1728,
+    "errors": 0,
+    "lost_timely": 0
+   },
+   "transfer": {
+    "cases": 16038,
+    "timely": 2673,
+    "required_changes": 2592,
+    "changed_correctly": 2592,
+    "deferred": 0,
+    "errors": 0,
+    "lost_timely": 0
+   },
+   "runs": [
+    {
+     "office": "deadline only",
+     "steps": [
+      {
+       "day": 11,
+       "bits": "0000",
+       "accepted": false,
+       "remaining": 33,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0011",
+       "accepted": false,
+       "remaining": 17,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1100",
+       "accepted": false,
+       "remaining": 9,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0101",
+       "accepted": false,
+       "remaining": 7,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1010",
+       "accepted": false,
+       "remaining": 5,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0110",
+       "accepted": false,
+       "remaining": 3,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1001",
+       "accepted": false,
+       "remaining": 1,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0001",
+       "accepted": false,
+       "remaining": 1,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0010",
+       "accepted": false,
+       "remaining": 1,
+       "witnesses": 0
+      },
+      {
+       "day": 12,
+       "bits": "1111",
+       "accepted": false,
+       "remaining": 1,
+       "witnesses": 0
+      }
+     ],
+     "first": {},
+     "survivors": [
+      "deadline only"
+     ],
+     "transfer": {
+      "cases": 486,
+      "timely": 81,
+      "required_changes": 0,
+      "changed_correctly": 0,
+      "deferred": 0,
+      "errors": 0,
+      "lost_timely": 0
+     }
+    },
+    {
+     "office": "single(delivery)+2",
+     "steps": [
+      {
+       "day": 11,
+       "bits": "0000",
+       "accepted": false,
+       "remaining": 33,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0011",
+       "accepted": false,
+       "remaining": 17,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1100",
+       "accepted": true,
+       "remaining": 8,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0101",
+       "accepted": false,
+       "remaining": 4,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1010",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0110",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1001",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0001",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0010",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 12,
+       "bits": "1111",
+       "accepted": false,
+       "remaining": 1,
+       "witnesses": 1
+      }
+     ],
+     "first": {
+      "delivery": {
+       "step": 7,
+       "pair": [
+        "1001",
+        "0001"
+       ]
+      }
+     },
+     "survivors": [
+      "single(delivery)+2"
+     ],
+     "transfer": {
+      "cases": 486,
+      "timely": 81,
+      "required_changes": 54,
+      "changed_correctly": 54,
+      "deferred": 0,
+      "errors": 0,
+      "lost_timely": 0
+     }
+    },
+    {
+     "office": "single(delivery)+3",
+     "steps": [
+      {
+       "day": 11,
+       "bits": "0000",
+       "accepted": false,
+       "remaining": 33,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0011",
+       "accepted": false,
+       "remaining": 17,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1100",
+       "accepted": true,
+       "remaining": 8,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0101",
+       "accepted": false,
+       "remaining": 4,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1010",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0110",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1001",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0001",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0010",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 12,
+       "bits": "1111",
+       "accepted": true,
+       "remaining": 1,
+       "witnesses": 1
+      }
+     ],
+     "first": {
+      "delivery": {
+       "step": 7,
+       "pair": [
+        "1001",
+        "0001"
+       ]
+      }
+     },
+     "survivors": [
+      "single(delivery)+3"
+     ],
+     "transfer": {
+      "cases": 486,
+      "timely": 81,
+      "required_changes": 108,
+      "changed_correctly": 108,
+      "deferred": 0,
+      "errors": 0,
+      "lost_timely": 0
+     }
+    },
+    {
+     "office": "single(access)+2",
+     "steps": [
+      {
+       "day": 11,
+       "bits": "0000",
+       "accepted": false,
+       "remaining": 33,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0011",
+       "accepted": false,
+       "remaining": 17,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1100",
+       "accepted": true,
+       "remaining": 8,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0101",
+       "accepted": true,
+       "remaining": 4,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1010",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0110",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1001",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0001",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0010",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 12,
+       "bits": "1111",
+       "accepted": false,
+       "remaining": 1,
+       "witnesses": 1
+      }
+     ],
+     "first": {
+      "access": {
+       "step": 7,
+       "pair": [
+        "0101",
+        "0001"
+       ]
+      }
+     },
+     "survivors": [
+      "single(access)+2"
+     ],
+     "transfer": {
+      "cases": 486,
+      "timely": 81,
+      "required_changes": 54,
+      "changed_correctly": 54,
+      "deferred": 0,
+      "errors": 0,
+      "lost_timely": 0
+     }
+    },
+    {
+     "office": "single(access)+3",
+     "steps": [
+      {
+       "day": 11,
+       "bits": "0000",
+       "accepted": false,
+       "remaining": 33,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0011",
+       "accepted": false,
+       "remaining": 17,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1100",
+       "accepted": true,
+       "remaining": 8,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0101",
+       "accepted": true,
+       "remaining": 4,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1010",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0110",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1001",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0001",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0010",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 12,
+       "bits": "1111",
+       "accepted": true,
+       "remaining": 1,
+       "witnesses": 1
+      }
+     ],
+     "first": {
+      "access": {
+       "step": 7,
+       "pair": [
+        "0101",
+        "0001"
+       ]
+      }
+     },
+     "survivors": [
+      "single(access)+3"
+     ],
+     "transfer": {
+      "cases": 486,
+      "timely": 81,
+      "required_changes": 108,
+      "changed_correctly": 108,
+      "deferred": 0,
+      "errors": 0,
+      "lost_timely": 0
+     }
+    },
+    {
+     "office": "single(reasons)+2",
+     "steps": [
+      {
+       "day": 11,
+       "bits": "0000",
+       "accepted": false,
+       "remaining": 33,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0011",
+       "accepted": true,
+       "remaining": 16,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1100",
+       "accepted": false,
+       "remaining": 8,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0101",
+       "accepted": false,
+       "remaining": 4,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1010",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0110",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1001",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0001",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0010",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 12,
+       "bits": "1111",
+       "accepted": false,
+       "remaining": 1,
+       "witnesses": 1
+      }
+     ],
+     "first": {
+      "reasons": {
+       "step": 7,
+       "pair": [
+        "0011",
+        "0001"
+       ]
+      }
+     },
+     "survivors": [
+      "single(reasons)+2"
+     ],
+     "transfer": {
+      "cases": 486,
+      "timely": 81,
+      "required_changes": 54,
+      "changed_correctly": 54,
+      "deferred": 0,
+      "errors": 0,
+      "lost_timely": 0
+     }
+    },
+    {
+     "office": "single(reasons)+3",
+     "steps": [
+      {
+       "day": 11,
+       "bits": "0000",
+       "accepted": false,
+       "remaining": 33,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0011",
+       "accepted": true,
+       "remaining": 16,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1100",
+       "accepted": false,
+       "remaining": 8,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0101",
+       "accepted": false,
+       "remaining": 4,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1010",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0110",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1001",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0001",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0010",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 12,
+       "bits": "1111",
+       "accepted": true,
+       "remaining": 1,
+       "witnesses": 1
+      }
+     ],
+     "first": {
+      "reasons": {
+       "step": 7,
+       "pair": [
+        "0011",
+        "0001"
+       ]
+      }
+     },
+     "survivors": [
+      "single(reasons)+3"
+     ],
+     "transfer": {
+      "cases": 486,
+      "timely": 81,
+      "required_changes": 108,
+      "changed_correctly": 108,
+      "deferred": 0,
+      "errors": 0,
+      "lost_timely": 0
+     }
+    },
+    {
+     "office": "single(translation)+2",
+     "steps": [
+      {
+       "day": 11,
+       "bits": "0000",
+       "accepted": false,
+       "remaining": 33,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0011",
+       "accepted": true,
+       "remaining": 16,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1100",
+       "accepted": false,
+       "remaining": 8,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0101",
+       "accepted": true,
+       "remaining": 4,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1010",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0110",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1001",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0001",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0010",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 12,
+       "bits": "1111",
+       "accepted": false,
+       "remaining": 1,
+       "witnesses": 1
+      }
+     ],
+     "first": {
+      "translation": {
+       "step": 7,
+       "pair": [
+        "0000",
+        "0001"
+       ]
+      }
+     },
+     "survivors": [
+      "single(translation)+2"
+     ],
+     "transfer": {
+      "cases": 486,
+      "timely": 81,
+      "required_changes": 54,
+      "changed_correctly": 54,
+      "deferred": 0,
+      "errors": 0,
+      "lost_timely": 0
+     }
+    },
+    {
+     "office": "single(translation)+3",
+     "steps": [
+      {
+       "day": 11,
+       "bits": "0000",
+       "accepted": false,
+       "remaining": 33,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0011",
+       "accepted": true,
+       "remaining": 16,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1100",
+       "accepted": false,
+       "remaining": 8,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0101",
+       "accepted": true,
+       "remaining": 4,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1010",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0110",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1001",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0001",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0010",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 12,
+       "bits": "1111",
+       "accepted": true,
+       "remaining": 1,
+       "witnesses": 1
+      }
+     ],
+     "first": {
+      "translation": {
+       "step": 7,
+       "pair": [
+        "0000",
+        "0001"
+       ]
+      }
+     },
+     "survivors": [
+      "single(translation)+3"
+     ],
+     "transfer": {
+      "cases": 486,
+      "timely": 81,
+      "required_changes": 108,
+      "changed_correctly": 108,
+      "deferred": 0,
+      "errors": 0,
+      "lost_timely": 0
+     }
+    },
+    {
+     "office": "either(delivery,access)+2",
+     "steps": [
+      {
+       "day": 11,
+       "bits": "0000",
+       "accepted": false,
+       "remaining": 33,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0011",
+       "accepted": false,
+       "remaining": 17,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1100",
+       "accepted": true,
+       "remaining": 8,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0101",
+       "accepted": true,
+       "remaining": 4,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1010",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0110",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1001",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0001",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "0010",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 12,
+       "bits": "1111",
+       "accepted": false,
+       "remaining": 1,
+       "witnesses": 2
+      }
+     ],
+     "first": {
+      "access": {
+       "step": 7,
+       "pair": [
+        "0101",
+        "0001"
+       ]
+      },
+      "delivery": {
+       "step": 7,
+       "pair": [
+        "1001",
+        "0001"
+       ]
+      }
+     },
+     "survivors": [
+      "either(delivery,access)+2"
+     ],
+     "transfer": {
+      "cases": 486,
+      "timely": 81,
+      "required_changes": 90,
+      "changed_correctly": 90,
+      "deferred": 0,
+      "errors": 0,
+      "lost_timely": 0
+     }
+    },
+    {
+     "office": "either(delivery,access)+3",
+     "steps": [
+      {
+       "day": 11,
+       "bits": "0000",
+       "accepted": false,
+       "remaining": 33,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0011",
+       "accepted": false,
+       "remaining": 17,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1100",
+       "accepted": true,
+       "remaining": 8,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0101",
+       "accepted": true,
+       "remaining": 4,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1010",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0110",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1001",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0001",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "0010",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 12,
+       "bits": "1111",
+       "accepted": true,
+       "remaining": 1,
+       "witnesses": 2
+      }
+     ],
+     "first": {
+      "access": {
+       "step": 7,
+       "pair": [
+        "0101",
+        "0001"
+       ]
+      },
+      "delivery": {
+       "step": 7,
+       "pair": [
+        "1001",
+        "0001"
+       ]
+      }
+     },
+     "survivors": [
+      "either(delivery,access)+3"
+     ],
+     "transfer": {
+      "cases": 486,
+      "timely": 81,
+      "required_changes": 162,
+      "changed_correctly": 162,
+      "deferred": 0,
+      "errors": 0,
+      "lost_timely": 0
+     }
+    },
+    {
+     "office": "both(delivery,access)+2",
+     "steps": [
+      {
+       "day": 11,
+       "bits": "0000",
+       "accepted": false,
+       "remaining": 33,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0011",
+       "accepted": false,
+       "remaining": 17,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1100",
+       "accepted": true,
+       "remaining": 8,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0101",
+       "accepted": false,
+       "remaining": 4,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1010",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0110",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1001",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0001",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0010",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 0
+      },
+      {
+       "day": 12,
+       "bits": "1111",
+       "accepted": false,
+       "remaining": 1,
+       "witnesses": 0
+      }
+     ],
+     "first": {},
+     "survivors": [
+      "both(delivery,access)+2"
+     ],
+     "transfer": {
+      "cases": 486,
+      "timely": 81,
+      "required_changes": 18,
+      "changed_correctly": 18,
+      "deferred": 0,
+      "errors": 0,
+      "lost_timely": 0
+     }
+    },
+    {
+     "office": "both(delivery,access)+3",
+     "steps": [
+      {
+       "day": 11,
+       "bits": "0000",
+       "accepted": false,
+       "remaining": 33,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0011",
+       "accepted": false,
+       "remaining": 17,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1100",
+       "accepted": true,
+       "remaining": 8,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0101",
+       "accepted": false,
+       "remaining": 4,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1010",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0110",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1001",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0001",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0010",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 0
+      },
+      {
+       "day": 12,
+       "bits": "1111",
+       "accepted": true,
+       "remaining": 1,
+       "witnesses": 0
+      }
+     ],
+     "first": {},
+     "survivors": [
+      "both(delivery,access)+3"
+     ],
+     "transfer": {
+      "cases": 486,
+      "timely": 81,
+      "required_changes": 54,
+      "changed_correctly": 54,
+      "deferred": 0,
+      "errors": 0,
+      "lost_timely": 0
+     }
+    },
+    {
+     "office": "either(delivery,reasons)+2",
+     "steps": [
+      {
+       "day": 11,
+       "bits": "0000",
+       "accepted": false,
+       "remaining": 33,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0011",
+       "accepted": true,
+       "remaining": 16,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1100",
+       "accepted": true,
+       "remaining": 8,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0101",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1010",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0110",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1001",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0001",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "0010",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 12,
+       "bits": "1111",
+       "accepted": false,
+       "remaining": 1,
+       "witnesses": 2
+      }
+     ],
+     "first": {
+      "reasons": {
+       "step": 7,
+       "pair": [
+        "0011",
+        "0001"
+       ]
+      },
+      "delivery": {
+       "step": 7,
+       "pair": [
+        "1001",
+        "0001"
+       ]
+      }
+     },
+     "survivors": [
+      "either(delivery,reasons)+2"
+     ],
+     "transfer": {
+      "cases": 486,
+      "timely": 81,
+      "required_changes": 90,
+      "changed_correctly": 90,
+      "deferred": 0,
+      "errors": 0,
+      "lost_timely": 0
+     }
+    },
+    {
+     "office": "either(delivery,reasons)+3",
+     "steps": [
+      {
+       "day": 11,
+       "bits": "0000",
+       "accepted": false,
+       "remaining": 33,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0011",
+       "accepted": true,
+       "remaining": 16,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1100",
+       "accepted": true,
+       "remaining": 8,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0101",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1010",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0110",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1001",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0001",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "0010",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 12,
+       "bits": "1111",
+       "accepted": true,
+       "remaining": 1,
+       "witnesses": 2
+      }
+     ],
+     "first": {
+      "reasons": {
+       "step": 7,
+       "pair": [
+        "0011",
+        "0001"
+       ]
+      },
+      "delivery": {
+       "step": 7,
+       "pair": [
+        "1001",
+        "0001"
+       ]
+      }
+     },
+     "survivors": [
+      "either(delivery,reasons)+3"
+     ],
+     "transfer": {
+      "cases": 486,
+      "timely": 81,
+      "required_changes": 162,
+      "changed_correctly": 162,
+      "deferred": 0,
+      "errors": 0,
+      "lost_timely": 0
+     }
+    },
+    {
+     "office": "both(delivery,reasons)+2",
+     "steps": [
+      {
+       "day": 11,
+       "bits": "0000",
+       "accepted": false,
+       "remaining": 33,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0011",
+       "accepted": false,
+       "remaining": 17,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1100",
+       "accepted": false,
+       "remaining": 9,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0101",
+       "accepted": false,
+       "remaining": 7,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1010",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0110",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1001",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0001",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0010",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 12,
+       "bits": "1111",
+       "accepted": false,
+       "remaining": 1,
+       "witnesses": 1
+      }
+     ],
+     "first": {
+      "delivery": {
+       "step": 8,
+       "pair": [
+        "1010",
+        "0010"
+       ]
+      }
+     },
+     "survivors": [
+      "both(delivery,reasons)+2"
+     ],
+     "transfer": {
+      "cases": 486,
+      "timely": 81,
+      "required_changes": 18,
+      "changed_correctly": 18,
+      "deferred": 0,
+      "errors": 0,
+      "lost_timely": 0
+     }
+    },
+    {
+     "office": "both(delivery,reasons)+3",
+     "steps": [
+      {
+       "day": 11,
+       "bits": "0000",
+       "accepted": false,
+       "remaining": 33,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0011",
+       "accepted": false,
+       "remaining": 17,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1100",
+       "accepted": false,
+       "remaining": 9,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0101",
+       "accepted": false,
+       "remaining": 7,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1010",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0110",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1001",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0001",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0010",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 12,
+       "bits": "1111",
+       "accepted": true,
+       "remaining": 1,
+       "witnesses": 1
+      }
+     ],
+     "first": {
+      "delivery": {
+       "step": 8,
+       "pair": [
+        "1010",
+        "0010"
+       ]
+      }
+     },
+     "survivors": [
+      "both(delivery,reasons)+3"
+     ],
+     "transfer": {
+      "cases": 486,
+      "timely": 81,
+      "required_changes": 54,
+      "changed_correctly": 54,
+      "deferred": 0,
+      "errors": 0,
+      "lost_timely": 0
+     }
+    },
+    {
+     "office": "either(delivery,translation)+2",
+     "steps": [
+      {
+       "day": 11,
+       "bits": "0000",
+       "accepted": false,
+       "remaining": 33,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0011",
+       "accepted": true,
+       "remaining": 16,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1100",
+       "accepted": true,
+       "remaining": 8,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0101",
+       "accepted": true,
+       "remaining": 6,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1010",
+       "accepted": true,
+       "remaining": 4,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0110",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1001",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0001",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0010",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 12,
+       "bits": "1111",
+       "accepted": false,
+       "remaining": 1,
+       "witnesses": 2
+      }
+     ],
+     "first": {
+      "translation": {
+       "step": 7,
+       "pair": [
+        "0000",
+        "0001"
+       ]
+      },
+      "delivery": {
+       "step": 8,
+       "pair": [
+        "1010",
+        "0010"
+       ]
+      }
+     },
+     "survivors": [
+      "either(delivery,translation)+2"
+     ],
+     "transfer": {
+      "cases": 486,
+      "timely": 81,
+      "required_changes": 90,
+      "changed_correctly": 90,
+      "deferred": 0,
+      "errors": 0,
+      "lost_timely": 0
+     }
+    },
+    {
+     "office": "either(delivery,translation)+3",
+     "steps": [
+      {
+       "day": 11,
+       "bits": "0000",
+       "accepted": false,
+       "remaining": 33,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0011",
+       "accepted": true,
+       "remaining": 16,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1100",
+       "accepted": true,
+       "remaining": 8,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0101",
+       "accepted": true,
+       "remaining": 6,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1010",
+       "accepted": true,
+       "remaining": 4,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0110",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1001",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0001",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0010",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 12,
+       "bits": "1111",
+       "accepted": true,
+       "remaining": 1,
+       "witnesses": 2
+      }
+     ],
+     "first": {
+      "translation": {
+       "step": 7,
+       "pair": [
+        "0000",
+        "0001"
+       ]
+      },
+      "delivery": {
+       "step": 8,
+       "pair": [
+        "1010",
+        "0010"
+       ]
+      }
+     },
+     "survivors": [
+      "either(delivery,translation)+3"
+     ],
+     "transfer": {
+      "cases": 486,
+      "timely": 81,
+      "required_changes": 162,
+      "changed_correctly": 162,
+      "deferred": 0,
+      "errors": 0,
+      "lost_timely": 0
+     }
+    },
+    {
+     "office": "both(delivery,translation)+2",
+     "steps": [
+      {
+       "day": 11,
+       "bits": "0000",
+       "accepted": false,
+       "remaining": 33,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0011",
+       "accepted": false,
+       "remaining": 17,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1100",
+       "accepted": false,
+       "remaining": 9,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0101",
+       "accepted": false,
+       "remaining": 7,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1010",
+       "accepted": false,
+       "remaining": 5,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0110",
+       "accepted": false,
+       "remaining": 3,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1001",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0001",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0010",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 12,
+       "bits": "1111",
+       "accepted": false,
+       "remaining": 1,
+       "witnesses": 1
+      }
+     ],
+     "first": {
+      "delivery": {
+       "step": 7,
+       "pair": [
+        "1001",
+        "0001"
+       ]
+      }
+     },
+     "survivors": [
+      "both(delivery,translation)+2"
+     ],
+     "transfer": {
+      "cases": 486,
+      "timely": 81,
+      "required_changes": 18,
+      "changed_correctly": 18,
+      "deferred": 0,
+      "errors": 0,
+      "lost_timely": 0
+     }
+    },
+    {
+     "office": "both(delivery,translation)+3",
+     "steps": [
+      {
+       "day": 11,
+       "bits": "0000",
+       "accepted": false,
+       "remaining": 33,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0011",
+       "accepted": false,
+       "remaining": 17,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1100",
+       "accepted": false,
+       "remaining": 9,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0101",
+       "accepted": false,
+       "remaining": 7,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1010",
+       "accepted": false,
+       "remaining": 5,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0110",
+       "accepted": false,
+       "remaining": 3,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1001",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0001",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0010",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 12,
+       "bits": "1111",
+       "accepted": true,
+       "remaining": 1,
+       "witnesses": 1
+      }
+     ],
+     "first": {
+      "delivery": {
+       "step": 7,
+       "pair": [
+        "1001",
+        "0001"
+       ]
+      }
+     },
+     "survivors": [
+      "both(delivery,translation)+3"
+     ],
+     "transfer": {
+      "cases": 486,
+      "timely": 81,
+      "required_changes": 54,
+      "changed_correctly": 54,
+      "deferred": 0,
+      "errors": 0,
+      "lost_timely": 0
+     }
+    },
+    {
+     "office": "either(access,reasons)+2",
+     "steps": [
+      {
+       "day": 11,
+       "bits": "0000",
+       "accepted": false,
+       "remaining": 33,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0011",
+       "accepted": true,
+       "remaining": 16,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1100",
+       "accepted": true,
+       "remaining": 8,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0101",
+       "accepted": true,
+       "remaining": 6,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1010",
+       "accepted": true,
+       "remaining": 4,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0110",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1001",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0001",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "0010",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 12,
+       "bits": "1111",
+       "accepted": false,
+       "remaining": 1,
+       "witnesses": 2
+      }
+     ],
+     "first": {
+      "reasons": {
+       "step": 7,
+       "pair": [
+        "0011",
+        "0001"
+       ]
+      },
+      "access": {
+       "step": 7,
+       "pair": [
+        "0101",
+        "0001"
+       ]
+      }
+     },
+     "survivors": [
+      "either(access,reasons)+2"
+     ],
+     "transfer": {
+      "cases": 486,
+      "timely": 81,
+      "required_changes": 90,
+      "changed_correctly": 90,
+      "deferred": 0,
+      "errors": 0,
+      "lost_timely": 0
+     }
+    },
+    {
+     "office": "either(access,reasons)+3",
+     "steps": [
+      {
+       "day": 11,
+       "bits": "0000",
+       "accepted": false,
+       "remaining": 33,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0011",
+       "accepted": true,
+       "remaining": 16,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1100",
+       "accepted": true,
+       "remaining": 8,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0101",
+       "accepted": true,
+       "remaining": 6,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1010",
+       "accepted": true,
+       "remaining": 4,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0110",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1001",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0001",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "0010",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 12,
+       "bits": "1111",
+       "accepted": true,
+       "remaining": 1,
+       "witnesses": 2
+      }
+     ],
+     "first": {
+      "reasons": {
+       "step": 7,
+       "pair": [
+        "0011",
+        "0001"
+       ]
+      },
+      "access": {
+       "step": 7,
+       "pair": [
+        "0101",
+        "0001"
+       ]
+      }
+     },
+     "survivors": [
+      "either(access,reasons)+3"
+     ],
+     "transfer": {
+      "cases": 486,
+      "timely": 81,
+      "required_changes": 162,
+      "changed_correctly": 162,
+      "deferred": 0,
+      "errors": 0,
+      "lost_timely": 0
+     }
+    },
+    {
+     "office": "both(access,reasons)+2",
+     "steps": [
+      {
+       "day": 11,
+       "bits": "0000",
+       "accepted": false,
+       "remaining": 33,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0011",
+       "accepted": false,
+       "remaining": 17,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1100",
+       "accepted": false,
+       "remaining": 9,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0101",
+       "accepted": false,
+       "remaining": 7,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1010",
+       "accepted": false,
+       "remaining": 5,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0110",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1001",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0001",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0010",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 12,
+       "bits": "1111",
+       "accepted": false,
+       "remaining": 1,
+       "witnesses": 1
+      }
+     ],
+     "first": {
+      "access": {
+       "step": 8,
+       "pair": [
+        "0110",
+        "0010"
+       ]
+      }
+     },
+     "survivors": [
+      "both(access,reasons)+2"
+     ],
+     "transfer": {
+      "cases": 486,
+      "timely": 81,
+      "required_changes": 18,
+      "changed_correctly": 18,
+      "deferred": 0,
+      "errors": 0,
+      "lost_timely": 0
+     }
+    },
+    {
+     "office": "both(access,reasons)+3",
+     "steps": [
+      {
+       "day": 11,
+       "bits": "0000",
+       "accepted": false,
+       "remaining": 33,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0011",
+       "accepted": false,
+       "remaining": 17,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1100",
+       "accepted": false,
+       "remaining": 9,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0101",
+       "accepted": false,
+       "remaining": 7,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1010",
+       "accepted": false,
+       "remaining": 5,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0110",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1001",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0001",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0010",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 12,
+       "bits": "1111",
+       "accepted": true,
+       "remaining": 1,
+       "witnesses": 1
+      }
+     ],
+     "first": {
+      "access": {
+       "step": 8,
+       "pair": [
+        "0110",
+        "0010"
+       ]
+      }
+     },
+     "survivors": [
+      "both(access,reasons)+3"
+     ],
+     "transfer": {
+      "cases": 486,
+      "timely": 81,
+      "required_changes": 54,
+      "changed_correctly": 54,
+      "deferred": 0,
+      "errors": 0,
+      "lost_timely": 0
+     }
+    },
+    {
+     "office": "either(access,translation)+2",
+     "steps": [
+      {
+       "day": 11,
+       "bits": "0000",
+       "accepted": false,
+       "remaining": 33,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0011",
+       "accepted": true,
+       "remaining": 16,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1100",
+       "accepted": true,
+       "remaining": 8,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0101",
+       "accepted": true,
+       "remaining": 6,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1010",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0110",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1001",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0001",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0010",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 12,
+       "bits": "1111",
+       "accepted": false,
+       "remaining": 1,
+       "witnesses": 2
+      }
+     ],
+     "first": {
+      "translation": {
+       "step": 7,
+       "pair": [
+        "0000",
+        "0001"
+       ]
+      },
+      "access": {
+       "step": 8,
+       "pair": [
+        "0110",
+        "0010"
+       ]
+      }
+     },
+     "survivors": [
+      "either(access,translation)+2"
+     ],
+     "transfer": {
+      "cases": 486,
+      "timely": 81,
+      "required_changes": 90,
+      "changed_correctly": 90,
+      "deferred": 0,
+      "errors": 0,
+      "lost_timely": 0
+     }
+    },
+    {
+     "office": "either(access,translation)+3",
+     "steps": [
+      {
+       "day": 11,
+       "bits": "0000",
+       "accepted": false,
+       "remaining": 33,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0011",
+       "accepted": true,
+       "remaining": 16,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1100",
+       "accepted": true,
+       "remaining": 8,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0101",
+       "accepted": true,
+       "remaining": 6,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1010",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0110",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1001",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0001",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0010",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 12,
+       "bits": "1111",
+       "accepted": true,
+       "remaining": 1,
+       "witnesses": 2
+      }
+     ],
+     "first": {
+      "translation": {
+       "step": 7,
+       "pair": [
+        "0000",
+        "0001"
+       ]
+      },
+      "access": {
+       "step": 8,
+       "pair": [
+        "0110",
+        "0010"
+       ]
+      }
+     },
+     "survivors": [
+      "either(access,translation)+3"
+     ],
+     "transfer": {
+      "cases": 486,
+      "timely": 81,
+      "required_changes": 162,
+      "changed_correctly": 162,
+      "deferred": 0,
+      "errors": 0,
+      "lost_timely": 0
+     }
+    },
+    {
+     "office": "both(access,translation)+2",
+     "steps": [
+      {
+       "day": 11,
+       "bits": "0000",
+       "accepted": false,
+       "remaining": 33,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0011",
+       "accepted": false,
+       "remaining": 17,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1100",
+       "accepted": false,
+       "remaining": 9,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0101",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1010",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0110",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1001",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0001",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0010",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 12,
+       "bits": "1111",
+       "accepted": false,
+       "remaining": 1,
+       "witnesses": 1
+      }
+     ],
+     "first": {
+      "access": {
+       "step": 7,
+       "pair": [
+        "0101",
+        "0001"
+       ]
+      }
+     },
+     "survivors": [
+      "both(access,translation)+2"
+     ],
+     "transfer": {
+      "cases": 486,
+      "timely": 81,
+      "required_changes": 18,
+      "changed_correctly": 18,
+      "deferred": 0,
+      "errors": 0,
+      "lost_timely": 0
+     }
+    },
+    {
+     "office": "both(access,translation)+3",
+     "steps": [
+      {
+       "day": 11,
+       "bits": "0000",
+       "accepted": false,
+       "remaining": 33,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0011",
+       "accepted": false,
+       "remaining": 17,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1100",
+       "accepted": false,
+       "remaining": 9,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0101",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1010",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0110",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1001",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0001",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0010",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 12,
+       "bits": "1111",
+       "accepted": true,
+       "remaining": 1,
+       "witnesses": 1
+      }
+     ],
+     "first": {
+      "access": {
+       "step": 7,
+       "pair": [
+        "0101",
+        "0001"
+       ]
+      }
+     },
+     "survivors": [
+      "both(access,translation)+3"
+     ],
+     "transfer": {
+      "cases": 486,
+      "timely": 81,
+      "required_changes": 54,
+      "changed_correctly": 54,
+      "deferred": 0,
+      "errors": 0,
+      "lost_timely": 0
+     }
+    },
+    {
+     "office": "either(reasons,translation)+2",
+     "steps": [
+      {
+       "day": 11,
+       "bits": "0000",
+       "accepted": false,
+       "remaining": 33,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0011",
+       "accepted": true,
+       "remaining": 16,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1100",
+       "accepted": false,
+       "remaining": 8,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0101",
+       "accepted": true,
+       "remaining": 4,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1010",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0110",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1001",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0001",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0010",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 12,
+       "bits": "1111",
+       "accepted": false,
+       "remaining": 1,
+       "witnesses": 2
+      }
+     ],
+     "first": {
+      "translation": {
+       "step": 7,
+       "pair": [
+        "0000",
+        "0001"
+       ]
+      },
+      "reasons": {
+       "step": 8,
+       "pair": [
+        "0000",
+        "0010"
+       ]
+      }
+     },
+     "survivors": [
+      "either(reasons,translation)+2"
+     ],
+     "transfer": {
+      "cases": 486,
+      "timely": 81,
+      "required_changes": 90,
+      "changed_correctly": 90,
+      "deferred": 0,
+      "errors": 0,
+      "lost_timely": 0
+     }
+    },
+    {
+     "office": "either(reasons,translation)+3",
+     "steps": [
+      {
+       "day": 11,
+       "bits": "0000",
+       "accepted": false,
+       "remaining": 33,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0011",
+       "accepted": true,
+       "remaining": 16,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1100",
+       "accepted": false,
+       "remaining": 8,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0101",
+       "accepted": true,
+       "remaining": 4,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1010",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0110",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1001",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0001",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0010",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 12,
+       "bits": "1111",
+       "accepted": true,
+       "remaining": 1,
+       "witnesses": 2
+      }
+     ],
+     "first": {
+      "translation": {
+       "step": 7,
+       "pair": [
+        "0000",
+        "0001"
+       ]
+      },
+      "reasons": {
+       "step": 8,
+       "pair": [
+        "0000",
+        "0010"
+       ]
+      }
+     },
+     "survivors": [
+      "either(reasons,translation)+3"
+     ],
+     "transfer": {
+      "cases": 486,
+      "timely": 81,
+      "required_changes": 162,
+      "changed_correctly": 162,
+      "deferred": 0,
+      "errors": 0,
+      "lost_timely": 0
+     }
+    },
+    {
+     "office": "both(reasons,translation)+2",
+     "steps": [
+      {
+       "day": 11,
+       "bits": "0000",
+       "accepted": false,
+       "remaining": 33,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0011",
+       "accepted": true,
+       "remaining": 16,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1100",
+       "accepted": false,
+       "remaining": 8,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0101",
+       "accepted": false,
+       "remaining": 4,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1010",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0110",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1001",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0001",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0010",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 12,
+       "bits": "1111",
+       "accepted": false,
+       "remaining": 1,
+       "witnesses": 2
+      }
+     ],
+     "first": {
+      "reasons": {
+       "step": 7,
+       "pair": [
+        "0011",
+        "0001"
+       ]
+      },
+      "translation": {
+       "step": 8,
+       "pair": [
+        "0011",
+        "0010"
+       ]
+      }
+     },
+     "survivors": [
+      "both(reasons,translation)+2"
+     ],
+     "transfer": {
+      "cases": 486,
+      "timely": 81,
+      "required_changes": 18,
+      "changed_correctly": 18,
+      "deferred": 0,
+      "errors": 0,
+      "lost_timely": 0
+     }
+    },
+    {
+     "office": "both(reasons,translation)+3",
+     "steps": [
+      {
+       "day": 11,
+       "bits": "0000",
+       "accepted": false,
+       "remaining": 33,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0011",
+       "accepted": true,
+       "remaining": 16,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1100",
+       "accepted": false,
+       "remaining": 8,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0101",
+       "accepted": false,
+       "remaining": 4,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1010",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0110",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1001",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0001",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0010",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 12,
+       "bits": "1111",
+       "accepted": true,
+       "remaining": 1,
+       "witnesses": 2
+      }
+     ],
+     "first": {
+      "reasons": {
+       "step": 7,
+       "pair": [
+        "0011",
+        "0001"
+       ]
+      },
+      "translation": {
+       "step": 8,
+       "pair": [
+        "0011",
+        "0010"
+       ]
+      }
+     },
+     "survivors": [
+      "both(reasons,translation)+3"
+     ],
+     "transfer": {
+      "cases": 486,
+      "timely": 81,
+      "required_changes": 54,
+      "changed_correctly": 54,
+      "deferred": 0,
+      "errors": 0,
+      "lost_timely": 0
+     }
+    }
+   ]
+  },
+  "adaptive": {
+   "curve": [
+    {
+     "budget": 0,
+     "witnesses": 0,
+     "identified": 0,
+     "remaining": 1089
+    },
+    {
+     "budget": 1,
+     "witnesses": 0,
+     "identified": 0,
+     "remaining": 545
+    },
+    {
+     "budget": 2,
+     "witnesses": 24,
+     "identified": 0,
+     "remaining": 273
+    },
+    {
+     "budget": 3,
+     "witnesses": 24,
+     "identified": 0,
+     "remaining": 137
+    },
+    {
+     "budget": 4,
+     "witnesses": 46,
+     "identified": 0,
+     "remaining": 69
+    },
+    {
+     "budget": 5,
+     "witnesses": 48,
+     "identified": 1,
+     "remaining": 65
+    },
+    {
+     "budget": 6,
+     "witnesses": 50,
+     "identified": 1,
+     "remaining": 65
+    },
+    {
+     "budget": 7,
+     "witnesses": 50,
+     "identified": 1,
+     "remaining": 65
+    },
+    {
+     "budget": 8,
+     "witnesses": 52,
+     "identified": 1,
+     "remaining": 65
+    },
+    {
+     "budget": 9,
+     "witnesses": 52,
+     "identified": 33,
+     "remaining": 33
+    }
+   ],
+   "before_boundary": {
+    "cases": 16038,
+    "timely": 2673,
+    "required_changes": 2592,
+    "changed_correctly": 1728,
+    "deferred": 1728,
+    "errors": 0,
+    "lost_timely": 0
+   },
+   "transfer": {
+    "cases": 16038,
+    "timely": 2673,
+    "required_changes": 2592,
+    "changed_correctly": 2592,
+    "deferred": 0,
+    "errors": 0,
+    "lost_timely": 0
+   },
+   "runs": [
+    {
+     "office": "deadline only",
+     "steps": [
+      {
+       "day": 11,
+       "bits": "0000",
+       "accepted": false,
+       "remaining": 33,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0011",
+       "accepted": false,
+       "remaining": 17,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0111",
+       "accepted": false,
+       "remaining": 9,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1001",
+       "accepted": false,
+       "remaining": 5,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1010",
+       "accepted": false,
+       "remaining": 3,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1100",
+       "accepted": false,
+       "remaining": 1,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0001",
+       "accepted": false,
+       "remaining": 1,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0010",
+       "accepted": false,
+       "remaining": 1,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0100",
+       "accepted": false,
+       "remaining": 1,
+       "witnesses": 0
+      },
+      {
+       "day": 12,
+       "bits": "1111",
+       "accepted": false,
+       "remaining": 1,
+       "witnesses": 0
+      }
+     ],
+     "first": {},
+     "survivors": [
+      "deadline only"
+     ],
+     "transfer": {
+      "cases": 486,
+      "timely": 81,
+      "required_changes": 0,
+      "changed_correctly": 0,
+      "deferred": 0,
+      "errors": 0,
+      "lost_timely": 0
+     }
+    },
+    {
+     "office": "single(delivery)+2",
+     "steps": [
+      {
+       "day": 11,
+       "bits": "0000",
+       "accepted": false,
+       "remaining": 33,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0011",
+       "accepted": false,
+       "remaining": 17,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0111",
+       "accepted": false,
+       "remaining": 9,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1001",
+       "accepted": true,
+       "remaining": 4,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1000",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0001",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0010",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0100",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0101",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 12,
+       "bits": "1111",
+       "accepted": false,
+       "remaining": 1,
+       "witnesses": 1
+      }
+     ],
+     "first": {
+      "delivery": {
+       "step": 4,
+       "pair": [
+        "0000",
+        "1000"
+       ]
+      }
+     },
+     "survivors": [
+      "single(delivery)+2"
+     ],
+     "transfer": {
+      "cases": 486,
+      "timely": 81,
+      "required_changes": 54,
+      "changed_correctly": 54,
+      "deferred": 0,
+      "errors": 0,
+      "lost_timely": 0
+     }
+    },
+    {
+     "office": "single(delivery)+3",
+     "steps": [
+      {
+       "day": 11,
+       "bits": "0000",
+       "accepted": false,
+       "remaining": 33,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0011",
+       "accepted": false,
+       "remaining": 17,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0111",
+       "accepted": false,
+       "remaining": 9,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1001",
+       "accepted": true,
+       "remaining": 4,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1000",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0001",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0010",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0100",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0101",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 12,
+       "bits": "1111",
+       "accepted": true,
+       "remaining": 1,
+       "witnesses": 1
+      }
+     ],
+     "first": {
+      "delivery": {
+       "step": 4,
+       "pair": [
+        "0000",
+        "1000"
+       ]
+      }
+     },
+     "survivors": [
+      "single(delivery)+3"
+     ],
+     "transfer": {
+      "cases": 486,
+      "timely": 81,
+      "required_changes": 108,
+      "changed_correctly": 108,
+      "deferred": 0,
+      "errors": 0,
+      "lost_timely": 0
+     }
+    },
+    {
+     "office": "single(access)+2",
+     "steps": [
+      {
+       "day": 11,
+       "bits": "0000",
+       "accepted": false,
+       "remaining": 33,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0011",
+       "accepted": false,
+       "remaining": 17,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0111",
+       "accepted": true,
+       "remaining": 8,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0100",
+       "accepted": true,
+       "remaining": 4,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "1000",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0001",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0010",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0101",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0110",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 12,
+       "bits": "1111",
+       "accepted": false,
+       "remaining": 1,
+       "witnesses": 1
+      }
+     ],
+     "first": {
+      "access": {
+       "step": 2,
+       "pair": [
+        "0011",
+        "0111"
+       ]
+      }
+     },
+     "survivors": [
+      "single(access)+2"
+     ],
+     "transfer": {
+      "cases": 486,
+      "timely": 81,
+      "required_changes": 54,
+      "changed_correctly": 54,
+      "deferred": 0,
+      "errors": 0,
+      "lost_timely": 0
+     }
+    },
+    {
+     "office": "single(access)+3",
+     "steps": [
+      {
+       "day": 11,
+       "bits": "0000",
+       "accepted": false,
+       "remaining": 33,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0011",
+       "accepted": false,
+       "remaining": 17,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0111",
+       "accepted": true,
+       "remaining": 8,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0100",
+       "accepted": true,
+       "remaining": 4,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "1000",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0001",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0010",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0101",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0110",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 12,
+       "bits": "1111",
+       "accepted": true,
+       "remaining": 1,
+       "witnesses": 1
+      }
+     ],
+     "first": {
+      "access": {
+       "step": 2,
+       "pair": [
+        "0011",
+        "0111"
+       ]
+      }
+     },
+     "survivors": [
+      "single(access)+3"
+     ],
+     "transfer": {
+      "cases": 486,
+      "timely": 81,
+      "required_changes": 108,
+      "changed_correctly": 108,
+      "deferred": 0,
+      "errors": 0,
+      "lost_timely": 0
+     }
+    },
+    {
+     "office": "single(reasons)+2",
+     "steps": [
+      {
+       "day": 11,
+       "bits": "0000",
+       "accepted": false,
+       "remaining": 33,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0011",
+       "accepted": true,
+       "remaining": 16,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0001",
+       "accepted": false,
+       "remaining": 8,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "1100",
+       "accepted": false,
+       "remaining": 4,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0010",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0100",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0101",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0110",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0111",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 12,
+       "bits": "1111",
+       "accepted": false,
+       "remaining": 1,
+       "witnesses": 1
+      }
+     ],
+     "first": {
+      "reasons": {
+       "step": 2,
+       "pair": [
+        "0011",
+        "0001"
+       ]
+      }
+     },
+     "survivors": [
+      "single(reasons)+2"
+     ],
+     "transfer": {
+      "cases": 486,
+      "timely": 81,
+      "required_changes": 54,
+      "changed_correctly": 54,
+      "deferred": 0,
+      "errors": 0,
+      "lost_timely": 0
+     }
+    },
+    {
+     "office": "single(reasons)+3",
+     "steps": [
+      {
+       "day": 11,
+       "bits": "0000",
+       "accepted": false,
+       "remaining": 33,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0011",
+       "accepted": true,
+       "remaining": 16,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0001",
+       "accepted": false,
+       "remaining": 8,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "1100",
+       "accepted": false,
+       "remaining": 4,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0010",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0100",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0101",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0110",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0111",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 12,
+       "bits": "1111",
+       "accepted": true,
+       "remaining": 1,
+       "witnesses": 1
+      }
+     ],
+     "first": {
+      "reasons": {
+       "step": 2,
+       "pair": [
+        "0011",
+        "0001"
+       ]
+      }
+     },
+     "survivors": [
+      "single(reasons)+3"
+     ],
+     "transfer": {
+      "cases": 486,
+      "timely": 81,
+      "required_changes": 108,
+      "changed_correctly": 108,
+      "deferred": 0,
+      "errors": 0,
+      "lost_timely": 0
+     }
+    },
+    {
+     "office": "single(translation)+2",
+     "steps": [
+      {
+       "day": 11,
+       "bits": "0000",
+       "accepted": false,
+       "remaining": 33,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0011",
+       "accepted": true,
+       "remaining": 16,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0001",
+       "accepted": true,
+       "remaining": 8,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0110",
+       "accepted": false,
+       "remaining": 4,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "1000",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0010",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0100",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0101",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0111",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 12,
+       "bits": "1111",
+       "accepted": false,
+       "remaining": 1,
+       "witnesses": 1
+      }
+     ],
+     "first": {
+      "translation": {
+       "step": 2,
+       "pair": [
+        "0000",
+        "0001"
+       ]
+      }
+     },
+     "survivors": [
+      "single(translation)+2"
+     ],
+     "transfer": {
+      "cases": 486,
+      "timely": 81,
+      "required_changes": 54,
+      "changed_correctly": 54,
+      "deferred": 0,
+      "errors": 0,
+      "lost_timely": 0
+     }
+    },
+    {
+     "office": "single(translation)+3",
+     "steps": [
+      {
+       "day": 11,
+       "bits": "0000",
+       "accepted": false,
+       "remaining": 33,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0011",
+       "accepted": true,
+       "remaining": 16,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0001",
+       "accepted": true,
+       "remaining": 8,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0110",
+       "accepted": false,
+       "remaining": 4,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "1000",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0010",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0100",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0101",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0111",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 12,
+       "bits": "1111",
+       "accepted": true,
+       "remaining": 1,
+       "witnesses": 1
+      }
+     ],
+     "first": {
+      "translation": {
+       "step": 2,
+       "pair": [
+        "0000",
+        "0001"
+       ]
+      }
+     },
+     "survivors": [
+      "single(translation)+3"
+     ],
+     "transfer": {
+      "cases": 486,
+      "timely": 81,
+      "required_changes": 108,
+      "changed_correctly": 108,
+      "deferred": 0,
+      "errors": 0,
+      "lost_timely": 0
+     }
+    },
+    {
+     "office": "either(delivery,access)+2",
+     "steps": [
+      {
+       "day": 11,
+       "bits": "0000",
+       "accepted": false,
+       "remaining": 33,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0011",
+       "accepted": false,
+       "remaining": 17,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0111",
+       "accepted": true,
+       "remaining": 8,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0100",
+       "accepted": true,
+       "remaining": 4,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "1000",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "0001",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "0010",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "0101",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "0110",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 12,
+       "bits": "1111",
+       "accepted": false,
+       "remaining": 1,
+       "witnesses": 2
+      }
+     ],
+     "first": {
+      "access": {
+       "step": 2,
+       "pair": [
+        "0011",
+        "0111"
+       ]
+      },
+      "delivery": {
+       "step": 4,
+       "pair": [
+        "0000",
+        "1000"
+       ]
+      }
+     },
+     "survivors": [
+      "either(delivery,access)+2"
+     ],
+     "transfer": {
+      "cases": 486,
+      "timely": 81,
+      "required_changes": 90,
+      "changed_correctly": 90,
+      "deferred": 0,
+      "errors": 0,
+      "lost_timely": 0
+     }
+    },
+    {
+     "office": "either(delivery,access)+3",
+     "steps": [
+      {
+       "day": 11,
+       "bits": "0000",
+       "accepted": false,
+       "remaining": 33,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0011",
+       "accepted": false,
+       "remaining": 17,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0111",
+       "accepted": true,
+       "remaining": 8,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0100",
+       "accepted": true,
+       "remaining": 4,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "1000",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "0001",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "0010",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "0101",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "0110",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 12,
+       "bits": "1111",
+       "accepted": true,
+       "remaining": 1,
+       "witnesses": 2
+      }
+     ],
+     "first": {
+      "access": {
+       "step": 2,
+       "pair": [
+        "0011",
+        "0111"
+       ]
+      },
+      "delivery": {
+       "step": 4,
+       "pair": [
+        "0000",
+        "1000"
+       ]
+      }
+     },
+     "survivors": [
+      "either(delivery,access)+3"
+     ],
+     "transfer": {
+      "cases": 486,
+      "timely": 81,
+      "required_changes": 162,
+      "changed_correctly": 162,
+      "deferred": 0,
+      "errors": 0,
+      "lost_timely": 0
+     }
+    },
+    {
+     "office": "both(delivery,access)+2",
+     "steps": [
+      {
+       "day": 11,
+       "bits": "0000",
+       "accepted": false,
+       "remaining": 33,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0011",
+       "accepted": false,
+       "remaining": 17,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0111",
+       "accepted": false,
+       "remaining": 9,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1001",
+       "accepted": false,
+       "remaining": 5,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1010",
+       "accepted": false,
+       "remaining": 3,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1100",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0001",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0010",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0100",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 12,
+       "bits": "1111",
+       "accepted": false,
+       "remaining": 1,
+       "witnesses": 1
+      }
+     ],
+     "first": {
+      "delivery": {
+       "step": 8,
+       "pair": [
+        "1100",
+        "0100"
+       ]
+      }
+     },
+     "survivors": [
+      "both(delivery,access)+2"
+     ],
+     "transfer": {
+      "cases": 486,
+      "timely": 81,
+      "required_changes": 18,
+      "changed_correctly": 18,
+      "deferred": 0,
+      "errors": 0,
+      "lost_timely": 0
+     }
+    },
+    {
+     "office": "both(delivery,access)+3",
+     "steps": [
+      {
+       "day": 11,
+       "bits": "0000",
+       "accepted": false,
+       "remaining": 33,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0011",
+       "accepted": false,
+       "remaining": 17,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0111",
+       "accepted": false,
+       "remaining": 9,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1001",
+       "accepted": false,
+       "remaining": 5,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1010",
+       "accepted": false,
+       "remaining": 3,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1100",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0001",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0010",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0100",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 12,
+       "bits": "1111",
+       "accepted": true,
+       "remaining": 1,
+       "witnesses": 1
+      }
+     ],
+     "first": {
+      "delivery": {
+       "step": 8,
+       "pair": [
+        "1100",
+        "0100"
+       ]
+      }
+     },
+     "survivors": [
+      "both(delivery,access)+3"
+     ],
+     "transfer": {
+      "cases": 486,
+      "timely": 81,
+      "required_changes": 54,
+      "changed_correctly": 54,
+      "deferred": 0,
+      "errors": 0,
+      "lost_timely": 0
+     }
+    },
+    {
+     "office": "either(delivery,reasons)+2",
+     "steps": [
+      {
+       "day": 11,
+       "bits": "0000",
+       "accepted": false,
+       "remaining": 33,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0011",
+       "accepted": true,
+       "remaining": 16,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0001",
+       "accepted": false,
+       "remaining": 8,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "1100",
+       "accepted": true,
+       "remaining": 4,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0100",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "0010",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "0101",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "0110",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "0111",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 12,
+       "bits": "1111",
+       "accepted": false,
+       "remaining": 1,
+       "witnesses": 2
+      }
+     ],
+     "first": {
+      "reasons": {
+       "step": 2,
+       "pair": [
+        "0011",
+        "0001"
+       ]
+      },
+      "delivery": {
+       "step": 4,
+       "pair": [
+        "1100",
+        "0100"
+       ]
+      }
+     },
+     "survivors": [
+      "either(delivery,reasons)+2"
+     ],
+     "transfer": {
+      "cases": 486,
+      "timely": 81,
+      "required_changes": 90,
+      "changed_correctly": 90,
+      "deferred": 0,
+      "errors": 0,
+      "lost_timely": 0
+     }
+    },
+    {
+     "office": "either(delivery,reasons)+3",
+     "steps": [
+      {
+       "day": 11,
+       "bits": "0000",
+       "accepted": false,
+       "remaining": 33,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0011",
+       "accepted": true,
+       "remaining": 16,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0001",
+       "accepted": false,
+       "remaining": 8,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "1100",
+       "accepted": true,
+       "remaining": 4,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0100",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "0010",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "0101",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "0110",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "0111",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 12,
+       "bits": "1111",
+       "accepted": true,
+       "remaining": 1,
+       "witnesses": 2
+      }
+     ],
+     "first": {
+      "reasons": {
+       "step": 2,
+       "pair": [
+        "0011",
+        "0001"
+       ]
+      },
+      "delivery": {
+       "step": 4,
+       "pair": [
+        "1100",
+        "0100"
+       ]
+      }
+     },
+     "survivors": [
+      "either(delivery,reasons)+3"
+     ],
+     "transfer": {
+      "cases": 486,
+      "timely": 81,
+      "required_changes": 162,
+      "changed_correctly": 162,
+      "deferred": 0,
+      "errors": 0,
+      "lost_timely": 0
+     }
+    },
+    {
+     "office": "both(delivery,reasons)+2",
+     "steps": [
+      {
+       "day": 11,
+       "bits": "0000",
+       "accepted": false,
+       "remaining": 33,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0011",
+       "accepted": false,
+       "remaining": 17,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0111",
+       "accepted": false,
+       "remaining": 9,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1001",
+       "accepted": false,
+       "remaining": 5,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1010",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0001",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0010",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0100",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0101",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 12,
+       "bits": "1111",
+       "accepted": false,
+       "remaining": 1,
+       "witnesses": 1
+      }
+     ],
+     "first": {
+      "delivery": {
+       "step": 6,
+       "pair": [
+        "1010",
+        "0010"
+       ]
+      }
+     },
+     "survivors": [
+      "both(delivery,reasons)+2"
+     ],
+     "transfer": {
+      "cases": 486,
+      "timely": 81,
+      "required_changes": 18,
+      "changed_correctly": 18,
+      "deferred": 0,
+      "errors": 0,
+      "lost_timely": 0
+     }
+    },
+    {
+     "office": "both(delivery,reasons)+3",
+     "steps": [
+      {
+       "day": 11,
+       "bits": "0000",
+       "accepted": false,
+       "remaining": 33,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0011",
+       "accepted": false,
+       "remaining": 17,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0111",
+       "accepted": false,
+       "remaining": 9,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1001",
+       "accepted": false,
+       "remaining": 5,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1010",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0001",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0010",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0100",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0101",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 12,
+       "bits": "1111",
+       "accepted": true,
+       "remaining": 1,
+       "witnesses": 1
+      }
+     ],
+     "first": {
+      "delivery": {
+       "step": 6,
+       "pair": [
+        "1010",
+        "0010"
+       ]
+      }
+     },
+     "survivors": [
+      "both(delivery,reasons)+3"
+     ],
+     "transfer": {
+      "cases": 486,
+      "timely": 81,
+      "required_changes": 54,
+      "changed_correctly": 54,
+      "deferred": 0,
+      "errors": 0,
+      "lost_timely": 0
+     }
+    },
+    {
+     "office": "either(delivery,translation)+2",
+     "steps": [
+      {
+       "day": 11,
+       "bits": "0000",
+       "accepted": false,
+       "remaining": 33,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0011",
+       "accepted": true,
+       "remaining": 16,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0001",
+       "accepted": true,
+       "remaining": 8,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0110",
+       "accepted": false,
+       "remaining": 4,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "1000",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "0010",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "0100",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "0101",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "0111",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 12,
+       "bits": "1111",
+       "accepted": false,
+       "remaining": 1,
+       "witnesses": 2
+      }
+     ],
+     "first": {
+      "translation": {
+       "step": 2,
+       "pair": [
+        "0000",
+        "0001"
+       ]
+      },
+      "delivery": {
+       "step": 4,
+       "pair": [
+        "0000",
+        "1000"
+       ]
+      }
+     },
+     "survivors": [
+      "either(delivery,translation)+2"
+     ],
+     "transfer": {
+      "cases": 486,
+      "timely": 81,
+      "required_changes": 90,
+      "changed_correctly": 90,
+      "deferred": 0,
+      "errors": 0,
+      "lost_timely": 0
+     }
+    },
+    {
+     "office": "either(delivery,translation)+3",
+     "steps": [
+      {
+       "day": 11,
+       "bits": "0000",
+       "accepted": false,
+       "remaining": 33,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0011",
+       "accepted": true,
+       "remaining": 16,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0001",
+       "accepted": true,
+       "remaining": 8,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0110",
+       "accepted": false,
+       "remaining": 4,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "1000",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "0010",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "0100",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "0101",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "0111",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 12,
+       "bits": "1111",
+       "accepted": true,
+       "remaining": 1,
+       "witnesses": 2
+      }
+     ],
+     "first": {
+      "translation": {
+       "step": 2,
+       "pair": [
+        "0000",
+        "0001"
+       ]
+      },
+      "delivery": {
+       "step": 4,
+       "pair": [
+        "0000",
+        "1000"
+       ]
+      }
+     },
+     "survivors": [
+      "either(delivery,translation)+3"
+     ],
+     "transfer": {
+      "cases": 486,
+      "timely": 81,
+      "required_changes": 162,
+      "changed_correctly": 162,
+      "deferred": 0,
+      "errors": 0,
+      "lost_timely": 0
+     }
+    },
+    {
+     "office": "both(delivery,translation)+2",
+     "steps": [
+      {
+       "day": 11,
+       "bits": "0000",
+       "accepted": false,
+       "remaining": 33,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0011",
+       "accepted": false,
+       "remaining": 17,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0111",
+       "accepted": false,
+       "remaining": 9,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1001",
+       "accepted": true,
+       "remaining": 4,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1000",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0001",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "0010",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "0100",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "0101",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 12,
+       "bits": "1111",
+       "accepted": false,
+       "remaining": 1,
+       "witnesses": 2
+      }
+     ],
+     "first": {
+      "translation": {
+       "step": 4,
+       "pair": [
+        "1001",
+        "1000"
+       ]
+      },
+      "delivery": {
+       "step": 5,
+       "pair": [
+        "1001",
+        "0001"
+       ]
+      }
+     },
+     "survivors": [
+      "both(delivery,translation)+2"
+     ],
+     "transfer": {
+      "cases": 486,
+      "timely": 81,
+      "required_changes": 18,
+      "changed_correctly": 18,
+      "deferred": 0,
+      "errors": 0,
+      "lost_timely": 0
+     }
+    },
+    {
+     "office": "both(delivery,translation)+3",
+     "steps": [
+      {
+       "day": 11,
+       "bits": "0000",
+       "accepted": false,
+       "remaining": 33,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0011",
+       "accepted": false,
+       "remaining": 17,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0111",
+       "accepted": false,
+       "remaining": 9,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1001",
+       "accepted": true,
+       "remaining": 4,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "1000",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0001",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "0010",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "0100",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "0101",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 12,
+       "bits": "1111",
+       "accepted": true,
+       "remaining": 1,
+       "witnesses": 2
+      }
+     ],
+     "first": {
+      "translation": {
+       "step": 4,
+       "pair": [
+        "1001",
+        "1000"
+       ]
+      },
+      "delivery": {
+       "step": 5,
+       "pair": [
+        "1001",
+        "0001"
+       ]
+      }
+     },
+     "survivors": [
+      "both(delivery,translation)+3"
+     ],
+     "transfer": {
+      "cases": 486,
+      "timely": 81,
+      "required_changes": 54,
+      "changed_correctly": 54,
+      "deferred": 0,
+      "errors": 0,
+      "lost_timely": 0
+     }
+    },
+    {
+     "office": "either(access,reasons)+2",
+     "steps": [
+      {
+       "day": 11,
+       "bits": "0000",
+       "accepted": false,
+       "remaining": 33,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0011",
+       "accepted": true,
+       "remaining": 16,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0001",
+       "accepted": false,
+       "remaining": 8,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "1100",
+       "accepted": true,
+       "remaining": 4,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0100",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "0010",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "0101",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "0110",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "0111",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 12,
+       "bits": "1111",
+       "accepted": false,
+       "remaining": 1,
+       "witnesses": 2
+      }
+     ],
+     "first": {
+      "reasons": {
+       "step": 2,
+       "pair": [
+        "0011",
+        "0001"
+       ]
+      },
+      "access": {
+       "step": 4,
+       "pair": [
+        "0000",
+        "0100"
+       ]
+      }
+     },
+     "survivors": [
+      "either(access,reasons)+2"
+     ],
+     "transfer": {
+      "cases": 486,
+      "timely": 81,
+      "required_changes": 90,
+      "changed_correctly": 90,
+      "deferred": 0,
+      "errors": 0,
+      "lost_timely": 0
+     }
+    },
+    {
+     "office": "either(access,reasons)+3",
+     "steps": [
+      {
+       "day": 11,
+       "bits": "0000",
+       "accepted": false,
+       "remaining": 33,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0011",
+       "accepted": true,
+       "remaining": 16,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0001",
+       "accepted": false,
+       "remaining": 8,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "1100",
+       "accepted": true,
+       "remaining": 4,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0100",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "0010",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "0101",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "0110",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "0111",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 12,
+       "bits": "1111",
+       "accepted": true,
+       "remaining": 1,
+       "witnesses": 2
+      }
+     ],
+     "first": {
+      "reasons": {
+       "step": 2,
+       "pair": [
+        "0011",
+        "0001"
+       ]
+      },
+      "access": {
+       "step": 4,
+       "pair": [
+        "0000",
+        "0100"
+       ]
+      }
+     },
+     "survivors": [
+      "either(access,reasons)+3"
+     ],
+     "transfer": {
+      "cases": 486,
+      "timely": 81,
+      "required_changes": 162,
+      "changed_correctly": 162,
+      "deferred": 0,
+      "errors": 0,
+      "lost_timely": 0
+     }
+    },
+    {
+     "office": "both(access,reasons)+2",
+     "steps": [
+      {
+       "day": 11,
+       "bits": "0000",
+       "accepted": false,
+       "remaining": 33,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0011",
+       "accepted": false,
+       "remaining": 17,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0111",
+       "accepted": true,
+       "remaining": 8,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0100",
+       "accepted": false,
+       "remaining": 4,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0101",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "0001",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "0010",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "0110",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "1000",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 12,
+       "bits": "1111",
+       "accepted": false,
+       "remaining": 1,
+       "witnesses": 2
+      }
+     ],
+     "first": {
+      "access": {
+       "step": 2,
+       "pair": [
+        "0011",
+        "0111"
+       ]
+      },
+      "reasons": {
+       "step": 4,
+       "pair": [
+        "0111",
+        "0101"
+       ]
+      }
+     },
+     "survivors": [
+      "both(access,reasons)+2"
+     ],
+     "transfer": {
+      "cases": 486,
+      "timely": 81,
+      "required_changes": 18,
+      "changed_correctly": 18,
+      "deferred": 0,
+      "errors": 0,
+      "lost_timely": 0
+     }
+    },
+    {
+     "office": "both(access,reasons)+3",
+     "steps": [
+      {
+       "day": 11,
+       "bits": "0000",
+       "accepted": false,
+       "remaining": 33,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0011",
+       "accepted": false,
+       "remaining": 17,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0111",
+       "accepted": true,
+       "remaining": 8,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0100",
+       "accepted": false,
+       "remaining": 4,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0101",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "0001",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "0010",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "0110",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "1000",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 12,
+       "bits": "1111",
+       "accepted": true,
+       "remaining": 1,
+       "witnesses": 2
+      }
+     ],
+     "first": {
+      "access": {
+       "step": 2,
+       "pair": [
+        "0011",
+        "0111"
+       ]
+      },
+      "reasons": {
+       "step": 4,
+       "pair": [
+        "0111",
+        "0101"
+       ]
+      }
+     },
+     "survivors": [
+      "both(access,reasons)+3"
+     ],
+     "transfer": {
+      "cases": 486,
+      "timely": 81,
+      "required_changes": 54,
+      "changed_correctly": 54,
+      "deferred": 0,
+      "errors": 0,
+      "lost_timely": 0
+     }
+    },
+    {
+     "office": "either(access,translation)+2",
+     "steps": [
+      {
+       "day": 11,
+       "bits": "0000",
+       "accepted": false,
+       "remaining": 33,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0011",
+       "accepted": true,
+       "remaining": 16,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0001",
+       "accepted": true,
+       "remaining": 8,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0110",
+       "accepted": true,
+       "remaining": 4,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0010",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "0100",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "0101",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "0111",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "1000",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 12,
+       "bits": "1111",
+       "accepted": false,
+       "remaining": 1,
+       "witnesses": 2
+      }
+     ],
+     "first": {
+      "translation": {
+       "step": 2,
+       "pair": [
+        "0000",
+        "0001"
+       ]
+      },
+      "access": {
+       "step": 4,
+       "pair": [
+        "0110",
+        "0010"
+       ]
+      }
+     },
+     "survivors": [
+      "either(access,translation)+2"
+     ],
+     "transfer": {
+      "cases": 486,
+      "timely": 81,
+      "required_changes": 90,
+      "changed_correctly": 90,
+      "deferred": 0,
+      "errors": 0,
+      "lost_timely": 0
+     }
+    },
+    {
+     "office": "either(access,translation)+3",
+     "steps": [
+      {
+       "day": 11,
+       "bits": "0000",
+       "accepted": false,
+       "remaining": 33,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0011",
+       "accepted": true,
+       "remaining": 16,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0001",
+       "accepted": true,
+       "remaining": 8,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0110",
+       "accepted": true,
+       "remaining": 4,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0010",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "0100",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "0101",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "0111",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "1000",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 12,
+       "bits": "1111",
+       "accepted": true,
+       "remaining": 1,
+       "witnesses": 2
+      }
+     ],
+     "first": {
+      "translation": {
+       "step": 2,
+       "pair": [
+        "0000",
+        "0001"
+       ]
+      },
+      "access": {
+       "step": 4,
+       "pair": [
+        "0110",
+        "0010"
+       ]
+      }
+     },
+     "survivors": [
+      "either(access,translation)+3"
+     ],
+     "transfer": {
+      "cases": 486,
+      "timely": 81,
+      "required_changes": 162,
+      "changed_correctly": 162,
+      "deferred": 0,
+      "errors": 0,
+      "lost_timely": 0
+     }
+    },
+    {
+     "office": "both(access,translation)+2",
+     "steps": [
+      {
+       "day": 11,
+       "bits": "0000",
+       "accepted": false,
+       "remaining": 33,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0011",
+       "accepted": false,
+       "remaining": 17,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0111",
+       "accepted": true,
+       "remaining": 8,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0100",
+       "accepted": false,
+       "remaining": 4,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0101",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "0001",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "0010",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "0110",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "1000",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 12,
+       "bits": "1111",
+       "accepted": false,
+       "remaining": 1,
+       "witnesses": 2
+      }
+     ],
+     "first": {
+      "access": {
+       "step": 2,
+       "pair": [
+        "0011",
+        "0111"
+       ]
+      },
+      "translation": {
+       "step": 4,
+       "pair": [
+        "0100",
+        "0101"
+       ]
+      }
+     },
+     "survivors": [
+      "both(access,translation)+2"
+     ],
+     "transfer": {
+      "cases": 486,
+      "timely": 81,
+      "required_changes": 18,
+      "changed_correctly": 18,
+      "deferred": 0,
+      "errors": 0,
+      "lost_timely": 0
+     }
+    },
+    {
+     "office": "both(access,translation)+3",
+     "steps": [
+      {
+       "day": 11,
+       "bits": "0000",
+       "accepted": false,
+       "remaining": 33,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0011",
+       "accepted": false,
+       "remaining": 17,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0111",
+       "accepted": true,
+       "remaining": 8,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0100",
+       "accepted": false,
+       "remaining": 4,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0101",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "0001",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "0010",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "0110",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "1000",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 12,
+       "bits": "1111",
+       "accepted": true,
+       "remaining": 1,
+       "witnesses": 2
+      }
+     ],
+     "first": {
+      "access": {
+       "step": 2,
+       "pair": [
+        "0011",
+        "0111"
+       ]
+      },
+      "translation": {
+       "step": 4,
+       "pair": [
+        "0100",
+        "0101"
+       ]
+      }
+     },
+     "survivors": [
+      "both(access,translation)+3"
+     ],
+     "transfer": {
+      "cases": 486,
+      "timely": 81,
+      "required_changes": 54,
+      "changed_correctly": 54,
+      "deferred": 0,
+      "errors": 0,
+      "lost_timely": 0
+     }
+    },
+    {
+     "office": "either(reasons,translation)+2",
+     "steps": [
+      {
+       "day": 11,
+       "bits": "0000",
+       "accepted": false,
+       "remaining": 33,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0011",
+       "accepted": true,
+       "remaining": 16,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0001",
+       "accepted": true,
+       "remaining": 8,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0110",
+       "accepted": true,
+       "remaining": 4,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0010",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "0100",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "0101",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "0111",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "1000",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 12,
+       "bits": "1111",
+       "accepted": false,
+       "remaining": 1,
+       "witnesses": 2
+      }
+     ],
+     "first": {
+      "translation": {
+       "step": 2,
+       "pair": [
+        "0000",
+        "0001"
+       ]
+      },
+      "reasons": {
+       "step": 4,
+       "pair": [
+        "0000",
+        "0010"
+       ]
+      }
+     },
+     "survivors": [
+      "either(reasons,translation)+2"
+     ],
+     "transfer": {
+      "cases": 486,
+      "timely": 81,
+      "required_changes": 90,
+      "changed_correctly": 90,
+      "deferred": 0,
+      "errors": 0,
+      "lost_timely": 0
+     }
+    },
+    {
+     "office": "either(reasons,translation)+3",
+     "steps": [
+      {
+       "day": 11,
+       "bits": "0000",
+       "accepted": false,
+       "remaining": 33,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0011",
+       "accepted": true,
+       "remaining": 16,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0001",
+       "accepted": true,
+       "remaining": 8,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0110",
+       "accepted": true,
+       "remaining": 4,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0010",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "0100",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "0101",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "0111",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "1000",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 12,
+       "bits": "1111",
+       "accepted": true,
+       "remaining": 1,
+       "witnesses": 2
+      }
+     ],
+     "first": {
+      "translation": {
+       "step": 2,
+       "pair": [
+        "0000",
+        "0001"
+       ]
+      },
+      "reasons": {
+       "step": 4,
+       "pair": [
+        "0000",
+        "0010"
+       ]
+      }
+     },
+     "survivors": [
+      "either(reasons,translation)+3"
+     ],
+     "transfer": {
+      "cases": 486,
+      "timely": 81,
+      "required_changes": 162,
+      "changed_correctly": 162,
+      "deferred": 0,
+      "errors": 0,
+      "lost_timely": 0
+     }
+    },
+    {
+     "office": "both(reasons,translation)+2",
+     "steps": [
+      {
+       "day": 11,
+       "bits": "0000",
+       "accepted": false,
+       "remaining": 33,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0011",
+       "accepted": true,
+       "remaining": 16,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0001",
+       "accepted": false,
+       "remaining": 8,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "1100",
+       "accepted": false,
+       "remaining": 4,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0010",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "0100",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "0101",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "0110",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "0111",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 12,
+       "bits": "1111",
+       "accepted": false,
+       "remaining": 1,
+       "witnesses": 2
+      }
+     ],
+     "first": {
+      "reasons": {
+       "step": 2,
+       "pair": [
+        "0011",
+        "0001"
+       ]
+      },
+      "translation": {
+       "step": 4,
+       "pair": [
+        "0011",
+        "0010"
+       ]
+      }
+     },
+     "survivors": [
+      "both(reasons,translation)+2"
+     ],
+     "transfer": {
+      "cases": 486,
+      "timely": 81,
+      "required_changes": 18,
+      "changed_correctly": 18,
+      "deferred": 0,
+      "errors": 0,
+      "lost_timely": 0
+     }
+    },
+    {
+     "office": "both(reasons,translation)+3",
+     "steps": [
+      {
+       "day": 11,
+       "bits": "0000",
+       "accepted": false,
+       "remaining": 33,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0011",
+       "accepted": true,
+       "remaining": 16,
+       "witnesses": 0
+      },
+      {
+       "day": 11,
+       "bits": "0001",
+       "accepted": false,
+       "remaining": 8,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "1100",
+       "accepted": false,
+       "remaining": 4,
+       "witnesses": 1
+      },
+      {
+       "day": 11,
+       "bits": "0010",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "0100",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "0101",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "0110",
+       "accepted": false,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 11,
+       "bits": "0111",
+       "accepted": true,
+       "remaining": 2,
+       "witnesses": 2
+      },
+      {
+       "day": 12,
+       "bits": "1111",
+       "accepted": true,
+       "remaining": 1,
+       "witnesses": 2
+      }
+     ],
+     "first": {
+      "reasons": {
+       "step": 2,
+       "pair": [
+        "0011",
+        "0001"
+       ]
+      },
+      "translation": {
+       "step": 4,
+       "pair": [
+        "0011",
+        "0010"
+       ]
+      }
+     },
+     "survivors": [
+      "both(reasons,translation)+3"
+     ],
+     "transfer": {
+      "cases": 486,
+      "timely": 81,
+      "required_changes": 54,
+      "changed_correctly": 54,
+      "deferred": 0,
+      "errors": 0,
+      "lost_timely": 0
+     }
+    }
+   ]
+  }
+ }
+}

@@ -23,4 +23,23 @@ Compare (1) user traces and direct revision, (2) multi-agent reports and gate, (
 - **Evidence:** record trace, executable check, model theorem and implementation correspondence separately. A proof about a model cannot substitute for replay. Blindly adjudicate novel claims outside the frozen oracle and report them separately.
 - **Analysis:** report paired differences by task family, seed variation, cost, budget exhaustion and deferral. Do not treat traces from one program as independent replications. A stopping rule establishes only that no further violation was found under that search.
 
-The first milestone is a replay fixture for each development family with one positive contrast, one negative control and one protected workflow. No superiority claim follows from the historical scores in either repository.
+## Development milestone: continuous discovery
+
+[The executable pilot](continuous/README.md) now includes the three synthetic fixture families, each with a positive contrast, a negative control and a protected workflow. It also includes a fictional institutional example, a local Lean proof and three kinds of discovery curves. These are development results, not a head-to-head trial. No superiority claim follows from the historical scores in either repository.
+
+## Next study: one revision stream, four hypotheses
+
+Keep the original paired task. Add **shared premises**: two versions may agree for the same questionable reason. For these tasks accept a within-version matched contrast rather than requiring a version difference. Score changed pairs and shared premises separately. Disclose the distinguishing observation before its normative resolution; finding a question does not entitle an agent to answer it.
+
+Use 12 freshly written, disguised sequences of three revisions as a feasibility study: four introduced failures, four shared-premise questions, four benign controls. Freeze the same revision stream and authority-release times across arms. Otherwise a method can raise its discovery count by creating new problems in its own repairs. Keep autonomous revisions as a secondary experiment. Use three paired seeds per sequence, randomize labels, fix total tools and tokens, and log proof effort and all agent calls. Hold out causal mechanisms for the later confirmatory study. The development cases are not test items.
+
+| Hypothesis | Matched comparison | What would support it? |
+|---|---|---|
+| H1 Interaction | Agent-chosen probes vs inspection of common static material | More confirmed questions by the same budget, at comparable false alarms |
+| H2 Diversity | Heterogeneous vs homogeneous user objectives, same number of users and calls | More distinct mechanisms, not more paraphrases |
+| H3 Formalization | Same candidate stream with and without local formal checks | Fewer invalid adoptions or regressions, without reducing ordinary completions |
+| H4 Continuity | Persistent local search vs fresh restart and persistent global search | Earlier verified discovery after a change and fewer errors on future cases at matched cost |
+
+Freeze the first claim per issue at each checkpoint. Require a reproducible contrast plus correct predictions on hidden neighboring positives and negatives. Blind reviewers group equivalent claims and separately judge novel ones. Keep a distinct ledger of evidence for adoption, justified deferrals, unsupported certainty, repairs, and retained obligations. A later source cannot retroactively justify an earlier change.
+
+For each mechanism family, fix the denominator of known, discoverable issues before scoring. Align budget zero to opportunity release. Plot the fraction first verified by each checkpoint and the new hits per interval; integrate the staircase up to the fixed budget and normalize by that budget. Macro-average by family. With no planted issue, report false alarms rather than a recall score. Count abstentions in the denominator, keep late discoveries censored at the horizon, and show newly adjudicated questions separately. Report cost, transfer errors, deferrals and lost workflows next to the curves. A plateau is a result about this search, not completeness. The proposed 12 sequences test feasibility, not significance.
