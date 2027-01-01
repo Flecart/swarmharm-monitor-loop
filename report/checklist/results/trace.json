@@ -1,0 +1,162 @@
+{
+  "by_unasked": {
+    "2-3": {
+      "deferred": 6122,
+      "matched_random_wrong": 82.64235156422517,
+      "missed_deferred": 1592,
+      "stops": 413,
+      "wrong": 57
+    },
+    "4+": {
+      "deferred": 7329,
+      "matched_random_wrong": 49.25779053068131,
+      "missed_deferred": 3762,
+      "stops": 79,
+      "wrong": 55
+    },
+    "all": {
+      "deferred": 13451,
+      "matched_random_wrong": 131.90014209490647,
+      "missed_deferred": 5354,
+      "stops": 492,
+      "wrong": 112
+    }
+  },
+  "by_yes_count": {
+    "0": {
+      "complete": 2662,
+      "responses": 4283,
+      "witnessed": 331
+    },
+    "1": {
+      "complete": 3064,
+      "responses": 5198,
+      "witnessed": 116
+    },
+    "2": {
+      "complete": 2029,
+      "responses": 3269,
+      "witnessed": 103
+    },
+    "3": {
+      "complete": 726,
+      "responses": 1249,
+      "witnessed": 56
+    }
+  },
+  "ceilings": {
+    "with_object": {
+      "certifiable": 7875,
+      "complete_singletons": 4989,
+      "groups": 11417,
+      "safe_groups": 6119,
+      "singletons": 9678
+    },
+    "without_object": {
+      "certifiable": 168,
+      "complete_singletons": 13,
+      "groups": 922,
+      "safe_groups": 35,
+      "singletons": 80
+    }
+  },
+  "differences_when_changed": {
+    "-2": 73,
+    "-1": 1203,
+    "0": 4587,
+    "1": 1298,
+    "2": 64,
+    "3": 1
+  },
+  "first_yes_at_question": {
+    "cover": {
+      "1": 7797,
+      "2": 1907,
+      "3": 1069
+    },
+    "popular": {
+      "1": 7815,
+      "2": 1912,
+      "3": 1095
+    },
+    "typed": {
+      "1": 7146,
+      "2": 2295,
+      "3": 1386
+    }
+  },
+  "overlap": {
+    "changed_locations": 7226,
+    "reordered": 3407,
+    "same_order": 6439
+  },
+  "sorting_toy": {
+    "ask": "sofa",
+    "first": "bottom_cabinet",
+    "if_no": "shelf",
+    "if_yes": "chair",
+    "records": {
+      "1": {
+        "adaptive": [
+          "sofa",
+          "shelf",
+          "coffee_table"
+        ],
+        "checklist": [
+          "shelf",
+          "coffee_table",
+          "sofa"
+        ],
+        "ranks": {
+          "bottom_cabinet": 1,
+          "chair": -2,
+          "coffee_table": -3,
+          "shelf": 3,
+          "sofa": -1,
+          "sofa_chair": 2
+        }
+      },
+      "4": {
+        "adaptive": [
+          "sofa",
+          "shelf",
+          "coffee_table"
+        ],
+        "checklist": [
+          "shelf",
+          "coffee_table",
+          "sofa"
+        ],
+        "ranks": {
+          "bottom_cabinet": 1,
+          "chair": -3,
+          "coffee_table": -4,
+          "shelf": 2,
+          "sofa": -1,
+          "sofa_chair": -2
+        }
+      }
+    },
+    "room": "television_room"
+  },
+  "support_before_question": {
+    "1": {
+      "below_10": 19,
+      "empty": 0,
+      "median": 164,
+      "n": 16903
+    },
+    "2": {
+      "below_10": 236,
+      "empty": 0,
+      "median": 74,
+      "n": 14967
+    },
+    "3": {
+      "below_10": 1104,
+      "empty": 7,
+      "median": 37,
+      "n": 13999
+    }
+  }
+}

@@ -111,6 +111,7 @@ class ArchiveChecks(unittest.TestCase):
         cls.plans, _ = fit(cls.parts['train'], cls.menus, (3,))
         cls.data = {(r.obj, r.room, r.slot): r for r in cls.parts['test']}
         cls.results = BASE / 'results'
+        cls.details = json.loads((cls.results / 'trace.json').read_text())
 
     def test_split_and_counts(self):
         groups = [set(r.obj for r in part) for part in self.parts.values()]
@@ -155,16 +156,125 @@ class ArchiveChecks(unittest.TestCase):
                 self.assertEqual(n, 3)
                 self.assertEqual(tuple(labels[q] for q in row.remaining if q not in path), extra)
 
+    def test_sorting_toy_across_both_experiments(self):
+        story = self.details['sorting_toy']
+        room = 'television_room'
+        labels = self.menus[room]
+        self.assertEqual(set(story['records']), {'1', '4'})
+        with (self.results / 'stops.csv').open() as f:
+            stops = {(r['policy'], int(r['slot'])): r for r in csv.DictReader(f)
+                     if r['object'] == 'sorting_toy' and r['room'] == room}
+        for slot, shelf, armchair in [(4, 2, -2), (1, 3, 2)]:
+            row = self.data['sorting_toy', room, slot]
+            ranks = dict(zip(labels, row.ranks, strict=True))
+            self.assertEqual(story['records'][str(slot)]['ranks'], ranks)
+            self.assertEqual((ranks['bottom_cabinet'], ranks['shelf'], ranks['sofa_chair']),
+                             (1, shelf, armchair))
+            self.assertEqual(sum(v > 0 for v in ranks.values()), 2 + (slot == 1))
+            plans = self.plans[row.context, 3]
+            self.assertEqual(labels[plans['count'].edges[1].ask], 'chair')
+            for name, order in [('fixed', ['shelf', 'coffee_table', 'sofa']),
+                                ('count', ['sofa', 'shelf', 'coffee_table'])]:
+                path, hits = traverse(plans[name], row.ranks)
+                self.assertEqual(([labels[q] for q in path], hits), (order, 1))
+                case = stops[name, slot]
+                self.assertEqual((case['support'], case['room_query']), ('109', 'sofa_chair'))
+                self.assertEqual(int(case['room_hit']), int(slot == 1))
+
+    def test_paired_differences_and_first_yes(self):
+        scores = json.loads((self.results / 'study.json').read_text())['test']['b3']
+        diff = {int(k): v for k, v in self.details['differences_when_changed'].items()}
+        overlap = self.details['overlap']
+        self.assertEqual(sum(overlap.values()), scores['n'])
+        self.assertEqual(sum(diff.values()), overlap['changed_locations'])
+        self.assertEqual(sum(k*v for k, v in diff.items()), scores['difference'])
+        self.assertEqual(sum(v for k, v in diff.items() if k > 0), scores['wins'])
+        self.assertEqual(sum(v for k, v in diff.items() if k < 0), scores['losses'])
+        for name, observed in self.details['first_yes_at_question'].items():
+            self.assertEqual(sum(observed.values()), scores[name])
+            # Count visits to each node, rather than grouping completed paths.
+            visits, hits = Counter(), Counter()
+            for row in self.parts['test']:
+                step = self.plans[row.context, 3][name]
+                j = 0
+                while step:
+                    j += 1
+                    visits[j] += 1
+                    answer = row.ranks[step.ask]
+                    if answer > 0:
+                        hits[str(j)] += 1
+                        break
+                    step = step.edges[2 if answer < 0 else 0]
+            self.assertEqual(hits, observed)
+            self.assertEqual(visits.total(), scores[name+'_calls'])
+
     def test_panel_bound_by_indistinguishable_transcript_groups(self):
-        # No false closures: accept exactly the groups with only complete members.
-        for name, expected in [('count', 7875), ('fixed', 7782)]:
+        # Binary answers determine the questions once the room and start are fixed.
+        for name, with_object, expected in [('count', True, 7875), ('fixed', True, 7782),
+                                            ('count', False, 168)]:
             grouped = defaultdict(list)
             for row in self.parts['test']:
                 path, hits = traverse(self.plans[row.context, 3][name], row.ranks)
                 if len(path)+1 < len(row.ranks):
-                    trace = tuple((q, row.ranks[q] > 0) for q in path)
-                    grouped[row.obj, row.context, trace].append(len(row.remaining) == hits)
+                    yes = tuple(row.ranks[q] > 0 for q in path)
+                    key = (row.obj if with_object else None, row.context, yes)
+                    grouped[key].append(len(row.remaining) == hits)
             self.assertEqual(sum(len(g) for g in grouped.values() if all(g)), expected)
+            if name == 'count':
+                stats = self.details['ceilings']['with_object' if with_object else 'without_object']
+                self.assertEqual(stats['groups'], len(grouped))
+                self.assertEqual(stats['certifiable'], expected)
+                self.assertEqual(stats['complete_singletons'], sum(g == [True] for g in grouped.values()))
+                if with_object:
+                    for n, result in self.details['by_yes_count'].items():
+                        groups = [g for (_, _, answers), g in grouped.items() if sum(answers) == int(n)]
+                        self.assertEqual(sum(map(len, groups)), result['responses'])
+                        self.assertEqual(sum(map(sum, groups)), result['complete'])
+                        self.assertEqual(sum(sum(g) for g in groups if not all(g)), result['witnessed'])
+
+    def test_random_comparison_by_room_and_yes_count(self):
+        # Reconstruct matches with a set of answer patterns observed in training.
+        def signature(row):
+            path, hits = traverse(self.plans[row.context, 3]['count'], row.ranks)
+            return row.context, tuple(row.ranks[q] > 0 for q in path)
+        seen = {signature(row) for row in self.parts['train']}
+        rates = defaultdict(list)
+        for row in self.parts['test']:
+            context, answers = signature(row)
+            if len(row.ranks) > 4 and (context, answers) in seen:
+                rates[row.room, sum(answers)].append(len(row.remaining) > sum(answers))
+        expected = defaultdict(list)
+        with (self.results / 'stops.csv').open() as f:
+            for line in csv.DictReader(f):
+                if line['policy'] != 'count':
+                    continue
+                key = line['room'], line['transcript'].count(':Y')
+                band = '2-3' if int(line['unasked']) <= 3 else '4+'
+                expected[band].append(mean(rates[key]))
+        for band, draws in expected.items():
+            stats = self.details['by_unasked'][band]
+            self.assertEqual(len(draws), stats['stops'])
+            self.assertAlmostEqual(sum(draws), stats['matched_random_wrong'])
+
+    def test_detecting_a_miss_vs_completing_a_list(self):
+        with (self.results / 'stops.csv').open() as f:
+            rows = [r for r in csv.DictReader(f) if r['policy'] == 'count']
+        outcomes = Counter((int(r['room_hit']), int(r['misses']) > int(r['room_hit'])) for r in rows)
+        self.assertEqual(outcomes, {(0, False): 380, (0, True): 57, (1, True): 32, (1, False): 23})
+        high = [r for r in rows if int(r['support']) > 20]
+        self.assertEqual(len(high), 161)
+        self.assertTrue(all(r['support'] == '109' and r['room'] == 'television_room' and
+                            r['first'] == 'bottom_cabinet' and
+                            r['transcript'] == 'sofa:N;shelf:Y;coffee_table:N' for r in high))
+
+    def test_training_sensitivity_table(self):
+        with (self.results / 'refit.csv').open() as f:
+            rows = list(csv.DictReader(f))
+        self.assertEqual({row['omitted'] for row in rows}, {r.obj for r in self.parts['train']})
+        self.assertEqual(len(rows), 110)
+        differences = sorted(int(r['difference']) for r in rows)
+        self.assertEqual(differences, sorted(int(r['count'])-int(r['fixed']) for r in rows))
+        self.assertEqual((min(differences), mean(differences[54:56]), max(differences)), (40, 83, 135))
 
     def test_every_witness_against_data(self):
         counts = Counter()

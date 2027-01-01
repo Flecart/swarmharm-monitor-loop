@@ -6,7 +6,7 @@
 
 **Start with recycling or refereeing if the answer must come from an independent authority.** These fields have written rules. The opportunity is more specific: two sources disagree about an edge case, or the authority acknowledges a gap and later resolves it. Those are different experiments.
 
-**Follow-up study:** [What three yeses leave out](../checklist/README.md) now replays questions on 17,072 held-out Housekeep responses. It tests a fixed checklist against an adaptive interview and audits false claims of completeness. This is separate from the proposed live study below.
+**Follow-up study:** [Where else could the toy go?](../checklist/README.md) uses 17,072 completed Housekeep forms to test whether changing questions as you go uncovers more tidy places than a checklist. It also asks when a program can tell that it has found them all. The proposed live study below is separate.
 
 ## Eight fields
 

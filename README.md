@@ -1,6 +1,6 @@
 # Automated specification discovery
 
-[What three yeses leave out](report/checklist/report.pdf) · [Housekeep study, proofs and results](report/checklist/README.md) · [Replay the study](report/checklist/ARTIFACT.md)
+[Where else could the toy go?](report/checklist/README.md) · [Three-page PDF](report/checklist/report.pdf) · [Methods and evidence](report/checklist/EVIDENCE.md) · [Replay the study](report/checklist/ARTIFACT.md)
 
 [When should a test become a requirement?](report/literature/review.pdf) · [Literature review and draft opening](report/literature/README.md) · [42 papers by topic](report/literature/README.md#all-42-papers)
 
