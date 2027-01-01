@@ -1,5 +1,7 @@
 # Automated specification discovery
 
+[What three yeses leave out](report/checklist/report.pdf) · [Housekeep study, proofs and results](report/checklist/README.md) · [Replay the study](report/checklist/ARTIFACT.md)
+
 [When should a test become a requirement?](report/literature/review.pdf) · [Literature review and draft opening](report/literature/README.md) · [42 papers by topic](report/literature/README.md#all-42-papers)
 
 [Where can we test specification discovery outside software?](report/literature/fields.md) Start with [household preferences](https://arxiv.org/html/2205.10712), [recycling guidance](report/literature/fields.md#portland) or [a penalty shoot-out ruling](https://downloads.theifab.com/downloads/circular-31).

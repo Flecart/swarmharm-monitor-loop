@@ -6,6 +6,8 @@
 
 **Start with recycling or refereeing if the answer must come from an independent authority.** These fields have written rules. The opportunity is more specific: two sources disagree about an edge case, or the authority acknowledges a gap and later resolves it. Those are different experiments.
 
+**Follow-up study:** [What three yeses leave out](../checklist/README.md) now replays questions on 17,072 held-out Housekeep responses. It tests a fixed checklist against an adaptive interview and audits false claims of completeness. This is separate from the proposed live study below.
+
 ## Eight fields
 
 Here, *easy ground truth* means we can check a particular answer without first building the rule we want to discover. It does **not** mean we can ask an archive about an invented case. The first four rows have human judgments; the fifth has staged defects; the last three have written institutional decisions. The links go to the underlying evidence.

@@ -1,0 +1,234 @@
+{
+  "television": {
+    "test": {
+      "extras": {
+        "chair": 3,
+        "chair,sofa_chair": 2,
+        "none": 154,
+        "sofa_chair": 2
+      },
+      "objects": 89,
+      "profiles": 161
+    },
+    "train": {
+      "extras": {
+        "none": 109
+      },
+      "objects": 64,
+      "profiles": 109
+    },
+    "val": {
+      "extras": {
+        "chair": 2,
+        "none": 27,
+        "sofa_chair": 2
+      },
+      "objects": 19,
+      "profiles": 31
+    }
+  },
+  "test": {
+    "count": {
+      "cases": {
+        "defer": 13451,
+        "defer_incomplete": 5354,
+        "empty_incomplete": 52,
+        "empty_pool": 56,
+        "exhausted": 3073,
+        "exhausted_closed": 3073,
+        "open": 13999,
+        "open_incomplete": 5518
+      },
+      "challenge": {
+        "already_found_one": 476,
+        "context": 52,
+        "hidden_total": 215,
+        "room": 55,
+        "uniform": 48.08055555555556
+      },
+      "open_stops": {
+        "1": {
+          "cells": 53,
+          "cells_with_errors": 41,
+          "closed": 492,
+          "false": 112
+        },
+        "5": {
+          "cells": 19,
+          "cells_with_errors": 16,
+          "closed": 386,
+          "false": 49
+        },
+        "20": {
+          "cells": 2,
+          "cells_with_errors": 1,
+          "closed": 177,
+          "false": 7
+        }
+      }
+    },
+    "fixed": {
+      "cases": {
+        "defer": 13512,
+        "defer_incomplete": 5421,
+        "empty_incomplete": 56,
+        "empty_pool": 78,
+        "exhausted": 3073,
+        "exhausted_closed": 3073,
+        "open": 13999,
+        "open_incomplete": 5570
+      },
+      "challenge": {
+        "already_found_one": 409,
+        "context": 45,
+        "hidden_total": 164,
+        "room": 34,
+        "uniform": 43.45000000000001
+      },
+      "open_stops": {
+        "1": {
+          "cells": 52,
+          "cells_with_errors": 39,
+          "closed": 409,
+          "false": 93
+        },
+        "5": {
+          "cells": 13,
+          "cells_with_errors": 11,
+          "closed": 288,
+          "false": 30
+        },
+        "20": {
+          "cells": 2,
+          "cells_with_errors": 2,
+          "closed": 178,
+          "false": 8
+        }
+      }
+    }
+  },
+  "twins": {
+    "certificate": {
+      "certificate_over_budget": 2030,
+      "cost_00": 1775,
+      "cost_01": 6493,
+      "cost_02": 4438,
+      "cost_03": 2336,
+      "cost_04": 1023,
+      "cost_05": 467,
+      "cost_06": 265,
+      "cost_07": 124,
+      "cost_08": 60,
+      "cost_09": 55,
+      "cost_10": 21,
+      "cost_11": 8,
+      "cost_12": 5,
+      "cost_13": 2,
+      "extra_no_needed": 4366,
+      "too_many_positives": 1918,
+      "total": 17072
+    },
+    "count": {
+      "full": 11554,
+      "full_open": 8481,
+      "full_open_empty": 2662,
+      "full_open_singleton": 1923,
+      "menu_exhausted": 3073,
+      "other_matching_transcript": 3492,
+      "witnessed": 606,
+      "witnessed_cost_over_budget": 71,
+      "witnessed_empty": 331
+    },
+    "fixed": {
+      "full": 11502,
+      "full_open": 8429,
+      "full_open_empty": 2662,
+      "full_open_singleton": 1897,
+      "menu_exhausted": 3073,
+      "other_matching_transcript": 3539,
+      "witnessed": 647,
+      "witnessed_cost_over_budget": 71,
+      "witnessed_empty": 319
+    }
+  },
+  "val": {
+    "count": {
+      "cases": {
+        "defer": 2599,
+        "defer_incomplete": 1063,
+        "empty_incomplete": 7,
+        "empty_pool": 8,
+        "exhausted": 633,
+        "exhausted_closed": 633,
+        "open": 2717,
+        "open_incomplete": 1101
+      },
+      "challenge": {
+        "already_found_one": 104,
+        "context": 13,
+        "hidden_total": 56,
+        "room": 15,
+        "uniform": 13.255555555555555
+      },
+      "open_stops": {
+        "1": {
+          "cells": 38,
+          "cells_with_errors": 20,
+          "closed": 110,
+          "false": 31
+        },
+        "5": {
+          "cells": 17,
+          "cells_with_errors": 7,
+          "closed": 78,
+          "false": 13
+        },
+        "20": {
+          "cells": 2,
+          "cells_with_errors": 1,
+          "closed": 32,
+          "false": 4
+        }
+      }
+    },
+    "fixed": {
+      "cases": {
+        "defer": 2612,
+        "defer_incomplete": 1044,
+        "empty_incomplete": 16,
+        "empty_pool": 22,
+        "exhausted": 633,
+        "exhausted_closed": 633,
+        "open": 2717,
+        "open_incomplete": 1083
+      },
+      "challenge": {
+        "already_found_one": 83,
+        "context": 9,
+        "hidden_total": 35,
+        "room": 13,
+        "uniform": 10.863888888888889
+      },
+      "open_stops": {
+        "1": {
+          "cells": 31,
+          "cells_with_errors": 17,
+          "closed": 83,
+          "false": 23
+        },
+        "5": {
+          "cells": 9,
+          "cells_with_errors": 4,
+          "closed": 52,
+          "false": 9
+        },
+        "20": {
+          "cells": 2,
+          "cells_with_errors": 2,
+          "closed": 33,
+          "false": 5
+        }
+      }
+    }
+  }
+}
